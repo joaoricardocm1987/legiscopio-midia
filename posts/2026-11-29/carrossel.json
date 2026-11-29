@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "Pauta da Câmara", "titulo": "Maioridade penal aos 16: comissão pode votar nesta terça", "destaque": "PEC 32/2015", "subtitulo": "Parecer na comissão especial em 1º/12; depois, Plenário da Câmara e Senado."},
+  {"tipo": "texto", "titulo": "Como é hoje", "itens": ["A Constituição (art. 228) diz que menores de 18 anos não respondem na Justiça criminal.", "Eles seguem o ECA: medidas socioeducativas, como liberdade assistida e internação.", "A internação dura no máximo 3 anos, e a liberação é obrigatória aos 21.", "A CCJ aprovou a admissibilidade da PEC em junho, por 44 a 18."], "nota": "Fonte: Agência Câmara"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se a PEC passar", "sim": ["Jovens de 16 e 17 anos respondem na Justiça criminal", "Relator prevê atenuantes nas penas, a definir em lei", "Pena cumprida em local separado dos maiores de 18"], "nao_rotulo": "Se não passar", "nao": ["Menores de 18 continuam fora da Justiça criminal", "Seguem as medidas do ECA", "Internação segue com limite de 3 anos"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Rodolfo Laterza", "cargo": "Presidente da Adepol (delegados de polícia)", "texto": "Critica a regra que trata todo menor de 18 como incapaz de responder por crimes: \"uma presunção legal absoluta\".", "onde": "Agência Câmara, 17/11/2026"},
+   {"lado": "Quem critica", "quem": "Rodrigo Ribeiro de Souza", "cargo": "Professor e pesquisador da Unicamp", "texto": "Diz que não há prova científica de que reduzir a idade diminua a violência e alerta para risco de inconstitucionalidade.", "onde": "Agência Câmara, 17/11/2026"},
+   {"lado": "Ponto de atenção", "quem": "Kate Braun do Prado", "cargo": "Juíza", "texto": "Propõe mudar o ECA em vez da Constituição, com internação de até 8 anos em atos graves.", "onde": "O POVO, 15/11/2026"}
+  ], "nota": "Posições resumidas pelo Legiscópio. Links na legenda."},
+  {"tipo": "final", "pergunta": "Você sabia que hoje a internação de adolescentes vai até 3 anos? Comenta EU SABIA ou APRENDI.", "fonte": "Fontes: Câmara dos Deputados (Agência Câmara) e O POVO."}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "selo": "MAIORIDADE PENAL",
+ "cenas": [
+  {"fala": "Quase todo mundo acha que um adolescente que comete um crime grave não responde por nada. Não é bem assim. E nesta terça, a Câmara pode mudar essa regra.", "visual": {"tipo": "capa", "titulo": "Maioridade penal", "subtitulo": "Comissão pode votar nesta terça"}},
+  {"fala": "Hoje, quem tem menos de dezoito anos segue o ECA, o Estatuto da Criança e do Adolescente. A internação dura no máximo três anos, com liberação aos vinte e um.", "visual": {"tipo": "numero", "titulo": "Como é hoje", "valor": "3 anos", "rotulo": "internação máxima pelo ECA · liberação aos 21"}},
+  {"fala": "A proposta de emenda à Constituição trinta e dois, de 2015, baixa a maioridade penal para dezesseis anos. A comissão especial pode votar o parecer na terça, primeiro de dezembro.", "visual": {"tipo": "comparacao", "titulo": "A PEC 32/2015", "antes": {"valor": "18 anos", "rotulo": "maioridade penal hoje"}, "depois": {"valor": "16 anos", "rotulo": "pela proposta"}}},
+  {"fala": "Se a PEC passar, jovens de dezesseis e dezessete anos passam a responder na Justiça criminal. Se não passar, seguem as medidas do ECA, com internação de até três anos.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se aprovar: 16 e 17 anos na Justiça criminal", "Se não aprovar: segue o ECA, até 3 anos"]}},
+  {"fala": "O relator adiantou duas regras: atenuantes nas penas de jovens de dezesseis e dezessete anos em crimes violentos, definidos depois em lei, e presídio separado dos maiores de dezoito.", "visual": {"tipo": "lista", "titulo": "O que o relator adiantou", "itens": ["Atenuantes para 16 e 17 anos", "Presídio separado dos adultos"]}},
+  {"fala": "Os delegados de polícia criticam a regra que presume que todo menor de dezoito não entende o que faz. Um pesquisador da Unicamp diz que não há prova de que isso reduza a violência.", "visual": {"tipo": "comparacao", "titulo": "Os dois lados", "antes": {"valor": "A favor", "rotulo": "Adepol: fim da presunção absoluta"}, "depois": {"valor": "Contra", "rotulo": "Unicamp: sem prova de menos violência"}}},
+  {"fala": "Depois da comissão, a PEC precisa de trezentos e oito votos em dois turnos no Plenário. E ainda passa pelo Senado.", "visual": {"tipo": "etapas", "titulo": "Próximos passos", "itens": ["Comissão especial (1º/12)", "Plenário: 308 votos, 2 turnos", "Senado"], "atual": 0}},
+  {"fala": "Você sabia que a internação de adolescentes vai até três anos? Comenta EU SABIA ou APRENDI. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "EU SABIA ou APRENDI? Acompanhe: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Maioridade penal aos 16: o que a Câmara pode votar nesta terça #Shorts",
+  "descricao": "A comissão especial da Câmara pode votar em 1º/12 o parecer sobre a PEC 32/2015, que reduz a maioridade penal de 18 para 16 anos. O relator adiantou atenuantes para jovens de 16 e 17 anos e presídios separados dos adultos.\nO que está em jogo: se aprovar, jovens de 16 e 17 anos passam a responder na Justiça criminal; se não, segue o ECA, com internação de no máximo 3 anos.\nMais explicações no canal Legiscópio.\n\nFonte: Agência Câmara — https://www.camara.leg.br/noticias/1323243-comissao-especial-pode-votar-parecer-sobre-maioridade-penal-na-terca-feira\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #SegurançaPública",
+  "tags": ["shorts", "maioridade penal", "redução da maioridade penal", "PEC 32/2015", "ECA", "Câmara dos Deputados"]
+ }
+}
