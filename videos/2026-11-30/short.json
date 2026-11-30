@@ -1,0 +1,18 @@
+{
+ "selo": "DESENROLA 3.0",
+ "cenas": [
+  {"fala": "Sabe aquela dívida antiga, que nunca mais saiu do seu nome? É ela que o Desenrola três ponto zero quer comprar. E o Congresso começa a decidir isso agora.", "visual": {"tipo": "capa", "titulo": "Sua dívida antiga", "subtitulo": "Como funciona o Desenrola 3.0"}},
+  {"fala": "Funciona assim: o governo pode usar até quinze bilhões de reais para comprar dívidas de bancos e lojas. Mas só de quem der pelo menos noventa por cento de desconto.", "visual": {"tipo": "numero", "titulo": "Compra de dívidas", "valor": "R$ 15 bi", "rotulo": "teto para a União comprar dívidas com 90% de desconto ou mais"}},
+  {"fala": "A medida provisória já vale desde setembro, mas precisa do Congresso. Se aprovar, vira lei e o programa pode ir até junho de dois mil e vinte e oito. Se não votar até quatro de março, ela perde a validade.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se o Congresso aprovar: vale até jun/2028", "Se não votar até 04/03: a MP perde a validade"]}},
+  {"fala": "Para entrar, a dívida precisa ter valor original abaixo de dez mil reais e estar atrasada entre dois e quatro anos e meio.", "visual": {"tipo": "numero", "titulo": "Quem entra", "valor": "R$ 10 mil", "rotulo": "dívidas abaixo desse valor, atrasadas de 2 a 4,5 anos"}},
+  {"fala": "Depois, você renegocia à vista ou parcelado. O desconto pode chegar ao que o governo conseguiu, mas o texto não garante o repasse total.", "visual": {"tipo": "texto", "titulo": "E o seu desconto?", "texto": "Pode chegar ao desconto obtido pela União. As condições são definidas pelo Conselho Monetário Nacional."}},
+  {"fala": "Um sócio da consultoria Deloitte vê o programa como arrojado, mas viável. Já um coordenador da FGV diz que ele alivia, mas não ataca as causas do endividamento.", "visual": {"tipo": "lista", "titulo": "Os dois lados", "itens": ["A favor: arrojado, mas viável", "Contra: alivia, mas não trata a causa"]}},
+  {"fala": "O relator na comissão mista prometeu o relatório para o início de dezembro. Depois, o texto vai ao Plenário da Câmara e, em seguida, ao Senado.", "visual": {"tipo": "etapas", "titulo": "Próximos passos", "itens": ["Comissão mista", "Câmara", "Senado"], "atual": 0}},
+  {"fala": "Você já renegociou uma dívida antiga? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Já renegociou uma dívida antiga? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Desenrola 3.0: quais dívidas entram e o que o Congresso decide #Shorts",
+  "descricao": "O Desenrola 3.0 (MP 1.393/2026) permite que a União use até R$ 15 bilhões para comprar dívidas de pessoas físicas abaixo de R$ 10 mil, atrasadas de 2 a 4,5 anos, com pelo menos 90% de desconto. O relatório na comissão mista foi prometido para o início de dezembro.\nO que está em jogo: se o Congresso aprovar, o programa vira lei e pode funcionar até 30/06/2028; se não votar até 04/03/2027, a MP perde a validade.\nMais explicações no canal Legiscópio.\n\nFonte: Agência Senado — https://www12.senado.leg.br/noticias/materias/2026/11/17/cid-gomes-promete-relatorio-do-novo-desenrola-para-inicio-de-dezembro\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #Economia",
+  "tags": ["Desenrola 3.0", "MP 1393/2026", "renegociação de dívidas", "Desenrola Brasil", "dívida antiga", "shorts"]
+ }
+}
