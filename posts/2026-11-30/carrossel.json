@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "Pauta do Congresso", "titulo": "Desenrola 3.0: a MP que compra dívidas antigas", "destaque": "MP 1.393/2026", "subtitulo": "Relatório na comissão mista prometido para o início de dezembro."},
+  {"tipo": "texto", "titulo": "O que diz o texto", "itens": ["A União pode usar até R$ 15 bilhões para comprar dívidas de bancos, lojas e serviços.", "Só entram credores que derem pelo menos 90% de desconto.", "Dívidas de pessoa física abaixo de R$ 10 mil, atrasadas de 2 a 4,5 anos em 25/09/2026.", "A pessoa renegocia à vista ou parcelado; o desconto pode chegar ao obtido pela União."], "nota": "Fonte: Agência Senado e Congresso Nacional"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se o Congresso aprovar", "sim": ["A MP vira lei de vez", "O programa pode funcionar até 30/06/2028", "Compra de dívidas com 90% de desconto segue valendo"], "nao_rotulo": "Se não votar até 04/03/2027", "nao": ["A MP perde a validade", "As regras do Desenrola 3.0 deixam de valer"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Ricardo Marin", "cargo": "Sócio da Deloitte", "texto": "Avalia o programa de compra de dívidas pela União como \"arrojado, mas viável\".", "onde": "Folhapress, 22/10/2026"},
+   {"lado": "Quem critica", "quem": "Lauro Gonzalez", "cargo": "Coordenador do FGV Cemif", "texto": "Diz que é uma política de alívio financeiro, que não combate as causas estruturais do endividamento.", "onde": "Folhapress, 22/10/2026"},
+   {"lado": "Ponto de atenção", "quem": "Katherine Hennings", "cargo": "Pesquisadora associada do FGV Ibre", "texto": "Lembra que o primeiro Desenrola reduziu a inadimplência de baixa renda, mas o problema voltou depois.", "onde": "Folhapress, 22/10/2026"}
+  ], "nota": "Posições resumidas pelo Legiscópio. Links na legenda."},
+  {"tipo": "final", "pergunta": "Você já renegociou uma dívida antiga? Comenta SIM ou NÃO.", "fonte": "Fontes: Agência Senado, Congresso Nacional, Folhapress"}
+ ]
+}
