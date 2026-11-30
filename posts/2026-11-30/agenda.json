@@ -1,0 +1,91 @@
+{
+ "data": "2026-11-30",
+ "camara_plen": [],
+ "camara_com": [],
+ "senado_plen": [],
+ "senado_com": [
+  {
+   "hora": "10:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Audiência pública"
+  }
+ ],
+ "semana": [
+  {
+   "data": "2026-11-30",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 1
+  },
+  {
+   "data": "2026-12-01",
+   "camara_plen": [],
+   "n_camara_com": 17,
+   "senado_plen": [],
+   "n_senado_com": 5
+  },
+  {
+   "data": "2026-12-02",
+   "camara_plen": [],
+   "n_camara_com": 27,
+   "senado_plen": [
+    {
+     "hora": "14:00",
+     "tipo": "Sessão deliberativa ordinária",
+     "casa": "SF",
+     "itens": [
+      {
+       "id": "PLP 80/2026",
+       "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País."
+      },
+      {
+       "id": "PL 1134/2025",
+       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação aos veículos por eles conduzidos."
+      },
+      {
+       "id": "PL 5807/2025",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de posse de artefatos e embalagens para falsificação de produtos alimentícios, bebidas ou suplementos alimentares, incluir bebidas e suplementos alimentares no tipo penal previsto no art. 272 e estabelecer qualificadora para o resultado morte ou lesão corporal grave ou gravíssima nesse crime; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para incluir entre os crimes hediondos o crime de falsificação, corrupção, adulteração ou alteração de substâncias, produtos alimentícios, bebidas ou suplementos alimentares na sua forma qualificada; e altera as Leis nºs 8.176, de 8 de fevereiro de 1991, 12.305, de 2 de agosto de 2010, e 9.478, de 6 de agosto de 1997."
+      },
+      {
+       "id": "PL 2905/2022 (Substitutivo-CD)",
+       "ementa": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16 de julho de 1997 (Lei Geral de Telecomunicações), 10.792, de 1º de dezembro de 2003, e 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre a comunicação nos estabelecimentos prisionais; e dá outras providências."
+      },
+      {
+       "id": "PDL 274/2026",
+       "ementa": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre Estados Partes do Mercosul e Estados Associados, assinado em Assunção, em 20 de julho de 2022."
+      }
+     ]
+    }
+   ],
+   "n_senado_com": 6
+  },
+  {
+   "data": "2026-12-03",
+   "camara_plen": [],
+   "n_camara_com": 5,
+   "senado_plen": [],
+   "n_senado_com": 2
+  },
+  {
+   "data": "2026-12-04",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  }
+ ],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png"
+ ],
+ "semana_arquivos": [
+  "semana_1.png",
+  "semana_2.png",
+  "semana_3.png",
+  "semana_4.png",
+  "semana_5.png",
+  "semana_6.png"
+ ]
+}
