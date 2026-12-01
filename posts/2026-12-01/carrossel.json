@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "Orçamento no Congresso", "titulo": "Orçamento de 2027: quem decide para onde vão R$ 7,5 tri", "destaque": "PLN 24/2026", "subtitulo": "Está na Comissão Mista de Orçamento; votação final no Congresso em 17/12."},
+  {"tipo": "texto", "titulo": "Como é hoje", "itens": ["O governo enviou o projeto em 31/08: quase R$ 7,5 trilhões em receitas e despesas.", "A CMO (30 deputados e 10 senadores) revisa a receita, recebe emendas e vota por área.", "91,7% das despesas primárias já são obrigatórias, como aposentadorias e salários.", "Emendas pedidas: R$ 286,3 bi. Espaço: cerca de R$ 57,5 bi (cálculo do Legiscópio)."], "nota": "Fonte: Congresso Nacional (CMO), Agência Câmara e Agência Senado"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se aprovar a tempo", "sim": ["2027 começa com o Orçamento valendo", "Emendas e gastos discricionários seguem o texto votado", "Depois, sanção, com possíveis vetos do presidente"], "nao_rotulo": "Se não aprovar até 31/12", "nao": ["Despesas obrigatórias e obras em andamento seguem", "Outros gastos: até 1/12 por mês (regra das últimas LDOs)", "Já houve ao menos 11 atrasos desde 1988"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Dalmo Palmeira", "cargo": "Assessor de Orçamento do Senado", "texto": "Parlamentares conhecem demandas locais que ficam fora do radar de Brasília; falta orientação para qualificar o gasto.", "onde": "Agência Senado, 01/2026"},
+   {"lado": "Quem critica", "quem": "Juliana Sakai", "cargo": "Diretora-executiva da Transparência Brasil", "texto": "Emendas não se ligam a programas estruturantes; parlamentares agem como ordenadores de despesa.", "onde": "Agência Câmara, 20/05/2026"},
+   {"lado": "Ponto de atenção", "quem": "IFI", "cargo": "Instituição Fiscal Independente do Senado", "texto": "Projeta déficit de R$ 86,1 bi em 2027, contra superávit de R$ 18,6 bi no projeto; bloqueio de R$ 35,7 bi pode ser preciso.", "onde": "SBT News, 17/09/2026"}
+  ], "nota": "Posições resumidas pelo Legiscópio. Links na legenda."},
+  {"tipo": "final", "pergunta": "Você sabia que o Congresso pode mudar o Orçamento? Comenta SIM ou NÃO.", "fonte": "Fontes: Congresso Nacional (CMO), Agência Câmara, Agência Senado, IFI, Transparência Brasil"}
+ ]
+}
