@@ -22,18 +22,49 @@
   {
    "data": "2026-12-01",
    "camara_plen": [],
-   "n_camara_com": 17,
+   "n_camara_com": 1,
    "senado_plen": [],
    "n_senado_com": 5
   },
   {
    "data": "2026-12-02",
    "camara_plen": [],
-   "n_camara_com": 27,
+   "n_camara_com": 32,
    "senado_plen": [
     {
      "hora": "14:00",
      "tipo": "Sessão deliberativa ordinária",
+     "casa": "SF",
+     "itens": [
+      {
+       "id": "PEC 1/2025",
+       "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União."
+      },
+      {
+       "id": "PL 6461/2019",
+       "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023."
+      },
+      {
+       "id": "PL 2896/2022",
+       "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
+      },
+      {
+       "id": "PL 3446/2019",
+       "ementa": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre as práticas previstas na Política Nacional de Práticas Integrativas e Complementares (PNPIC), no âmbito do Sistema Único de Saúde (SUS)."
+      }
+     ]
+    }
+   ],
+   "n_senado_com": 10
+  },
+  {
+   "data": "2026-12-03",
+   "camara_plen": [],
+   "n_camara_com": 6,
+   "senado_plen": [
+    {
+     "hora": "11:00",
+     "tipo": "Sessão deliberativa extraordinária",
      "casa": "SF",
      "itens": [
       {
@@ -59,19 +90,12 @@
      ]
     }
    ],
-   "n_senado_com": 6
-  },
-  {
-   "data": "2026-12-03",
-   "camara_plen": [],
-   "n_camara_com": 5,
-   "senado_plen": [],
-   "n_senado_com": 2
+   "n_senado_com": 3
   },
   {
    "data": "2026-12-04",
    "camara_plen": [],
-   "n_camara_com": 0,
+   "n_camara_com": 1,
    "senado_plen": [],
    "n_senado_com": 0
   }
@@ -86,6 +110,7 @@
   "semana_3.png",
   "semana_4.png",
   "semana_5.png",
-  "semana_6.png"
+  "semana_6.png",
+  "semana_7.png"
  ]
 }

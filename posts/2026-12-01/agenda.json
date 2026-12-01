@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-01",
+ "camara_plen": [],
+ "camara_com": [
+  {
+   "hora": "14:00",
+   "sigla": "EVENTOS",
+   "nome": "Outros Eventos",
+   "tipo": "Seminário: 4ª Edição do Intercâmbio Legislativo"
+  }
+ ],
+ "senado_plen": [],
+ "senado_com": [
+  {
+   "hora": "08:30",
+   "sigla": "CE",
+   "nome": "Educação e Cultura",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CCT",
+   "nome": "Ciência, Tecnologia, Inovação e Informática",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CMMPV 1399/2026",
+   "nome": "Mista da Medida Provisória n° 1399, de 2026",
+   "tipo": "Reunião"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CE",
+   "nome": "Educação e Cultura",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CCJ",
+   "nome": "Constituição, Justiça e Cidadania",
+   "tipo": "Audiência pública"
+  }
+ ],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png",
+  "agenda_3.png"
+ ],
+ "semana_arquivos": []
+}
