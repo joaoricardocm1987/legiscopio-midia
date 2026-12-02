@@ -1,0 +1,24 @@
+{
+ "selo": "QUARENTENA NAS AGÊNCIAS",
+ "cenas": [
+  {"fala": "Sabe a agência que aprova o reajuste da sua conta de luz? Quem dirige essa agência não pode ter saído da política há pouco. Essa é a quarentena. E o Senado pode votar o fim dela hoje.",
+   "visual": {"tipo": "capa", "titulo": "Quarentena na agência", "subtitulo": "Senado vota nesta quarta (2)"}},
+  {"fala": "Hoje, a lei proíbe indicar para a diretoria de uma agência quem atuou na direção de um partido ou numa campanha nos últimos trinta e seis meses. São três anos de espera.",
+   "visual": {"tipo": "numero", "titulo": "A regra de hoje", "valor": "36 meses", "rotulo": "de espera depois de partido ou campanha"}},
+  {"fala": "O que está em jogo: se o Senado aprovar, acaba a espera de três anos e o texto volta para a Câmara. Se não aprovar, a quarentena de trinta e seis meses continua valendo.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se o Senado aprovar: fim da espera de 3 anos", "Se não aprovar: segue a quarentena de 3 anos"]}},
+  {"fala": "Mas o projeto já mudou no caminho. A Câmara aprovou, em dois mil e vinte e dois, reduzir a espera para trinta dias. Segundo a imprensa, o relatório no Senado acaba com o prazo.",
+   "visual": {"tipo": "comparacao", "titulo": "Câmara x Senado", "antes": {"valor": "30 dias", "rotulo": "texto da Câmara"}, "depois": {"valor": "Sem prazo", "rotulo": "relatório no Senado"}}},
+  {"fala": "Então, quem pode ser indicado? Quem deixar o partido antes da posse. Ministros, secretários e parlamentares seguem proibidos, e todo nome passa por sabatina no Senado.",
+   "visual": {"tipo": "etapas", "titulo": "Como fica a indicação", "itens": ["Deixa o partido", "Sabatina no Senado", "Posse"], "atual": 1}},
+  {"fala": "Quem defende diz que a sabatina já controla as indicações e que a regra atual afasta gente experiente. Quem critica, como a CNI, diz que a mudança aumenta o risco de interferência política.",
+   "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "A favor: sabatina já controla. Contra: mais risco de interferência política."}},
+  {"fala": "Você sabia que existia essa quarentena? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Você sabia que existia essa quarentena? Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Quarentena nas agências: Senado pode acabar com espera de 3 anos #Shorts",
+  "descricao": "O Senado pode votar nesta quarta (2) o PL 2.896/2022, que acaba com a quarentena de 36 meses para quem atuou em partido ou campanha dirigir uma agência reguladora.\nO que está em jogo: se o Senado aprovar, acaba a espera de 3 anos e o texto volta à Câmara; se não, segue valendo a quarentena de 36 meses.\nVídeo completo no canal Legiscópio.\n\nFonte: Senado Federal — https://www25.senado.leg.br/web/atividade/materias/-/materia/155458\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #SenadoFederal",
+  "tags": ["shorts", "quarentena agências reguladoras", "PL 2896/2022", "agências reguladoras", "Senado"]
+ }
+}
