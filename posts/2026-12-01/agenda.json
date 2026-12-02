@@ -7,6 +7,12 @@
    "sigla": "EVENTOS",
    "nome": "Outros Eventos",
    "tipo": "Seminário: 4ª Edição do Intercâmbio Legislativo"
+  },
+  {
+   "hora": "17:00",
+   "sigla": "SEMULHER",
+   "nome": "SECRETARIA DA MULHER",
+   "tipo": "Seminário: Além das estatíticas: história de mulheres vítimas de feminicídio"
   }
  ],
  "senado_plen": [],
