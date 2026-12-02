@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "Votação no Senado", "titulo": "Quarentena nas agências: Senado pode acabar com espera de 3 anos", "destaque": "PL 2.896/2022", "subtitulo": "Na pauta do Plenário do Senado nesta quarta (2); se mudar, volta à Câmara."},
+  {"tipo": "texto", "titulo": "Como é hoje", "itens": ["Quem atuou na direção de partido ou em campanha espera 36 meses para dirigir uma agência.", "A Câmara aprovou em 2022 (314 a 66) reduzir esse prazo para 30 dias.", "O relatório no Senado acaba com o prazo: basta deixar a política antes da posse.", "São 12 agências reguladoras e 59 cadeiras de direção, com mandato de 5 anos."], "nota": "Fonte: Senado, Câmara, Lei 9.986/2000 e Gazeta do Povo"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se o Senado aprovar", "sim": ["Acaba a espera de 36 meses para ex-dirigente de partido ou de campanha", "Continuam a sabatina e a votação no Senado de cada indicado", "O texto volta à Câmara, que dá a palavra final"], "nao_rotulo": "Se não aprovar", "nao": ["Segue valendo a quarentena de 36 meses", "Continuam proibidos ministros, secretários e parlamentares", "As próximas indicações seguem a regra atual"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem critica", "quem": "Instituto Acende Brasil", "cargo": "Centro de estudos do setor elétrico", "texto": "A quarentena é barreira à influência partidária; tirá-la traz \"altos riscos de interferência política\", sobretudo na Aneel.", "onde": "Correio Braziliense, 01/12/2026"},
+   {"lado": "Quem critica", "quem": "Márcio Coimbra", "cargo": "Cientista político, CEO da Casa Política", "texto": "A mudança amplia o uso de cargos em negociações políticas e enfraquece critérios técnicos.", "onde": "Gazeta do Povo, 30/11/2026"},
+   {"lado": "Ponto de atenção", "quem": "Luiz Gustavo Cunha", "cargo": "Advogado constitucionalista", "texto": "Vê com preocupação o fim da quarentena e sugere um meio-termo: prazo de 180 dias.", "onde": "Gazeta do Povo, 30/11/2026"}
+  ], "nota": "Quem defende o projeto diz que a sabatina já controla as indicações. Links na legenda."},
+  {"tipo": "final", "pergunta": "Você sabia que existia essa quarentena? Comenta SIM ou NÃO.", "fonte": "Fontes: Senado Federal, Câmara dos Deputados, Planalto (Lei 9.986/2000), Gazeta do Povo, Correio Braziliense"}
+ ]
+}
