@@ -1,0 +1,27 @@
+{
+ "selo": "QUARENTENA NAS AGÊNCIAS",
+ "cenas": [
+  {"fala": "Sabe a agência que aprova o reajuste da sua conta de luz? O Senado pode mudar hoje quem pode comandar essa agência.",
+   "visual": {"tipo": "capa", "titulo": "Quem dirige a agência", "subtitulo": "Senado vota nesta quarta (2)"}},
+  {"fala": "Hoje, a lei proíbe indicar para a diretoria de uma agência quem atuou na direção de um partido ou numa campanha eleitoral nos últimos trinta e seis meses. Essa é a quarentena.",
+   "visual": {"tipo": "numero", "titulo": "A quarentena", "valor": "36 meses", "rotulo": "de espera depois de partido ou campanha"}},
+  {"fala": "Mas o projeto de lei dois mil oitocentos e noventa e seis, de dois mil e vinte e dois, muda isso. A Câmara aprovou trinta dias. Segundo a imprensa, o relatório no Senado acaba com o prazo.",
+   "visual": {"tipo": "comparacao", "titulo": "Câmara x Senado", "antes": {"valor": "30 dias", "rotulo": "texto da Câmara"}, "depois": {"valor": "Sem prazo", "rotulo": "relatório no Senado"}}},
+  {"fala": "O que está em jogo: se o Senado aprovar, acaba a espera de três anos e o texto volta para a Câmara. Se não aprovar, a quarentena de trinta e seis meses continua valendo.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se o Senado aprovar: fim da espera de 3 anos", "Se não aprovar: segue a quarentena de 3 anos"]}},
+  {"fala": "Então, quem atua em partido ou campanha só precisa sair antes da posse. Ministros, secretários e parlamentares seguem proibidos. E todo nome passa por sabatina no Senado.",
+   "visual": {"tipo": "etapas", "titulo": "Como fica a indicação", "itens": ["Deixa o partido", "Sabatina no Senado", "Posse"], "atual": 1}},
+  {"fala": "Na Câmara, o texto passou em dezembro de dois mil e vinte e dois, por trezentos e catorze a sessenta e seis. Depois, ficou quase quatro anos parado no Senado.",
+   "visual": {"tipo": "barras", "titulo": "Placar na Câmara", "itens": [{"rotulo": "Sim", "valor": 314, "texto": "314"}, {"rotulo": "Não", "valor": 66, "texto": "66"}], "nota": "Fonte: Câmara dos Deputados, 13/12/2022"}},
+  {"fala": "E vale para muitas vagas. Segundo a Gazeta do Povo, são cinquenta e nove cadeiras de direção em doze agências, e dezoito estão vagas hoje.",
+   "visual": {"tipo": "numero", "titulo": "Cadeiras em jogo", "valor": "59", "rotulo": "cadeiras em 12 agências; 18 vagas hoje"}},
+  {"fala": "Quem defende a mudança diz que a regra atual cria formalismo excessivo e afasta gente experiente, e que a sabatina no Senado já funciona como controle das indicações.",
+   "visual": {"tipo": "texto", "titulo": "Quem defende", "texto": "Regra atual afasta gente experiente; a sabatina no Senado já controla as indicações."}},
+  {"fala": "Quem critica, como a Confederação Nacional da Indústria e o Instituto Acende Brasil, diz que a quarentena protege as agências da influência partidária.",
+   "visual": {"tipo": "texto", "titulo": "Quem critica", "texto": "A quarentena protege as agências da influência partidária."}},
+  {"fala": "Se o Senado aprovar com mudanças, a Câmara decide se aceita as alterações. Depois, o presidente pode sancionar ou vetar.",
+   "visual": {"tipo": "etapas", "titulo": "Próximos passos", "itens": ["Senado vota", "Câmara revisa", "Sanção ou veto"], "atual": 0}},
+  {"fala": "Você sabia que existia essa quarentena? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Você sabia que existia essa quarentena? Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ]
+}
