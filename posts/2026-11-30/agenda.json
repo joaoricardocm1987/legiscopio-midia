@@ -31,12 +31,73 @@
    "camara_plen": [
     {
      "id_evento": 85597,
-     "hora": "13:55",
+     "hora": "14:59",
      "tipo": "Sessão Deliberativa",
-     "itens": []
+     "itens": [
+      {
+       "id": "PL 5742/2026",
+       "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil."
+      },
+      {
+       "id": "PL 724/2003",
+       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito."
+      },
+      {
+       "id": "PL 294/2015",
+       "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+      },
+      {
+       "id": "PL 7687/2017",
+       "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública."
+      },
+      {
+       "id": "PEP 1/0",
+       "ementa": "Parecer à Emenda de Plenário proferido pela Relatora Dep. Jandira Feghali (PCdoB/RJ) pela:\n• Comissão de Saúde, que conclui pela aprovação da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada.\n• Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas da Emenda de Plenário nº 1; e, no mérito, pela aprovação da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada pela relatora da Comissão de Saúde.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1."
+      },
+      {
+       "id": "PPP 1/0",
+       "ementa": "Parecer proferido em Plenário pelo Relator Dep. Rodrigo Rollemberg (PSB/DF) pela: • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Projeto de Lei Complementar nº 150, de 2022, e do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei Complementar nº 150, de 2022, e do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional, na forma do Substitutivo adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei Complementar nº 150, de 2022, do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional e do Substitutivo adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, com substitutivo"
+      },
+      {
+       "id": "PL 3965/2024",
+       "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação"
+      },
+      {
+       "id": "PL 4675/2025",
+       "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica"
+      },
+      {
+       "id": "PL 2427/2026",
+       "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+      },
+      {
+       "id": "PL 2653/2026",
+       "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995."
+      },
+      {
+       "id": "PL 3716/2026",
+       "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+      },
+      {
+       "id": "PEC 34/2024",
+       "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional."
+      },
+      {
+       "id": "PL 2826/2024",
+       "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências."
+      },
+      {
+       "id": "PL 4754/2024",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
+      },
+      {
+       "id": "PL 2500/2025",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
+      }
+     ]
     }
    ],
-   "n_camara_com": 39,
+   "n_camara_com": 35,
    "senado_plen": [
     {
      "hora": "14:00",
@@ -44,20 +105,40 @@
      "casa": "SF",
      "itens": [
       {
+       "id": "PL 4606/2019",
+       "ementa": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de seus capítulos e versículos, e garante a pregação do seu conteúdo em todo o território nacional."
+      },
+      {
        "id": "PEC 1/2025",
        "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União."
+      },
+      {
+       "id": "MPV 1383/2026",
+       "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica."
       },
       {
        "id": "PL 6461/2019",
        "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023."
       },
       {
+       "id": "MPV 1384/2026",
+       "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de novecentos e vinte e quatro milhões, novecentos e oitenta e cinco mil e novecentos e sessenta reais, para os fins que especifica."
+      },
+      {
        "id": "PL 2896/2022",
        "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
       },
       {
+       "id": "MPV 1397/2026",
+       "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de seis bilhões, quatrocentos e noventa e quatro milhões, duzentos e noventa e seis mil e quatrocentos e quarenta e seis reais, para o fim que especifica."
+      },
+      {
        "id": "PL 3446/2019",
        "ementa": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre as práticas previstas na Política Nacional de Práticas Integrativas e Complementares (PNPIC), no âmbito do Sistema Único de Saúde (SUS)."
+      },
+      {
+       "id": "PRS 61/2026",
+       "ementa": "Denomina \"Senado Cultural - Senador Eunício Oliveira\" o espaço do Senado Federal atualmente denominado Senado Cultural, situado no Setor de Clubes Esportivos Norte, em Brasília, Distrito Federal."
       }
      ]
     }
@@ -66,7 +147,67 @@
   },
   {
    "data": "2026-12-03",
-   "camara_plen": [],
+   "camara_plen": [
+    {
+     "id_evento": 85631,
+     "hora": "11:00",
+     "tipo": "Sessão Deliberativa",
+     "itens": [
+      {
+       "id": "PL 5742/2026",
+       "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil."
+      },
+      {
+       "id": "PL 724/2003",
+       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito."
+      },
+      {
+       "id": "PL 294/2015",
+       "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+      },
+      {
+       "id": "PL 7687/2017",
+       "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública."
+      },
+      {
+       "id": "PL 3965/2024",
+       "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação"
+      },
+      {
+       "id": "PL 4754/2024",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
+      },
+      {
+       "id": "PL 2500/2025",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
+      },
+      {
+       "id": "PL 4675/2025",
+       "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica"
+      },
+      {
+       "id": "PL 2427/2026",
+       "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+      },
+      {
+       "id": "PL 2653/2026",
+       "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995."
+      },
+      {
+       "id": "PL 3716/2026",
+       "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+      },
+      {
+       "id": "PEC 34/2024",
+       "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional."
+      },
+      {
+       "id": "PL 2826/2024",
+       "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências."
+      }
+     ]
+    }
+   ],
    "n_camara_com": 7,
    "senado_plen": [
     {
@@ -77,6 +218,10 @@
       {
        "id": "PLP 80/2026",
        "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País."
+      },
+      {
+       "id": "PL 2896/2022",
+       "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
       },
       {
        "id": "PL 1134/2025",
@@ -97,7 +242,7 @@
      ]
     }
    ],
-   "n_senado_com": 3
+   "n_senado_com": 5
   },
   {
    "data": "2026-12-04",

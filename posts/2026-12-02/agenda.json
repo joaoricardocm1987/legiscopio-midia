@@ -3,9 +3,70 @@
  "camara_plen": [
   {
    "id_evento": 85597,
-   "hora": "13:55",
+   "hora": "14:59",
    "tipo": "Sessão Deliberativa",
-   "itens": []
+   "itens": [
+    {
+     "id": "PL 5742/2026",
+     "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil."
+    },
+    {
+     "id": "PL 724/2003",
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito."
+    },
+    {
+     "id": "PL 294/2015",
+     "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+    },
+    {
+     "id": "PL 7687/2017",
+     "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública."
+    },
+    {
+     "id": "PEP 1/0",
+     "ementa": "Parecer à Emenda de Plenário proferido pela Relatora Dep. Jandira Feghali (PCdoB/RJ) pela:\n• Comissão de Saúde, que conclui pela aprovação da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada.\n• Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas da Emenda de Plenário nº 1; e, no mérito, pela aprovação da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada pela relatora da Comissão de Saúde.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1."
+    },
+    {
+     "id": "PPP 1/0",
+     "ementa": "Parecer proferido em Plenário pelo Relator Dep. Rodrigo Rollemberg (PSB/DF) pela: • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Projeto de Lei Complementar nº 150, de 2022, e do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional, na forma do Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei Complementar nº 150, de 2022, e do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional, na forma do Substitutivo adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei Complementar nº 150, de 2022, do Substitutivo da Comissão de Integração Nacional e Desenvolvimento Regional e do Substitutivo adotado pelo relator da Comissão de Meio Ambiente e Desenvolvimento Sustentável, com substitutivo"
+    },
+    {
+     "id": "PL 3965/2024",
+     "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação"
+    },
+    {
+     "id": "PL 4675/2025",
+     "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica"
+    },
+    {
+     "id": "PL 2427/2026",
+     "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+    },
+    {
+     "id": "PL 2653/2026",
+     "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995."
+    },
+    {
+     "id": "PL 3716/2026",
+     "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+    },
+    {
+     "id": "PEC 34/2024",
+     "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional."
+    },
+    {
+     "id": "PL 2826/2024",
+     "ementa": "Altera o artigo 261 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal Brasileiro, para dispor sobre aquisição, preparação ou utilização de embarcação ou aeronave para ato de violência, inclui o art. 261-A à referida lei, para estabelecer como crime a direção de aeronave sem o devido licenciamento,  revoga os artigos 33 e 35 da Lei nº 3.688, de 3 de outubro de  1941,e dá outras providências."
+    },
+    {
+     "id": "PL 4754/2024",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
+    },
+    {
+     "id": "PL 2500/2025",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
+    }
+   ]
   }
  ],
  "camara_com": [
@@ -23,39 +84,9 @@
   },
   {
    "hora": "09:30",
-   "sigla": "CCTI",
-   "nome": "Ciência, Tecnologia e Inovação",
-   "tipo": "Audiência Pública: A integridade algorítmica, a publicidade político-eleitoral e os procedimentos de moderação de conteúdo nas plataformas digitais. PALESTRANTES: MARCELO SENISE Presidente do Instituto Brasileiro para a Regulamentação da Inteligência Artificial (IRIA) (Presença confirmada) VICTOR OLIVEIRA FERNANDES Secretário Nacional de Direito Digital do Ministério da Justiça e Segurança Pública (MJSP) (Presença confirmada) BRUNO ANDRADE COSTA Procurador Federal | Laboratório de Inovação da Advocacia-Geral da União (AGU) (Presença confirmada) IAGÊ ZENDRON MIOLA Diretor-Presidente Interino da Agência Nacional de Proteção de Dados (ANPD) (Presença confirmada) DÉBORA SALLES Coordenadora de Pesquisa do Laboratório de Estudos de Internet e Mídias Sociais (NetLab), da Universidade Federal do Rio de Janeiro (UFRJ) (Participação virtual confirmada) REPRESENTANTE Ministério da Defesa (Aguardando resposta) RENATA MIELLI Assessora Especial da Ministra da Ciência, Tecnologia e Inovação e Coordenadora do Comitê Gestor da Internet no Brasil (CGI.br) (Participação virtual confirmada) REPRESENTANTE Ministério Público Federal (MPF) (Aguardando resposta) (Requerimento nº 47/2026, do Deputado Fausto Pinato)"
-  },
-  {
-   "hora": "09:30",
    "sigla": "CE",
    "nome": "Educação",
    "tipo": "Mesa Redonda"
-  },
-  {
-   "hora": "09:30",
-   "sigla": "CSAUDE",
-   "nome": "Saúde",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CE",
-   "nome": "Educação",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CINDRE",
-   "nome": "Integração Nacional e Desenvolvimento Regional",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CCJC",
-   "nome": "Constituição e Justiça e de Cidadania",
-   "tipo": "Votações"
   },
   {
    "hora": "10:00",
@@ -65,93 +96,105 @@
   },
   {
    "hora": "10:00",
-   "sigla": "CME",
-   "nome": "Minas e Energia",
+   "sigla": "CSAUDE",
+   "nome": "Saúde",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
-   "sigla": "CAPADR",
-   "nome": "Agropecuária",
-   "tipo": "Votações"
+   "hora": "10:02",
+   "sigla": "CCTI",
+   "nome": "Ciência, Tecnologia e Inovação",
+   "tipo": "Audiência Pública: A integridade algorítmica, a publicidade político-eleitoral e os procedimentos de moderação de conteúdo nas plataformas digitais. PALESTRANTES: MARCELO SENISE Presidente do Instituto Brasileiro para a Regulamentação da Inteligência Artificial (IRIA) (Presença confirmada) VICTOR OLIVEIRA FERNANDES Secretário Nacional de Direito Digital do Ministério da Justiça e Segurança Pública (MJSP) (Presença confirmada) BRUNO ANDRADE COSTA Procurador Federal | Laboratório de Inovação da Advocacia-Geral da União (AGU) (Presença confirmada) IAGÊ ZENDRON MIOLA Diretor-Presidente Interino da Agência Nacional de Proteção de Dados (ANPD) (Presença confirmada) DÉBORA SALLES Coordenadora de Pesquisa do Laboratório de Estudos de Internet e Mídias Sociais (NetLab), da Universidade Federal do Rio de Janeiro (UFRJ) (Participação virtual confirmada) REPRESENTANTE Ministério da Defesa (Aguardando resposta) RENATA MIELLI Assessora Especial da Ministra da Ciência, Tecnologia e Inovação e Coordenadora do Comitê Gestor da Internet no Brasil (CGI.br) (Participação virtual confirmada) REPRESENTANTE Ministério Público Federal (MPF) (Aguardando resposta) (Requerimento nº 47/2026, do Deputado Fausto Pinato)"
   },
   {
-   "hora": "10:00",
+   "hora": "10:05",
    "sigla": "CFFC",
    "nome": "Fiscalização Financeira e Controle",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
+   "hora": "10:11",
+   "sigla": "CINDRE",
+   "nome": "Integração Nacional e Desenvolvimento Regional",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:11",
    "sigla": "CVT",
    "nome": "Viação e Transportes",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
+   "hora": "10:16",
+   "sigla": "CE",
+   "nome": "Educação",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:25",
+   "sigla": "CME",
+   "nome": "Minas e Energia",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:40",
+   "sigla": "CAPADR",
+   "nome": "Agropecuária",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:40",
+   "sigla": "CPOVOS",
+   "nome": "Amazônia e dos Povos Originários e Tradicionais",
+   "tipo": "Seminário: Caminhos que sustentam: balanço de atuação da CPOVOS em 2026 <p>REQ nº 98/2026, de autoria da Deputada Juliana Cardoso, subscrito pela Deputada Célia Xakriabá.</p><p></p><p>Convidados:</p><p></p><p>GUILHERME BOULOS&nbsp;</p><p>Ministro-Chefe da Secretaria-Geral da Presidência da República</p><p></p><p>DANIEL QUEIROZ - presença confirmada</p><p>Secretaria de Relações Institucionais da Presidência da República</p><p></p><p>MARCOS KAINGANG - presença confirmada</p><p>Secretário-Executivo do Ministério dos Povos Indígenas</p><p></p><p>RACHEL BARROS</p><p>Ministra da Igualdade Racial</p><p></p><p>JOÃO PAULO CAPOBIANCO</p><p>Ministro do Meio Ambiente e Mudança do Clima</p><p></p><p>JANINE MELLO&nbsp;</p><p>Ministra dos Direitos Humanos e da Cidadania</p><p></p><p>WELLINGTON CÉSAR LIMA E SILVA&nbsp;</p><p>Ministro da Justiça e Segurança Pública</p><p></p><p>NELI MARIA CASTRO DE ALMEIDA - presença confirmada</p><p>Coordenadora de Atenção à Saúde dos Povos Indígenas Isolados do Ministério da Saúde</p><p></p><p>EDIPO ARAUJO</p><p>Ministro de Pesca e Aquicultura</p><p></p><p><span style=\"font-size: 12pt; line-height: 115%; font-family: Aptos, sans-serif;\">ANA MARIA GOMES MESQUITA - presença confirmada</span></p><p><span style=\"font-size: 12pt; font-family: &quot;Aptos Display&quot;, sans-serif;\">Analista Pleno da Coordenação-Geral de Equidade Étnico-Racial e Combate às Discriminações do Ministério</span> do Desenvolvimento e Assistência Social, Família e Combate à Fome</p><p></p><p>GABRIEL VARGAS ZANATTA - presença confirmada</p><p>Chefe da Divisão da Coordenação de Inclusão Produtiva e Etnodesenvolvimento Quilombola e de Povos e Comunidades Tradicionais do Ministério do Desenvolvimento Agrário e Agricultura Familiar</p><p></p><p>ELIZIANE GAMA</p><p>Senadora e Coordenadora da Frente Ambientalista no Senado Federal</p><p></p><p>NILTO TATTO&nbsp;</p><p>Deputado Federal e Coordenador da Frente Parlamentar Mista Ambientalista</p><p></p><p>MISLENE METCHACUNA - presença confirmada</p><p>Diretora de Administração e Gestão da Fundação Nacional dos Povos Indígenas - Funai</p><p></p><p>KÁTIA TORRES RIBEIRO &nbsp;- presença confirmada</p><p>Diretora de Ações Socioambientais e Consolidação Territorial em Unidades de Conservação do Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio</p><p></p><p>DAIARA TUKANO - presença confirmada</p><p>Artista, ativista, educadora e comunicadora</p><p></p><p>RENATO ALVES CAIXETA - presença confirmada</p><p>Chefe Substituto da Coordenação-Geral de Povos e Comunidades Tradicionais do Instituto Nacional de Colonização e Reforma Agrária - Incra</p><p></p><p>MARIO SANTOS MOREIRA&nbsp;</p><p>Presidente da Fundação Oswaldo Cruz - Fiocruz</p><p></p><p>DINAMAM TUXÁ</p><p>Coordenador- Executivo da Articulação dos Povos Indígenas do Brasil - APIB</p><p></p><p>LUIZA CHAER RODRIGUES PEREIRA - presença confirmada</p><p>Chefe da Assessoria Parlamentar do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama</p><p></p><p>AILTON KRENAK</p><p>Escritor e membro da Academia Brasileira de Letras</p>"
+  },
+  {
+   "hora": "10:54",
    "sigla": "CDE",
    "nome": "Desenvolvimento Econômico",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
-   "sigla": "CMO",
-   "nome": "Comissão Mista de Orçamento",
+   "hora": "11:05",
+   "sigla": "CCJC",
+   "nome": "Constituição e Justiça e de Cidadania",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
-   "sigla": "CPOVOS",
-   "nome": "Amazônia e dos Povos Originários e Tradicionais",
-   "tipo": "Seminário: Caminhos que sustentam: balanço de atuação da CPOVOS em 2026 Convidados: GUILHERME BOULOS Ministro-Chefe da Secretaria-Geral da Presidência da República DANIEL QUEIROZ - presença confirmada Secretaria de Relações Institucionais da Presidência da República ELOY TERENA - presença confirmada Ministro dos Povos Indígenas RACHEL BARROS Ministra da Igualdade Racial JOÃO PAULO CAPOBIANCO Ministro do Meio Ambiente e Mudança do Clima JANINE MELLO Ministra dos Direitos Humanos e da Cidadania WELLINGTON CÉSAR LIMA E SILVA Ministro da Justiça e Segurança Pública NELI MARIA CASTRO DE ALMEIDA - presença confirmada Coordenadora de Atenção à Saúde dos Povos Indígenas Isolados do Ministério da Saúde EDIPO ARAUJO Ministro de Pesca e Aquicultura WELLINGTON DIAS Ministro do Desenvolvimento e Assistência Social, Família e Combate à Fome GABRIEL VARGAS ZANATTA - presença confirmada Chefe da Divisão da Coordenação de Inclusão Produtiva e Etnodesenvolvimento Quilombola e de Povos e Comunidades Tradicionais do Ministério do Desenvolvimento Agrário e Agricultura Familiar ELIZIANE GAMA Senadora e Coordenadora da Frente Ambientalista no Senado Federal NILTO TATTO Deputado Federal e Coordenador da Frente Parlamentar Mista Ambientalista MISLENE METCHACUNA - presença confirmada Diretora de Administração e Gestão da Fundação Nacional dos Povos Indígenas - Funai KÁTIA TORRES RIBEIRO - presença confirmada Diretora de Ações Socioambientais e Consolidação Territorial em Unidades de Conservação do Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio DAIARA TUKANO - presença confirmada Artista, ativista, educadora e comunicadora RENATO ALVES CAIXETA - presença confirmada Chefe Substituto da Coordenação-Geral de Povos e Comunidades Tradicionais do Instituto Nacional de Colonização e Reforma Agrária - Incra MARIO SANTOS MOREIRA Presidente da Fundação Oswaldo Cruz - Fiocruz DINAMAM TUXÁ Coordenador- Executivo da Articulação dos Povos Indígenas do Brasil - APIB LUIZA CHAER RODRIGUES PEREIRA - presença confirmada Chefe da Assessoria Parlamentar do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama AILTON KRENAK Escritor e membro da Academia Brasileira de Letras"
-  },
-  {
-   "hora": "10:30",
-   "sigla": "CCTI",
-   "nome": "Ciência, Tecnologia e Inovação",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "11:00",
+   "hora": "11:50",
    "sigla": "CMULHER",
    "nome": "Defesa dos Direitos da Mulher",
    "tipo": "Votações"
   },
   {
-   "hora": "13:29",
-   "sigla": "CCULT",
-   "nome": "Cultura",
+   "hora": "12:21",
+   "sigla": "CCTI",
+   "nome": "Ciência, Tecnologia e Inovação",
    "tipo": "Votações"
   },
   {
-   "hora": "13:30",
-   "sigla": "CCULT",
-   "nome": "Cultura",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "13:30",
+   "hora": "13:38",
    "sigla": "CTUR",
    "nome": "Turismo",
    "tipo": "Votações"
   },
   {
-   "hora": "13:45",
+   "hora": "13:51",
    "sigla": "CTUR",
    "nome": "Turismo",
    "tipo": "Votações"
   },
   {
-   "hora": "14:00",
-   "sigla": "CEENERG",
-   "nome": "Hidrogênio Verde",
-   "tipo": "Seminário: Regulamentação e implementação do Sistema Brasileiro de Comércio de Emissões (SBCE) <p><strong>Seminário - Regulamentação e implementação do Sistema Brasileiro de Comércio de Emissões (SBCE)</strong></p><p></p><p></p><p><strong>Coordenador:</strong> DEPUTADO ARNALDO JARDIM, Presidente da Comissão sobre Transição Energética e Produção de Hidrogênio Verde.</p><p></p><p></p><p><strong>Programação:</strong></p><p></p><p></p><p><strong>1° Painel: Adicionalidade dos Créditos de Carbono de Energias Renováveis</strong></p><p></p><p>WINSTON FRISTCH, Conselheiro Emérito do CEBRI, Membro do Conselho de Economistas da Presidência da COP 30 e ex-Secretário de Política Econômica do Ministério da Fazenda (confirmado);</p><p></p><p>EDUARDO BASTOS, Representante do Instituto Equilíbrio (confirmado);<br></p><p>LUDOVINO LOPES, Membro da Comissão Especial do Clima e da Biodiversidade da Ordem dos Advogados do Brasil – Seção São Paulo (confirmado).</p><p></p><p></p><p><strong>2º Painel: Metodologias de Redução de Emissões</strong></p><p></p><p>ANA PAULA CUNHA MACHADO CAVALCANTE, Subsecretária de Regulação e Metodologias do Ministério da Fazenda (confirmada).</p><p></p><p></p><p><strong>3° Painel: Regulamentos do SBCE</strong></p><p></p><p>CRISTINA REIS, Secretária Extraordinária do Mercado de Carbono do Ministério da Fazenda (confirmada);&nbsp;</p><p></p><p>TERESA MELO COSTA, Diretora de Assuntos Estratégicos da Secretaria Extraordinária do Mercado de Carbono do Ministério da Fazenda (confirmada).</p>"
+   "hora": "13:55",
+   "sigla": "CCULT",
+   "nome": "Cultura",
+   "tipo": "Votações"
   },
   {
    "hora": "14:00",
    "sigla": "CEXEXPLO",
    "nome": "Violência Sexual Infantojuvenil",
-   "tipo": "Audiência Pública: Rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil <p><strong>Tema</strong>: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil.</p><p></p><p><strong>Convidados</strong>:</p><p></p><p>HANA GHASSAN TUMA, Governadora do Estado do Pará - (a confirmar)</p><p></p><p>ANA CUNHA, Deputada Estadual e Presidente da Comissão de Defesa da 1ª Infância, Criança e Adolescente da Assembleia Legislativa do Estado do Pará – ALEPA - (a confirmar)</p><p></p><p>IGOR NORMANDO, Prefeito Municipal de Belém/PA - (a confirmar)</p><p></p><p>ALEXANDRE MARCUS FONSECA TOURINHO, Procurador-Geral de Justiça do Ministério Público do Estado do Pará – MPPA - (a confirmar)</p><p></p><p>NAYANA LORENA DA SILVA GOES, Oficial de Proteção do Fundo das Nações Unidas para a Infância (UNICEF) no Brasil - (confirmada)</p><p></p><p>DYJANE CHAVES DOS SANTOS AMARAL, Presidente do Conselho Municipal dos Direitos da Criança e do Adolescente de Belém – COMDAC - (a confirmar)</p><p></p><p>ANTÔNIO FERNANDO SOUZA OLIVEIRA, Diretor-Geral da Polícia Rodoviária Federal - (a confirmar)</p><p></p><p>(Requerimento nº 23/2026, de autoria do Dep. Fernando Rodolfo)</p><p></p>"
+   "tipo": "Audiência Pública: Rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil <p><strong>Tema</strong>: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil.</p><p></p><p><strong>Convidados</strong>:</p><p></p><p>PATRÍCIA DE FÁTIMA DE CARVALHO ARAÚJO, Coordenadora do Centro de Apoio Operacional da Infância e Juventude do Ministério Público do Estado do Pará – MPPA - (confirmada)</p><p></p><p>LEILA NAZARÉ GONZAGA MACHADO, Secretária-Executiva da Comissão de Defesa da 1ª Infância, Criança e Adolescente da Assembleia Legislativa do Estado do Pará – ALEPA - (confirmada)</p><p></p><p>NAYANA LORENA DA SILVA GOES, Oficial de Proteção do Fundo das Nações Unidas para a Infância (UNICEF) no Brasil - (confirmada)</p><p></p><p>MURILO MONTEIRO DE SOUZA, Secretário-Executivo do Pleno do Conselho Municipal dos Direitos da Criança e do Adolescente de Belém – COMDAC - (confirmado)</p><p></p><p>CYNTHYA PORTO DOS SANTOS, Policial Rodoviário da Polícia Rodoviária Federal - (confirmada)</p><p></p><p>VALDECI ALVES DO NASCIMENTO, Policial Rodoviário da Polícia Rodoviária Federal - (confirmado)</p><p></p><p>PAULO HENRIQUE DE SOUZA, Policial Rodoviário da Polícia Rodoviária Federal - (confirmado)</p><p></p><p>(Requerimento nº 23/2026, de autoria do Dep. Fernando Rodolfo)</p>"
   },
   {
    "hora": "14:00",
@@ -161,87 +204,81 @@
   },
   {
    "hora": "14:00",
-   "sigla": "CDHMIR",
-   "nome": "Direitos Humanos, Minorias e Igualdade Racial",
+   "sigla": "TESTECOM",
+   "nome": "TESTE COMISSÃO",
    "tipo": "Votações"
   },
   {
-   "hora": "14:00",
-   "sigla": "CCOM",
-   "nome": "Comunicação",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CTUR",
-   "nome": "Turismo",
-   "tipo": "Audiência Pública: Dia Nacional do Ciclo Turismo (Req. 31/2026 CTUR, Dep. Jorge Goetten) Convidados: 1) Sra. FABIANA OLIVEIRA, Coordenadora Geral de Produtos e Experiências Turísticas do Ministério do Turismo (Confirmada); 2) Sr. GIL CUNHA, Diretor de Relações Institucionais da Associação Brasileira das Empresas de Ecoturismo e Turismo de Aventura – ABETA (Confirmado); 3) Sra. ANA LUIZA CARBONI, Coordenadora do GT Políticas Públicas da União de Ciclistas do Brasil — UCB (Confirmada); 4) Sr. RAPHAEL CARRASCO, Assessor Institucional de Turismo da Prefeitura de Timbó/SC, representando a Associação Vale Europeu (Confirmado);"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CMULHER",
-   "nome": "Defesa dos Direitos da Mulher",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "14:00",
+   "hora": "14:05",
    "sigla": "CMADS",
    "nome": "Meio Ambiente e Desenvolvimento Sustentável",
    "tipo": "Votações"
   },
   {
-   "hora": "14:00",
-   "sigla": "CMO",
-   "nome": "Comissão Mista de Orçamento",
-   "tipo": "Votações"
+   "hora": "14:15",
+   "sigla": "CEENERG",
+   "nome": "Hidrogênio Verde",
+   "tipo": "Seminário: Regulamentação e implementação do Sistema Brasileiro de Comércio de Emissões (SBCE) <p><strong>Seminário - Regulamentação e implementação do Sistema Brasileiro de Comércio de Emissões (SBCE)</strong></p><p></p><p></p><p><strong>Coordenador:</strong> DEPUTADO ARNALDO JARDIM, Presidente da Comissão sobre Transição Energética e Produção de Hidrogênio Verde.</p><p></p><p></p><p><strong>Programação:</strong></p><p></p><p></p><p><strong>1° Painel: Adicionalidade dos Créditos de Carbono de Energias Renováveis</strong></p><p></p><p>WINSTON FRISTCH, Conselheiro Emérito do CEBRI, Membro do Conselho de Economistas da Presidência da COP 30 e ex-Secretário de Política Econômica do Ministério da Fazenda (confirmado);</p><p></p><p>EDUARDO BASTOS, Representante do Instituto Equilíbrio (confirmado);<br></p><p>LUDOVINO LOPES, Membro da Comissão Especial do Clima e da Biodiversidade da Ordem dos Advogados do Brasil – Seção São Paulo (confirmado).</p><p></p><p></p><p><strong>2º Painel: Metodologias de Redução de Emissões</strong></p><p></p><p>ANA PAULA CUNHA MACHADO CAVALCANTE, Subsecretária de Regulação e Metodologias do Ministério da Fazenda (confirmada).</p><p></p><p></p><p><strong>3° Painel: Regulamentos do SBCE</strong></p><p></p><p>CRISTINA REIS, Secretária Extraordinária do Mercado de Carbono do Ministério da Fazenda (confirmada);&nbsp;</p><p></p><p>TERESA MELO COSTA, Diretora de Assuntos Estratégicos da Secretaria Extraordinária do Mercado de Carbono do Ministério da Fazenda (confirmada).</p><p></p>"
   },
   {
-   "hora": "14:00",
+   "hora": "14:15",
    "sigla": "PL808514",
    "nome": "Código de Trânsito Brasileiro",
    "tipo": "Reunião"
   },
   {
-   "hora": "14:30",
+   "hora": "14:22",
+   "sigla": "CCULT",
+   "nome": "Cultura",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:35",
    "sigla": "PEC03215",
    "nome": "Maioridade Penal",
    "tipo": "Votações"
   },
   {
-   "hora": "14:30",
+   "hora": "14:36",
    "sigla": "MERCOSUL",
    "nome": "Mercosul",
    "tipo": "Votações"
   },
   {
-   "hora": "15:30",
-   "sigla": "CCULT",
-   "nome": "Cultura",
-   "tipo": "Outro Evento"
-  },
-  {
-   "hora": "16:00",
-   "sigla": "CE",
-   "nome": "Educação",
-   "tipo": "Audiência Pública: Ensino de Filosofia e Sociologia no Brasil: importância e desafios de implementação nas redes de ensino <p>1) PAULA REGINA GOMES (Participação confirmada) - Vice-Presidenta da <span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Federação Nacional dos Sociólogos do Brasil (FNSB);</span></p><p></p><p>2) RAILTON NASCIMENTO SOUZA (Participação confirmada) - Coordenador-Geral da Confederação Nacional dos Trabalhadores em Estabelecimentos de Ensino (CONTEE);</p><p></p><p>3) FÁTIMA SILVA (Participação confirmada) - Presidenta da Confederação Nacional dos Trabalhadores em Educação (CNTE);</p><p></p><p>4) DIEGO FELIPE DE SOUZA QUEIROZ (Participação confirmada) - Presidente da Associação dos Professores de Filosofia (Aprofil-RJ);</p><p></p><p>5) CRISTIANO BODART (Participação confirmada) - Presidente da Associação Brasileira de Ensino de Ciências Sociais (Abecs);</p><p></p><p>6) LETÍCIA HOLANDA (Participação confirmada) - Diretora de Relações Institucionais da União Nacional dos Estudantes (UNE);</p><p></p><p>7) ROBERTA PONTES (Participação confirmada) - Presidenta da União Brasileira dos Estudantes Secundaristas (Ubes);</p><p></p><p>8) SIMONE MEUCCI (Participação confirmada) - Integrante do Comitê de Pesquisa sobre o Ensino de Sociologia da Sociedade Brasileira de Sociologia (SBS);</p><p></p><p>9) JOSÉ RICARDO ALBERNÁS LIMA (Participação confirmada) - Coordenador de Ensino Médio do Ministério da Educação (MEC);</p><p></p><p>10) DAIANE OLIVEIRA LOPES ANDRADE (Participação confirmada) - Coordenadora de Estratégia da Educação Básica do Ministério da Educação;</p><p></p><p>11) SELMA LEITE GALINDO DA SILVA (Participação confirmada) - Presidenta da Associação de Professores de Filosofia e Filósofos do Estado de São Paulo (Aproffesp);</p><p></p><p>12) VINÍCIUS COIMBRA (Participação confirmada) - Presidente da Federação Nacional de Estudantes de Filosofia (Fenefil);</p><p></p><p>13) OFÉLIA FERRAZ (Participação confirmada) - Presidente da Associação Profissional dos Sociólogos do Estado do RJ (APSERJ);</p><p></p><p>14) ISAAC FERREIRA CAVALCANTE (Participação confirmada) - Diretor Executivo da Associação Nacional dos Sociólogos e Sociólogas (ANASOBR);</p><p></p><p>15) NEUZA APARECIDA OLIVEIRA PERES (Participação confirmada) - Presidenta da Associação dos Professores e Professoras de Filosofia e Filósofos do Brasil (Aproffib);</p><p></p><p>16) PAULO GRACINO JÚNIOR (a Confirmar) - Professor do Departamento de Sociologia da Universidade de Brasília;</p><p></p><p>17) WANDERSON FLOR DO NASCIMENTO (Participação confirmada) - Professor do Departamento de Filosofia da Universidade de Brasília;</p><p></p><p>18) ANTÔNIO CLÁUDIO MENEZES (Participação confirmada) - Presidente do Sindicato dos Sociólogos do Estado do Rio de Janeiro (SINDSERJ);</p><p></p><p>19) EDUARDO SALLES DE OLIVEIRA BARRA (a Confirmar) - Coordenador do Departamento de Filosofia da Universidade Federal do Paraná;</p><p></p><p>20) FRANCISCO ANTÔNIO POLI (a Confirmar) - Presidente do Sindicato de Especialistas de Educação do Magistério do Estado de SP (Udemo);</p><p></p><p>21) JOSÉ ALDO CAMURÇA DE ARAÚJO NETO (Participação confirmada) - Presidente da Associação Brasileira de Ensino de Filosofia (ABEFil).</p><p></p><p>(REQ n° 49/2026 CE, do Deputado Reimont)</p>"
-  },
-  {
-   "hora": "16:00",
-   "sigla": "CME,CAPADR,CVT",
-   "nome": "Minas e Energia",
-   "tipo": "Audiência Pública: Riscos de desabastecimento de óleo diesel no País e as medidas de proteção à produção nacional de derivados de petróleo <p>Em atendimento aos Req. 73/2026-CME, de autoria do Dep. Alceu Moreira; Req. 106/2026-CAPADR, de autoria da Dep. Coronel Fernanda; e Req. 72/2026-CVT, de autoria do Dep. Claudio Cajado.</p><p></p><p>Participantes:</p><ol><li><p>Deivson Matos Timbó, Diretor do Departamento de Combustíveis Derivados de Petróleo Substituto da Secretaria Nacional de Petróleo, Gás Natural e Biocombustíveis do Ministério de Minas e Energia - MME (CONFIRMADO);<br></p></li><li><p>Diogo Valério, Superintendente de Distribuição e Logística da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP (CONFIRMADO);<br></p></li><li><p>Evaristo Pinheiro, Diretor-Presidente da Associação Nacional dos Refinadores Privados (RefinaBrasil); (CONFIRMADO)<br></p></li><li><p><span style=\"font-size: 14pt; font-family: Calibri, sans-serif;\">Eduarda Lee Ferreira Lima, assessora técnica</span> da Confederação da Agricultura e Pecuária do Brasil (CNA); (CONFIRMADA)<br></p></li><li><p>Representante da Associação dos Produtores de Soja (Aprosoja Brasil);<br></p></li><li><p>Representante do Instituto Pensar Agropecuária (IPA)</p></li></ol><p></p>"
-  },
-  {
-   "hora": "16:00",
+   "hora": "14:43",
    "sigla": "CMULHER",
    "nome": "Defesa dos Direitos da Mulher",
    "tipo": "Votações"
   },
   {
-   "hora": "18:00",
-   "sigla": "CMO",
-   "nome": "Comissão Mista de Orçamento",
+   "hora": "15:01",
+   "sigla": "CCOM",
+   "nome": "Comunicação",
    "tipo": "Votações"
+  },
+  {
+   "hora": "15:05",
+   "sigla": "CDHMIR",
+   "nome": "Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "15:34",
+   "sigla": "CCULT",
+   "nome": "Cultura",
+   "tipo": "Outro Evento"
+  },
+  {
+   "hora": "16:15",
+   "sigla": "CME,CAPADR,CVT",
+   "nome": "Minas e Energia",
+   "tipo": "Audiência Pública: Riscos de desabastecimento de óleo diesel no País e as medidas de proteção à produção nacional de derivados de petróleo <p>Em atendimento aos Req. 73/2026-CME, de autoria do Dep. Alceu Moreira; Req. 106/2026-CAPADR, de autoria da Dep. Coronel Fernanda; e Req. 72/2026-CVT, de autoria do Dep. Claudio Cajado.</p><p></p><p></p><p></p><p>Participantes:</p><p></p><ol><li><p>1. Deivson Matos Timbó, Diretor do Departamento de Combustíveis Derivados de Petróleo Substituto da Secretaria Nacional de Petróleo, Gás Natural e Biocombustíveis do Ministério de Minas e Energia - MME (CONFIRMADO);<br></p></li></ol><p></p><ol start=\"2\"><li><p>2. Diogo Valério, Superintendente de Distribuição e Logística da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis - ANP (CONFIRMADO);<br></p></li></ol><p></p><ol start=\"3\"><li><p>3. Evaristo Pinheiro, Diretor-Presidente da Associação Nacional dos Refinadores Privados (RefinaBrasil); (CONFIRMADO)<br></p></li></ol><p></p><p></p><ol start=\"4\"><li><p><span style=\"font-size: 14pt; font-family: Calibri, sans-serif;\">4. Eduarda Lee Ferreira Lima, Assessora Técnica</span> da Confederação da Agricultura e Pecuária do Brasil (CNA); (CONFIRMADA)<br></p></li></ol><p></p><ol start=\"5\"><li><p>5. Leonardo Minaré Braúna, Consultor técnico da Associação dos Produtores de Soja (Aprosoja Brasil); (CONFIRMADO)<br></p></li></ol><p></p><p></p><ol start=\"6\"><li><p>6. Francismar Cunha Ferreira, Coordenador de pesquisas e pesquisador na área de Exploração e Produção do Instituto de Estudos Estratégicos de Petróleo, Gás e Biocombustíveis (INEEP) (CONFIRMADO);</p></li></ol><p></p><ol start=\"7\"><li><p>7. Nalva Vivian da Silva Faleiro, Diretora de Saúde, Segurança, Tecnologia e Meio Ambiente da Federação Única dos Petroleiros (FUP);</p></li></ol><p></p><ol start=\"8\"><li><p>8. Rodrigo Marinho, Diretor-Executivo do Instituto Livre Mercado (ILM) (CONFIRMADO)</p></li></ol><p></p><p>1) DEIVSON MATOS TIMBÓ (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Diretor</p><p>&nbsp;&nbsp;&nbsp;Ministério de Minas e Energia</p><p></p><p>2) DIOGO VALÉRIO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Superintendente</p><p>&nbsp;&nbsp;&nbsp;ANP</p><p></p><p>3) EVARISTO PINHEIRO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Diretor-Presidente</p><p>&nbsp;&nbsp;&nbsp;RefinaBrasil</p><p></p><p>4) EDUARDA LEE FERREIRA LIMA (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Assessora Técnica</p><p>&nbsp;&nbsp;&nbsp;CNA</p><p></p><p>5) LEONARDO MINARÉ BRAÚNA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Consultor Técnico</p><p>&nbsp;&nbsp;&nbsp;Aprosoja</p><p></p><p>6) FRANCISMAR CUNHA FERREIRA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Coordenador de Pesquisas</p><p>&nbsp;&nbsp;&nbsp;INEEP</p><p></p><p>7) NALVA VIVIAN FALEIRO (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;Diretora</p><p>&nbsp;&nbsp;&nbsp;FUP</p><p></p>"
+  },
+  {
+   "hora": "16:51",
+   "sigla": "CE",
+   "nome": "Educação",
+   "tipo": "Audiência Pública: Ensino de Filosofia e Sociologia no Brasil: importância e desafios de implementação nas redes de ensino <p>1) PAULA REGINA GOMES (Participação confirmada) - Vice-Presidenta da <span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Federação Nacional dos Sociólogos do Brasil (FNSB);</span></p><p></p><p>2) RAILTON NASCIMENTO SOUZA (Participação confirmada) - Coordenador-Geral da Confederação Nacional dos Trabalhadores em Estabelecimentos de Ensino (CONTEE);</p><p></p><p>3) FÁTIMA SILVA (Participação confirmada) - Presidenta da Confederação Nacional dos Trabalhadores em Educação (CNTE);</p><p></p><p>4) DIEGO FELIPE DE SOUZA QUEIROZ (Participação confirmada) - Presidente da Associação dos Professores de Filosofia (Aprofil-RJ);</p><p></p><p>5) CRISTIANO BODART (Participação confirmada) - Presidente da Associação Brasileira de Ensino de Ciências Sociais (Abecs);</p><p></p><p>6) LETÍCIA HOLANDA (Participação confirmada) - Diretora de Relações Institucionais da União Nacional dos Estudantes (UNE);</p><p></p><p>7) ROBERTA PONTES (Participação confirmada) - Presidenta da União Brasileira dos Estudantes Secundaristas (Ubes);</p><p></p><p>8) SIMONE MEUCCI (Participação confirmada) - Integrante do Comitê de Pesquisa sobre o Ensino de Sociologia da Sociedade Brasileira de Sociologia (SBS);</p><p></p><p>9) JOSÉ RICARDO ALBERNÁS LIMA (Participação confirmada) - Coordenador de Ensino Médio do Ministério da Educação (MEC);</p><p></p><p>10) DAIANE OLIVEIRA LOPES ANDRADE (Participação confirmada) - Coordenadora de Estratégia da Educação Básica do Ministério da Educação;</p><p></p><p>11) SELMA LEITE GALINDO DA SILVA (Participação confirmada) - Presidenta da Associação de Professores de Filosofia e Filósofos do Estado de São Paulo (Aproffesp);</p><p></p><p>12) VINÍCIUS COIMBRA (Participação confirmada) - Presidente da Federação Nacional de Estudantes de Filosofia (Fenefil);</p><p></p><p>13) OFÉLIA FERRAZ (Participação confirmada) - Presidente da Associação Profissional dos Sociólogos do Estado do RJ (APSERJ);</p><p></p><p>14) ISAAC FERREIRA CAVALCANTE (Participação confirmada) - Diretor Executivo da Associação Nacional dos Sociólogos e Sociólogas (ANASOBR);</p><p></p><p>15) NEUZA APARECIDA OLIVEIRA PERES (Participação confirmada) - Presidenta da Associação dos Professores e Professoras de Filosofia e Filósofos do Brasil (Aproffib);</p><p></p><p>16) PAULO GRACINO JÚNIOR (a Confirmar) - Professor do Departamento de Sociologia da Universidade de Brasília;</p><p></p><p>17) WANDERSON FLOR DO NASCIMENTO (Participação confirmada) - Professor do Departamento de Filosofia da Universidade de Brasília;</p><p></p><p>18) ANTÔNIO CLÁUDIO MENEZES (Participação confirmada) - Presidente do Sindicato dos Sociólogos do Estado do Rio de Janeiro (SINDSERJ);</p><p></p><p>19) EDUARDO SALLES DE OLIVEIRA BARRA (a Confirmar) - Coordenador do Departamento de Filosofia da Universidade Federal do Paraná;</p><p></p><p>20) VOLMER ÁUREO PIANCA (Confirmado) - Tesoureiro Geral do Sindicato de Especialistas de Educação do Magistério Oficial do Estado de São Paulo (UDEMO)</p><p></p><p>21) JOSÉ ALDO CAMURÇA DE ARAÚJO NETO (Participação confirmada) - Presidente da Associação Brasileira de Ensino de Filosofia (ABEFil).</p><p></p><p>(REQ n° 49/2026 CE, do Deputado Reimont)</p><p></p>"
   }
  ],
  "senado_plen": [
@@ -251,20 +288,40 @@
    "casa": "SF",
    "itens": [
     {
+     "id": "PL 4606/2019",
+     "ementa": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de seus capítulos e versículos, e garante a pregação do seu conteúdo em todo o território nacional."
+    },
+    {
      "id": "PEC 1/2025",
      "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União."
+    },
+    {
+     "id": "MPV 1383/2026",
+     "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica."
     },
     {
      "id": "PL 6461/2019",
      "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023."
     },
     {
+     "id": "MPV 1384/2026",
+     "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de novecentos e vinte e quatro milhões, novecentos e oitenta e cinco mil e novecentos e sessenta reais, para os fins que especifica."
+    },
+    {
      "id": "PL 2896/2022",
      "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
     },
     {
+     "id": "MPV 1397/2026",
+     "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de seis bilhões, quatrocentos e noventa e quatro milhões, duzentos e noventa e seis mil e quatrocentos e quarenta e seis reais, para o fim que especifica."
+    },
+    {
      "id": "PL 3446/2019",
      "ementa": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre as práticas previstas na Política Nacional de Práticas Integrativas e Complementares (PNPIC), no âmbito do Sistema Único de Saúde (SUS)."
+    },
+    {
+     "id": "PRS 61/2026",
+     "ementa": "Denomina \"Senado Cultural - Senador Eunício Oliveira\" o espaço do Senado Federal atualmente denominado Senado Cultural, situado no Setor de Clubes Esportivos Norte, em Brasília, Distrito Federal."
     }
    ]
   }
@@ -280,13 +337,13 @@
    "hora": "09:00",
    "sigla": "CCJ",
    "nome": "Constituição, Justiça e Cidadania",
-   "tipo": "Votações (8 itens)"
+   "tipo": "Votações (14 itens)"
   },
   {
    "hora": "10:00",
    "sigla": "CCT",
    "nome": "Ciência, Tecnologia, Inovação e Informática",
-   "tipo": "Votações (41 itens)"
+   "tipo": "Votações (42 itens)"
   },
   {
    "hora": "10:30",
@@ -304,7 +361,7 @@
    "hora": "11:00",
    "sigla": "CDH",
    "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Votações (13 itens)"
+   "tipo": "Votações (16 itens)"
   },
   {
    "hora": "13:30",
