@@ -1,0 +1,72 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 1",
+ "cenas": [
+  {
+   "fala": "Sabe aquela fila do SUS que parece não andar? Tem gente propondo mudar a regra: atender primeiro quem está mais grave, e não quem chegou antes.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Fila do SUS por gravidade?",
+    "subtitulo": "Ideias em Debate · Ep. 1"
+   }
+  },
+  {
+   "fala": "O tamanho do problema: em dois mil e vinte e quatro, a espera média por uma consulta com especialista no SUS foi de cinquenta e sete dias, segundo dados do Ministério da Saúde.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Espera por especialista",
+    "valor": "57 dias",
+    "rotulo": "média no SUS em 2024 (Ministério da Saúde)"
+   }
+  },
+  {
+   "fala": "A proposta está no Livro Amarelo, o plano de governo do partido Missão: trocar a fila por ordem de chegada por uma fila por prioridade de risco, com inteligência artificial e telemedicina.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que o livro propõe",
+    "itens": [
+     "Fila por prioridade de risco",
+     "IA e telemedicina",
+     "Prontuário nacional"
+    ]
+   }
+  },
+  {
+   "fala": "Mas quase todo mundo acha que hoje é só ordem de chegada. Não é bem assim. Nas emergências já existe triagem por gravidade, e as centrais de regulação podem priorizar casos graves. O problema é que os critérios mudam de um lugar para outro.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Como é hoje",
+    "texto": "Emergências já fazem triagem por gravidade. Na fila de especialistas, cada estado e município tem seus critérios."
+   }
+  },
+  {
+   "fala": "O que está em jogo: se a fila passar a ser por gravidade, casos mais graves seriam atendidos antes, com regra nacional, mas casos leves podem esperar mais. Se nada mudar, cada lugar segue com seus critérios.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se mudar: graves antes, leves esperam mais",
+     "Se não mudar: cada lugar com sua regra"
+    ]
+   }
+  },
+  {
+   "fala": "No debate, há quem defenda a tecnologia para acompanhar pacientes, como o DoctorSV de El Salvador. E há médicos que alertam que a telemedicina cara pode precarizar o serviço público.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O debate",
+    "itens": [
+     "A favor: mais tecnologia na triagem",
+     "Contra: risco de precarizar o SUS"
+    ]
+   }
+  },
+  {
+   "fala": "E você? A fila do SUS deveria ser por gravidade ou por ordem de chegada? Comenta GRAVIDADE ou CHEGADA. E pra acompanhar os projetos sobre filas do SUS, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Gravidade ou ordem de chegada? Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
