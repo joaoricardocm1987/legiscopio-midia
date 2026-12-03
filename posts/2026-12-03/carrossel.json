@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "Promulgação no Congresso", "titulo": "PEC da Segurança Pública é promulgada: o que muda", "destaque": "PEC 18/2025", "subtitulo": "Promulgada nesta quinta (3/12); vários pontos ainda dependem de leis."},
+  {"tipo": "texto", "titulo": "O que diz o texto", "itens": ["O Susp entra na Constituição: polícias com operações conjuntas e troca de provas e dados.", "Municípios podem criar polícia municipal, com formação, dinheiro e controle do MP.", "Chefes de facção: presídio de segurança máxima e limites à progressão de regime.", "Metade do FNSP e do Funpen vai a estados e DF, sem bloqueio pelo governo."], "nota": "Fonte: Câmara, Senado, Agência Senado e Congresso em Foco"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "O que muda agora", "sim": ["Cidades podem criar polícia municipal de natureza civil", "Integração das polícias vira regra da Constituição", "PF investiga facções que agem em mais de um estado"], "nao_rotulo": "Como era antes", "nao": ["Cidades só podiam ter guarda municipal", "O Susp existia só em lei, de 2018", "Preso provisório mantinha os direitos políticos"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Carolina Ricardo", "cargo": "Diretora do Instituto Sou da Paz", "texto": "A mudança \"garante maior capacidade de coordenação à União\", com sistemas integrados e forças-tarefa.", "onde": "Brasil em Folhas, 04/11/2026"},
+   {"lado": "Quem critica", "quem": "Robson Rodrigues", "cargo": "Ex-comandante do Estado-Maior da PM do Rio", "texto": "O texto aumenta poderes e punições, mas não cria metas, monitoramento nem investigação independente.", "onde": "Brasil em Folhas, 04/11/2026"},
+   {"lado": "Ponto de atenção", "quem": "Renato Sérgio de Lima", "cargo": "Diretor-presidente do Fórum Brasileiro de Segurança Pública", "texto": "A PEC depende de leis complementares, e ainda falta definir quem vai financiar a nova estrutura.", "onde": "Brasil em Folhas, 04/11/2026"}
+  ], "nota": "Placares: Câmara 487 a 15 (04/03/2026); Senado 75 a 0 (03/11/2026). Links na legenda."},
+  {"tipo": "final", "pergunta": "Sua cidade tem guarda municipal? Comenta SIM ou NÃO.", "fonte": "Fontes: Câmara dos Deputados, Senado Federal, Agência Senado, Metrópoles, Congresso em Foco, MPF, Brasil em Folhas"}
+ ]
+}
