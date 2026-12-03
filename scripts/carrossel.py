@@ -17,6 +17,21 @@ Formato do JSON (v2, com fotos):
 }
 A imagem é opcional em capa, numero, texto e jogo. Fotos só de bancos livres (ver scripts/imagens.py),
 com crédito impresso no slide; nunca foto que identifique parlamentar.
+
+REGRA OBRIGATÓRIA PARA TODOS OS CARROSSÉIS (decisão do João, 03/12/2026 — vale também para o
+carrossel do tema do dia da rotina diária, PASSO 3e):
+- Todo carrossel usa FOTOS ligadas ao tema: a "capa" SEMPRE tem "imagem", e pelo menos um slide
+  "texto" (ex.: "Como é hoje") também. Quando houver um número forte com fonte, inclua logo após a
+  capa um slide {"tipo": "numero", "valor": "...", "rotulo": "...", "fonte": "...", "imagem": {...}}.
+- Como achar a foto: WebSearch com site:commons.wikimedia.org e termos da cena (lugar, objeto ou
+  serviço: "Agência Brasil hospital", "sala de aula", "rodovia caminhão"); licença CC BY, CC BY-SA,
+  CC0 ou domínio público; use {"commons": "File:<título exato>"}. Se não achar, {"busca": "termos"}.
+- Nunca político identificável (nem Plenário com parlamentares reconhecíveis) e nunca pessoas em
+  situação vexatória.
+- Títulos curtos (capa até ~60 caracteres, de preferência em pergunta ou gancho); itens até ~110.
+- O workflow grava creditos_imagens.json: a LEGENDA do post deve ter a linha
+  "Fotos: <créditos separados por ponto e vírgula> / Wikimedia Commons".
+Modelo pronto: posts/serie-ideias/ep01-fila-sus/carrossel.json.
 """
 import hashlib
 import html
