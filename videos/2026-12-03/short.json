@@ -1,0 +1,26 @@
+{
+ "selo": "PEC DA SEGURANÇA",
+ "cenas": [
+  {"fala": "Três coisas mudam na Constituição nesta quinta-feira com a PEC da Segurança Pública. E uma delas pode chegar à sua cidade.",
+   "visual": {"tipo": "capa", "titulo": "PEC da Segurança", "subtitulo": "Promulgada nesta quinta (3/12)"}},
+  {"fala": "Ela passou na Câmara por quatrocentos e oitenta e sete a quinze e no Senado por setenta e cinco a zero. Como é emenda à Constituição, não vai à sanção: o Congresso promulga.",
+   "visual": {"tipo": "numero", "titulo": "Aprovada por 75 a 0", "valor": "75 a 0", "rotulo": "no Senado; na Câmara, 487 a 15"}},
+  {"fala": "O que está em jogo pra você. O que muda agora: sua cidade pode criar polícia municipal, e as polícias têm de agir integradas. Como era antes: os municípios só podiam ter guarda municipal.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["O que muda agora: cidade pode ter polícia", "Como era antes: só guarda municipal"]}},
+  {"fala": "Primeira mudança: o Sistema Único de Segurança Pública entra na Constituição. Polícias diferentes podem fazer operações conjuntas e compartilhar provas e dados.",
+   "visual": {"tipo": "numero", "titulo": "1º · Polícias juntas", "valor": "1º", "rotulo": "Susp na Constituição"}},
+  {"fala": "Segunda: o município pode criar polícia municipal, se comprovar formação dos agentes e dinheiro para manter a força. O Ministério Público faz o controle externo.",
+   "visual": {"tipo": "numero", "titulo": "2º · Polícia municipal", "valor": "2º", "rotulo": "com formação e controle do MP"}},
+  {"fala": "Terceira: chefes de facções e milícias podem cumprir pena em presídio de segurança máxima, com limites à progressão de regime. Os detalhes ainda dependem de lei.",
+   "visual": {"tipo": "numero", "titulo": "3º · Chefes de facção", "valor": "3º", "rotulo": "segurança máxima e menos benefícios"}},
+  {"fala": "Quem defende diz que facções agem em vários estados e exigem ação conjunta. Uma nota do Ministério Público Federal alerta para riscos à presunção de inocência.",
+   "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "A favor: facções agem em vários estados. Atenção: risco à presunção de inocência, diz o MPF."}},
+  {"fala": "Sua cidade tem guarda municipal? Comenta SIM ou NÃO. E pra acompanhar o que vem agora, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Sua cidade tem guarda municipal? Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "PEC da Segurança promulgada: 3 mudanças na Constituição #Shorts",
+  "descricao": "O Congresso promulga nesta quinta (3/12) a PEC da Segurança Pública (PEC 18/2025), aprovada por 487 a 15 na Câmara e 75 a 0 no Senado: Susp na Constituição, polícias municipais e regime mais duro para chefes de facção.\nO que está em jogo: o que muda agora, municípios podem criar polícia municipal e as polícias passam a agir integradas; como era antes, as cidades só podiam ter guarda municipal e o Susp existia só em lei.\nVídeo completo no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/propostas-legislativas/2500080\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #SegurançaPública",
+  "tags": ["shorts", "PEC da Segurança Pública", "PEC 18/2025", "polícia municipal", "Susp"]
+ }
+}
