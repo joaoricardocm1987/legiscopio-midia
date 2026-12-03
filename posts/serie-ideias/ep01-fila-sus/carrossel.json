@@ -1,0 +1,97 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 1",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Fila do SUS por gravidade, e não por ordem de chegada?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que muda e o que já existe.",
+   "imagem": {
+    "commons": "File:Emergency-department (1).jpg"
+   }
+  },
+  {
+   "tipo": "numero",
+   "valor": "57 dias",
+   "rotulo": "foi a espera média por uma consulta com especialista no SUS em 2024. Em janeiro de 2025, 5,7 milhões de pessoas aguardavam atendimento.",
+   "fonte": "Fonte: Ministério da Saúde (Sisreg), via Lei de Acesso à Informação, em reportagem do Valor & Saúde (mar/2025)",
+   "imagem": {
+    "commons": "File:Hospital Regional de Santa Maria isola 16 pacientes (18435926725).jpg"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Trocar a fila por ordem de chegada por uma fila por prioridade de risco.",
+    "Usar inteligência artificial e telemedicina, inspirado no DoctorSV, de El Salvador.",
+    "Criar um prontuário eletrônico nacional que ligue postos de saúde e hospitais."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {
+    "commons": "File:Hospital universitário realiza cinco transplantes renais em uma semana (41238980804).jpg"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "Pedidos de consulta, exame e cirurgia passam por centrais de regulação de estados e municípios.",
+    "Nas emergências já existe triagem por gravidade. Na fila de especialistas, a regulação pode priorizar casos graves, mas os critérios variam de lugar para lugar.",
+    "No Congresso, projetos querem tornar as filas públicas, como o PL 418/2024 e o PL 5.414/2026."
+   ],
+   "nota": "Fontes: Ministério da Saúde, Agência Senado e Senado Federal",
+   "imagem": {
+    "commons": "File:UPA Geraldo dos Reis Ribeiro, Timóteo MG.JPG"
+   }
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se a fila passar a ser por gravidade",
+   "sim": [
+    "Casos mais graves seriam atendidos antes, com regra nacional",
+    "Mais tecnologia na triagem e no acompanhamento",
+    "Casos leves podem esperar mais tempo"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "Cada estado e município segue com seus critérios",
+    "A espera continua alta: 57 dias por especialista em 2024"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Edgardo Von Euw",
+     "cargo": "Médico, especialista em saúde pública e IA (El Salvador)",
+     "texto": "Defende o acompanhamento automático de pacientes crônicos por plataformas como o DoctorSV.",
+     "onde": "BBC News Mundo, 23/04/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Rafael Aguirre",
+     "cargo": "Médico, presidente do sindicato médico do seguro social de El Salvador",
+     "texto": "Diz que a telemedicina, cara, pode precarizar os serviços públicos de saúde.",
+     "onde": "BBC News Mundo, 23/04/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Carla Pintas Marques",
+     "cargo": "Professora da UnB e ex-diretora do Ministério da Saúde",
+     "texto": "Defende um modelo em que o paciente não volte para uma fila diferente a cada etapa do tratamento.",
+     "onde": "Valor & Saúde, 21/03/2025"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Fila do SUS: por gravidade ou por ordem de chegada? Comenta GRAVIDADE ou CHEGADA.",
+   "app_titulo": "Acompanhe os projetos sobre filas do SUS no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); Ministério da Saúde; Agência Senado; Senado Federal; BBC News Mundo; Valor & Saúde."
+  }
+ ]
+}
