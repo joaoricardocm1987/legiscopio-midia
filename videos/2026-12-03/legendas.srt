@@ -1,0 +1,651 @@
+1
+00:00:00,102 --> 00:00:02,905
+A Constituição muda nesta quinta-feira na área de
+
+2
+00:00:02,905 --> 00:00:04,355
+segurança pública.
+
+3
+00:00:04,355 --> 00:00:07,513
+O Congresso promulga a PEC da Segurança, aprovada
+
+4
+00:00:07,513 --> 00:00:10,421
+no Senado por setenta e cinco votos a zero.
+
+5
+00:00:10,421 --> 00:00:13,223
+Ela coloca na Constituição o sistema que integra
+
+6
+00:00:13,223 --> 00:00:16,342
+as polícias, abre espaço para polícias municipais
+
+7
+00:00:16,342 --> 00:00:19,157
+e endurece regras para chefes de facção.
+
+8
+00:00:19,157 --> 00:00:22,342
+No fim do vídeo, você vai saber de onde sai o dinheiro
+
+9
+00:00:22,342 --> 00:00:24,384
+e o que ficou de fora.
+
+10
+00:00:24,936 --> 00:00:26,160
+Antes de começar:
+
+11
+00:00:26,160 --> 00:00:28,989
+se esse assunto te interessa, deixa o seu like,
+
+12
+00:00:28,989 --> 00:00:32,068
+se inscreve no canal e ativa o sininho pra não perder
+
+13
+00:00:32,068 --> 00:00:33,215
+os próximos.
+
+14
+00:00:33,215 --> 00:00:35,250
+Agora, vamos lá!
+
+15
+00:00:35,802 --> 00:00:38,907
+Eu sou a Lupa, do Legiscópio, e neste vídeo você
+
+16
+00:00:38,907 --> 00:00:41,539
+vai entender o que muda na prática com essa emenda
+
+17
+00:00:41,539 --> 00:00:44,989
+à Constituição, quem ganha novas funções na segurança
+
+18
+00:00:44,989 --> 00:00:48,684
+e por que alguns especialistas pedem cautela.
+
+19
+00:00:49,236 --> 00:00:52,249
+Promulgar é o último passo de uma proposta de emenda
+
+20
+00:00:52,249 --> 00:00:54,460
+à Constituição, a PEC.
+
+21
+00:00:54,460 --> 00:00:57,499
+Diferente de um projeto de lei, a PEC não passa
+
+22
+00:00:57,499 --> 00:01:00,015
+pela sanção do presidente da República.
+
+23
+00:01:00,015 --> 00:01:02,989
+Depois de aprovada nas duas Casas, em dois turnos
+
+24
+00:01:02,989 --> 00:01:06,634
+em cada uma, as Mesas da Câmara e do Senado promulgam
+
+25
+00:01:06,634 --> 00:01:10,734
+o texto, e ele passa a fazer parte da Constituição.
+
+26
+00:01:11,286 --> 00:01:14,223
+O caminho começou na Câmara dos Deputados.
+
+27
+00:01:14,223 --> 00:01:17,026
+Em quatro de março de dois mil e vinte e seis, o
+
+28
+00:01:17,026 --> 00:01:19,841
+primeiro turno teve quatrocentos e oitenta e sete
+
+29
+00:01:19,841 --> 00:01:23,276
+votos a favor, quinze contra e uma abstenção.
+
+30
+00:01:23,276 --> 00:01:26,920
+Uma PEC precisa de pelo menos trezentos e oito votos.
+
+31
+00:01:26,920 --> 00:01:29,841
+No segundo turno, no mesmo dia, o placar foi de
+
+32
+00:01:29,841 --> 00:01:33,024
+quatrocentos e sessenta e um a catorze.
+
+33
+00:01:33,576 --> 00:01:36,973
+Com os dados abertos da Câmara, fizemos as contas.
+
+34
+00:01:36,973 --> 00:01:39,881
+No primeiro turno, noventa e seis vírgula oito por
+
+35
+00:01:39,881 --> 00:01:42,052
+cento dos votos foram pelo sim.
+
+36
+00:01:42,052 --> 00:01:45,329
+Das doze orientações de bancada registradas, onze
+
+37
+00:01:45,329 --> 00:01:47,473
+foram pelo sim e uma pelo não.
+
+38
+00:01:47,473 --> 00:01:50,081
+É um cálculo do Legiscópio.
+
+39
+00:01:50,634 --> 00:01:53,597
+No Senado, a votação foi em três de novembro.
+
+40
+00:01:53,597 --> 00:01:56,887
+No primeiro turno, setenta e três votos a zero.
+
+41
+00:01:56,887 --> 00:01:59,426
+No segundo, setenta e cinco a zero.
+
+42
+00:01:59,426 --> 00:02:02,334
+Os senadores não mudaram o conteúdo do texto, e
+
+43
+00:02:02,334 --> 00:02:05,771
+por isso ele não precisou voltar para a Câmara.
+
+44
+00:02:06,324 --> 00:02:09,640
+A proposta foi enviada pelo governo federal em abril
+
+45
+00:02:09,640 --> 00:02:11,340
+de dois mil e vinte e cinco.
+
+46
+00:02:11,340 --> 00:02:14,393
+Foram onze meses até a aprovação na Câmara, mais
+
+47
+00:02:14,393 --> 00:02:17,524
+oito até o Senado, e um mês de espera até a sessão
+
+48
+00:02:17,524 --> 00:02:20,093
+de promulgação desta quinta.
+
+49
+00:02:20,646 --> 00:02:24,133
+O centro da PEC é o Susp, o Sistema Único de Segurança
+
+50
+00:02:24,133 --> 00:02:24,978
+Pública.
+
+51
+00:02:24,978 --> 00:02:27,938
+Ele foi criado por lei em dois mil e dezoito e agora
+
+52
+00:02:27,938 --> 00:02:29,978
+passa a estar na Constituição.
+
+53
+00:02:29,978 --> 00:02:32,241
+A ideia lembra o SUS, da saúde:
+
+54
+00:02:32,241 --> 00:02:35,859
+União, estados, Distrito Federal e municípios atuando
+
+55
+00:02:35,859 --> 00:02:38,087
+de forma coordenada.
+
+56
+00:02:38,640 --> 00:02:41,745
+Na prática, o texto prevê operações conjuntas e
+
+57
+00:02:41,745 --> 00:02:45,416
+forças-tarefa entre polícias diferentes, o compartilhamento
+
+58
+00:02:45,416 --> 00:02:48,259
+de provas e sistemas de informação que troquem dados
+
+59
+00:02:48,259 --> 00:02:49,656
+entre os estados.
+
+60
+00:02:49,656 --> 00:02:52,669
+A cooperação deixa de ser só uma possibilidade e
+
+61
+00:02:52,669 --> 00:02:55,241
+vira regra da Constituição.
+
+62
+00:02:55,794 --> 00:02:59,099
+A Polícia Rodoviária Federal ganha novas áreas.
+
+63
+00:02:59,099 --> 00:03:02,823
+A Constituição falava em patrulhar as rodovias federais.
+
+64
+00:03:02,823 --> 00:03:05,863
+Com a PEC, ela também pode atuar em ferrovias e
+
+65
+00:03:05,863 --> 00:03:09,113
+hidrovias federais e apoiar as polícias dos estados
+
+66
+00:03:09,113 --> 00:03:11,435
+quando o governador pedir.
+
+67
+00:03:11,988 --> 00:03:14,872
+A Polícia Federal também amplia a atuação.
+
+68
+00:03:14,872 --> 00:03:17,807
+Ela pode investigar facções e milícias que agem
+
+69
+00:03:17,807 --> 00:03:20,267
+em mais de um estado ou fora do país.
+
+70
+00:03:20,267 --> 00:03:23,057
+O argumento é que o crime organizado não respeita
+
+71
+00:03:23,057 --> 00:03:25,661
+as divisas entre os estados.
+
+72
+00:03:26,214 --> 00:03:27,346
+Outra mudança:
+
+73
+00:03:27,346 --> 00:03:30,280
+os municípios poderão criar polícias municipais,
+
+74
+00:03:30,280 --> 00:03:33,293
+de natureza civil, para policiamento ostensivo e
+
+75
+00:03:33,293 --> 00:03:34,335
+comunitário.
+
+76
+00:03:34,335 --> 00:03:35,848
+Mas há condições.
+
+77
+00:03:35,848 --> 00:03:38,901
+A prefeitura precisa comprovar a formação dos agentes
+
+78
+00:03:38,901 --> 00:03:42,098
+e dinheiro para manter a força, que passa por avaliação
+
+79
+00:03:42,098 --> 00:03:43,111
+periódica.
+
+80
+00:03:43,111 --> 00:03:46,583
+O Ministério Público faz o controle externo.
+
+81
+00:03:47,136 --> 00:03:50,728
+Para facções e milícias, a punição passa a ser proporcional
+
+82
+00:03:50,728 --> 00:03:52,705
+à posição na organização.
+
+83
+00:03:52,705 --> 00:03:55,744
+Chefes podem cumprir pena em presídios de segurança
+
+84
+00:03:55,744 --> 00:03:58,849
+máxima, com restrições à progressão de regime e
+
+85
+00:03:58,849 --> 00:04:00,481
+a outros benefícios.
+
+86
+00:04:00,481 --> 00:04:03,705
+Bens ligados ao crime podem ser confiscados.
+
+87
+00:04:03,705 --> 00:04:06,905
+Uma lei ainda vai detalhar essas regras.
+
+88
+00:04:07,458 --> 00:04:09,855
+Um ponto chamou atenção no debate.
+
+89
+00:04:09,855 --> 00:04:13,119
+Pelo texto, quem está em prisão provisória, ou seja,
+
+90
+00:04:13,119 --> 00:04:16,513
+preso sem condenação definitiva, fica com os direitos
+
+91
+00:04:16,513 --> 00:04:19,316
+políticos suspensos enquanto durar a prisão.
+
+92
+00:04:19,316 --> 00:04:20,790
+Isso inclui o voto.
+
+93
+00:04:20,790 --> 00:04:23,961
+Até então, a Constituição suspendia esses direitos
+
+94
+00:04:23,961 --> 00:04:27,059
+só depois da condenação definitiva.
+
+95
+00:04:27,612 --> 00:04:28,904
+Sobre o dinheiro.
+
+96
+00:04:28,904 --> 00:04:31,628
+O Fundo Nacional de Segurança Pública e o Fundo
+
+97
+00:04:31,628 --> 00:04:34,681
+Penitenciário Nacional entram na Constituição.
+
+98
+00:04:34,681 --> 00:04:37,852
+Metade dos recursos deve ir para estados e o Distrito
+
+99
+00:04:37,852 --> 00:04:40,996
+Federal, e o governo não pode bloquear esse dinheiro
+
+100
+00:04:40,996 --> 00:04:44,496
+nem usá-lo em outras despesas, a não ser que a arrecadação
+
+101
+00:04:44,496 --> 00:04:46,925
+fique abaixo do previsto.
+
+102
+00:04:47,478 --> 00:04:49,349
+Há também uma nova fonte.
+
+103
+00:04:49,349 --> 00:04:52,889
+O Fundo Social, abastecido com receitas do pré-sal,
+
+104
+00:04:52,889 --> 00:04:56,310
+vai destinar à segurança uma parte do seu superávit.
+
+105
+00:04:56,310 --> 00:04:59,573
+Segundo o Metrópoles, o repasse começa em dois mil
+
+106
+00:04:59,573 --> 00:05:02,428
+e vinte e sete e chega a dez por cento em dois mil
+
+107
+00:05:02,428 --> 00:05:04,151
+e vinte e nove.
+
+108
+00:05:04,704 --> 00:05:07,983
+O que está em jogo para quem mora numa cidade brasileira.
+
+109
+00:05:07,983 --> 00:05:09,180
+O que muda agora:
+
+110
+00:05:09,180 --> 00:05:12,338
+a integração das polícias e a possibilidade de polícia
+
+111
+00:05:12,338 --> 00:05:14,523
+municipal estão na Constituição.
+
+112
+00:05:14,523 --> 00:05:15,641
+Como era antes:
+
+113
+00:05:15,641 --> 00:05:18,601
+o Susp existia só em lei, e os municípios podiam
+
+114
+00:05:18,601 --> 00:05:21,401
+ter apenas guardas municipais.
+
+115
+00:05:21,954 --> 00:05:23,812
+Dois temas ficaram fora.
+
+116
+00:05:23,812 --> 00:05:27,023
+A redução da maioridade penal foi separada da PEC
+
+117
+00:05:27,023 --> 00:05:29,878
+no Senado, numa votação de trinta e oito a trinta
+
+118
+00:05:29,878 --> 00:05:33,338
+e seis, e é discutida em outra PEC, na Câmara.
+
+119
+00:05:33,338 --> 00:05:36,180
+E, segundo a imprensa, o trecho que mandava parte
+
+120
+00:05:36,180 --> 00:05:39,154
+do dinheiro das apostas esportivas, as bets, para
+
+121
+00:05:39,154 --> 00:05:42,036
+a segurança também ficou de fora.
+
+122
+00:05:42,588 --> 00:05:45,575
+Quem defende a PEC, como o governo federal, autor
+
+123
+00:05:45,575 --> 00:05:48,999
+da proposta, argumenta que facções e milícias atuam
+
+124
+00:05:48,999 --> 00:05:51,880
+em vários estados ao mesmo tempo e só podem ser
+
+125
+00:05:51,880 --> 00:05:54,788
+enfrentadas com ação conjunta das polícias.
+
+126
+00:05:54,788 --> 00:05:58,733
+No Senado, todos os partidos orientaram a favor.
+
+127
+00:05:59,286 --> 00:06:01,683
+Quem critica aponta outros riscos.
+
+128
+00:06:01,683 --> 00:06:04,868
+Uma nota técnica da Procuradoria Federal dos Direitos
+
+129
+00:06:04,868 --> 00:06:08,105
+do Cidadão, do Ministério Público Federal, diz que
+
+130
+00:06:08,105 --> 00:06:11,473
+colocar regras penais no artigo quinto da Constituição
+
+131
+00:06:11,473 --> 00:06:13,894
+pode afetar a presunção de inocência.
+
+132
+00:06:13,894 --> 00:06:17,341
+A nota também vê falta de independência nas corregedorias
+
+133
+00:06:17,341 --> 00:06:19,943
+e ouvidorias das polícias.
+
+134
+00:06:20,496 --> 00:06:23,222
+Entre especialistas, as visões variam.
+
+135
+00:06:23,222 --> 00:06:26,209
+Para Carolina Ricardo, do Instituto Sou da Paz,
+
+136
+00:06:26,209 --> 00:06:29,749
+a mudança dá à União mais capacidade de coordenação.
+
+137
+00:06:29,749 --> 00:06:32,999
+Renato Sérgio de Lima, do Fórum Brasileiro de Segurança
+
+138
+00:06:32,999 --> 00:06:36,236
+Pública, diz que tudo depende de leis complementares
+
+139
+00:06:36,236 --> 00:06:39,078
+e pergunta quem vai pagar a nova estrutura.
+
+140
+00:06:39,078 --> 00:06:42,565
+Já Robson Rodrigues, ex-comandante do Estado-Maior
+
+141
+00:06:42,565 --> 00:06:45,617
+da PM do Rio, diz que o texto aumenta poderes e
+
+142
+00:06:45,617 --> 00:06:49,673
+punições sem criar metas e mecanismos de controle.
+
+143
+00:06:50,226 --> 00:06:52,860
+Com a promulgação, o texto passa a valer.
+
+144
+00:06:52,860 --> 00:06:55,847
+Mas vários pontos dependem de leis que ainda precisam
+
+145
+00:06:55,847 --> 00:06:58,873
+ser votadas, como as regras do regime mais duro
+
+146
+00:06:58,873 --> 00:07:01,716
+para chefes de facção e os critérios das polícias
+
+147
+00:07:01,716 --> 00:07:02,847
+municipais.
+
+148
+00:07:02,847 --> 00:07:06,058
+Em paralelo, a redução da maioridade penal segue
+
+149
+00:07:06,058 --> 00:07:09,659
+em discussão numa comissão especial da Câmara.
+
+150
+00:07:10,212 --> 00:07:13,833
+Antes de ir, siga o Legiscópio nas redes sociais.
+
+151
+00:07:13,833 --> 00:07:17,609
+No Instagram e no TikTok, a gente é @legiscopio.
+
+152
+00:07:17,609 --> 00:07:20,544
+E o aplicativo do Legiscópio já está disponível
+
+153
+00:07:20,544 --> 00:07:22,886
+para Android e iPhone, de graça:
+
+154
+00:07:22,886 --> 00:07:27,653
+é só acessar www.legiscopio.com.br/baixar.
+
+155
+00:07:28,206 --> 00:07:31,298
+As fontes deste vídeo, como a Câmara dos Deputados,
+
+156
+00:07:31,298 --> 00:07:34,417
+o Senado Federal e as reportagens citadas, estão
+
+157
+00:07:34,417 --> 00:07:35,525
+na descrição.
+
+158
+00:07:35,525 --> 00:07:38,261
+Se este vídeo te ajudou, se inscreve no canal e
+
+159
+00:07:38,261 --> 00:07:40,775
+compartilha com quem quer entender o que muda na
+
+160
+00:07:40,775 --> 00:07:42,209
+segurança pública.
+
+161
+00:07:42,209 --> 00:07:45,525
+O Legiscópio é independente e gratuito, e você pode
+
+162
+00:07:45,525 --> 00:07:48,538
+apoiar em apoia.se/legiscopio.
+
+163
+00:07:48,538 --> 00:07:50,399
+Até a próxima!
