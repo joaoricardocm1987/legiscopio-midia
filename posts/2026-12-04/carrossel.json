@@ -1,0 +1,28 @@
+{
+ "slides": [
+  {"tipo": "capa", "rotulo": "Votação na Câmara", "titulo": "PL das big techs: o que a Câmara aprovou", "destaque": "PL 4.675/2025", "subtitulo": "Aprovado por 311 a 160 em 03/12. Agora o texto vai ao Senado."},
+  {"tipo": "texto", "titulo": "O que diz o texto", "itens": [
+   "Cria no Cade uma superintendência só para mercados digitais.",
+   "Vale para quem fatura mais de R$ 50 bi no mundo e R$ 5 bi no Brasil.",
+   "O Cade decide caso a caso as obrigações, com designação de até 6 anos.",
+   "Quem descumprir pode pagar multa de 0,1% a 20% do faturamento."
+  ], "nota": "Fonte: Câmara dos Deputados"},
+  {"tipo": "jogo", "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar", "sim": [
+    "Cade pode impor regras às gigantes antes de haver infração",
+    "Pode exigir portabilidade gratuita de dados e instalar/apagar apps",
+    "Fazenda estima R$ 15,3 bi a R$ 50,6 bi por ano em benefícios"
+   ],
+   "nao_rotulo": "Se o Senado não aprovar", "nao": [
+    "Segue a lei de concorrência atual, sem área para plataformas",
+    "Cade continua analisando condutas caso a caso",
+    "Empresas não recebem obrigações prévias específicas"
+   ]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Coalizão Direitos na Rede e outras", "cargo": "Organizações da sociedade civil", "texto": "Entidades de direitos digitais, como Data Privacy Brasil, Intervozes e Artigo 19, apoiam o projeto e pediram urgência na aprovação.", "onde": "Startupi, 26/11/2026"},
+   {"lado": "Quem critica", "quem": "Manne, Oliveira Neto e Auer", "cargo": "International Center for Law & Economics", "texto": "Dizem que a lei atual basta, citam acordos do Cade com Apple e Google e pedem análise de impacto antes de criar a nova área.", "onde": "ICLE (estudo), 07/04/2026"},
+   {"lado": "Ponto de atenção", "quem": "Carlos Affonso Souza", "cargo": "Professor da Uerj e diretor do ITS Rio", "texto": "Vê um debate global e diz que a novidade é o Cade agir de forma preventiva, e não só depois de um ilícito.", "onde": "CNN Brasil, 18/11/2026"}
+  ]},
+  {"tipo": "final", "pergunta": "Você trocaria de aplicativo se pudesse levar seus dados junto? Comenta SIM ou NÃO.", "fonte": "Fontes: Câmara dos Deputados, CNN Brasil, Startupi, ICLE e Brasil de Fato"}
+ ]
+}
