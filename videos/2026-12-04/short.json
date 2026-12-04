@@ -1,0 +1,42 @@
+{
+ "selo": "PL DAS BIG TECHS",
+ "cenas": [
+  {
+   "fala": "Sabe aquele aplicativo que já vem no celular e não sai de jeito nenhum? A Câmara aprovou um projeto que pode mexer nisso. É o PL das big techs.",
+   "visual": {"tipo": "capa", "titulo": "PL das big techs", "subtitulo": "Aprovado na Câmara por 311 a 160"}
+  },
+  {
+   "fala": "Na quinta-feira, o texto passou por trezentos e onze votos a cento e sessenta. Ele cria, dentro do Cade, o órgão que defende a concorrência, uma área só para mercados digitais.",
+   "visual": {"tipo": "numero", "titulo": "Aprovado por 311 a 160", "valor": "311", "rotulo": "votos a favor e 160 contra. Agora vai ao Senado."}
+  },
+  {
+   "fala": "Agora, o que está em jogo. Se o Senado aprovar, o Cade pode impor regras às gigantes antes de haver um problema. Se não aprovar, segue a lei de hoje, com o Cade analisando cada caso.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se o Senado aprovar: Cade pode impor regras", "Se não aprovar: vale a lei atual, caso a caso"]}
+  },
+  {
+   "fala": "Primeiro: quem entra. Empresas que faturam mais de cinquenta bilhões de reais por ano no mundo e pelo menos cinco bilhões no Brasil.",
+   "visual": {"tipo": "numero", "titulo": "1º · Quem entra", "valor": "R$ 50 bi", "rotulo": "de faturamento no mundo e R$ 5 bi no Brasil"}
+  },
+  {
+   "fala": "Segundo: o que o Cade pode exigir. Deixar você instalar e apagar aplicativos, levar seus dados para outro serviço de graça e não favorecer os próprios produtos.",
+   "visual": {"tipo": "lista", "titulo": "2º · O que pode exigir", "itens": ["Instalar e apagar apps", "Levar seus dados de graça", "Não favorecer o que é seu"]}
+  },
+  {
+   "fala": "Terceiro: a punição. Quem descumprir pode pagar multa de até vinte por cento do faturamento. E o Cade não pode mexer na moderação de conteúdo.",
+   "visual": {"tipo": "numero", "titulo": "3º · A multa", "valor": "Até 20%", "rotulo": "do faturamento para quem descumprir"}
+  },
+  {
+   "fala": "Quem defende, como o governo, diz que isso amplia a concorrência, como fizeram Alemanha, Japão e Reino Unido. Críticos, como a associação das big techs, dizem que o Cade ganha poder demais.",
+   "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "A favor: mais concorrência, como em outros países. Contra: poder demais para o Cade, sem dano comprovado."}
+  },
+  {
+   "fala": "Você trocaria de aplicativo se pudesse levar seus dados junto? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Você trocaria de app se pudesse levar seus dados? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"}
+  }
+ ],
+ "youtube": {
+  "titulo": "PL das big techs: o que a Câmara aprovou e o que pode mudar #Shorts",
+  "descricao": "A Câmara aprovou por 311 a 160 o PL 4.675/2025, que cria no Cade uma área para mercados digitais e permite impor obrigações a plataformas que faturam mais de R$ 50 bilhões no mundo e R$ 5 bilhões no Brasil. O texto vai ao Senado.\nO que está em jogo: se o Senado aprovar, o Cade pode impor regras às grandes plataformas antes de haver infração; se não, segue a lei atual, com análise caso a caso.\nMais explicações no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/noticias/1325823-camara-aprova-projeto-que-regulamenta-concorrencia-de-mercados-digitais\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Tecnologia",
+  "tags": ["shorts", "PL das big techs", "PL 4675/2025", "regulação das big techs", "Cade", "mercados digitais"]
+ }
+}
