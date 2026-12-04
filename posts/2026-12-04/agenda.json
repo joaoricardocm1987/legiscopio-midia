@@ -1,0 +1,60 @@
+{
+ "data": "2026-12-04",
+ "camara_plen": [
+  {
+   "id_evento": 85651,
+   "hora": "10:00",
+   "tipo": "Sessão Deliberativa",
+   "itens": [
+    {
+     "id": "PPP 1/0",
+     "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026."
+    },
+    {
+     "id": "PL 294/2015",
+     "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+    },
+    {
+     "id": "PL 7687/2017",
+     "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública."
+    },
+    {
+     "id": "PL 4754/2024",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
+    },
+    {
+     "id": "PL 2500/2025",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
+    },
+    {
+     "id": "PL 2427/2026",
+     "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+    },
+    {
+     "id": "PL 3716/2026",
+     "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+    },
+    {
+     "id": "PEC 34/2024",
+     "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional."
+    }
+   ]
+  }
+ ],
+ "camara_com": [
+  {
+   "hora": "11:00",
+   "sigla": "CDHMIR",
+   "nome": "Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Audiência Pública: Atendimento educacional: crianças e adolescentes com altas habilidades Requerimento n. 84/2026 Autora: Deputada Erika Kokay Convidados: 1. David Tiecher Santa Bárbara - Presidente da Comissão de Defesa dos Direitos das Pessoas com Altas Habilidades/Superdotação ou Dupla Excepcionalidade da OAB/DF 2. Ministério da Educação - MEC - Representante institucional do Ministério 3. Secretaria de Estado de Educação do Distrito Federal - SEEDF - Representante institucional da Secretaria 4. Jane Farias Chagas Ferreira - Professora doutora e pesquisadora do Instituto de Psicologia da Universidade de Brasília (UnB), especialista em desenvolvimento humano e altas habilidades/superdotação. 5. Denise de Souza Fleith - Professora doutora e pesquisadora da Universidade de Brasília (UnB), especialista em altas habilidades/superdotação e criatividade, autora do livro Crianças Superdotadas. 6. Robertha Munique O. M. Ferreira - Presidenta do Instituto RAISES, educadora e especialista em Atendimento Educacional Especializado em Altas Habilidades/Superdotação. 7. Amábile Pacios - Presidenta da Federação Nacional das Escolas Particulares (FENEP). 8. Rafael Kessler Ferreira - Medalhista olímpico, programador, criador da Fórmula de Kessler e palestrante em Harvard. 9. Iara dos Santos Miranda - Vice-presidente do Instituto RAISES, Rede de Apoio, Incentivo e Suporte Educacional e Emocional ao Superdotado. 10. Nuricel Villalonga Aguilera - Presidenta do Instituto Alpha Lumen, instituição dedicada ao desenvolvimento de pessoas com altas habilidades/superdotação."
+  }
+ ],
+ "senado_plen": [],
+ "senado_com": [],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png",
+  "agenda_3.png"
+ ],
+ "semana_arquivos": []
+}

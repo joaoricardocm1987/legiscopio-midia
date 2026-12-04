@@ -150,16 +150,16 @@
    "camara_plen": [
     {
      "id_evento": 85631,
-     "hora": "11:00",
+     "hora": "13:32",
      "tipo": "Sessão Deliberativa",
      "itens": [
       {
-       "id": "PL 5742/2026",
-       "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association – FIFA 2027 na República Federativa do Brasil."
+       "id": "PPP 1/0",
+       "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026."
       },
       {
-       "id": "PL 724/2003",
-       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que \"Institui o Código de Trânsito Brasileiro\", para dispor sobre circulação de veículos de tração e crimes de trânsito."
+       "id": "PEP 1/0",
+       "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Tião Medeiros (PP/PR) pela: • Comissão de Viação e Transportes, que conclui pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada pelo relator da Comissão de Constituição e Justiça e de Cidadania e pela rejeição das demais emendas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário; e, no mérito, pela aprovação parcial das Emendas de Plenário nº 2 e nº 3 e pela aprovação da Emenda de Plenário nº 5, na forma da Subemenda Substitutiva de Plenário adotada, e pela rejeição das demais emendas."
       },
       {
        "id": "PL 294/2015",
@@ -170,10 +170,6 @@
        "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública."
       },
       {
-       "id": "PL 3965/2024",
-       "ementa": "Institui o feriado escolar e o dia nacional dos professores, professoras e profissionais de educação"
-      },
-      {
        "id": "PL 4754/2024",
        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
       },
@@ -182,16 +178,8 @@
        "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
       },
       {
-       "id": "PL 4675/2025",
-       "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica"
-      },
-      {
        "id": "PL 2427/2026",
        "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
-      },
-      {
-       "id": "PL 2653/2026",
-       "ementa": "Dispõe sobre a concessão de prêmio às jogadoras da Seleção Brasileira da Copa do Mundo Feminina FIFA 1995."
       },
       {
        "id": "PL 3716/2026",
@@ -208,45 +196,53 @@
      ]
     }
    ],
-   "n_camara_com": 7,
-   "senado_plen": [
-    {
-     "hora": "11:00",
-     "tipo": "Sessão deliberativa extraordinária",
-     "casa": "SF",
-     "itens": [
-      {
-       "id": "PLP 80/2026",
-       "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País."
-      },
-      {
-       "id": "PL 2896/2022",
-       "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
-      },
-      {
-       "id": "PL 1134/2025",
-       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação aos veículos por eles conduzidos."
-      },
-      {
-       "id": "PL 5807/2025",
-       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de posse de artefatos e embalagens para falsificação de produtos alimentícios, bebidas ou suplementos alimentares, incluir bebidas e suplementos alimentares no tipo penal previsto no art. 272 e estabelecer qualificadora para o resultado morte ou lesão corporal grave ou gravíssima nesse crime; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para incluir entre os crimes hediondos o crime de falsificação, corrupção, adulteração ou alteração de substâncias, produtos alimentícios, bebidas ou suplementos alimentares na sua forma qualificada; e altera as Leis nºs 8.176, de 8 de fevereiro de 1991, 12.305, de 2 de agosto de 2010, e 9.478, de 6 de agosto de 1997."
-      },
-      {
-       "id": "PL 2905/2022 (Substitutivo-CD)",
-       "ementa": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16 de julho de 1997 (Lei Geral de Telecomunicações), 10.792, de 1º de dezembro de 2003, e 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre a comunicação nos estabelecimentos prisionais; e dá outras providências."
-      },
-      {
-       "id": "PDL 274/2026",
-       "ementa": "Aprova o texto do Acordo sobre o Reconhecimento Mútuo de Medidas de Proteção às Mulheres em Situações de Violência de Gênero entre Estados Partes do Mercosul e Estados Associados, assinado em Assunção, em 20 de julho de 2022."
-      }
-     ]
-    }
-   ],
+   "n_camara_com": 5,
+   "senado_plen": [],
    "n_senado_com": 5
   },
   {
    "data": "2026-12-04",
-   "camara_plen": [],
+   "camara_plen": [
+    {
+     "id_evento": 85651,
+     "hora": "10:00",
+     "tipo": "Sessão Deliberativa",
+     "itens": [
+      {
+       "id": "PPP 1/0",
+       "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026."
+      },
+      {
+       "id": "PL 294/2015",
+       "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+      },
+      {
+       "id": "PL 7687/2017",
+       "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública."
+      },
+      {
+       "id": "PL 4754/2024",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
+      },
+      {
+       "id": "PL 2500/2025",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
+      },
+      {
+       "id": "PL 2427/2026",
+       "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+      },
+      {
+       "id": "PL 3716/2026",
+       "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+      },
+      {
+       "id": "PEC 34/2024",
+       "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional."
+      }
+     ]
+    }
+   ],
    "n_camara_com": 1,
    "senado_plen": [],
    "n_senado_com": 0
