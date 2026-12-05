@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {"busca": "young apprentice workshop vocational training"},
+   "rotulo": "Votação no Senado",
+   "titulo": "Quantos aprendizes uma empresa deve contratar?",
+   "destaque": "PL 6.461/2019",
+   "subtitulo": "O Senado mudou a conta da cota por 35 a 33. Agora o Estatuto do Aprendiz volta à Câmara."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {"busca": "carteira de trabalho Brasil"},
+   "valor": "726 mil",
+   "rotulo": "contratos de aprendizagem ativos no Brasil em abril de 2026, o maior número da série.",
+   "fonte": "Fonte: MTE (Novo Caged), via Jornal de Brasília"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {"busca": "industrial training apprentice factory"},
+   "titulo": "O que diz o Estatuto",
+   "itens": [
+    "Contrato escrito, na carteira, de até 2 anos (até 3 no curso técnico).",
+    "Vale de 14 a 24 anos, sem limite de idade para pessoa com deficiência.",
+    "Empresas médias e grandes: cota de 5% a 15% dos trabalhadores.",
+    "Senado tirou da conta funções perigosas, insalubres e de safra."
+   ],
+   "nota": "Fonte: Agência Senado"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se a Câmara aprovar a mudança",
+   "sim": [
+    "Funções perigosas, insalubres e de safra saem da conta da cota",
+    "Empresas com essas funções contratam menos aprendizes",
+    "Relator no Senado estimou cerca de 377 mil vagas a menos"
+   ],
+   "nao_rotulo": "Se a Câmara não aprovar",
+   "nao": [
+    "Essas funções seguem contando para a cota",
+    "Vale a base de cálculo do texto aprovado pela Câmara",
+    "Nos dois casos, o Estatuto segue depois para a sanção"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Quem defende", "quem": "Valter Souza", "cargo": "Diretor de Relações Institucionais da CNT", "texto": "Diz que a mudança atende a uma demanda do transporte: cerca de 45% das vagas do setor envolvem dirigir, o que exige idade mínima e habilitação.", "onde": "Fetransul, 03/12/2026"},
+    {"lado": "Quem critica", "quem": "Antonio Pasin", "cargo": "Superintendente da Febraeda", "texto": "Apoia o Estatuto, mas vê contradição em uma lei para ampliar oportunidades poder eliminar quase 400 mil vagas já existentes.", "onde": "O Hoje, 04/12/2026"},
+    {"lado": "Quem critica", "quem": "Humberto Casagrande", "cargo": "CEO do CIEE", "texto": "Avalia que a emenda da cota afeta vagas novas e atuais e pode comprometer a continuidade de centenas de milhares de jovens.", "onde": "O Liberal, 01/09/2026"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você já foi jovem aprendiz? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Senado Federal, Agência Senado, MTE, Fetransul, O Hoje e O Liberal"
+  }
+ ]
+}
