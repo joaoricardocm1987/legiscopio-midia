@@ -1,0 +1,17 @@
+{
+ "selo": "LEI DA ALIENAÇÃO PARENTAL",
+ "cenas": [
+  {"fala": "Uma lei usada em disputas de guarda no Brasil desde dois mil e dez pode deixar de existir. A Câmara aprovou o fim da Lei da Alienação Parental.", "visual": {"tipo": "capa", "titulo": "A Lei da Alienação Parental vai acabar?", "subtitulo": "PL 2.812/2022"}},
+  {"fala": "Na Comissão de Constituição e Justiça, o placar foi trinta e sete a vinte e oito. Em novembro, o Plenário rejeitou o recurso contra essa decisão. Agora falta a redação final para o texto ir ao Senado.", "visual": {"tipo": "numero", "titulo": "Placar na CCJ da Câmara", "valor": "37 x 28", "rotulo": "aprovado em 3/12/2025 (Câmara dos Deputados)"}},
+  {"fala": "Pela lei, alienação parental é quando pai, mãe, avós ou quem cuida da criança age para que ela rejeite um dos pais. O juiz pode advertir, multar e até mudar a guarda.", "visual": {"tipo": "lista", "titulo": "O que diz a lei hoje", "itens": ["Advertência e multa", "Acompanhamento psicológico", "Mudança da guarda"]}},
+  {"fala": "O projeto revoga a lei inteira e tira o termo de outras normas, como a lei que protege crianças vítimas e testemunhas de violência.", "visual": {"tipo": "texto", "titulo": "O que o projeto muda", "texto": "Revoga a Lei 12.318/2010 e tira o termo de outras leis."}},
+  {"fala": "O que está em jogo: se o Senado aprovar, as medidas próprias dessa lei deixam de existir e a guarda segue decidida pelo juiz com base no Código Civil e no ECA. Se não aprovar, a lei continua valendo.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se aprovar: lei deixa de existir", "Se não: a lei continua valendo"]}},
+  {"fala": "Quem defende revogar, como a Procuradoria Federal dos Direitos do Cidadão, diz que a lei é vaga e tem sido usada contra quem denuncia violência. Quem critica, como o Instituto Brasileiro de Direito de Família, defende manter a lei e aperfeiçoar sua aplicação.", "visual": {"tipo": "lista", "titulo": "O debate", "itens": ["A favor: lei vaga e mal usada", "Contra: aperfeiçoar, não revogar"]}},
+  {"fala": "E você? A lei deve ser mantida ou revogada? Comenta MANTER ou REVOGAR. E pra acompanhar esse projeto no Senado, baixe o Legiscópio. O link está na legenda.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Manter ou revogar? Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Lei da Alienação Parental vai acabar? O que a Câmara aprovou #Shorts",
+  "descricao": "A Lei da Alienação Parental, usada em disputas de guarda desde 2010, pode acabar.\n\nA CCJ da Câmara aprovou o PL 2.812/2022, que revoga a Lei 12.318/2010, por 37 a 28. O Plenário rejeitou o recurso contra a decisão em 11/11/2026. Falta a redação final para o texto ir ao Senado.\nO que está em jogo: se o Senado aprovar, as medidas próprias da lei deixam de existir; se não, a lei continua valendo.\n\nComenta aqui embaixo: MANTER ou REVOGAR?\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/noticias/1229444-COMISSAO-DE-CONSTITUICAO-E-JUSTICA-APROVA-REVOGACAO-DA-LEI-QUE-TRATA-DA-ALIENACAO-PARENTAL\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Família",
+  "tags": ["shorts", "alienação parental", "Lei 12.318", "PL 2812/2022", "guarda dos filhos", "Legiscópio"]
+ }
+}

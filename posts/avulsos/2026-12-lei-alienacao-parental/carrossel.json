@@ -1,0 +1,83 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Projeto em debate",
+   "titulo": "A Lei da Alienação Parental vai acabar?",
+   "destaque": "PL 2.812/2022",
+   "subtitulo": "A Câmara aprovou a revogação. Falta a redação final para o texto ir ao Senado.",
+   "imagem": {"commons": "File:Congresso Nacional, Brasília-DF, Brasil.jpg"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "37 x 28",
+   "rotulo": "foi o placar na Comissão de Constituição e Justiça da Câmara que aprovou o fim da lei, em 3/12/2025. Em 11/11/2026, o Plenário rejeitou o recurso contra essa decisão.",
+   "fonte": "Fonte: Câmara dos Deputados e Congresso Nacional (tramitação do PL 2.812/2022)",
+   "imagem": {"commons": "File:CONGRESSO NACIONAL BRASÍLIA FOTO ARLEY DA CRUZ.jpg"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que diz a lei hoje",
+   "itens": [
+    "Alienação parental é quando pai, mãe, avós ou quem cuida da criança age para ela rejeitar um dos pais.",
+    "Exemplos na lei: dificultar a convivência, esconder informações e fazer denúncia falsa contra o outro.",
+    "O juiz pode advertir, multar, ampliar a convivência, mandar acompanhamento psicológico e mudar a guarda.",
+    "Desde 2022, a lei não permite mais suspender a autoridade parental."
+   ],
+   "nota": "Fonte: Lei 12.318/2010, com as mudanças da Lei 14.340/2022",
+   "imagem": {"commons": "File:If the gavel is bigger does it mean more justice?.jpg"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o projeto muda",
+   "itens": [
+    "Revoga inteira a Lei 12.318/2010, em vigor desde agosto de 2010.",
+    "Tira da Lei 13.431/2017 a alienação parental como forma de violência psicológica e muda o art. 699 do CPC.",
+    "Próximo passo: redação final na CCJ da Câmara. Depois, o texto segue para o Senado."
+   ],
+   "nota": "Fontes: Agência Câmara; Congresso Nacional (tramitação até 18/11/2026)",
+   "imagem": {"commons": "File:Webysther 20180212163252 - Palácio da Justiça.jpg"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar e a lei for sancionada",
+   "sim": [
+    "A Lei da Alienação Parental deixa de existir",
+    "O juiz não aplica mais as medidas próprias dessa lei",
+    "Guarda e convivência seguem pelo Código Civil e pelo ECA"
+   ],
+   "nao_rotulo": "Se o Senado não aprovar",
+   "nao": [
+    "A lei continua valendo, com as mudanças de 2022",
+    "O juiz segue podendo advertir, multar e mudar a guarda"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Acácia Suassuna",
+     "cargo": "Procuradora regional da República (Procuradoria Federal dos Direitos do Cidadão)",
+     "texto": "Diz que a lei é vaga, sem critérios objetivos, e que medidas como a perda da guarda acabam prejudicando as crianças.",
+     "onde": "MPF, 03/09/2025"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "IBDFAM",
+     "cargo": "Instituto Brasileiro de Direito de Família, em nota técnica",
+     "texto": "Defende manter e aperfeiçoar a lei, com capacitação de juízes e equipes multidisciplinares para evitar o uso indevido.",
+     "onde": "IBDFAM, 14/07/2025"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "A Lei da Alienação Parental deve ser mantida ou revogada? Comenta MANTER ou REVOGAR.",
+   "app_titulo": "Acompanhe o PL 2.812/2022 no app",
+   "fonte": "Fontes: Lei 12.318/2010 (Planalto); Câmara dos Deputados; Congresso Nacional; MPF; IBDFAM."
+  }
+ ]
+}
