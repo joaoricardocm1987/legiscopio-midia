@@ -1,0 +1,17 @@
+{
+ "selo": "SEMANA NO CONGRESSO",
+ "cenas": [
+  {"fala": "Três decisões desta semana mexem com o primeiro emprego, com os aplicativos do seu celular e com as crianças pequenas.", "visual": {"tipo": "numero", "titulo": "3 decisões da semana", "valor": "3", "rotulo": "Câmara e Senado · 30/11 a 04/12/2026"}},
+  {"fala": "Em primeiro, o Estatuto do Aprendiz. O Senado aprovou as novas regras e, por trinta e cinco a trinta e três, mudou a conta da cota que as empresas precisam cumprir.", "visual": {"tipo": "numero", "titulo": "1º · Aprendiz", "valor": "35 a 33", "rotulo": "PL 6.461/2019 · volta à Câmara"}},
+  {"fala": "O que está em jogo: se a Câmara aprovar a mudança, funções perigosas, insalubres e de safra saem da conta. Segundo o relator, seriam cerca de trezentas e setenta e sete mil vagas a menos. Se não aprovar, elas seguem contando.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se a Câmara aprovar: menos funções na cota", "Se não aprovar: essas funções seguem na conta"]}},
+  {"fala": "O setor de transporte diz que muitas funções, como dirigir, não podem ser feitas por aprendizes. Entidades de aprendizagem dizem que a mudança reduz oportunidades para jovens.", "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "A favor: muitas funções não cabem a aprendizes. Contra: menos vagas para jovens."}},
+  {"fala": "Em segundo, as big techs. A Câmara aprovou, por trezentos e onze a cento e sessenta, regras para o Cade impor obrigações às gigantes digitais. O texto vai ao Senado.", "visual": {"tipo": "numero", "titulo": "2º · Big techs", "valor": "311 a 160", "rotulo": "PL 4.675/2025 · vai ao Senado"}},
+  {"fala": "Em terceiro, a primeira infância. Na sexta, a Câmara aprovou, por quatrocentos e sessenta e cinco a zero no segundo turno, a PEC que coloca as crianças de até seis anos como prioridade na Constituição.", "visual": {"tipo": "numero", "titulo": "3º · Primeira infância", "valor": "465 a 0", "rotulo": "PEC 34/2024 · vai ao Senado"}},
+  {"fala": "Você já foi jovem aprendiz? Comenta SIM ou NÃO. E pra acompanhar essas propostas, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Você já foi jovem aprendiz? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Semana no Congresso: aprendiz, big techs e primeira infância #Shorts",
+  "descricao": "Quantos aprendizes uma empresa precisa contratar? O Senado mudou essa conta.\nResumo da semana de 30/11 a 04/12/2026: o Estatuto do Aprendiz (PL 6.461/2019) passa no Senado com mudança na cota e volta à Câmara; a Câmara aprova o PL das big techs por 311 a 160 e a PEC da primeira infância por 465 a 0.\nComenta aqui embaixo: você já foi jovem aprendiz? SIM ou NÃO.\nO que está em jogo: se a Câmara aprovar a mudança, funções perigosas, insalubres e de safra saem da conta da cota de aprendizes; se não, elas seguem contando.\nVídeo completo no canal Legiscópio.\n\nFonte: Senado Federal — https://www25.senado.leg.br/web/atividade/materias/-/materia/174061\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #Trabalho",
+  "tags": ["semana no Congresso", "Estatuto do Aprendiz", "jovem aprendiz", "PL das big techs", "PEC da primeira infância", "shorts"]
+ }
+}
