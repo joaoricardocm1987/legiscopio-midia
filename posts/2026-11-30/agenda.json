@@ -205,7 +205,7 @@
    "camara_plen": [
     {
      "id_evento": 85651,
-     "hora": "10:00",
+     "hora": "11:16",
      "tipo": "Sessão Deliberativa",
      "itens": [
       {
@@ -243,7 +243,7 @@
      ]
     }
    ],
-   "n_camara_com": 1,
+   "n_camara_com": 2,
    "senado_plen": [],
    "n_senado_com": 0
   }
