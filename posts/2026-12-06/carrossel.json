@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {"busca": "television remote control living room streaming"},
+   "rotulo": "Pauta do Senado",
+   "titulo": "Seu streaming vai ter cota de filme brasileiro?",
+   "destaque": "PL 2.331/2022",
+   "subtitulo": "Item 1 do Plenário do Senado nesta quarta (9). Se aprovado, vai à sanção."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {"busca": "film camera production set crew"},
+   "valor": "até 4%",
+   "rotulo": "da receita bruta anual: teto da Condecine para plataformas de filmes e séries, pelo texto da Câmara. Em sites de vídeos como o YouTube, até 0,8%.",
+   "fonte": "Fonte: Agência Câmara e Agência Senado"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {"busca": "cinema hall seats"},
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Cota de obras brasileiras no catálogo: 2% no 1º ano, até 10% no 7º ano.",
+    "Abatimento de até 60% para quem investe em obra brasileira ou formação.",
+    "Isenção para receita de até R$ 4,8 mi por ano ou menos de 200 mil usuários.",
+    "O Senado escolhe entre a sua versão (faixas de 1,5% e 3%) e a da Câmara."
+   ],
+   "nota": "Fonte: Agência Senado, Agência Câmara e DataPolicy"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar",
+   "sim": [
+    "Vai à sanção; a cobrança começa 90 dias depois da lei",
+    "Catálogos passam a ter cota de obras brasileiras",
+    "30% da verba para produtoras do Norte, Nordeste e Centro-Oeste"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "O streaming segue sem lei própria no Brasil",
+    "Sem cota mínima de obras brasileiras no catálogo",
+    "Sem a Condecine sobre a receita das plataformas"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Quem defende", "quem": "Kleber Mendonça Filho", "cargo": "Cineasta", "texto": "Pediu a aprovação ainda em dezembro: diz que é tema de soberania e defende financiar a produção nacional com taxas sobre conteúdo estrangeiro.", "onde": "Mídia Ninja, 03/12/2026"},
+    {"lado": "Quem critica", "quem": "Andressa Pappas", "cargo": "Presidente da MPA no Brasil", "texto": "Alertou que uma regulação \"excessivamente intervencionista\" pode reduzir investimentos e encarecer os serviços.", "onde": "Teletime, 06/05/2024"},
+    {"lado": "Ponto de atenção", "quem": "People of Internet", "cargo": "Pesquisa em políticas de tecnologia", "texto": "Defende as faixas do Senado, mais simples, e separar sites de vídeos de usuários, como o YouTube, dos catálogos com curadoria.", "onde": "People of Internet, 10/08/2026"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você assiste filme brasileiro no streaming? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Senado Federal, Agência Senado, Agência Câmara, DataPolicy, Mídia Ninja, Teletime e People of Internet"
+  }
+ ]
+}
