@@ -1,0 +1,97 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 2",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Sua cidade deveria se fundir com a vizinha?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que muda e o que já existe.",
+   "imagem": {
+    "commons": "File:Princesa Isabel, Paraíba, Brasil.png"
+   }
+  },
+  {
+   "tipo": "numero",
+   "valor": "2.190",
+   "rotulo": "cidades tiravam 90% ou mais da receita de repasses do estado ou da União em 2024. São 4 em cada 10 municípios.",
+   "fonte": "Fonte: Tesouro Nacional (contas anuais das prefeituras), em levantamento da Folha de S.Paulo (abr/2026)",
+   "imagem": {
+    "busca": "prefeitura municipal cidade pequena interior Brasil"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Fundir municípios que não se sustentam com receita própria: de 5.570 para cerca de 1.656.",
+    "Critério fiscal como o da PEC 188/2019: IPTU, ISS e ITBI somando ao menos 10% da receita.",
+    "Antigas sedes virariam distritos ou subprefeituras, com transição nos repasses do FPM."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {
+    "busca": "vista aérea cidade pequena interior Brasil"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "O Brasil tem 5.571 municípios (IBGE). Criar ou fundir cidades exige estudo de viabilidade e plebiscito.",
+    "A PEC 188/2019 previa incorporar cidades de até 5 mil habitantes com pouca receita própria. Foi arquivada.",
+    "A Lei Complementar 230/2026 só permite trocar áreas entre cidades. No Senado, o PLP 276/2025 aguarda análise."
+   ],
+   "nota": "Fontes: IBGE, Senado Federal e Agência Senado",
+   "imagem": {
+    "busca": "Congresso Nacional Brasília cúpulas"
+   }
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se as cidades forem fundidas",
+   "sim": [
+    "Menos prefeituras e câmaras municipais para manter",
+    "Mais receita própria: +36% na autossuficiência, segundo estudo da UFPB",
+    "Moradores das antigas sedes podem ficar mais longe dos serviços"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "Cidades pequenas seguem dependendo de repasses",
+    "Moradores mantêm prefeitura e câmara perto de casa"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Amarando Dantas Jr. e Josedilton Diniz",
+     "cargo": "Pesquisadores de Ciências Contábeis da UFPB",
+     "texto": "Calculam que fundir cerca de 70% das cidades elevaria em 36% a capacidade de se pagar com receita própria.",
+     "onde": "Cadernos Gestão Pública e Cidadania (FGV), 08/09/2025"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Débora T. de Oliveira e Antonio G. de Oliveira",
+     "cargo": "Pesquisadores de planejamento e governança pública da UTFPR",
+     "texto": "Dizem que o índice de 10% da PEC 188 é frágil e não deveria servir de base para extinguir cidades.",
+     "onde": "Revista de Administração Pública (FGV), 04/12/2023"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Ursula Peres e Eduardo Marques",
+     "cargo": "Pesquisadores do Centro de Estudos da Metrópole (USP/Cebrap)",
+     "texto": "Mostram que cidades muito pequenas recebem bem mais verba federal por habitante do que as grandes.",
+     "onde": "Agência FAPESP, 29/09/2025"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Sua cidade deveria se fundir com a vizinha? Comenta FUNDIR ou MANTER.",
+   "app_titulo": "Acompanhe os projetos sobre municípios no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); IBGE; Tesouro Nacional/Folha de S.Paulo; Senado Federal; Agência Senado; UFPB; UTFPR; Agência FAPESP."
+  }
+ ]
+}

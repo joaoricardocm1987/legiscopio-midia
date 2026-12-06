@@ -1,0 +1,72 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 2",
+ "cenas": [
+  {
+   "fala": "Sua prefeitura se paga com os impostos que cobra? Em muitas cidades, não. E tem gente propondo juntar vizinhas numa só.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Sua cidade se fundir com a vizinha?",
+    "subtitulo": "Ideias em Debate · Ep. 2"
+   }
+  },
+  {
+   "fala": "O tamanho do problema: em dois mil e vinte e quatro, duas mil cento e noventa cidades tiravam noventa por cento ou mais da receita de repasses do estado ou da União. Quatro em cada dez, segundo o Tesouro Nacional.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Cidades que dependem de repasses",
+    "valor": "2.190",
+    "rotulo": "com 90% ou mais da receita vinda de repasses em 2024 (Tesouro Nacional)"
+   }
+  },
+  {
+   "fala": "A proposta está no Livro Amarelo, o plano de governo do partido Missão: fundir os municípios que não se sustentam e passar de cerca de cinco mil e quinhentos para mil seiscentos e cinquenta e seis.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que o livro propõe",
+    "itens": [
+     "Fundir cidades sem receita própria",
+     "De 5.570 para cerca de 1.656",
+     "Antigas sedes viram distritos"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje, fundir cidades exige plebiscito e lei complementar. Uma proposta de dois mil e dezenove previa incorporar cidades pequenas, mas foi arquivada. E a lei de dois mil e vinte e seis só permite trocar áreas entre cidades.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Como é hoje",
+    "texto": "Fusão exige plebiscito e lei complementar. A PEC 188/2019 foi arquivada. A lei de 2026 só permite trocar áreas entre cidades."
+   }
+  },
+  {
+   "fala": "O que está em jogo: com a fusão, haveria menos prefeituras e câmaras para manter, mas quem mora nas antigas sedes pode ficar longe dos serviços. Se nada mudar, as pequenas seguem dependendo de repasses.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se mudar: menos prefeituras, serviços mais longe",
+     "Se não mudar: cidades seguem dependendo de repasses"
+    ]
+   }
+  },
+  {
+   "fala": "No debate, pesquisadores da Federal da Paraíba calculam que a fusão aumentaria a receita própria. Já pesquisadores da Tecnológica Federal do Paraná dizem que o critério é frágil para extinguir municípios.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O debate",
+    "itens": [
+     "A favor: mais receita própria",
+     "Contra: critério frágil para extinguir cidades"
+    ]
+   }
+  },
+  {
+   "fala": "E você? Sua cidade deveria se fundir com a vizinha? Comenta FUNDIR ou MANTER. E pra acompanhar os projetos sobre municípios, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Fundir ou manter? Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
