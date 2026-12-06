@@ -3,7 +3,7 @@
   "frequencia": "dia sim, dia não",
   "episodios": [
     {"ep": 1, "pasta": "ep01-fila-sus", "data": "2026-12-04", "status": "pronto"},
-    {"ep": 2, "pasta": "ep02-municipios", "data": "2026-12-06", "status": "pendente"},
+    {"ep": 2, "pasta": "ep02-municipios", "data": "2026-12-06", "status": "pronto"},
     {"ep": 3, "pasta": "ep03-terras-raras", "data": "2026-12-08", "status": "pendente"},
     {"ep": 4, "pasta": "ep04-prefeito-metas", "data": "2026-12-10", "status": "pendente"},
     {"ep": 5, "pasta": "ep05-salario-minimo", "data": "2026-12-12", "status": "pendente"},
