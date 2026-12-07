@@ -1,0 +1,78 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {"commons": "File:Supermarket in recife, pernambuco, Brazil.jpg"},
+   "rotulo": "Decisão no Senado",
+   "titulo": "Quanto de imposto vai no preço do que você compra?",
+   "destaque": "AVS 1/2026",
+   "subtitulo": "A CAE vota a alíquota da CBS nesta terça (8). O Senado tem até 15/12 para decidir."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {"commons": "File:Mercado Municipal of São Paulo, Brazil 3.jpg"},
+   "valor": "11,3%",
+   "rotulo": "é a alíquota da CBS calculada pelo TCU para 2027. A CBS substitui o PIS e a Cofins.",
+   "fonte": "Fonte: TCU, Acórdão 2.933/2026, via Agência Senado"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {"busca": "supermarket shelves Brazil"},
+   "titulo": "Como é hoje",
+   "itens": [
+    "A CBS é o novo imposto federal sobre o consumo, criado pela reforma tributária.",
+    "Ela substitui o PIS e a Cofins a partir de janeiro de 2027.",
+    "A CAE vota nesta terça (8). Depois, o Plenário do Senado decide.",
+    "Sem as exceções da lei, como a cesta básica, a alíquota seria de 7%, calcula a IFI."
+   ],
+   "nota": "Fontes: Agência Senado e IFI (Nota Técnica 62)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar",
+   "sim": [
+    "O Senado fixa a alíquota da CBS para 2027",
+    "O número pode ficar acima ou abaixo de 11,3%",
+    "O relator estuda revisar a alíquota a cada trimestre"
+   ],
+   "nao_rotulo": "Se não votar até 15/12",
+   "nao": [
+    "Vale automaticamente a alíquota de 11,3% do TCU",
+    "A CBS começa em janeiro de 2027 com esse número"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem critica",
+     "quem": "Ricardo Janesch",
+     "cargo": "Vice-presidente executivo da ROIT (tecnologia tributária)",
+     "texto": "Diz que os 11,3% estão superestimados e que a alíquota poderia cair para 9,8%, com base maior e mais efeito da queda da sonegação.",
+     "onde": "Money Times, 25/11/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Bernard Appy",
+     "cargo": "Ex-secretário extraordinário da Reforma Tributária",
+     "texto": "Vê incerteza num cálculo sem dados reais de arrecadação, mas alerta contra reduzir a alíquota \"sem respaldo técnico\".",
+     "onde": "Brasil em Folhas, nov/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Analistas da IFI",
+     "cargo": "Instituição Fiscal Independente, do Senado",
+     "texto": "As exceções da lei são o principal motivo do nível da alíquota: sem elas, seria 7%. A cesta básica sozinha soma 1,36 ponto.",
+     "onde": "Nota Técnica 62, nov/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você sabia que é o Senado que decide esse número? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Agência Senado; TCU; IFI; Money Times; Brasil em Folhas; CBIC."
+  }
+ ]
+}
