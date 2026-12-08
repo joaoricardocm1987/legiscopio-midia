@@ -1,0 +1,17 @@
+{
+ "selo": "APROVADO JÁ É LEI?",
+ "cenas": [
+  {"fala": "Quase todo mundo acha que, quando a Câmara aprova um projeto, ele já é lei. Não é! Hoje o Senado pode votar um texto aprovado pelos deputados em dois mil e vinte e três.", "visual": {"tipo": "capa", "titulo": "Aprovou na Câmara. E agora?", "subtitulo": "O PL 2.720/2023 no Senado"}},
+  {"fala": "É o projeto que torna crime o banco negar conta ou crédito só porque a pessoa é politicamente exposta, investigada ou ré sem condenação definitiva. A pena prevista é de dois a quatro anos.", "visual": {"tipo": "numero", "titulo": "PL 2.720/2023", "valor": "2 a 4 anos", "rotulo": "de prisão para quem negar conta só por cargo ou investigação"}},
+  {"fala": "O que está em jogo: se o Senado aprovar sem mudanças, vai à sanção e essas recusas viram crime. Se não aprovar, nada disso vira lei e os bancos seguem com a própria análise de risco.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se o Senado aprovar: recusa vira crime", "Se não aprovar: segue a regra atual"]}},
+  {"fala": "Mas o Senado é a casa revisora. Pela Constituição, ele pode aprovar, rejeitar ou mudar o texto. Então, se mudar, o projeto volta para a Câmara.", "visual": {"tipo": "etapas", "titulo": "Casa revisora", "itens": ["Aprovar", "Rejeitar", "Mudar"], "atual": 2}},
+  {"fala": "E na volta, quem dá a palavra final é a Casa onde o projeto começou. Ela só aceita ou recusa as mudanças. Depois, o presidente sanciona ou veta.", "visual": {"tipo": "texto", "titulo": "Palavra final", "texto": "A Casa de origem aceita ou recusa as mudanças. Depois: sanção ou veto."}},
+  {"fala": "Os dois lados: quem defende diz que políticos e familiares sofrem barreiras nos bancos. Os bancos e uma advogada dizem que o texto atrapalha o combate à lavagem de dinheiro.", "visual": {"tipo": "comparacao", "titulo": "O debate", "antes": {"valor": "A favor", "rotulo": "barreiras nos bancos"}, "depois": {"valor": "Contra", "rotulo": "risco à luta contra lavagem"}}},
+  {"fala": "Você sabia que o projeto vale também para qualquer investigado, não só para políticos? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Sabia que vale para qualquer investigado? SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Aprovado na Câmara já é lei? O caso do PL 2.720/2023 #Shorts",
+  "descricao": "Aprovado na Câmara ainda não é lei: o Senado pode aprovar, rejeitar ou mudar.\nO Senado pode votar nesta terça (8) o PL 2.720/2023, que pune bancos que negarem conta ou crédito só porque a pessoa é politicamente exposta ou investigada.\nComenta aqui embaixo: você sabia que o projeto vale para qualquer investigado? SIM ou NÃO.\nO que está em jogo: se o Senado aprovar sem mudanças, vai à sanção e essas recusas viram crime; se não aprovar, nada disso vira lei e os bancos seguem com a própria análise de risco.\nVídeo completo no canal Legiscópio.\n\nFonte: Senado Federal — https://www25.senado.leg.br/web/atividade/materias/-/materia/158351\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #SenadoFederal",
+  "tags": ["casa revisora", "PL 2720/2023", "pessoa politicamente exposta", "Câmara e Senado", "Legiscópio", "shorts"]
+ }
+}
