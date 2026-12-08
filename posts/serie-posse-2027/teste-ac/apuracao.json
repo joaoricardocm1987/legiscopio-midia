@@ -1,0 +1,166 @@
+{
+ "gerado_em": "2026-12-08 17:23 UTC",
+ "pessoas": {
+  "socorro-neri": {
+   "camara": {
+    "PL": 36,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 96,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fabio-rueda": {
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 5,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024
+    ]
+   }
+  },
+  "coronel-ulysses": {
+   "camara": {
+    "PL": 24,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 68,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "pedro-longo": {
+   "foto": {
+    "arquivo": "fotos/pedro-longo.jpg",
+    "credito": "Foto: TSE (DivulgaCand)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002532422/AC"
+   }
+  },
+  "roberto-duarte": {
+   "camara": {
+    "PL": 54,
+    "PLP": 6,
+    "PEC": 0,
+    "total_autor_ou_coautor": 105,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ze-adriano": {
+   "camara": {
+    "PL": 8,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 15,
+    "viraram_lei": 0,
+    "anos": [
+     2025,
+     2026
+    ]
+   }
+  },
+  "perpetua-almeida": {
+   "camara": {
+    "PL": 43,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 129,
+    "viraram_lei": 3,
+    "anos": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "parcial": true
+   }
+  },
+  "junior-betao": {
+   "foto": {
+    "arquivo": "fotos/junior-betao.jpg",
+    "credito": "Foto: TSE (DivulgaCand)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002544296/AC"
+   }
+  },
+  "marcio-bittar": {
+   "foto": {
+    "arquivo": "fotos/marcio-bittar.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     1999,
+     2000,
+     2001,
+     2002,
+     2011,
+     2012,
+     2013,
+     2014
+    ],
+    "parcial": true
+   },
+   "senado": {
+    "PL": 32,
+    "PLP": 3,
+    "PEC": 6,
+    "total_autor_ou_coautor": 134,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "mara-rocha": {
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "parcial": true
+   }
+  }
+ }
+}

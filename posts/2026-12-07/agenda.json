@@ -48,7 +48,7 @@
      "itens": []
     }
    ],
-   "n_camara_com": 25,
+   "n_camara_com": 23,
    "senado_plen": [
     {
      "hora": "13:00",
@@ -88,12 +88,12 @@
      ]
     }
    ],
-   "n_senado_com": 13
+   "n_senado_com": 14
   },
   {
    "data": "2026-12-09",
    "camara_plen": [],
-   "n_camara_com": 37,
+   "n_camara_com": 46,
    "senado_plen": [
     {
      "hora": "14:00",
@@ -123,21 +123,21 @@
      ]
     }
    ],
-   "n_senado_com": 12
+   "n_senado_com": 14
   },
   {
    "data": "2026-12-10",
    "camara_plen": [],
-   "n_camara_com": 7,
+   "n_camara_com": 9,
    "senado_plen": [],
-   "n_senado_com": 2
+   "n_senado_com": 3
   },
   {
    "data": "2026-12-11",
    "camara_plen": [],
    "n_camara_com": 0,
    "senado_plen": [],
-   "n_senado_com": 0
+   "n_senado_com": 1
   }
  ],
  "arquivos": [
@@ -151,6 +151,7 @@
   "semana_3.png",
   "semana_4.png",
   "semana_5.png",
-  "semana_6.png"
+  "semana_6.png",
+  "semana_7.png"
  ]
 }
