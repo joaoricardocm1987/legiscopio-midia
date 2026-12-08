@@ -82,34 +82,34 @@
    "tipo": "Votações"
   },
   {
-   "hora": "14:30",
-   "sigla": "CCJC",
-   "nome": "Constituição e Justiça e de Cidadania",
-   "tipo": "Votações"
-  },
-  {
    "hora": "14:38",
    "sigla": "CPOVOS",
    "nome": "Amazônia e dos Povos Originários e Tradicionais",
    "tipo": "Votações"
   },
   {
-   "hora": "15:00",
+   "hora": "15:01",
+   "sigla": "CICS",
+   "nome": "Indústria, Comércio e Serviços",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "15:18",
    "sigla": "CEXBRLEG",
    "nome": "Atos de pirataria e agenda do \"Brasil Legal\"",
    "tipo": "Audiência Pública: Impactos econômicos e mecanismos de combate à pirataria e à falsificação nos mercados de insumos agrícolas e pneumáticos <p>·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> NILTO MENDES, Gerente de Combate a Produtos Ilegais da CropLife Brasil (CLB) - (presença confirmada);</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\">·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> RONALDO TRONCHA, Presidente da Associação Brasileira de Sementes e Mudas (ABRASEM) (presença confirmada);</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\">·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> MARIANA BARRETO, Secretária Executiva da Associação Brasileira do Comércio de Sementes e Mudas (ABCSEM) (presença confirmada);</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\">·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> RODRIGO NAVARRO, Presidente-Executivo da Associação Nacional da Indústria de Pneumáticos (ANIP) (presença confirmada).</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\"></p><p class=\"MsoNormal\" style=\"text-align: justify;\"><span style=\"font-family: &quot;Times New Roman&quot;, serif;\">Req. 1/2026 - Dep. Júlio Lopes</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\"></p>"
   },
   {
-   "hora": "15:00",
-   "sigla": "CICS",
-   "nome": "Indústria, Comércio e Serviços",
+   "hora": "15:23",
+   "sigla": "CCJC",
+   "nome": "Constituição e Justiça e de Cidadania",
    "tipo": "Votações"
   },
   {
    "hora": "15:30",
    "sigla": "CVT",
    "nome": "Viação e Transportes",
-   "tipo": "Audiência Pública: Condições de trabalho dos profissionais do transporte rodoviário de cargas: desafios, direitos e perspectivas 1) VALDIR PESTANA (Confirmado) Presidente Confederação Nacional dos Trabalhadores em Transporte Terrestre - CNTTT 2) ANDERSON LESSA (Confirmado) Diretor de Programa Secretaria Nacional de Transporte Rodoviário do Ministério dos Transportes 3) BERNARDO HENRIQUES VELASCO (Confirmado) Auditor Fiscal do Trabalho Secretaria de Inspeção do Trabalho do Ministério do Trabalho e Emprego 4) LUÍS HENRIQUE DA COSTA LEÃO (Confirmado) Coordenador-Geral Coordenação-Geral de Vigilância em Saúde do Trabalhador, do Departamento de Vigilância em Saúde Ambiental e Saúde do Trabalhador, da Secretaria de Vigilância em Saúde e Ambiente, do Ministério da Saúde 5) PAULO DOUGLAS ALMEIDA DE MORAES (Confirmado) Procurador do Trabalho Ministério Público do Trabalho"
+   "tipo": "Audiência Pública: Condições de trabalho dos profissionais do transporte rodoviário de cargas: desafios, direitos e perspectivas 1) VALDIR PESTANA (Confirmado) Presidente Confederação Nacional dos Trabalhadores em Transporte Terrestre - CNTTT 2) ANDERSON LESSA (Confirmado) Diretor de Programa Secretaria Nacional de Transporte Rodoviário do Ministério dos Transportes 3) BERNARDO HENRIQUES VELASCO (Confirmado) Auditor Fiscal do Trabalho Secretaria de Inspeção do Trabalho do Ministério do Trabalho e Emprego 4) LUÍS HENRIQUE DA COSTA LEÃO (Confirmado) Coordenador-Geral Coordenação-Geral de Vigilância em Saúde do Trabalhador, do Departamento de Vigilância em Saúde Ambiental e Saúde do Trabalhador, da Secretaria de Vigilância em Saúde e Ambiente, do Ministério da Saúde 5) PAULO DOUGLAS ALMEIDA DE MORAES (Confirmado) Procurador do Trabalho Ministério Público do Trabalho 6) ADILSON BOARETTO (Confirmado) Assessor Jurídico Confederação Nacional dos Trabalhadores em Transporte Terrestre 7) DOUGLAS AZEVEDO (Confirmado) Especialista em Direito Previdenciário Confederação Nacional dos Trabalhadores em Transporte Terrestre - CNTTT 8) JULIO CEZAR COSTA RAMOS (Confirmado) Coordenador Técnico da Pesquisa CNTTT Confederação Nacional dos Trabalhadores em Transporte Terrestre - CNTTT"
   },
   {
    "hora": "15:30",
@@ -246,7 +246,7 @@
    "hora": "14:00",
    "sigla": "CMA",
    "nome": "Meio Ambiente",
-   "tipo": "Votações (10 itens)"
+   "tipo": "Votações (12 itens)"
   },
   {
    "hora": "14:00",

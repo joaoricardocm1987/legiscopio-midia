@@ -40,14 +40,14 @@ Sugestão de fala:
 - **Situação:** Reeleito · deputado(a) federal
 - **Votos em 2026:** 33.155 · 7,08% · 3º mais votado do AC
 - **Trajetória:** Comandante-geral da PM do Acre; Candidato a governador (2018); Deputado federal (2023–2027)
-- **Partidos:** UNIÃO
+- **Partidos:** PSL → UNIÃO
 - **Eleições no TSE:** 2018 · governador(a) · PSL · não eleito; 2022 · dep. federal · UNIÃO · eleito(a); 2026 · dep. federal · UNIÃO · eleito(a)
 - **Propostas próprias (PL, PLP e PEC só dele/dela):** 24 ()
 - **Perfil:** Coronel da Polícia Militar, 54 anos na posse
 
 Sugestão de fala:
 
-"Coronel Ulysses, do UNIÃO, reeleito. Teve 7,08% dos votos válidos, 3º mais votado do AC. Na trajetória: Comandante-geral da PM do Acre; Candidato a governador (2018); Deputado federal (2023–2027). Partido: UNIÃO. No Congresso, apresentou 24 propostas como único autor."
+"Coronel Ulysses, do UNIÃO, reeleito. Teve 7,08% dos votos válidos, 3º mais votado do AC. Na trajetória: Comandante-geral da PM do Acre; Candidato a governador (2018); Deputado federal (2023–2027). Já passou por 2 partidos: PSL, UNIÃO. No Congresso, apresentou 24 propostas como único autor."
 
 ## Pedro Longo — MDB (tela yt_05)
 
@@ -68,28 +68,28 @@ Sugestão de fala:
 - **Situação:** Reeleito · deputado(a) federal
 - **Votos em 2026:** 24.854 · 5,30% · 5º mais votado do AC
 - **Trajetória:** Vereador de Rio Branco (eleito em 2016); Deputado estadual (2019–2023); Deputado federal (2023–2027)
-- **Partidos:** REPUBLICANOS
+- **Partidos:** PMN → MDB → REPUBLICANOS
 - **Eleições no TSE:** 2014 · senador(a) · PMN · não eleito; 2016 · vereador(a) · PMDB · eleito(a); 2018 · dep. estadual · MDB · eleito(a); 2020 · prefeito(a) · MDB · não eleito; 2022 · dep. federal · REPUBLICANOS · eleito(a); 2026 · dep. federal · REPUBLICANOS · eleito(a)
 - **Propostas próprias (PL, PLP e PEC só dele/dela):** 60 ()
 - **Perfil:** Advogado, 51 anos na posse
 
 Sugestão de fala:
 
-"Roberto Duarte, do REPUBLICANOS, reeleito. Teve 5,30% dos votos válidos, 5º mais votado do AC. Na trajetória: Vereador de Rio Branco (eleito em 2016); Deputado estadual (2019–2023); Deputado federal (2023–2027). Partido: REPUBLICANOS. No Congresso, apresentou 60 propostas como único autor."
+"Roberto Duarte, do REPUBLICANOS, reeleito. Teve 5,30% dos votos válidos, 5º mais votado do AC. Na trajetória: Vereador de Rio Branco (eleito em 2016); Deputado estadual (2019–2023); Deputado federal (2023–2027). Já passou por 3 partidos: PMN, MDB, REPUBLICANOS. No Congresso, apresentou 60 propostas como único autor."
 
 ## Zé Adriano — PP (tela yt_07)
 
 - **Situação:** Reeleito · deputado(a) federal
 - **Votos em 2026:** 23.810 · 5,08% · 6º mais votado do AC
 - **Trajetória:** Suplente em 2022; assumiu a vaga em 2025; Deputado federal (2025–2027)
-- **Partidos:** PP
+- **Partidos:** PDT → PP
 - **Eleições no TSE:** 2018 · dep. federal · PDT · suplente; 2022 · dep. federal · PP · suplente; 2026 · dep. federal · PP · eleito(a)
 - **Propostas próprias (PL, PLP e PEC só dele/dela):** 9 ()
 - **Perfil:** Empresário, 60 anos na posse
 
 Sugestão de fala:
 
-"Zé Adriano, do PP, reeleito. Teve 5,08% dos votos válidos, 6º mais votado do AC. Na trajetória: Suplente em 2022; assumiu a vaga em 2025; Deputado federal (2025–2027). Partido: PP. No Congresso, apresentou 9 propostas como único autor."
+"Zé Adriano, do PP, reeleito. Teve 5,08% dos votos válidos, 6º mais votado do AC. Na trajetória: Suplente em 2022; assumiu a vaga em 2025; Deputado federal (2025–2027). Já passou por 2 partidos: PDT, PP. No Congresso, apresentou 9 propostas como único autor."
 
 ## Perpétua Almeida — PCdoB (tela yt_08)
 

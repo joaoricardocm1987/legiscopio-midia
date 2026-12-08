@@ -1,25 +1,12 @@
 TSE eleição 2026: 20322002026
-tse ok socorro-neri [(2016, 'PSB'), (2020, 'PSB'), (2022, 'PP'), (2026, 'PP')]
 foto ok socorro-neri
-tse ok fabio-rueda [(2022, 'UNIÃO'), (2026, 'UNIÃO')]
 foto ok fabio-rueda
-tse ok coronel-ulysses [(2018, 'PSL'), (2022, 'UNIÃO'), (2026, 'UNIÃO')]
 foto ok coronel-ulysses
-tse ok pedro-longo [(2014, 'PSL'), (2018, 'PV'), (2022, 'PDT'), (2026, 'MDB')]
 foto ok pedro-longo
-tse ok roberto-duarte [(2014, 'PMN'), (2016, 'PMDB'), (2018, 'MDB'), (2020, 'MDB'), (2022, 'REPUBLICANOS'), (2026, 'REPUBLICANOS')]
 foto ok roberto-duarte
-tse ok ze-adriano [(2018, 'PDT'), (2022, 'PP'), (2026, 'PP')]
 foto ok ze-adriano
-tse ok perpetua-almeida [(2006, 'PC do B'), (2010, 'PC do B'), (2014, 'PC do B'), (2018, 'PC do B'), (2022, 'PC do B'), (2026, 'PCDOB')]
 foto ok perpetua-almeida
-câmara ok perpetua-almeida {'PL': 64, 'PLP': 4, 'PEC': 0, 'total_autor_ou_coautor': 239, 'viraram_lei': 3, 'anos': [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2019, 2020, 2021, 2022]}
-tse ok junior-betao [(2006, 'PL'), (2010, 'PR'), (2026, 'PL')]
 foto ok junior-betao
-tse ok marcio-bittar [(2004, 'PPS'), (2006, 'PPS'), (2010, 'PSDB'), (2014, 'PSDB'), (2018, 'MDB'), (2022, 'UNIÃO'), (2026, 'PL')]
 foto ok marcio-bittar
-câmara ok marcio-bittar {'PL': 38, 'PLP': 2, 'PEC': 8, 'total_autor_ou_coautor': 50, 'viraram_lei': 0, 'anos': [1999, 2000, 2001, 2002, 2011, 2012, 2013, 2014]}
-tse ok mara-rocha [(2018, 'PSDB'), (2022, 'MDB'), (2026, 'REPUBLICANOS')]
 foto ok mara-rocha
-câmara ok mara-rocha {'PL': 38, 'PLP': 1, 'PEC': 0, 'total_autor_ou_coautor': 65, 'viraram_lei': 0, 'anos': [2019, 2020, 2021, 2022]}
 ffmpeg short: 0 
