@@ -10,6 +10,7 @@ import subprocess
 import sys
 import time
 import traceback
+import shutil
 import unicodedata
 import urllib.parse
 import urllib.request
@@ -17,10 +18,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PASTA = ROOT / "posts" / "serie-posse-2027" / "teste-ac"
-VERSAO = "1"
+VERSAO = "2"
 LOG = []
 INICIO = time.time()
-LIMITE_S = 20 * 60
+LIMITE_S = 40 * 60
 
 
 def log(*a):
@@ -32,7 +33,8 @@ def log(*a):
 def get(url, binario=False, tentativas=3):
     for t in range(tentativas):
         try:
-            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "legiscopio-midia/1.0"})
+            req = urllib.request.Request(url, headers={"Accept": "*/*" if binario else "application/json",
+                                                       "User-Agent": "Mozilla/5.0 (legiscopio-midia)"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 dados = r.read()
             return dados if binario else json.loads(dados.decode("utf-8"))
@@ -97,6 +99,8 @@ def propostas_senado(cod):
     autorias = (parl.get("Autorias") or {}).get("Autoria") or []
     if isinstance(autorias, dict):
         autorias = [autorias]
+    if autorias:
+        log("  senado exemplo de autoria:", json.dumps(autorias[0], ensure_ascii=False)[:600])
     for a in autorias:
         m = a.get("Materia", {})
         sigla = m.get("Sigla") or m.get("SiglaSubtipoMateria")
@@ -128,11 +132,28 @@ def tse_candidato(id_eleicao, cargo, nome_urna, uf="AC"):
     base = "https://divulgacandcontas.tse.jus.br/divulga/rest/v1/candidatura"
     lst = get(f"{base}/listar/2026/{uf}/{id_eleicao}/{cargo}/candidatos").get("candidatos", [])
     alvo = norm(nome_urna)
-    for c in lst:
-        if norm(c.get("nomeUrna")) == alvo:
-            det = get(f"{base}/buscar/2026/{uf}/{id_eleicao}/candidato/{c['id']}")
-            return c, det
-    raise RuntimeError(f"candidato {nome_urna} não achado no TSE")
+    achado = [c for c in lst if norm(c.get("nomeUrna")) == alvo]
+    if not achado:
+        palavras = set(alvo.split()) - {"DR", "DRA", "CORONEL"}
+        achado = [c for c in lst if palavras and palavras <= set(norm(c.get("nomeUrna")).split())]
+    if not achado:
+        raise RuntimeError(f"candidato {nome_urna} não achado no TSE")
+    c = achado[0]
+    det = get(f"{base}/buscar/2026/{uf}/{id_eleicao}/candidato/{c['id']}")
+    return c, det
+
+
+def tse_resumo(det):
+    """Só campos públicos úteis à série (sem CPF, título, bens etc.)."""
+    hist = []
+    for x in det.get("eleicoesAnteriores") or []:
+        hist.append({"ano": x.get("nrAno"), "cargo": x.get("cargo"), "partido": x.get("partido"),
+                     "situacao": x.get("situacaoTotalizacao"), "local": x.get("local")})
+    hist.sort(key=lambda h: int(h["ano"] or 0))
+    return {"nome_completo": det.get("nomeCompleto"), "nascimento": det.get("dataDeNascimento"),
+            "naturalidade": det.get("descricaoNaturalidade"), "grau_instrucao": det.get("grauInstrucao"),
+            "ocupacao": det.get("ocupacao"), "situacao_2026": det.get("descricaoTotalizacao"),
+            "foto_url": det.get("fotoUrl"), "eleicoes": hist}
 
 
 def baixar_foto(p, id_eleicao):
@@ -149,7 +170,6 @@ def baixar_foto(p, id_eleicao):
         if not id_eleicao:
             raise RuntimeError("sem id da eleição no TSE")
         c, det = tse_candidato(id_eleicao, f["tse"]["cargo"], f["tse"]["nome_urna"])
-        (PASTA / f"_tse_{p['slug']}.json").write_text(json.dumps(det, ensure_ascii=False, indent=1), encoding="utf-8")
         url = det.get("fotoUrl") or f"https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/{id_eleicao}/{c['id']}/AC"
         credito = "Foto: TSE (DivulgaCand)"
     else:
@@ -159,6 +179,11 @@ def baixar_foto(p, id_eleicao):
 
 
 def apurar(dados):
+    antigo = {}
+    try:
+        antigo = json.loads((PASTA / "apuracao.json").read_text(encoding="utf-8")).get("pessoas", {})
+    except Exception:  # noqa: BLE001
+        pass
     ap = {"gerado_em": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "pessoas": {}}
     id_eleicao = None
     try:
@@ -169,18 +194,34 @@ def apurar(dados):
     for grupo in ("deputados", "senadores"):
         for p in dados[grupo]:
             r = {}
+            velho = antigo.get(p["slug"], {})
+            cargo_tse = 5 if grupo == "senadores" else 6
+            if velho.get("tse"):
+                r["tse"] = velho["tse"]
+            elif id_eleicao:
+                try:
+                    nome_tse = (p.get("foto", {}).get("tse") or {}).get("nome_urna") or p.get("nome_tse") or p["nome"]
+                    _, det = tse_candidato(id_eleicao, cargo_tse, nome_tse)
+                    r["tse"] = tse_resumo(det)
+                    log("tse ok", p["slug"], [(h["ano"], h["partido"]) for h in r["tse"]["eleicoes"]])
+                except Exception as ex:  # noqa: BLE001
+                    log("tse falhou", p["slug"], ex)
             try:
                 r["foto"] = baixar_foto(p, id_eleicao)
                 log("foto ok", p["slug"])
             except Exception as ex:  # noqa: BLE001
                 log("foto falhou", p["slug"], ex)
-            if p.get("camara_id") and p.get("anos_camara"):
+            if velho.get("camara") and not velho["camara"].get("parcial"):
+                r["camara"] = velho["camara"]
+            elif p.get("camara_id") and p.get("anos_camara"):
                 try:
                     r["camara"] = propostas_camara(p["camara_id"], p["anos_camara"])
                     log("câmara ok", p["slug"], r["camara"])
                 except Exception as ex:  # noqa: BLE001
                     log("câmara falhou", p["slug"], ex)
-            if p.get("senado_id"):
+            if velho.get("senado"):
+                r["senado"] = velho["senado"]
+            elif p.get("senado_id"):
                 try:
                     r["senado"] = propostas_senado(p["senado_id"])
                     log("senado ok", p["slug"], r["senado"])
@@ -192,7 +233,7 @@ def apurar(dados):
 
 def resumo_propostas(r):
     """Texto curto com as propostas individuais (PL + PLP + PEC)."""
-    partes, total, ok = [], 0, False
+    partes, total, ok, leis = [], 0, False, 0
     for fonte, rot in (("camara", "na Câmara"), ("senado", "no Senado")):
         x = r.get(fonte)
         if not x:
@@ -200,10 +241,14 @@ def resumo_propostas(r):
         ok = True
         n = x.get("PL", 0) + x.get("PLP", 0) + x.get("PEC", 0)
         total += n
+        leis += x.get("viraram_lei", 0) or 0
         partes.append(f"{n} {rot}")
     if not ok:
         return None, ""
-    return total, " · ".join(partes)
+    det = " · ".join(partes) if len(partes) > 1 else ""
+    if leis:
+        det = (det + " · " if det else "") + (f"{leis} virou lei" if leis == 1 else f"{leis} viraram lei")
+    return total, det
 
 
 # ---------------------------------------------------------------- render
@@ -221,7 +266,7 @@ body{font-family:'Poppins',sans-serif;color:#0f3d24;background:#f4f6f1;position:
 .ini{display:flex;align-items:center;justify-content:center;font-weight:900;color:#0f5a30;background:#dfe9e2}
 h1{font-weight:900;line-height:1.05}
 .dado{display:flex;gap:14px;align-items:baseline;font-size:30px;line-height:1.3;margin-bottom:14px}
-.dado b{flex:none;width:200px;color:#5b7a66;font-size:24px;text-transform:uppercase;letter-spacing:.5px}
+.dado b{flex:none;width:236px;color:#5b7a66;font-size:24px;text-transform:uppercase;letter-spacing:.5px}
 .chips span{display:inline-block;background:#e3f1d3;border-radius:18px;padding:3px 14px;margin:0 6px 6px 0;font-weight:700}
 .chips i{font-style:normal;color:#7a8a80;margin-right:6px}
 .cred{position:absolute;right:24px;bottom:14px;font-size:16px;color:#7a8a80}
@@ -247,22 +292,37 @@ def foto_html(p, ap, w, h, raio=28):
     return f'<div class="foto ini" style="width:{w}px;height:{h}px;border-radius:{raio}px;font-size:{int(h/3)}px">{e(ini)}</div>'
 
 
+CARGOS_CURTOS = {"DEPUTADO FEDERAL": "dep. federal", "DEPUTADO ESTADUAL": "dep. estadual", "SENADOR": "senador(a)",
+                 "GOVERNADOR": "governador(a)", "PREFEITO": "prefeito(a)", "VEREADOR": "vereador(a)",
+                 "VICE-PREFEITO": "vice-prefeito(a)", "VICE-GOVERNADOR": "vice-governador(a)"}
+
+
+def fmt_eleicao(h):
+    cargo = CARGOS_CURTOS.get(norm(h.get("cargo")), (h.get("cargo") or "").lower())
+    sit = (h.get("situacao") or "").lower()
+    sit = "eleito(a)" if sit.startswith("eleito") else sit
+    return f'{h.get("ano")} · {cargo} · {h.get("partido")} · {sit}'
+
+
 def bloco_dados(p, ap, casa):
     total, det = resumo_propostas(ap["pessoas"].get(p["slug"], {}))
     if total is None:
         prop = "1º mandato no Congresso" if not p.get("camara_id") and not p.get("senado_id") else "em apuração"
     else:
-        prop = f"{total} ({det})" if det.count("·") else f"{total}"
+        prop = f"{total} ({det})" if det else f"{total}"
     partidos = "".join(f'<span>{e(x)}</span>' + ('<i>→</i>' if k < len(p["partidos"]) - 1 else "")
                        for k, x in enumerate(p["partidos"]))
+    hist = [h for h in (ap["pessoas"].get(p["slug"], {}).get("tse") or {}).get("eleicoes", []) if str(h.get("ano")) != "2026"]
+    disputas = "<br>".join(e(fmt_eleicao(h)) for h in hist[-4:]) if hist else "Primeira eleição registrada no TSE" if ap["pessoas"].get(p["slug"], {}).get("tse") else "a apurar no TSE"
     linhas = [
         ("Votos 2026", f'{p["votos"] + " · " if p.get("votos") else ""}{p["pct"]} · {p["posicao"]}'),
         ("Trajetória", "<br>".join(e(c) for c in p["cargos"])),
         ("Partidos", f'<div class="chips">{partidos}</div>'),
+        ("Eleições antes", disputas),
         ("Propostas próprias", f'{e(prop)} <span style="font-size:20px;color:#7a8a80">PL, PLP e PEC só dele(a)</span>'),
         ("Perfil", e(", ".join(x for x in [p.get("profissao"), f'{p["idade_posse"]} anos na posse' if p.get("idade_posse") else ""] if x))),
     ]
-    return "".join(f'<div class="dado"><b>{k}</b><div>{v if k in ("Trajetória", "Partidos", "Propostas próprias") else e(v)}</div></div>'
+    return "".join(f'<div class="dado"><b>{k}</b><div>{v if k in ("Trajetória", "Partidos", "Propostas próprias", "Eleições antes") else e(v)}</div></div>'
                    for k, v in linhas)
 
 
@@ -385,7 +445,12 @@ def montar_short(frames):
         linhas += [f"file '{f.name}'", f"duration {d}"]
     linhas.append(f"file '{frames[-1].name}'")
     lista.write_text("\n".join(linhas) + "\n", encoding="utf-8")
-    cmd = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lista.name, "-vf", "fps=30,format=yuv420p",
+    exe = shutil.which("ffmpeg")
+    if not exe:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=False)
+        import imageio_ffmpeg
+        exe = imageio_ffmpeg.get_ffmpeg_exe()
+    cmd = [exe, "-y", "-f", "concat", "-safe", "0", "-i", lista.name, "-vf", "fps=30,format=yuv420p",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "short_teste.mp4"]
     r = subprocess.run(cmd, cwd=PASTA, capture_output=True, text=True)
     lista.unlink(missing_ok=True)
@@ -408,6 +473,7 @@ def roteiro(dados, ap):
               f"- **Votos em 2026:** {(p['votos'] + ' · ') if p['votos'] else ''}{p['pct']} · {p['posicao']}",
               f"- **Trajetória:** " + "; ".join(p["cargos"]),
               f"- **Partidos:** " + " → ".join(p["partidos"]),
+              f"- **Eleições no TSE:** " + ("; ".join(fmt_eleicao(h) for h in (ap["pessoas"].get(p["slug"], {}).get("tse") or {}).get("eleicoes", [])) or "[a apurar]"),
               f"- **Propostas próprias (PL, PLP e PEC só dele/dela):** " + (f"{total} ({det})" if total is not None else "sem mandato anterior no Congresso / em apuração"),
               f"- **Perfil:** {p.get('profissao') or '[a completar]'}, {p['idade_posse']} anos na posse", "",
               "Sugestão de fala:", "",
