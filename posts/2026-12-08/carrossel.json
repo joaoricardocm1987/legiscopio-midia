@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Votação no Senado",
+   "titulo": "Negar conta a político ou investigado vai virar crime?",
+   "destaque": "PL 2.720/2023",
+   "subtitulo": "Aprovado na Câmara em 2023, está na pauta do Senado nesta terça (8). Se mudar, volta à Câmara.",
+   "imagem": {"busca": "bank branch ATM Brazil"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "2 a 4 anos",
+   "rotulo": "de prisão, mais multa, para quem negar conta ou crédito só porque a pessoa é politicamente exposta ou investigada.",
+   "fonte": "Fonte: texto aprovado pela Câmara (Agência Câmara, 14/06/2023)",
+   "imagem": {"commons": "File:Brasilia Congresso Nacional 05 2007 221.jpg"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Vale para políticos e altas autoridades até 5 anos após o cargo, familiares e colaboradores próximos.",
+    "Vale também para investigados e réus sem condenação definitiva, com ou sem cargo público.",
+    "Recusa só por escrito, com motivo, em até 5 dias úteis. Atraso: multa de R$ 10 mil por dia.",
+    "O banco ainda pode negar com motivo técnico, como dívida ou nome negativado."
+   ],
+   "nota": "Fontes: Agência Câmara; Senado Federal; Estado de Minas",
+   "imagem": {"commons": "File:Congresso Nacional.jpg"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar",
+   "sim": [
+    "Sem mudanças: vai à sanção; com mudanças: volta à Câmara",
+    "Negar conta ou crédito só por cargo ou investigação vira crime",
+    "Toda recusa terá de ser explicada por escrito em 5 dias úteis"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "Nada disso vira lei e o projeto é arquivado",
+    "Bancos seguem decidindo pela própria análise de risco"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Quem defende", "quem": "Antonio Carlos de Freitas Junior", "cargo": "Professor de Direito Constitucional do IDP", "texto": "Agentes públicos e familiares enfrentam barreiras para abrir e movimentar contas; o projeto responde a isso.", "onde": "Congresso em Foco, 17/06/2023"},
+    {"lado": "Quem critica", "quem": "Fernanda Fischer Casagrande", "cargo": "Advogada, sócia do Bichara Advogados", "texto": "O texto choca com regras contra lavagem de dinheiro; a indenização na Justiça cível já existe.", "onde": "CNN Brasil, 07/12/2026"},
+    {"lado": "Ponto de atenção", "quem": "Marcelo Costenaro Cavali", "cargo": "Professor da FGV-SP e consultor do Senado", "texto": "Há excessos dos bancos, mas o texto conflita com padrões internacionais contra lavagem.", "onde": "Boletim Legislativo 103, jul/2023"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Já teve conta ou crédito negado sem explicação? Comenta SIM ou NÃO.",
+   "app_titulo": "Acompanhe o PL 2.720/2023 no app",
+   "fonte": "Fontes: Senado Federal; Câmara dos Deputados (Dados Abertos e Agência Câmara); Estado de Minas; CNN Brasil; Congresso em Foco; Boletim Legislativo 103."
+  }
+ ]
+}
