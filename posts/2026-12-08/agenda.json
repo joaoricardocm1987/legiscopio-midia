@@ -3,18 +3,12 @@
  "camara_plen": [
   {
    "id_evento": 85671,
-   "hora": "13:55",
+   "hora": "14:42",
    "tipo": "Sessão Deliberativa",
    "itens": []
   }
  ],
  "camara_com": [
-  {
-   "hora": "10:00",
-   "sigla": "PEC03215",
-   "nome": "Maioridade Penal",
-   "tipo": "Votações"
-  },
   {
    "hora": "10:04",
    "sigla": "CSAUDE",
@@ -46,21 +40,15 @@
    "tipo": "Audiência Pública: Papel do terceiro setor na promoção de direitos fundamentais e na execução de políticas públicas 1) ANDRÉ CARVALHO (Confirmado) Presidente da Comissão Especial de Direito do Terceiro Setor OAB/PE 2) PAULO HAUS MARTINS (Confirmado) Presidente da Comissão de Direito do Terceiro Setor Instituto dos Advogados Brasileiros (IAB) 3) TALÂNIA LOPES OLIVEIRA (Confirmada) Presidente da Comissão de Direito do Terceiro Setor OAB/RO 4) LEONARDO VIEIRA CARVALHO (Confirmado) Presidente da Comissão do Terceiro Setor OAB/DF 5) THIAGO CASTRO (Confirmado) Representante Conselho de Entidades de Promoção e Assistência Social do Distrito Federal (CEPAS) 6) DENIS PACHECO DA SILVA (Confirmado) Gerente de Tecnologias Sociais Instituto Gerando Falcões 7) DIEGO VINICIUS GOMES DANTAS MARANHÃO (Confirmado) Presidente da Comissão de Direito do Terceiro Setor OAB/MA"
   },
   {
+   "hora": "13:00",
+   "sigla": "SEMULHER",
+   "nome": "SECRETARIA DA MULHER",
+   "tipo": "Seminário: Protegendo a participação política das mulheres na era digital: lições do Brasil e da América Latina 14h30 - Abertura institucional Mesa de Abertura Embaixador do Canadá no Brasil, Eric Walsh Deputada Iza Arruda Painel 1 - Participação política das mulheres: experiências, liderança e proteção coletiva Este painel examinará como a violência digital e a manipulação da informação afetam a entrada, a participação e a permanência das mulheres na vida política, com base nos resultados do projeto. A partir das experiências de lideranças políticas e organizações que trabalham com mulheres na política, a conversa abordará respostas práticas, capacitação política, redes de apoio e estratégias de proteção coletiva que emergiram dos resultados do projeto, incluindo as recomendações de políticas públicas. Moderadora: Tashi de Fáveri, Mulheres em Rede. Palestrantes: Socorro Neri, Deputada Federal pelo Acre; Marina Caires, Oficial de Projetos, Fundación Multitudes; Juliana Sesconetto, Coordenadora Executiva da Comissão TSE Mulheres, Tribunal Superior Eleitoral (TSE) Painel 2 - Das evidências à ação: regulação, respostas institucionais e responsabilização das plataformas Com base nas experiências políticas e nos desafios práticos discutidos no primeiro painel, esta sessão examinará o que as pesquisas e evidências comparativas revelam sobre a manipulação da informação e a violência política digital contra as mulheres no Brasil e em toda a América Latina. Serão apresentados e discutidos os esforços de incidência política implementados em nove países, incluindo o Brasil, com o objetivo de identificar lacunas persistentes na implementação e explorar as responsabilidades das instituições públicas e das plataformas digitais na prevenção, proteção, responsabilização e garantia de acesso à reparação no Brasil e na região. Moderadora: Cristiane Bernardes, Coordenadora de Pesquisas do Observatório Nacional da Mulher na Política. Palestrantes Vitória Régia, Diretora Executiva, Gênero e Número; Dra. Raquel Branquinho, Procuradora Regional da República, Ministério Público Federal; Jéssica Teles, Coordenadora-Geral de Liberdade de Expressão e Enfrentamento à Desinformação (CGLIB), Presidência da República"
+  },
+  {
    "hora": "13:12",
    "sigla": "CPD",
    "nome": "Defesa dos Direitos das Pessoas com Deficiência",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CMADS",
-   "nome": "Meio Ambiente e Desenvolvimento Sustentável",
-   "tipo": "Audiência Pública: Dispositivos de escape para fauna em canais artificiais (PL 1598/26) <p><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Audiência Pública “Dispositivos de escape para fauna em canais artificiais (PL 1598/2026)”<br><br></span></strong></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">REQ 55/26, do Deputado Delegado Matheus Laiola (UNIÃO-PR)</span></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Convidados:</span></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">LICEROS ALVES DOS REIS</span></strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\"> </span><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">(Presença confirmada)</span></strong></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Diretor Substituto de Licenciamento Ambiental do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">ROGÉRIO CUNHA DE PAULA (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Coordenador-Geral do Centro Nacional de Pesquisa e Conservação de Mamíferos Carnívoros - CENAP / ICMBio</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">LÍVIA NASCIMENTO TINOCO (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Procuradora da República Titular do 8º Ofício de Administração para Atuação Coordenada em Temas Prioritários Vinculados à 4ª CCR – Fauna e Biodiversidade</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">PEDRO BRUZZI (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Superintendente-Executivo da Fundação Pró-Natureza – FUNATURA;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">JULIANA TAMIETTI (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">Assessora de Relações Institucionais e Governamentais - Organização Gaia Libertas - Direitos Animais e da Natureza</p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">ANA PAULA DE VASCONCELOS (Não comparecerá)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Diretora Jurídica do Fórum Nacional de Proteção e Defesa Animal</span></p><p></p><p></p><p></p><p></p><p></p>"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CPOVOS",
-   "nome": "Amazônia e dos Povos Originários e Tradicionais",
    "tipo": "Votações"
   },
   {
@@ -70,21 +58,39 @@
    "tipo": "Audiência Pública: Implementação da Reforma Tributária do consumo Convidados: 1) Fernando Mombelli, Gerente de Projeto da Receita Federal do Brasil - RFB (Confirmado) 2) Ministério da Fazenda - MF 3) Federação das Associações Comerciais do Estado de São Paulo - Facesp 4) Carlito Arruda, Vice-Presidente da Federação das Associações Comerciais e Empresariais do Estado de Minas Gerais - Federaminas (Confirmado) 5) Leonardo Miguel Severini, Presidente da União Nacional das Entidades de Comércio e Serviços - Unecs (Confirmado) 6) Anderson Trautman Cardoso, Vice-Presidente Jurídico da Confederação das Associações Comerciais e Empresariais do Brasil - CACB (Confirmado) 7) Edgard de Castro, Presidente da Associação Brasileira de Tecnologia para o Comércio e Serviços - Afrac (Confirmado) 8) Fernando Facury Scaff, Diretor do Centro de Estudos Constitucionais do Supremo Tribunal Federal - CESTF (Confirmado) 9) Edgard Vicente Fernandes Júnior, Analista de Competitividade do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - Sebrae (Confirmado)"
   },
   {
-   "hora": "14:00",
-   "sigla": "CSPCCO",
-   "nome": "Segurança Pública e Combate ao Crime Organizado",
-   "tipo": "Reunião de Comparecimento de Ministro(a)"
-  },
-  {
    "hora": "14:13",
    "sigla": "PL308020",
    "nome": "Autismo",
    "tipo": "Votações"
   },
   {
+   "hora": "14:17",
+   "sigla": "CSPCCO",
+   "nome": "Segurança Pública e Combate ao Crime Organizado",
+   "tipo": "Reunião de Comparecimento de Ministro(a)"
+  },
+  {
+   "hora": "14:26",
+   "sigla": "CMADS",
+   "nome": "Meio Ambiente e Desenvolvimento Sustentável",
+   "tipo": "Audiência Pública: Dispositivos de escape para fauna em canais artificiais (PL 1598/26) <p><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Audiência Pública “Dispositivos de escape para fauna em canais artificiais (PL 1598/2026)”<br><br></span></strong></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">REQ 55/26, do Deputado Delegado Matheus Laiola (UNIÃO-PR)</span></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Convidados:</span></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">LICEROS ALVES DOS REIS</span></strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\"> </span><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">(Presença confirmada)</span></strong></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Diretor Substituto de Licenciamento Ambiental do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">ROGÉRIO CUNHA DE PAULA (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Coordenador-Geral do Centro Nacional de Pesquisa e Conservação de Mamíferos Carnívoros - CENAP / ICMBio</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">LÍVIA NASCIMENTO TINOCO (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Procuradora da República Titular do 8º Ofício de Administração para Atuação Coordenada em Temas Prioritários Vinculados à 4ª CCR – Fauna e Biodiversidade</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">PEDRO BRUZZI (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Superintendente-Executivo da Fundação Pró-Natureza – FUNATURA;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">JULIANA TAMIETTI (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\">Assessora de Relações Institucionais e Governamentais - Organização Gaia Libertas - Direitos Animais e da Natureza</p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">ANA PAULA DE VASCONCELOS (Não comparecerá)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Diretora Jurídica do Fórum Nacional de Proteção e Defesa Animal</span></p><p></p><p></p><p></p><p></p><p></p>"
+  },
+  {
+   "hora": "14:28",
+   "sigla": "PEC03215",
+   "nome": "Maioridade Penal",
+   "tipo": "Votações"
+  },
+  {
    "hora": "14:30",
    "sigla": "CCJC",
    "nome": "Constituição e Justiça e de Cidadania",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:38",
+   "sigla": "CPOVOS",
+   "nome": "Amazônia e dos Povos Originários e Tradicionais",
    "tipo": "Votações"
   },
   {
@@ -103,19 +109,19 @@
    "hora": "15:30",
    "sigla": "CVT",
    "nome": "Viação e Transportes",
-   "tipo": "Audiência Pública: Condições de trabalho dos profissionais do transporte rodoviário de cargas: desafios, direitos e perspectivas 1) VALDIR PESTANA (Confirmado) Presidente Confederação Nacional dos Trabalhadores em Transporte Terrestre - CNTTT 2) VIVIANE ESSE (Confirmada) Secretária Secretaria Nacional de Transporte Rodoviário do Ministério dos Transportes 3) (a Confirmar) Representante Departamento de Fiscalização do Trabalho do Ministério do Trabalho e Emprego 4) (a Confirmar) Representante Grupo Especial de Fiscalização do Trabalho em Transportes – GETRAC 5) LUÍS HENRIQUE DA COSTA LEÃO (Confirmado) Coordenador-Geral Coordenação-Geral de Vigilância em Saúde do Trabalhador, do Departamento de Vigilância em Saúde Ambiental e Saúde do Trabalhador, da Secretaria de Vigilância em Saúde e Ambiente, do Ministério da Saúde 6) PAULO DOUGLAS ALMEIDA DE MORAES (Confirmado) Procurador do Trabalho Ministério Público do Trabalho"
+   "tipo": "Audiência Pública: Condições de trabalho dos profissionais do transporte rodoviário de cargas: desafios, direitos e perspectivas 1) VALDIR PESTANA (Confirmado) Presidente Confederação Nacional dos Trabalhadores em Transporte Terrestre - CNTTT 2) ANDERSON LESSA (Confirmado) Diretor de Programa Secretaria Nacional de Transporte Rodoviário do Ministério dos Transportes 3) BERNARDO HENRIQUES VELASCO (Confirmado) Auditor Fiscal do Trabalho Secretaria de Inspeção do Trabalho do Ministério do Trabalho e Emprego 4) LUÍS HENRIQUE DA COSTA LEÃO (Confirmado) Coordenador-Geral Coordenação-Geral de Vigilância em Saúde do Trabalhador, do Departamento de Vigilância em Saúde Ambiental e Saúde do Trabalhador, da Secretaria de Vigilância em Saúde e Ambiente, do Ministério da Saúde 5) PAULO DOUGLAS ALMEIDA DE MORAES (Confirmado) Procurador do Trabalho Ministério Público do Trabalho"
   },
   {
    "hora": "15:30",
    "sigla": "CPOVOS",
    "nome": "Amazônia e dos Povos Originários e Tradicionais",
-   "tipo": "Audiência Pública: A fiscalização na fronteira entre Roraima e Venezuela e seus impactos <p>REQ nº 103/2026, de autoria do Deputado Defensor Stélio Dener (REPUBLICANOS-RR)</p><p></p><p>Convidados:</p><p></p><p>FRANCISCO YUKISHIQUE CALDAS MARQUES DE ABREU - presença confirmada</p><p>Coronel R/1 do Estado-Maior Conjunto das Forças Armadas do<span style=\"font-size: 12pt; font-family: &quot;Century Gothic&quot;, sans-serif; color: black;\"> </span>Ministério da Defesa&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p></p><p>FELIPE GALVÃO FRANCO HONORATO - presença confirmada</p><p>Tenente-Coronel e Comandante do 10º Grupo de Artilharia de Campanha de Selva do Exército Brasileiro (Boa Vista/RR)&nbsp;</p><p></p><p>WALDERY D'AVILA SAMPAIO - presença confirmada&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p>Prefeito do Município de Pacaraima/RR</p><p></p><p>JOÃO KLEBER SOARES BORGES - presença confirmada</p><p>Representante do comércio local de Pacaraima/RR</p><p></p><p></p>"
+   "tipo": "Audiência Pública: A fiscalização na fronteira entre Roraima e Venezuela e seus impactos <p>REQ nº 103/2026, de autoria do Deputado Defensor Stélio Dener (REPUBLICANOS-RR)</p><p></p><p>Convidados:</p><p></p><p>FRANCISCO YUKISHIQUE CALDAS MARQUES DE ABREU - presença confirmada</p><p>Coronel R/1 do Estado-Maior Conjunto das Forças Armadas do<span style=\"font-size: 12pt; font-family: &quot;Century Gothic&quot;, sans-serif; color: black;\"> </span>Ministério da Defesa&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p></p><p>FELIPE GALVÃO FRANCO HONORATO - presença confirmada</p><p>Tenente-Coronel e Comandante do 10º Grupo de Artilharia de Campanha de Selva do Exército Brasileiro (Boa Vista/RR)&nbsp;</p><p></p><p>WALDERY D'AVILA SAMPAIO - presença confirmada&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p>Prefeito do Município de Pacaraima/RR</p><p></p><p>JOÃO KLEBER SOARES BORGES - presença confirmada</p><p>Representante do comércio local de Pacaraima/RR</p><p></p><p>MARCELO BENVINDO - presença confirmada</p><p>Vereador de Pacaraima/RR</p>"
   },
   {
    "hora": "16:00",
    "sigla": "CDHMIR",
    "nome": "Direitos Humanos, Minorias e Igualdade Racial",
-   "tipo": "Audiência Pública: Regulação da inteligência artificial no Brasil Requerimento n. 95/2026 Autora: Dep. Alice Portugal Convidados: 1) ADMIRSON MEDEIROS (Confirmado) Conselheiro de Inteligência Artificial no Conselho Nacional dos Direitos Humanos CNDH 2) ATAHUALPA BLANCHET (Confirmado) Pesquisador do Instituto de Estudos Avançados da USP e assessor da Relatoria de IA do CNDH USP E CNDH 3) JONAS VALENTE (Confirmado) Representante Coalizão Direitos na Rede 4) KATIA MARCO (Confirmada) Representante Fórum Nacional pela Democratização da Comunicação 5) CYNTHIA PICOLO (Confirmada) Representante Laboratório de Políticas Públicas e Internet 6) ANDRÉ FERNANDES (Confirmado) Representante Instituto de Pesquisa em Direito e Tecnologia do Recife 7) ANDRÉ RAFAEL COSTA (Confirmado) Coordenador-Geral de Governança Digital substituto Ministério da Ciência, Tecnologia e Inovação 8) THIAGO MARCILIO (Confirmado) Consultor ad hoc da Relatoria de IA CNDH 9) PROFESSOR SÉRGIO AMADEU DA SILVEIRA (Confirmado) UFABC 10) MARINA PITA (Confirmada) Representante Secretaria de Comunicação Social da Presidência da República 11) IVANA LEAL (Confirmada) PRESIDENTA CNDH"
+   "tipo": "Audiência Pública: Regulação da inteligência artificial no Brasil Requerimento n. 95/2026 Autora: Dep. Alice Portugal Convidados: 1) ADMIRSON MEDEIROS (Confirmado) Conselheiro de Inteligência Artificial no Conselho Nacional dos Direitos Humanos CNDH 2) ATAHUALPA BLANCHET (Confirmado) Pesquisador do Instituto de Estudos Avançados da USP e assessor da Relatoria de IA do CNDH USP E CNDH 3) JONAS VALENTE (Confirmado) Representante Coalizão Direitos na Rede 4) KATIA MARCO (Confirmada) Representante Fórum Nacional pela Democratização da Comunicação 5) CYNTHIA PICOLO (Confirmada) Representante Laboratório de Políticas Públicas e Internet 6) ANDRÉ FERNANDES (Confirmado) Representante Instituto de Pesquisa em Direito e Tecnologia do Recife 7) ANDRÉ RAFAEL COSTA (Confirmado) Coordenador-Geral de Governança Digital substituto Ministério da Ciência, Tecnologia e Inovação 8) THIAGO MARCILIO (Confirmado) Consultor ad hoc da Relatoria de IA CNDH 9) PROFESSOR SÉRGIO AMADEU DA SILVEIRA (Confirmado) UFABC 10) LUCAS LEFFA (Confirmado) Representante Secretaria de Comunicação Social da Presidência da República 11) IVANA LEAL (Confirmada) PRESIDENTA CNDH"
   },
   {
    "hora": "16:00",
@@ -139,7 +145,7 @@
    "hora": "17:00",
    "sigla": "CE",
    "nome": "Educação",
-   "tipo": "Audiência Pública: Programa Nacional de Financiamento Estudantil em Saúde Mental 1) GIVANILDO PEREIRA MACIEL (Participação confirmada) - Coordenador de Normas, Sistemas e Inovação do Financiamento Estudantil Fundo Nacional de Desenvolvimento da Educação (FNDE), também representando o Ministério da Educação (MEC). 2) BRUNO FERRARI EMERICH (Participação confirmada) - Coordenador-Geral da Rede de Atenção Psicossocial (RAPS) do Ministério da Saúde; 3) ANTÔNIO GERALDO DA SILVA (Participação confirmada) - Presidente da Associação Brasileira de Psiquiatria (ABP); 4) ELIZABETH REGINA NUNES GUEDES (Participação confirmada) - Presidente da Confederação Nacional dos Estabelecimentos de Ensino (Confenen). (Req nº 78/2026 CE, do Deputado Rafael Brito)"
+   "tipo": "Audiência Pública: Programa Nacional de Financiamento Estudantil em Saúde Mental 1) GIVANILDO PEREIRA MACIEL (Participação confirmada) - Coordenador de Normas, Sistemas e Inovação do Financiamento Estudantil Fundo Nacional de Desenvolvimento da Educação (FNDE), também representando o Ministério da Educação (MEC). 2) BRUNO FERRARI EMERICH (Participação confirmada) - Coordenador-Geral da Rede de Atenção Psicossocial (RAPS) do Ministério da Saúde; 3) ANTÔNIO GERALDO DA SILVA (Participação confirmada) - Presidente da Associação Brasileira de Psiquiatria (ABP). (Req nº 78/2026 CE, do Deputado Rafael Brito)"
   },
   {
    "hora": "17:00",
@@ -240,7 +246,7 @@
    "hora": "14:00",
    "sigla": "CMA",
    "nome": "Meio Ambiente",
-   "tipo": "Votações (9 itens)"
+   "tipo": "Votações (10 itens)"
   },
   {
    "hora": "14:00",

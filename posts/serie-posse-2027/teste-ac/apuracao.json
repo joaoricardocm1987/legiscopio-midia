@@ -1,7 +1,51 @@
 {
- "gerado_em": "2026-12-08 17:23 UTC",
+ "gerado_em": "2026-12-08 18:04 UTC",
  "pessoas": {
   "socorro-neri": {
+   "tse": {
+    "nome_completo": "MARIA DO SOCORRO NERI MEDEIROS DE SOUZA",
+    "nascimento": "1966-05-19",
+    "naturalidade": "AC-TARAUACÁ",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Deputada/Deputado",
+    "situacao_2026": "Eleito por QP",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002545231/AC",
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vice-prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "RIO BRANCO"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "RIO BRANCO"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/socorro-neri.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/104552.jpg"
+   },
    "camara": {
     "PL": 36,
     "PLP": 3,
@@ -17,6 +61,36 @@
    }
   },
   "fabio-rueda": {
+   "tse": {
+    "nome_completo": "FABIO GONÇALVES DE RUEDA",
+    "nascimento": "1977-07-17",
+    "naturalidade": "PE-RECIFE",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Médica/Médico",
+    "situacao_2026": "Eleito por QP",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002545233/AC",
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Suplente",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabio-rueda.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/227401.jpg"
+   },
    "camara": {
     "PL": 3,
     "PLP": 0,
@@ -30,6 +104,43 @@
    }
   },
   "coronel-ulysses": {
+   "tse": {
+    "nome_completo": "ULYSSES FREITAS PEREIRA DE ARAUJO",
+    "nascimento": "1972-10-19",
+    "naturalidade": "AC-RIO BRANCO",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Deputada/Deputado",
+    "situacao_2026": "Eleito por QP",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002545228/AC",
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por média",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-ulysses.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220590.jpg"
+   },
    "camara": {
     "PL": 24,
     "PLP": 0,
@@ -45,6 +156,45 @@
    }
   },
   "pedro-longo": {
+   "tse": {
+    "nome_completo": "PEDRO LUIS LONGO",
+    "nascimento": "1962-05-14",
+    "naturalidade": "PR-UNIÃO DA VITÓRIA",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Advogada/Advogado",
+    "situacao_2026": "Eleito por QP",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002532422/AC",
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "2º Suplente",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Suplente",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     }
+    ]
+   },
    "foto": {
     "arquivo": "fotos/pedro-longo.jpg",
     "credito": "Foto: TSE (DivulgaCand)",
@@ -52,6 +202,64 @@
    }
   },
   "roberto-duarte": {
+   "tse": {
+    "nome_completo": "ROBERTO DUARTE JUNIOR",
+    "nascimento": "1975-04-25",
+    "naturalidade": "RS-PORTO ALEGRE",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Advogada/Advogado",
+    "situacao_2026": "Eleito por QP",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002532489/AC",
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "PMN",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "RIO BRANCO"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "RIO BRANCO"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/roberto-duarte.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220588.jpg"
+   },
    "camara": {
     "PL": 54,
     "PLP": 6,
@@ -67,6 +275,43 @@
    }
   },
   "ze-adriano": {
+   "tse": {
+    "nome_completo": "JOSE ADRIANO RIBEIRO DA SILVA",
+    "nascimento": "1966-03-18",
+    "naturalidade": "AC-RIO BRANCO",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Empresária/Empresário",
+    "situacao_2026": "Eleito por média",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002545229/AC",
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Suplente",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "ACRE"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ze-adriano.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/230768.jpg"
+   },
    "camara": {
     "PL": 8,
     "PLP": 1,
@@ -80,11 +325,69 @@
    }
   },
   "perpetua-almeida": {
+   "tse": {
+    "nome_completo": "MARIA PERPETUA DE ALMEIDA",
+    "nascimento": "1964-12-28",
+    "naturalidade": "AC-CRUZEIRO DO SUL",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Servidor Público Estadual",
+    "situacao_2026": "Eleito por média",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002538358/AC",
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "PCDOB",
+      "situacao": "Eleito por média",
+      "local": "ACRE"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/perpetua-almeida.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/73943.jpg"
+   },
    "camara": {
-    "PL": 43,
-    "PLP": 1,
+    "PL": 64,
+    "PLP": 4,
     "PEC": 0,
-    "total_autor_ou_coautor": 129,
+    "total_autor_ou_coautor": 239,
     "viraram_lei": 3,
     "anos": [
      2003,
@@ -103,11 +406,42 @@
      2020,
      2021,
      2022
-    ],
-    "parcial": true
+    ]
    }
   },
   "junior-betao": {
+   "tse": {
+    "nome_completo": "EDILBERTO AFONSO DE MORAES JUNIOR",
+    "nascimento": "1977-03-10",
+    "naturalidade": "AC-RIO BRANCO",
+    "grau_instrucao": "Ensino Fundamental completo",
+    "ocupacao": "Empresária/Empresário",
+    "situacao_2026": "Eleito por QP",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002544296/AC",
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Média",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Suplente",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     }
+    ]
+   },
    "foto": {
     "arquivo": "fotos/junior-betao.jpg",
     "credito": "Foto: TSE (DivulgaCand)",
@@ -115,16 +449,76 @@
    }
   },
   "marcio-bittar": {
+   "tse": {
+    "nome_completo": "MARCIO MIGUEL BITTAR",
+    "nascimento": "1963-06-28",
+    "naturalidade": "SP-FRANCA",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Senadora/Senador",
+    "situacao_2026": "Eleito",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002548050/AC",
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "RIO BRANCO"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Governador",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "MDB",
+      "situacao": "Eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "UNIÃO",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Senador",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "ACRE"
+     }
+    ]
+   },
    "foto": {
     "arquivo": "fotos/marcio-bittar.jpg",
     "credito": "Foto: Senado Federal",
     "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg"
    },
    "camara": {
-    "PL": 0,
-    "PLP": 0,
-    "PEC": 0,
-    "total_autor_ou_coautor": 0,
+    "PL": 38,
+    "PLP": 2,
+    "PEC": 8,
+    "total_autor_ou_coautor": 50,
     "viraram_lei": 0,
     "anos": [
      1999,
@@ -135,8 +529,7 @@
      2012,
      2013,
      2014
-    ],
-    "parcial": true
+    ]
    },
    "senado": {
     "PL": 32,
@@ -147,19 +540,55 @@
    }
   },
   "mara-rocha": {
+   "tse": {
+    "nome_completo": "CYLMARA FERNANDES DA ROCHA GRIPP",
+    "nascimento": "1973-09-04",
+    "naturalidade": "AC-RIO BRANCO",
+    "grau_instrucao": "Superior completo",
+    "ocupacao": "Jornalista e redatora/redator",
+    "situacao_2026": "Eleito",
+    "foto_url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002533895/AC",
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "ACRE"
+     },
+     {
+      "ano": 2026,
+      "cargo": "Senador",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito",
+      "local": "ACRE"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mara-rocha.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204471.jpg"
+   },
    "camara": {
-    "PL": 0,
-    "PLP": 0,
+    "PL": 38,
+    "PLP": 1,
     "PEC": 0,
-    "total_autor_ou_coautor": 0,
+    "total_autor_ou_coautor": 65,
     "viraram_lei": 0,
     "anos": [
      2019,
      2020,
      2021,
      2022
-    ],
-    "parcial": true
+    ]
    }
   }
  }

@@ -1,38 +1,25 @@
 TSE eleição 2026: 20322002026
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/104552.jpg HTTP Error 406: Not Acceptable
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/104552.jpg HTTP Error 406: Not Acceptable
-foto falhou socorro-neri HTTP Error 406: Not Acceptable
-câmara ok socorro-neri {'PL': 36, 'PLP': 3, 'PEC': 0, 'total_autor_ou_coautor': 96, 'viraram_lei': 0, 'anos': [2023, 2024, 2025, 2026]}
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/227401.jpg HTTP Error 406: Not Acceptable
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/227401.jpg HTTP Error 406: Not Acceptable
-foto falhou fabio-rueda HTTP Error 406: Not Acceptable
-câmara ok fabio-rueda {'PL': 3, 'PLP': 0, 'PEC': 0, 'total_autor_ou_coautor': 5, 'viraram_lei': 0, 'anos': [2023, 2024]}
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/220590.jpg HTTP Error 406: Not Acceptable
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/220590.jpg HTTP Error 406: Not Acceptable
-foto falhou coronel-ulysses HTTP Error 406: Not Acceptable
-câmara ok coronel-ulysses {'PL': 24, 'PLP': 0, 'PEC': 0, 'total_autor_ou_coautor': 68, 'viraram_lei': 0, 'anos': [2023, 2024, 2025, 2026]}
+tse ok socorro-neri [(2016, 'PSB'), (2020, 'PSB'), (2022, 'PP'), (2026, 'PP')]
+foto ok socorro-neri
+tse ok fabio-rueda [(2022, 'UNIÃO'), (2026, 'UNIÃO')]
+foto ok fabio-rueda
+tse ok coronel-ulysses [(2018, 'PSL'), (2022, 'UNIÃO'), (2026, 'UNIÃO')]
+foto ok coronel-ulysses
+tse ok pedro-longo [(2014, 'PSL'), (2018, 'PV'), (2022, 'PDT'), (2026, 'MDB')]
 foto ok pedro-longo
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/220588.jpg HTTP Error 406: Not Acceptable
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/220588.jpg HTTP Error 406: Not Acceptable
-foto falhou roberto-duarte HTTP Error 406: Not Acceptable
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2380340/autores HTTP Error 504: Gateway Timeout
-câmara ok roberto-duarte {'PL': 54, 'PLP': 6, 'PEC': 0, 'total_autor_ou_coautor': 105, 'viraram_lei': 0, 'anos': [2023, 2024, 2025, 2026]}
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/230768.jpg HTTP Error 406: Not Acceptable
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/230768.jpg HTTP Error 406: Not Acceptable
-foto falhou ze-adriano HTTP Error 406: Not Acceptable
-câmara ok ze-adriano {'PL': 8, 'PLP': 1, 'PEC': 0, 'total_autor_ou_coautor': 15, 'viraram_lei': 0, 'anos': [2025, 2026]}
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/73943.jpg HTTP Error 406: Not Acceptable
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/73943.jpg HTTP Error 406: Not Acceptable
-foto falhou perpetua-almeida HTTP Error 406: Not Acceptable
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/142415/autores HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/321212/autores HTTP Error 504: Gateway Timeout
-câmara ok perpetua-almeida {'PL': 43, 'PLP': 1, 'PEC': 0, 'total_autor_ou_coautor': 129, 'viraram_lei': 3, 'anos': [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2019, 2020, 2021, 2022], 'parcial': True}
+tse ok roberto-duarte [(2014, 'PMN'), (2016, 'PMDB'), (2018, 'MDB'), (2020, 'MDB'), (2022, 'REPUBLICANOS'), (2026, 'REPUBLICANOS')]
+foto ok roberto-duarte
+tse ok ze-adriano [(2018, 'PDT'), (2022, 'PP'), (2026, 'PP')]
+foto ok ze-adriano
+tse ok perpetua-almeida [(2006, 'PC do B'), (2010, 'PC do B'), (2014, 'PC do B'), (2018, 'PC do B'), (2022, 'PC do B'), (2026, 'PCDOB')]
+foto ok perpetua-almeida
+câmara ok perpetua-almeida {'PL': 64, 'PLP': 4, 'PEC': 0, 'total_autor_ou_coautor': 239, 'viraram_lei': 3, 'anos': [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2019, 2020, 2021, 2022]}
+tse ok junior-betao [(2006, 'PL'), (2010, 'PR'), (2026, 'PL')]
 foto ok junior-betao
+tse ok marcio-bittar [(2004, 'PPS'), (2006, 'PPS'), (2010, 'PSDB'), (2014, 'PSDB'), (2018, 'MDB'), (2022, 'UNIÃO'), (2026, 'PL')]
 foto ok marcio-bittar
-câmara ok marcio-bittar {'PL': 0, 'PLP': 0, 'PEC': 0, 'total_autor_ou_coautor': 0, 'viraram_lei': 0, 'anos': [1999, 2000, 2001, 2002, 2011, 2012, 2013, 2014], 'parcial': True}
-senado ok marcio-bittar {'PL': 32, 'PLP': 3, 'PEC': 6, 'total_autor_ou_coautor': 134, 'metodo': 'autor principal sem outros autores (campo IndicadorOutrosAutores)'}
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/204471.jpg HTTP Error 406: Not Acceptable
-  nova tentativa https://www.camara.leg.br/internet/deputado/bandep/204471.jpg HTTP Error 406: Not Acceptable
-foto falhou mara-rocha HTTP Error 406: Not Acceptable
-câmara ok mara-rocha {'PL': 0, 'PLP': 0, 'PEC': 0, 'total_autor_ou_coautor': 0, 'viraram_lei': 0, 'anos': [2019, 2020, 2021, 2022], 'parcial': True}
-short falhou [Errno 2] No such file or directory: 'ffmpeg'
+câmara ok marcio-bittar {'PL': 38, 'PLP': 2, 'PEC': 8, 'total_autor_ou_coautor': 50, 'viraram_lei': 0, 'anos': [1999, 2000, 2001, 2002, 2011, 2012, 2013, 2014]}
+tse ok mara-rocha [(2018, 'PSDB'), (2022, 'MDB'), (2026, 'REPUBLICANOS')]
+foto ok mara-rocha
+câmara ok mara-rocha {'PL': 38, 'PLP': 1, 'PEC': 0, 'total_autor_ou_coautor': 65, 'viraram_lei': 0, 'anos': [2019, 2020, 2021, 2022]}
+ffmpeg short: 0 

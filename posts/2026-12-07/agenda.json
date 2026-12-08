@@ -43,12 +43,12 @@
    "camara_plen": [
     {
      "id_evento": 85671,
-     "hora": "13:55",
+     "hora": "14:42",
      "tipo": "Sessão Deliberativa",
      "itens": []
     }
    ],
-   "n_camara_com": 23,
+   "n_camara_com": 24,
    "senado_plen": [
     {
      "hora": "13:00",
@@ -93,7 +93,7 @@
   {
    "data": "2026-12-09",
    "camara_plen": [],
-   "n_camara_com": 46,
+   "n_camara_com": 45,
    "senado_plen": [
     {
      "hora": "14:00",
@@ -128,7 +128,7 @@
   {
    "data": "2026-12-10",
    "camara_plen": [],
-   "n_camara_com": 9,
+   "n_camara_com": 10,
    "senado_plen": [],
    "n_senado_com": 3
   },
