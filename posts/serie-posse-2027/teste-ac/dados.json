@@ -39,15 +39,15 @@
    "fontes": ["Câmara dos Deputados", "A Gazeta do Acre, 10/2026"]
   },
   {
-   "slug": "pedro-longo", "nome": "Pedro Longo", "nome_civil": "",
+   "slug": "pedro-longo", "nome": "Pedro Longo", "nome_civil": "Pedro Luis Longo",
    "partido": "MDB", "situacao": "Novato na Câmara", "votos": "26.263", "pct": "5,68%", "posicao": "4º mais votado do AC",
-   "nascimento": "", "idade_posse": 64, "naturalidade": "",
+   "nascimento": "14/05/1962", "idade_posse": 64, "naturalidade": "União da Vitória (PR)",
    "profissao": "Advogado e professor de Direito",
    "cargos": ["Juiz de Direito; procurador da Fazenda Nacional e advogado da União", "Presidente do Imac e do Detran-AC", "Deputado estadual, 1º vice-presidente da Aleac"],
-   "partidos": ["MDB"],
+   "partidos": ["PSL", "PV", "PDT", "MDB"],
    "camara_id": null, "anos_camara": [],
    "foto": {"tse": {"cargo": 6, "nome_urna": "PEDRO LONGO"}},
-   "fontes": ["A Gazeta do Acre, 10/2026", "Congresso em Foco, 30/10/2026", "TSE (DivulgaCand)"]
+   "fontes": ["A Gazeta do Acre, 10/2026", "Congresso em Foco, 30/10/2026", "TSE (DivulgaCand 2026)"]
   },
   {
    "slug": "roberto-duarte", "nome": "Roberto Duarte", "nome_civil": "Roberto Duarte Junior",
@@ -83,15 +83,15 @@
    "fontes": ["Câmara dos Deputados", "A Gazeta do Acre, 10/2026"]
   },
   {
-   "slug": "junior-betao", "nome": "Júnior Betão", "nome_civil": "",
+   "slug": "junior-betao", "nome": "Júnior Betão", "nome_civil": "Edilberto Afonso de Moraes Junior",
    "partido": "PL", "situacao": "Novato na Câmara", "votos": "13.732", "pct": "2,93%", "posicao": "8º mais votado do AC",
-   "nascimento": "", "idade_posse": 50, "naturalidade": "",
+   "nascimento": "10/03/1977", "idade_posse": 49, "naturalidade": "Rio Branco (AC)",
    "profissao": "Empresário",
-   "cargos": ["Primeiro mandato eletivo informado"],
-   "partidos": ["PL"],
+   "cargos": ["Candidato a deputado federal em 2006 e 2010", "Primeiro mandato eletivo"],
+   "partidos": ["PL", "PR", "PL"],
    "camara_id": null, "anos_camara": [],
    "foto": {"tse": {"cargo": 6, "nome_urna": "JÚNIOR BETÃO"}},
-   "fontes": ["Congresso em Foco, 30/10/2026", "A Gazeta do Acre, 10/2026", "TSE (DivulgaCand)"]
+   "fontes": ["Congresso em Foco, 30/10/2026", "A Gazeta do Acre, 10/2026", "TSE (DivulgaCand 2026)"]
   }
  ],
  "senadores": [
