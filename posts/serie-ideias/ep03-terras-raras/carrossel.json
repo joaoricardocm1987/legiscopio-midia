@@ -1,0 +1,97 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 3",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Terras raras: o Brasil pode virar potência com elas?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que propõe e como é hoje.",
+   "imagem": {
+    "commons": "File:Rareearthoxides.jpg"
+   }
+  },
+  {
+   "tipo": "numero",
+   "valor": "0,08%",
+   "rotulo": "foi a fatia do Brasil na produção mundial de terras raras em 2025. Mesmo assim, o país tem a 2ª maior reserva do planeta (15,2% do total).",
+   "fonte": "Fonte: Agência Nacional de Mineração (ANM), Sumário Mineral Brasileiro 2026, ano-base 2025",
+   "imagem": {
+    "busca": "open pit mine Brazil"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Uma planta-piloto para separar e refinar terras raras no Brasil em 2029-2030.",
+    "Consórcio liderado pelo BNDES, zonas econômicas especiais e acordos com EUA, União Europeia e Japão.",
+    "Uma PEC tratando terras raras como segurança nacional, com licenciamento pela Lei 15.190/2025."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {
+    "busca": "rare earth ore mineral sample"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "Só uma mina de terras raras opera no país, em Minaçu (GO), e ainda está aumentando a produção.",
+    "A Lei 15.506/2026 criou a política de minerais críticos e um conselho que escolhe projetos prioritários.",
+    "Na Câmara, o PL 1.733/2026 e o PL 1.754/2026 propõem criar uma estatal de terras raras."
+   ],
+   "nota": "Fontes: ANM, Congresso Nacional e Agência Infra",
+   "imagem": {
+    "commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"
+   }
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o plano sair do papel",
+   "sim": [
+    "O Brasil passaria a separar e refinar terras raras aqui",
+    "Mais dinheiro público, via BNDES, e acordos com outros países",
+    "Licenças mais rápidas podem reduzir o controle ambiental"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "O país segue com a 2ª maior reserva e 0,08% da produção",
+    "A nova lei de minerais críticos define o ritmo dos projetos"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Maria Tereza Castro",
+     "cargo": "Especialista em políticas e indústria da CNI",
+     "texto": "Diz que o país não pode perder a oportunidade e cita um projeto de separação de terras raras com o Senai.",
+     "onde": "Agência Senado, 27/05/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Observatório do Clima",
+     "cargo": "Rede de entidades ambientalistas (nota técnica)",
+     "texto": "Alerta que acelerar licenças sem mais controle pode enfraquecer a proteção socioambiental.",
+     "onde": "Instituto Socioambiental (ISA), 07/05/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Silvia Cristina Alves França",
+     "cargo": "Diretora do Centro de Tecnologia Mineral (Cetem)",
+     "texto": "Diz que sem pesquisa e inovação não há agregação de valor, e que o Brasil está atrasado nisso.",
+     "onde": "Agência Senado, 27/05/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Terras raras: o Brasil deve refinar aqui ou seguir exportando o minério? Comenta REFINAR ou EXPORTAR.",
+   "app_titulo": "Acompanhe os projetos sobre terras raras no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); ANM; Congresso Nacional; Agência Brasil; Agência Senado; Agência Infra; ISA."
+  }
+ ]
+}

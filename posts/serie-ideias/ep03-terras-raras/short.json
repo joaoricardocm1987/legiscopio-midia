@@ -1,0 +1,72 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 3",
+ "cenas": [
+  {
+   "fala": "Celular, carro elétrico e turbinas de vento dependem de metais com nome estranho: as terras raras. E o Brasil tem uma das maiores reservas do mundo.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Terras raras: o Brasil pode virar potência?",
+    "subtitulo": "Ideias em Debate · Ep. 3"
+   }
+  },
+  {
+   "fala": "Mas olha o problema: o país tem a segunda maior reserva e, em dois mil e vinte e cinco, respondeu por só zero vírgula zero oito por cento da produção mundial, segundo a Agência Nacional de Mineração.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Fatia na produção mundial",
+    "valor": "0,08%",
+    "rotulo": "Brasil em 2025, com a 2ª maior reserva (ANM)"
+   }
+  },
+  {
+   "fala": "O Livro Amarelo, plano de governo do partido Missão, propõe uma planta-piloto para separar e refinar terras raras até dois mil e trinta, um consórcio liderado pelo BNDES e acordos com Estados Unidos, Europa e Japão.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que o livro propõe",
+    "itens": [
+     "Planta-piloto de refino até 2030",
+     "Consórcio liderado pelo BNDES",
+     "Acordos com EUA, UE e Japão"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje, só uma mina de terras raras funciona no país, em Goiás. E em setembro virou lei a política nacional de minerais críticos, com um conselho que escolhe os projetos prioritários.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Como é hoje",
+    "texto": "Uma mina em operação, em Minaçu (GO). A Lei 15.506/2026 criou a política de minerais críticos."
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o plano sair do papel, o Brasil passaria a refinar aqui, com mais dinheiro público e licenças mais rápidas. Se nada mudar, o país segue com muita reserva e pouca produção.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se mudar: refino no Brasil, com BNDES",
+     "Se não mudar: muita reserva, pouca produção"
+    ]
+   }
+  },
+  {
+   "fala": "No debate, a indústria diz que o país não pode perder a oportunidade. Já entidades ambientalistas alertam que acelerar licenças pode enfraquecer a proteção ao meio ambiente.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O debate",
+    "itens": [
+     "A favor: não perder a oportunidade",
+     "Contra: risco às regras ambientais"
+    ]
+   }
+  },
+  {
+   "fala": "E você? O Brasil deve refinar terras raras aqui ou seguir exportando o minério? Comenta REFINAR ou EXPORTAR. E pra acompanhar os projetos sobre terras raras, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Refinar aqui ou exportar? Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
