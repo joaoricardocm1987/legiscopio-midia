@@ -1,0 +1,731 @@
+1
+00:00:00,102 --> 00:00:02,813
+Quase todo dia a gente lê que a Câmara aprovou um
+
+2
+00:00:02,813 --> 00:00:03,750
+projeto.
+
+3
+00:00:03,750 --> 00:00:06,342
+Mas aprovado na Câmara ainda não é lei.
+
+4
+00:00:06,342 --> 00:00:09,157
+Hoje mesmo, o Senado pode votar um texto que os
+
+5
+00:00:09,157 --> 00:00:11,828
+deputados aprovaram em junho de dois mil e vinte
+
+6
+00:00:11,828 --> 00:00:12,539
+e três:
+
+7
+00:00:12,539 --> 00:00:15,052
+o que pune bancos que negarem conta a políticos
+
+8
+00:00:15,052 --> 00:00:16,421
+e investigados.
+
+9
+00:00:16,421 --> 00:00:18,986
+Fica até o final que eu explico o que acontece se
+
+10
+00:00:18,986 --> 00:00:21,504
+o Senado mudar esse texto.
+
+11
+00:00:22,056 --> 00:00:23,280
+Antes de começar:
+
+12
+00:00:23,280 --> 00:00:26,109
+se esse assunto te interessa, deixa o seu like,
+
+13
+00:00:26,109 --> 00:00:29,188
+se inscreve no canal e ativa o sininho pra não perder
+
+14
+00:00:29,188 --> 00:00:30,335
+os próximos.
+
+15
+00:00:30,335 --> 00:00:32,370
+Agora, vamos lá!
+
+16
+00:00:32,922 --> 00:00:36,014
+Eu sou a Lupa, do Legiscópio, e neste vídeo você
+
+17
+00:00:36,014 --> 00:00:38,988
+vai entender por que todo projeto de lei passa pelas
+
+18
+00:00:38,988 --> 00:00:41,991
+duas Casas do Congresso, quem dá a palavra final
+
+19
+00:00:41,991 --> 00:00:44,912
+quando elas discordam e por que um texto pode esperar
+
+20
+00:00:44,912 --> 00:00:46,643
+anos na fila.
+
+21
+00:00:47,196 --> 00:00:48,817
+Primeiro, o básico.
+
+22
+00:00:48,817 --> 00:00:51,475
+O Congresso Nacional tem duas Casas.
+
+23
+00:00:51,475 --> 00:00:55,146
+A Câmara dos Deputados, com quinhentos e treze deputados,
+
+24
+00:00:55,146 --> 00:00:58,133
+eleitos em número proporcional à população de cada
+
+25
+00:00:58,133 --> 00:00:58,949
+estado.
+
+26
+00:00:58,949 --> 00:01:01,751
+E o Senado Federal, com oitenta e um senadores,
+
+27
+00:01:01,751 --> 00:01:04,712
+três por estado e três pelo Distrito Federal.
+
+28
+00:01:04,712 --> 00:01:08,885
+Esse modelo, com duas Casas, se chama bicameralismo.
+
+29
+00:01:09,438 --> 00:01:12,372
+Para uma lei comum nascer, ela precisa passar pelas
+
+30
+00:01:12,372 --> 00:01:13,178
+duas.
+
+31
+00:01:13,178 --> 00:01:16,441
+A Casa onde o projeto começa é a casa iniciadora.
+
+32
+00:01:16,441 --> 00:01:19,638
+A outra, que analisa depois, é a casa revisora.
+
+33
+00:01:19,638 --> 00:01:22,375
+Quem decide onde começa é a Constituição.
+
+34
+00:01:22,375 --> 00:01:25,033
+Projeto de deputado começa na Câmara.
+
+35
+00:01:25,033 --> 00:01:28,271
+Projeto de senador começa no Senado.
+
+36
+00:01:28,824 --> 00:01:31,379
+E tem uma regra que pouca gente conhece.
+
+37
+00:01:31,379 --> 00:01:34,406
+Pelo artigo sessenta e quatro da Constituição, os
+
+38
+00:01:34,406 --> 00:01:37,327
+projetos do presidente da República, do Supremo
+
+39
+00:01:37,327 --> 00:01:40,511
+Tribunal Federal e dos tribunais superiores começam
+
+40
+00:01:40,511 --> 00:01:41,774
+sempre na Câmara.
+
+41
+00:01:41,774 --> 00:01:44,814
+Por isso, muitos dos projetos mais conhecidos passam
+
+42
+00:01:44,814 --> 00:01:48,881
+primeiro pelos deputados, e o Senado faz a revisão.
+
+43
+00:01:49,434 --> 00:01:51,331
+Agora, o coração do vídeo.
+
+44
+00:01:51,331 --> 00:01:54,437
+O artigo sessenta e cinco diz que o projeto aprovado
+
+45
+00:01:54,437 --> 00:01:57,503
+por uma Casa é revisto pela outra, em um só turno
+
+46
+00:01:57,503 --> 00:01:58,503
+de votação.
+
+47
+00:01:58,503 --> 00:02:01,713
+E a casa revisora tem três caminhos possíveis.
+
+48
+00:02:01,713 --> 00:02:04,634
+Ela pode aprovar o texto do jeito que chegou, pode
+
+49
+00:02:04,634 --> 00:02:07,307
+rejeitar, ou pode mudar.
+
+50
+00:02:07,860 --> 00:02:09,057
+Primeiro caminho:
+
+51
+00:02:09,057 --> 00:02:10,784
+aprovar sem mudanças.
+
+52
+00:02:10,784 --> 00:02:13,810
+Nesse caso, o projeto está pronto e vai para o presidente
+
+53
+00:02:13,810 --> 00:02:16,757
+da República, que pode sancionar, e aí ele vira
+
+54
+00:02:16,757 --> 00:02:19,455
+lei, ou vetar, no todo ou em parte.
+
+55
+00:02:19,455 --> 00:02:22,679
+Se houver veto, a palavra final volta para o Congresso,
+
+56
+00:02:22,679 --> 00:02:25,133
+que pode manter ou derrubar.
+
+57
+00:02:25,686 --> 00:02:27,002
+Segundo caminho:
+
+58
+00:02:27,002 --> 00:02:27,939
+rejeitar.
+
+59
+00:02:27,939 --> 00:02:30,070
+Aí o projeto vai para o arquivo.
+
+60
+00:02:30,070 --> 00:02:31,202
+E tem uma trava:
+
+61
+00:02:31,202 --> 00:02:34,294
+segundo o artigo sessenta e sete, o mesmo assunto
+
+62
+00:02:34,294 --> 00:02:38,018
+só pode voltar como novo projeto no mesmo ano legislativo
+
+63
+00:02:38,018 --> 00:02:41,044
+se for proposto pela maioria absoluta dos membros
+
+64
+00:02:41,044 --> 00:02:43,512
+da Câmara ou do Senado.
+
+65
+00:02:44,064 --> 00:02:47,683
+Terceiro caminho, o mais comum nos projetos polêmicos:
+
+66
+00:02:47,683 --> 00:02:48,869
+mudar o texto.
+
+67
+00:02:48,869 --> 00:02:52,238
+Se a casa revisora fizer qualquer emenda, o projeto
+
+68
+00:02:52,238 --> 00:02:54,211
+volta para a casa iniciadora.
+
+69
+00:02:54,211 --> 00:02:56,001
+E lá a análise é limitada:
+
+70
+00:02:56,001 --> 00:02:59,211
+os parlamentares votam se aceitam ou não cada mudança
+
+71
+00:02:59,211 --> 00:03:00,843
+feita pela outra Casa.
+
+72
+00:03:00,843 --> 00:03:04,121
+Eles não reescrevem o projeto do zero.
+
+73
+00:03:04,674 --> 00:03:07,345
+Isso quer dizer que a palavra final sobre o texto
+
+74
+00:03:07,345 --> 00:03:10,058
+é sempre da Casa onde o projeto começou.
+
+75
+00:03:10,058 --> 00:03:13,308
+A revisora pode propor mudanças, mas quem decide
+
+76
+00:03:13,308 --> 00:03:15,256
+se elas ficam é a iniciadora.
+
+77
+00:03:15,256 --> 00:03:18,707
+Depois disso, o texto segue para a sanção.
+
+78
+00:03:19,260 --> 00:03:22,392
+Dois exemplos desta mesma semana mostram esse vai
+
+79
+00:03:22,392 --> 00:03:23,065
+e vem.
+
+80
+00:03:23,065 --> 00:03:25,829
+O Estatuto do Aprendiz começou na Câmara.
+
+81
+00:03:25,829 --> 00:03:28,986
+O Senado mudou a conta da cota das empresas, num
+
+82
+00:03:28,986 --> 00:03:31,908
+destaque aprovado por trinta e cinco votos a trinta
+
+83
+00:03:31,908 --> 00:03:35,000
+e três, e o texto voltou para os deputados.
+
+84
+00:03:35,000 --> 00:03:38,434
+Já o projeto da lei do streaming fez o caminho contrário:
+
+85
+00:03:38,434 --> 00:03:41,789
+começou no Senado, a Câmara aprovou outra versão,
+
+86
+00:03:41,789 --> 00:03:44,605
+e ele voltou ao Plenário do Senado, com votação
+
+87
+00:03:44,605 --> 00:03:47,934
+prevista para esta quarta-feira, nove.
+
+88
+00:03:48,486 --> 00:03:51,226
+E tem prazo para a casa revisora decidir?
+
+89
+00:03:51,226 --> 00:03:53,226
+Na maioria dos casos, não.
+
+90
+00:03:53,226 --> 00:03:55,989
+Existe prazo quando o presidente pede urgência num
+
+91
+00:03:55,989 --> 00:03:57,120
+projeto dele:
+
+92
+00:03:57,120 --> 00:04:00,515
+cada Casa tem quarenta e cinco dias, e, se não votar,
+
+93
+00:04:00,515 --> 00:04:02,739
+o projeto passa a trancar a pauta.
+
+94
+00:04:02,739 --> 00:04:05,647
+E a Câmara tem dez dias para analisar as emendas
+
+95
+00:04:05,647 --> 00:04:08,616
+do Senado nesse tipo de projeto.
+
+96
+00:04:09,168 --> 00:04:12,129
+Fora disso, quem escolhe quando votar é o presidente
+
+97
+00:04:12,129 --> 00:04:14,526
+de cada Casa, ao montar a pauta.
+
+98
+00:04:14,526 --> 00:04:17,644
+É assim que um projeto pode ficar anos esperando.
+
+99
+00:04:17,644 --> 00:04:19,039
+O exemplo de hoje:
+
+100
+00:04:19,039 --> 00:04:21,842
+o projeto de lei dois mil setecentos e vinte, de
+
+101
+00:04:21,842 --> 00:04:24,750
+dois mil e vinte e três, chegou ao Senado em vinte
+
+102
+00:04:24,750 --> 00:04:27,658
+e um de junho de dois mil e vinte e três, e só entrou
+
+103
+00:04:27,658 --> 00:04:30,776
+na pauta do Plenário agora, para esta terça, oito
+
+104
+00:04:30,776 --> 00:04:32,418
+de dezembro.
+
+105
+00:04:32,970 --> 00:04:36,391
+Na Câmara, o texto foi aprovado por duzentos e cinquenta
+
+106
+00:04:36,391 --> 00:04:38,920
+e dois votos a cento e sessenta e três.
+
+107
+00:04:38,920 --> 00:04:42,052
+Pelo cálculo do Legiscópio, sessenta e um por cento
+
+108
+00:04:42,052 --> 00:04:43,841
+dos votos foram a favor.
+
+109
+00:04:43,841 --> 00:04:46,894
+No Senado, o projeto não passou por comissões:
+
+110
+00:04:46,894 --> 00:04:49,657
+foi direto ao Plenário, com um relator designado
+
+111
+00:04:49,657 --> 00:04:53,339
+na véspera, segunda-feira, sete de dezembro.
+
+112
+00:04:53,892 --> 00:04:56,895
+O que diz o texto aprovado pelos deputados?
+
+113
+00:04:56,895 --> 00:05:00,276
+Ele torna crime negar conta, crédito ou outro serviço
+
+114
+00:05:00,276 --> 00:05:03,079
+a uma pessoa politicamente exposta, só por causa
+
+115
+00:05:03,079 --> 00:05:04,290
+dessa condição.
+
+116
+00:05:04,290 --> 00:05:07,697
+A pena é de dois a quatro anos de prisão, mais multa.
+
+117
+00:05:07,697 --> 00:05:10,908
+Pessoa politicamente exposta é quem ocupa ou ocupou,
+
+118
+00:05:10,908 --> 00:05:14,237
+nos últimos cinco anos, cargos como o de parlamentar,
+
+119
+00:05:14,237 --> 00:05:17,421
+ministro, juiz de tribunal superior ou prefeito,
+
+120
+00:05:17,421 --> 00:05:21,222
+além de familiares e colaboradores próximos.
+
+121
+00:05:21,774 --> 00:05:24,840
+O texto também protege quem é investigado ou réu
+
+122
+00:05:24,840 --> 00:05:27,985
+num processo ainda sem condenação definitiva, tenha
+
+123
+00:05:27,985 --> 00:05:29,606
+cargo público ou não.
+
+124
+00:05:29,606 --> 00:05:32,816
+O banco que recusar um desses clientes precisa explicar
+
+125
+00:05:32,816 --> 00:05:36,448
+o motivo por escrito, em até cinco dias úteis, sob
+
+126
+00:05:36,448 --> 00:05:38,777
+multa de dez mil reais por dia.
+
+127
+00:05:38,777 --> 00:05:41,698
+Mas ainda pode negar com motivo técnico, como uma
+
+128
+00:05:41,698 --> 00:05:44,496
+dívida ou o nome negativado.
+
+129
+00:05:45,048 --> 00:05:47,248
+Então, o que está em jogo hoje.
+
+130
+00:05:47,248 --> 00:05:50,314
+Se o Senado aprovar sem mudanças, o projeto vai
+
+131
+00:05:50,314 --> 00:05:53,998
+à sanção, e negar conta só por cargo ou investigação
+
+132
+00:05:53,998 --> 00:05:55,288
+passa a ser crime.
+
+133
+00:05:55,288 --> 00:05:58,577
+Se o Senado mudar o texto, ele volta para a Câmara.
+
+134
+00:05:58,577 --> 00:06:01,761
+E se rejeitar, nada disso vira lei, e os bancos
+
+135
+00:06:01,761 --> 00:06:05,442
+seguem decidindo pela própria análise de risco.
+
+136
+00:06:05,994 --> 00:06:08,181
+O tema divide especialistas.
+
+137
+00:06:08,181 --> 00:06:11,234
+Quem defende, como um professor de Direito Constitucional
+
+138
+00:06:11,234 --> 00:06:14,418
+do IDP, o Instituto de Direito Público, diz que
+
+139
+00:06:14,418 --> 00:06:17,497
+agentes públicos e seus familiares enfrentam barreiras
+
+140
+00:06:17,497 --> 00:06:20,457
+para abrir e movimentar contas, e que os honestos
+
+141
+00:06:20,457 --> 00:06:23,510
+precisam provar o tempo todo que são idôneos.
+
+142
+00:06:23,510 --> 00:06:26,615
+Na Câmara, deputados a favor disseram que a proposta
+
+143
+00:06:26,615 --> 00:06:29,839
+evita que parentes de políticos tenham contas bloqueadas
+
+144
+00:06:29,839 --> 00:06:31,500
+sem motivo.
+
+145
+00:06:32,052 --> 00:06:35,263
+Do outro lado, seis entidades do setor financeiro,
+
+146
+00:06:35,263 --> 00:06:39,200
+entre elas a Febraban, a federação dos bancos, afirmaram
+
+147
+00:06:39,200 --> 00:06:42,134
+em nota que o projeto favorece o crime organizado
+
+148
+00:06:42,134 --> 00:06:45,292
+e a lavagem de dinheiro, e que contraria recomendações
+
+149
+00:06:45,292 --> 00:06:49,068
+do Gafi, o grupo internacional de combate à lavagem.
+
+150
+00:06:49,068 --> 00:06:52,621
+Uma advogada de compliance ouvida pela CNN Brasil
+
+151
+00:06:52,621 --> 00:06:55,765
+diz que já existe indenização na Justiça cível,
+
+152
+00:06:55,765 --> 00:06:58,710
+e que criminalizar é o caminho errado.
+
+153
+00:06:59,262 --> 00:07:01,475
+E há um ponto de atenção técnico.
+
+154
+00:07:01,475 --> 00:07:04,278
+Um estudo da consultoria legislativa do próprio
+
+155
+00:07:04,278 --> 00:07:07,120
+Senado, de dois mil e vinte e três, reconhece que
+
+156
+00:07:07,120 --> 00:07:10,028
+os bancos cometem excessos ao cortar clientes por
+
+157
+00:07:10,028 --> 00:07:10,791
+risco.
+
+158
+00:07:10,791 --> 00:07:13,515
+Mas alerta que a justificativa por escrito pode
+
+159
+00:07:13,515 --> 00:07:16,331
+revelar à pessoa que o banco comunicou uma operação
+
+160
+00:07:16,331 --> 00:07:20,112
+suspeita, o que atrapalharia investigações.
+
+161
+00:07:20,664 --> 00:07:22,588
+Resumindo em três pontos.
+
+162
+00:07:22,588 --> 00:07:25,522
+Todo projeto de lei passa pelas duas Casas, e a
+
+163
+00:07:25,522 --> 00:07:27,404
+segunda é a casa revisora.
+
+164
+00:07:27,404 --> 00:07:29,956
+Ela pode aprovar, rejeitar ou mudar.
+
+165
+00:07:29,956 --> 00:07:32,877
+E, se mudar, a palavra final sobre o texto volta
+
+166
+00:07:32,877 --> 00:07:34,877
+para a Casa onde ele começou.
+
+167
+00:07:34,877 --> 00:07:37,601
+Da próxima vez que ler que a Câmara aprovou, você
+
+168
+00:07:37,601 --> 00:07:38,443
+já sabe:
+
+169
+00:07:38,443 --> 00:07:40,674
+ainda falta o Senado.
+
+170
+00:07:41,226 --> 00:07:44,847
+Antes de ir, siga o Legiscópio nas redes sociais.
+
+171
+00:07:44,847 --> 00:07:48,624
+No Instagram e no TikTok, a gente é @legiscopio.
+
+172
+00:07:48,624 --> 00:07:51,558
+E o aplicativo do Legiscópio já está disponível
+
+173
+00:07:51,558 --> 00:07:53,900
+para Android e iPhone, de graça:
+
+174
+00:07:53,900 --> 00:07:58,668
+é só acessar www.legiscopio.com.br/baixar.
+
+175
+00:07:59,220 --> 00:08:02,312
+As fontes deste vídeo, da Constituição, dos Dados
+
+176
+00:08:02,312 --> 00:08:05,852
+Abertos da Câmara, da página do projeto no Senado,
+
+177
+00:08:05,852 --> 00:08:09,420
+da Agência Câmara e das reportagens e estudos citados,
+
+178
+00:08:09,420 --> 00:08:10,946
+estão na descrição.
+
+179
+00:08:10,946 --> 00:08:14,170
+Se o vídeo te ajudou, se inscreva no canal e compartilhe
+
+180
+00:08:14,170 --> 00:08:17,091
+com quem sempre pergunta se aprovado já é lei.
+
+181
+00:08:17,091 --> 00:08:20,407
+O Legiscópio é independente e gratuito, e você pode
+
+182
+00:08:20,407 --> 00:08:23,420
+apoiar em apoia.se/legiscopio.
+
+183
+00:08:23,420 --> 00:08:25,278
+Até a próxima!

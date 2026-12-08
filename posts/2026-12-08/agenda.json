@@ -1,0 +1,294 @@
+{
+ "data": "2026-12-08",
+ "camara_plen": [
+  {
+   "id_evento": 85671,
+   "hora": "13:55",
+   "tipo": "Sessão Deliberativa",
+   "itens": []
+  }
+ ],
+ "camara_com": [
+  {
+   "hora": "10:00",
+   "sigla": "CE",
+   "nome": "Educação",
+   "tipo": "Audiência Pública: Alternativas para o financiamento das despesas do Programa Nacional de Infraestrutura Escolar (PNE 2026-2036), objeto do PLP 265/2025. 1) MOSES RODRIGUES (Participação confirmada) - Deputado Federal, relator do PLP 265/2025; 2) GREGÓRIO DURLO GRISA (Participação confirmada) - Secretário de Articulação Intersetorial e com os Sistemas de Ensino do Ministério da Educação (MEC); 3) PEDRO JADER ANTONY LINHARES (Participação confirmada) - Coordenador-Geral de Infraestrutura Educacional do Fundo Nacional de Desenvolvimento da Educação (FNDE); 4) MARIA TERESA GONZAGA ALVES (a Confirmar) - Diretoria de Estudos Educacionais do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP); 5) GABRIELA SCHNEIDER (a Confirmar) - Professora do Departamento de Planejamento e Administração Escolar (DEPLAE) e do Programa de Pós-Graduação em Educação da Universidade Federal do Paraná (UFPR); 6) DEBORA DA SILVA VICENTE (Participação confirmada) - Promotora de Justiça do Ministério Público do Estado do Rio de Janeiro (MPRJ); 7) (a Confirmar) - Representante do Instituto de Estudos Socioeconômicos; 8) RICARDO HENRIQUES (a Confirmar) - Superintendente Executivo do Instituto Unibanco; 9) NABOR WANDERLEY DA NÓBREGA FILHO (a Confirmar) - Secretário de Educação da Paraíba; 10) IVAN OSMO MARDEGAN (Participação confirmada) - Gerente de Relações Governamentais do Todos pela Educação. (REQ n° 73/2026 CE, do Deputado Benes Leocádio)"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CSAUDE",
+   "nome": "Saúde",
+   "tipo": "Audiência Pública: Impactos do reajuste dos preços de radioisótopos e radiofármacos promovidos pela Comissão de Energia Nuclear - CNEN, bem como os riscos à continuidade e ao acesso aos serviços de Medicina Nuclear <p>REQ 194/2026 CSAUDE, do Dep. Beto Preto (PSD/PR), aditado pelo REQ 216/2026 CSAUDE. da Dep. Adriana Ventura (NOVO/SP).</p><p></p><p>Convidados confirmados:</p><p></p><p>- Elba Etchebehere (participação presencial)</p><p class=\"MsoNormal\">Presidente da Sociedade Brasileira de Medicina Nuclear e Imagem Molecular - SBMN;</p><p class=\"MsoNormal\"></p><p>- Marcos Villela Pedras Polonia (participação presencial)</p><p>Presidente da Associação Nacional de Empresas de Medicina Nuclear - ANAEMN;</p><p></p><p class=\"MsoNormal\">- Isolda Costa (participação remota)</p><p class=\"MsoNormal\">Diretora-Superintendente do Instituto de Pesquisas Energéticas e Nucleares - IPEN;</p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\">- Elaine Bortoleti de Araújo (participação remota)</p><p class=\"MsoNormal\">Coordenadora de Radiofarmácia do Instituto de Pesquisas Energéticas e Nucleares - IPEN;</p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\">- Francisco Rondinelli Júnior (participação remota)</p><p class=\"MsoNormal\">Presidente da Comissão Nacional de Energia Nuclear - CNEN;</p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\">- Fabio Menani (participação remota)</p><p class=\"MsoNormal\">Coordenador Geral de Planejamento das Aplicações e Tecnologias Nucleares da Comissão Nacional de Energia Nuclear - CNEN;</p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\">- Fábio Staude (participação remota)</p><p class=\"MsoNormal\">Coordenador Geral de Planejamento, Orçamento e Avaliação da Comissão Nacional de Energia Nuclear - CNEN;</p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\">- Deane D'Abadia Morais (participação presencial)</p><p class=\"MsoNormal\">Diretora de Fiscalização do Complexo Econômico-Industrial da Unidade de Auditoria Especializada em Saúde do TCU.</p><p class=\"MsoNormal\"></p><p></p><p></p><p>Convidados a confirmar:&nbsp;</p><p></p><p></p><p>- Representante do Ministério da Ciência, Tecnologia e Inovação - MCTI;</p><p></p><p>- Representante do Ministério da Saúde - MS.</p><p></p><p></p>"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "PEC03215",
+   "nome": "Maioridade Penal",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CVT",
+   "nome": "Viação e Transportes",
+   "tipo": "Audiência Pública: Efeitos do encerramento do regime de transição do Free Flow 1) PAULO MIGUEL JUNIOR (Confirmado) Vice-Presidente ABLA 2) DANILO OLIVEIRA COSTA (Confirmado) Presidente IBDTrânsito 3) DIEGO PEDROSA COSTA (Confirmado) Gerente de Depto de Negócios SERPRO 4) RICARDO KAORU INADA (Confirmado) Presidente ABEPAM 5) RAPHAEL LOPES CENDON (Confirmado) Presidente Assoc. Moradores Itimirim/RJ 6) IVÂNIO INÁCIO DA SILVA (Confirmado) Presidente ANEPIV 7) MARCOS AURÉLIO BARCELOS (Confirmado) Diretor-Presidente ABCR 8) EDUARDO JOSÉ MARRA - SUPERINTENDENTE DE GESTÃO ADMINISTRATIVA - SUDEG, SUBESCRITOR (Confirmado) Superintendente de Gestão Administrativa - SUDEG ANTT 9) NARA PEREIRA CARVALHO (Confirmada) Coordenadora-Geral de Estudos e Monitoramento de Mercado DPDC"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CCULT,CSAUDE",
+   "nome": "Cultura",
+   "tipo": "Audiência Pública: Dia Nacional dos Profissionais de Enfermagem Forense <p>Convidado(s):</p><p></p><ul><li><p>REPRESENTANTE DO MINISTÉRIO DA JUSTIÇA E SEGURANÇA PÚBLICA</p></li><li><p>REPRESENTANTE DO MINISTÉRIO DAS MULHERES</p></li><li><p>REPRESENTANTE DO MINISTÉRIO DA SAÚDE</p></li><li><p>ADRIANO ARAÚJO DA SILVA, MEMBRO DA COMISSÃO NACIONAL DE ENFERMAGEM FORENSE/COFEN E PRESIDENTE DO INSTITUTO NACIONAL DE ENFERMAGEM FORENSE/INEF</p></li><li><p>MANOEL CARLOS NERI DA SILVA, PRESIDENTE DO CONSELHO FEDERAL DE ENFERMAGEM - COFEN</p></li><li><p>ANTONIO JOSÉ COUTINHO DE JESUS, CONSELHEIRO FEDERAL E COORDENADOR DA COMISSÃO NACIONAL DE ENFERMAGEM FORENSE DO CONSELHO FEDERAL DE ENFERMAGEM (COFEN)</p></li><li><p>DANIELLE NASCIMENTO SOARES CARVALHO, TESOUREIRA DA UNEPFORENSE</p></li><li><p>TERESA CRISTINA DE SOUZA SILVA, VICE-PRESIDENTE DA UBEFORENS</p></li></ul><p></p>"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CLP",
+   "nome": "Legislação Participativa",
+   "tipo": "Audiência Pública: Papel do terceiro setor na promoção de direitos fundamentais e na execução de políticas públicas 1) ANDRÉ CARVALHO (Confirmado) Presidente da Comissão Especial de Direito do Terceiro Setor OAB/PE 2) PAULO HAUS MARTINS (Confirmado) Presidente da Comissão de Direito do Terceiro Setor Instituto dos Advogados Brasileiros (IAB) 3) TALÂNIA LOPES OLIVEIRA (a Confirmar) Presidente da Comissão de Direito do Terceiro Setor OAB/RO 4) LEONARDO VIEIRA CARVALHO (Confirmado) Presidente da Comissão do Terceiro Setor OAB/DF 5) DEISE LOURENÇO MOISÉS (a Confirmar) Presidente Conselho de Entidades de Promoção e Assistência Social do Distrito Federal (CEPAS) 6) DENIS PACHECO DA SILVA (Confirmado) Gerente de Tecnologias Sociais Instituto Gerando Falcões 7) DIEGO VINICIUS GOMES DANTAS MARANHÃO (Confirmado) Presidente da Comissão de Direito do Terceiro Setor OAB/MA"
+  },
+  {
+   "hora": "13:00",
+   "sigla": "CPD",
+   "nome": "Defesa dos Direitos das Pessoas com Deficiência",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CMADS",
+   "nome": "Meio Ambiente e Desenvolvimento Sustentável",
+   "tipo": "Audiência Pública: Dispositivos de escape para fauna em canais artificiais (PL 1598/26) <p><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Audiência Pública “Dispositivos de escape para fauna em canais artificiais (PL 1598/2026)”<br><br></span></strong></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">REQ 55/26, do Deputado Delegado Matheus Laiola (UNIÃO-PR)</span></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Convidados:</span></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">LICEROS ALVES DOS REIS</span></strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\"> </span><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">(Presença confirmada)</span></strong></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Diretor Substituto de Licenciamento Ambiental do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">ROGÉRIO CUNHA DE PAULA (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Coordenador-Geral do Centro Nacional de Pesquisa e Conservação de Mamíferos Carnívoros - CENAP / ICMBio</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">LÍVIA NASCIMENTO TINOCO (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Procuradora da República Titular do 8º Ofício de Administração para Atuação Coordenada em Temas Prioritários Vinculados à 4ª CCR – Fauna e Biodiversidade</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">PEDRO BRUZZI (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Superintendente-Executivo da Fundação Pró-Natureza – FUNATURA;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">JULIANA TAMIETTI (Presença confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Organização Gaia Libertas - Direitos Animais e da Natureza</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">&nbsp;</span></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><strong><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">ANA PAULA DE VASCONCELOS (Presença remota confirmada)</span></strong></p><p class=\"MsoNormal\" style=\"margin-bottom: 0cm;\"><span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Diretora Jurídica do Fórum Nacional de Proteção e Defesa Animal</span></p>"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "PL308020",
+   "nome": "Autismo",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CPOVOS",
+   "nome": "Amazônia e dos Povos Originários e Tradicionais",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CFT",
+   "nome": "Finanças e Tributação",
+   "tipo": "Audiência Pública: Implementação da Reforma Tributária do consumo <p></p><p>Convidados:</p><p></p><p>1) Receita Federal do Brasil - RFB</p><p></p><p>2) Ministério da Fazenda - MF</p><p></p><p>3) Federação das Associações Comerciais do Estado de São Paulo - Facesp</p><p></p><p>4) Carlito Arruda, Vice-Presidente da Federação das Associações Comerciais e Empresariais do Estado de Minas Gerais - Federaminas (Confirmado)</p><p></p><p>5) Leonardo Miguel Severini, Presidente da União Nacional das Entidades de Comércio e Serviços - Unecs (Confirmado)</p><p></p><p>6) Anderson Trautman Cardoso, Vice-Presidente Jurídico da Confederação das Associações Comerciais e Empresariais do Brasil - CACB&nbsp;</p><p>(Confirmado)</p><p></p><p>7) Edgard de Castro, Presidente da Associação Brasileira de Tecnologia para o Comércio e Serviços - Afrac (Confirmado)</p><p></p><p>8) Fernando Facury Scaff, Diretor do Centro de Estudos Constitucionais do Supremo Tribunal Federal - CESTF (Confirmado)</p><p></p><p>9) <span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Edgard Vicente Fernandes Júnior, </span><span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Analista de Competitividade do </span>Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - Sebrae (Confirmado)</p><p></p>"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CSPCCO",
+   "nome": "Segurança Pública e Combate ao Crime Organizado",
+   "tipo": "Reunião de Comparecimento de Ministro(a)"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CCJC",
+   "nome": "Constituição e Justiça e de Cidadania",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CMO",
+   "nome": "Comissão Mista de Orçamento",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "15:00",
+   "sigla": "CEXBRLEG",
+   "nome": "Atos de pirataria e agenda do \"Brasil Legal\"",
+   "tipo": "Audiência Pública: Impactos econômicos e mecanismos de combate à pirataria e à falsificação nos mercados de insumos agrícolas e pneumáticos <p>·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> NILTO MENDES, Gerente de Combate a Produtos Ilegais da CropLife Brasil (CLB) - (presença confirmada);</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\">·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> RONALDO TRONCHA, Presidente da Associação Brasileira de Sementes e Mudas (ABRASEM) (a confirmar);</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\">·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> PAULO PINTO DE OLIVEIRA FILHO, Representante da Associação Brasileira de Sementes e Mudas (ABRASEM) (a confirmar);</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\">·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> MARIANA BARRETO, Secretária Executiva da Associação Brasileira do Comércio de Sementes e Mudas (ABCSEM) (presença confirmada);</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\">·<span style=\"font-family: &quot;Times New Roman&quot;, serif;\"> RODRIGO NAVARRO, Presidente-Executivo da Associação Nacional da Indústria de Pneumáticos (ANIP) (presença confirmada).</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\"></p><p class=\"MsoNormal\" style=\"text-align: justify;\"><span style=\"font-family: &quot;Times New Roman&quot;, serif;\">Req. 1/2026 - Dep. Júlio Lopes</span></p><p class=\"MsoNormal\" style=\"text-align: justify;\"></p>"
+  },
+  {
+   "hora": "15:00",
+   "sigla": "CICS",
+   "nome": "Indústria, Comércio e Serviços",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "15:30",
+   "sigla": "CVT",
+   "nome": "Viação e Transportes",
+   "tipo": "Audiência Pública: Condições de trabalho dos profissionais do transporte rodoviário de cargas: desafios, direitos e perspectivas 1) VALDIR PESTANA (Confirmado) Presidente Confederação Nacional dos Trabalhadores em Transporte Terrestre - CNTTT 2) VIVIANE ESSE (Confirmada) Secretária Secretaria Nacional de Transporte Rodoviário do Ministério dos Transportes 3) (a Confirmar) Representante Departamento de Fiscalização do Trabalho do Ministério do Trabalho e Emprego 4) (a Confirmar) Representante Grupo Especial de Fiscalização do Trabalho em Transportes – GETRAC 5) LUÍS HENRIQUE DA COSTA LEÃO (Confirmado) Coordenador-Geral Coordenação-Geral de Vigilância em Saúde do Trabalhador, do Departamento de Vigilância em Saúde Ambiental e Saúde do Trabalhador, da Secretaria de Vigilância em Saúde e Ambiente, do Ministério da Saúde 6) PAULO DOUGLAS ALMEIDA DE MORAES (Confirmado) Procurador do Trabalho Ministério Público do Trabalho"
+  },
+  {
+   "hora": "15:30",
+   "sigla": "CPOVOS",
+   "nome": "Amazônia e dos Povos Originários e Tradicionais",
+   "tipo": "Audiência Pública: A fiscalização na fronteira entre Roraima e Venezuela e seus impactos <p>REQ nº 103/2026, de autoria do Deputado Defensor Stélio Dener (REPUBLICANOS-RR)</p><p></p><p>Convidados:</p><p></p><p>FRANCISCO YUKISHIQUE CALDAS MARQUES DE ABREU - presença confirmada</p><p>Coronel R/1 do Estado-Maior Conjunto das Forças Armadas do<span style=\"font-size: 12pt; font-family: &quot;Century Gothic&quot;, sans-serif; color: black;\"> </span>Ministério da Defesa&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p></p><p>FELIPE GALVÃO FRANCO HONORATO - presença confirmada</p><p>Tenente-Coronel e Comandante do 10º Grupo de Artilharia de Campanha de Selva do Exército Brasileiro (Boa Vista/RR)&nbsp;</p><p></p><p>WALDERY D'AVILA SAMPAIO - presença confirmada&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p><p>Prefeito do Município de Pacaraima/RR</p><p></p><p>JOÃO KLEBER SOARES BORGES - presença confirmada</p><p>Representante do comércio local de Pacaraima/RR</p><p></p><p></p>"
+  },
+  {
+   "hora": "16:00",
+   "sigla": "CDHMIR",
+   "nome": "Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Audiência Pública: Regulação da inteligência artificial no Brasil <p>Requerimento n. 95/2026</p><p></p><p>Autora: Dep. Alice Portugal</p><p></p><p>Convidados:</p><p></p><ul><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Admirson Medeiros, Conselheiro de Inteligência Artificial do Conselho Nacional dos Direitos Humanos (CNDH);&nbsp;</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Atahualpa Blanchet, pesquisador do Instituto de Estudos Avançados da Universidade de São Paulo (USP) e assessor da Relatoria de Inteligência Artificial do CNDH;</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Thiago Gomes Marcilio, consultor ad hoc da Relatoria de Inteligência Artificial do CNDH;</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Professor Sérgio Amadeu da Silveira;</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">André Rafael, representante do Ministério da Ciência, Tecnologia e Inovação (MCTI);</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Marina Pita, representante da Secretaria de Comunicação Social da Presidência da República (SECOM);</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Jonas Valente, representante da Coalizão Direitos na Rede;</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Katia Marco, representante do Fórum Nacional pela Democratização da Comunicação (FNDC);</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Cynthia Picolo, representante do Laboratório de Políticas Públicas e Internet (LAPIN);</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">André Fernandes, representante do Instituto de Pesquisa em Direito e Tecnologia do Recife (IP.rec);</span></p></li><li class=\"MsoNormal\" style=\"line-height: normal;\"><p><span style=\"font-size: 12pt; font-family: &quot;Times New Roman&quot;, serif;\">Ivana Leal, presidenta do Conselho Nacional dos Direitos Humanos (CNDH).</span></p></li></ul><p></p><p>1) ADMIRSON MEDEIROS (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Conselheiro de Inteligência Artificial no Conselho Nacional dos Direitos Humanos</p><p>&nbsp;&nbsp;&nbsp;CNDH</p><p></p><p>2) ATAHUALPA BLANCHET (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Pesquisador do Instituto de Estudos Avançados da USP e assessor da Relatoria de IA do CNDH</p><p>&nbsp;&nbsp;&nbsp;USP E CNDH</p><p></p><p>3) JONAS VALENTE (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Representante</p><p>&nbsp;&nbsp;&nbsp;Coalizão Direitos na Rede</p><p></p><p>4) KATIA MARCO (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Representante</p><p>&nbsp;&nbsp;&nbsp;Fórum Nacional pela Democratização da Comunicação</p><p></p><p>5) CYNTHIA PICOLO (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Representante</p><p>&nbsp;&nbsp;&nbsp;Laboratório de Políticas Públicas e Internet</p><p></p><p>6) ANDRÉ FERNANDES (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Representante</p><p>&nbsp;&nbsp;&nbsp;Instituto de Pesquisa em Direito e Tecnologia do Recife</p><p></p>"
+  },
+  {
+   "hora": "16:00",
+   "sigla": "CAPADR",
+   "nome": "Agropecuária",
+   "tipo": "Audiência Pública: Providências diante de ameaças a importação de carne brasileira 1) FELIPE HEES (Confirmado) Diretor do Departamento de Política Comercial Ministério das Relações Exteriores - MRE (REQ 128/2026 CAPADR, de autoria do Dep. Tião Medeiros - PP/PR)"
+  },
+  {
+   "hora": "16:30",
+   "sigla": "CTRAB",
+   "nome": "Trabalho",
+   "tipo": "Audiência Pública: Os impactos da Inteligência Artificial no mundo do trabalho.\" Requerimento nº 33/2026/CTRAB, do Deputado Alfredinho CONVIDADOS PAULA MONTAGNER Representante do Ministério do Trabalho e Emprego - MTE DANIEL BOSON Representante do Ministério da Ciência, Tecnologia e Inovação - MCTI MARCOS GOMES CUTRIM Procurador do Ministério Público do Trabalho - MPT ALAN DANTAS Diretor de produto e tecnologia da EBAC DEMETRIOS DOS SANTOS Coordenador da Associação Nacional de Editores de Revistas - ANER"
+  },
+  {
+   "hora": "17:00",
+   "sigla": "CSAUDE",
+   "nome": "Saúde",
+   "tipo": "Audiência Pública: A regulamentação da enfermagem na atenção domiciliar (home care) <p style=\"text-align: center;\"><strong>Req 141/2026 CSAUDE, da Deputada Enfermeira Rejane (PCdoB-RJ) e da Deputada Ana Paula Lima (PT-SC)</strong></p><p style=\"text-align: center;\"></p><p></p><p>1) ANA PAULA BRANDÃO DA SILVA FARIAS (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Conselheira Federal</p><p>&nbsp;&nbsp;&nbsp;Conselho Federal de Enfermagem - COFEN</p><p></p><p>2) VALDIRLEI CASTAGNA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Presidente da CNTS</p><p>&nbsp;&nbsp;&nbsp;Fórum Nacional da Enfermagem</p><p></p><p>3) RAYMUNDO LIMA RIBEIRO JÚNIOR (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Procurador do Trabalho</p><p>&nbsp;&nbsp;&nbsp;Ministério Público do Trabalho - MPT</p><p></p><p>4) PAULA MEIRA (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Presidente</p><p>&nbsp;&nbsp;&nbsp;Associação Nacional das Empresas de Serviços de Atenção Domiciliar (ANEAD)</p><p></p><p>5) REPRESENTANTE (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;Ministério do Trabalho e Emprego (MTE)</p><p></p><p>6) ETEL MATIELO (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Coordenadora-Geral de Regulação e Relações de Trabalho na Saúde</p><p>&nbsp;&nbsp;&nbsp;Ministério da Saúde - MS</p><p></p><p></p><p>Não participará:</p><ul><li><p style=\"text-align: left;\">Representante da Agência Nacional de Saúde Suplementar (ANS).</p></li></ul><p></p><p></p><p></p>"
+  },
+  {
+   "hora": "17:00",
+   "sigla": "CE",
+   "nome": "Educação",
+   "tipo": "Audiência Pública: Programa Nacional de Financiamento Estudantil em Saúde Mental 1) GIVANILDO PEREIRA MACIEL (Participação confirmada) - Coordenador de Normas, Sistemas e Inovação do Financiamento Estudantil Fundo Nacional de Desenvolvimento da Educação (FNDE), também representando o Ministério da Educação (MEC). 2) BRUNO FERRARI EMERICH (Participação confirmada) - Coordenador-Geral da Rede de Atenção Psicossocial (RAPS) do Ministério da Saúde; 3) ANTÔNIO GERALDO DA SILVA (Participação confirmada) - Presidente da Associação Brasileira de Psiquiatria (ABP); 4) ELIZABETH REGINA NUNES GUEDES (Participação confirmada) - Presidente da Confederação Nacional dos Estabelecimentos de Ensino (Confenen). (Req nº 78/2026 CE, do Deputado Rafael Brito)"
+  },
+  {
+   "hora": "17:00",
+   "sigla": "PL808514",
+   "nome": "Código de Trânsito Brasileiro",
+   "tipo": "Reunião"
+  },
+  {
+   "hora": "18:00",
+   "sigla": "CMO",
+   "nome": "Comissão Mista de Orçamento",
+   "tipo": "Votações"
+  }
+ ],
+ "senado_plen": [
+  {
+   "hora": "13:00",
+   "tipo": "Sessão de debates temáticos",
+   "casa": "SF",
+   "itens": []
+  },
+  {
+   "hora": "14:00",
+   "tipo": "Sessão deliberativa ordinária",
+   "casa": "SF",
+   "itens": [
+    {
+     "id": "PLP 80/2026",
+     "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País."
+    },
+    {
+     "id": "PL 1134/2025",
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação aos veículos por eles conduzidos."
+    },
+    {
+     "id": "PL 2720/2023",
+     "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências."
+    },
+    {
+     "id": "PL 5807/2025",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de posse de artefatos e embalagens para falsificação de produtos alimentícios, bebidas ou suplementos alimentares, incluir bebidas e suplementos alimentares no tipo penal previsto no art. 272 e estabelecer qualificadora para o resultado morte ou lesão corporal grave ou gravíssima nesse crime; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para incluir entre os crimes hediondos o crime de falsificação, corrupção, adulteração ou alteração de substâncias, produtos alimentícios, bebidas ou suplementos alimentares na sua forma qualificada; e altera as Leis nºs 8.176, de 8 de fevereiro de 1991, 12.305, de 2 de agosto de 2010, e 9.478, de 6 de agosto de 1997."
+    },
+    {
+     "id": "PL 6047/2026",
+     "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará."
+    },
+    {
+     "id": "PL 2905/2022 (Substitutivo-CD)",
+     "ementa": "Altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 9.472, de 16 de julho de 1997 (Lei Geral de Telecomunicações), 10.792, de 1º de dezembro de 2003, e 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre a comunicação nos estabelecimentos prisionais; e dá outras providências."
+    }
+   ]
+  }
+ ],
+ "senado_com": [
+  {
+   "hora": "09:30",
+   "sigla": "CDR",
+   "nome": "Desenvolvimento Regional e Turismo",
+   "tipo": "Extraordinária"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CAE",
+   "nome": "Assuntos Econômicos",
+   "tipo": "Votações (18 itens)"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CRE",
+   "nome": "Relações Exteriores e Defesa Nacional",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CDR",
+   "nome": "Desenvolvimento Regional e Turismo",
+   "tipo": "Votações (11 itens)"
+  },
+  {
+   "hora": "11:00",
+   "sigla": "CEsp",
+   "nome": "Esporte",
+   "tipo": "Votações (2 itens)"
+  },
+  {
+   "hora": "11:00",
+   "sigla": "CSP",
+   "nome": "Segurança Pública",
+   "tipo": "Votações (11 itens)"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CRA",
+   "nome": "Agricultura e Reforma Agrária",
+   "tipo": "Extraordinária"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CCJ",
+   "nome": "Constituição, Justiça e Cidadania",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CE",
+   "nome": "Educação e Cultura",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CMA",
+   "nome": "Meio Ambiente",
+   "tipo": "Votações (9 itens)"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CMMPV 1393/2026",
+   "nome": "Mista da Medida Provisória n° 1393, de 2026",
+   "tipo": "Votações (1 itens)"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "GTMTI",
+   "nome": "Grupo de trabalho sobre regulamentação da mineração em terras indígenas.",
+   "tipo": "Audiência pública"
+  }
+ ],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png",
+  "agenda_3.png",
+  "agenda_4.png",
+  "agenda_5.png",
+  "agenda_6.png",
+  "agenda_7.png",
+  "agenda_8.png",
+  "agenda_9.png"
+ ],
+ "semana_arquivos": []
+}

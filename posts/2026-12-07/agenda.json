@@ -3,10 +3,10 @@
  "camara_plen": [],
  "camara_com": [
   {
-   "hora": "14:00",
+   "hora": "14:18",
    "sigla": "CMULHER",
    "nome": "Defesa dos Direitos da Mulher",
-   "tipo": "Audiência Pública: Sobre (viver) na pandemia: mulheres, margens e cuidado no Brasil <p>Participantes Convidadas:</p><p></p><p></p><p>1) LUANNA ESTANISLAU (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Coordenação-Geral de Atenção à Saúde das Mulheres</p><p>&nbsp;&nbsp;&nbsp;Ministério da Saúde</p><p></p><p>2) INGRID TIETRO NASCIMENTO DE SOUSA (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Representante</p><p>&nbsp;&nbsp;&nbsp;Ministério das Mulheres</p><p></p><p>3) RANNA MIRTHES SOUSA CORREA (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Assessora Técnica da Governança do Plano Nacional de Cuidados</p><p>&nbsp;&nbsp;&nbsp;Secretaria Nacional de Cuidados e Família</p><p></p><p>4) ROSAMARIA CARNEIRO (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;Universidade de Brasília – UnB</p><p></p><p>5) HOSANA ALVES (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Horta Girassol, São Sebastião/DF</p><p></p><p>6) JOSEFA ATAÍDE (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Raizeira de São Sebastião/DF</p><p></p><p>7) ALESSANDRA DE OLIVEIRA ALVES (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Vila do Boa, São Sebastião/DF</p><p></p><p>8) <span style=\"font-family: Arial, sans-serif;\">ROSAMARIA CARNEIRO</span></p><p class=\"MsoNormal\"><span style=\"font-family: Arial, sans-serif;\">Universidade de Brasília – UnB</span></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; font-family: Arial, sans-serif; font-weight: normal;\">Requerimento nº 58/2026, da deputada Erika Kokay</span></p><p></p>"
+   "tipo": "Audiência Pública: Sobre (viver) na pandemia: mulheres, margens e cuidado no Brasil <p>Participantes Convidadas:</p><p></p><p></p><p>1) LUANNA ESTANISLAU (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Coordenação-Geral de Atenção à Saúde das Mulheres</p><p>&nbsp;&nbsp;&nbsp;Ministério da Saúde</p><p></p><p>2) ANA FIMINELLA (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Coordenadora Geral da Política de Cuidado</p><p>&nbsp;&nbsp;&nbsp;Ministério das Mulheres</p><p></p><p>3) RANNA MIRTHES SOUSA CORREA (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Assessora Técnica da Governança do Plano Nacional de Cuidados</p><p>&nbsp;&nbsp;&nbsp;Secretaria Nacional de Cuidados e Família</p><p></p><p>4) ROSAMARIA CARNEIRO (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;Universidade de Brasília – UnB</p><p></p><p>5) HOSANA ALVES (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Horta Girassol, São Sebastião/DF</p><p></p><p>6) JOSEFA ATAÍDE (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Raizeira de São Sebastião/DF</p><p></p><p>7) ALESSANDRA DE OLIVEIRA ALVES (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Vila do Boa, São Sebastião/DF</p><p></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"></p><p class=\"MsoNormal\"><span style=\"font-size: 12pt; font-family: Arial, sans-serif; font-weight: normal;\">Requerimento nº 58/2026, da deputada Erika Kokay</span></p><p></p>"
   }
  ],
  "senado_plen": [],
@@ -40,7 +40,14 @@
   },
   {
    "data": "2026-12-08",
-   "camara_plen": [],
+   "camara_plen": [
+    {
+     "id_evento": 85671,
+     "hora": "13:55",
+     "tipo": "Sessão Deliberativa",
+     "itens": []
+    }
+   ],
    "n_camara_com": 25,
    "senado_plen": [
     {
@@ -86,7 +93,7 @@
   {
    "data": "2026-12-09",
    "camara_plen": [],
-   "n_camara_com": 27,
+   "n_camara_com": 37,
    "senado_plen": [
     {
      "hora": "14:00",
@@ -116,14 +123,14 @@
      ]
     }
    ],
-   "n_senado_com": 8
+   "n_senado_com": 12
   },
   {
    "data": "2026-12-10",
    "camara_plen": [],
-   "n_camara_com": 6,
+   "n_camara_com": 7,
    "senado_plen": [],
-   "n_senado_com": 1
+   "n_senado_com": 2
   },
   {
    "data": "2026-12-11",
