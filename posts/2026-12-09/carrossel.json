@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Votação na Câmara",
+   "titulo": "Quem paga a nova taxa das big techs?",
+   "destaque": "PL 6155/2026",
+   "subtitulo": "Urgência aprovada por 318 a 153. A Câmara pode votar nesta quarta (9); depois, vai ao Senado.",
+   "imagem": {"busca": "smartphone social media apps screen"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "5%",
+   "rotulo": "sobre a receita no Brasil de plataformas com receita global de € 750 milhões (cerca de R$ 3 bi) e pelo menos R$ 100 milhões no país.",
+   "fonte": "Fonte: PL 6155/2026 (Agência Câmara; Gazeta do Povo)",
+   "imagem": {"busca": "online shopping smartphone"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Cide-Digital de 5% sobre anúncios, marketplaces, lojas de apps, redes sociais e venda de dados.",
+    "Ficam de fora startups, pequenas empresas, telecom, serviços financeiros e veículos jornalísticos.",
+    "A CSLL dos bancos, contribuição sobre o lucro, sobe de 20% para 25%.",
+    "Renda rural entra no imposto mínimo de quem ganha mais de R$ 600 mil por ano."
+   ],
+   "nota": "Fontes: Agência Câmara; Gazeta do Povo",
+   "imagem": {"commons": "File:Congresso Nacional.jpg"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se aprovar",
+   "sim": [
+    "Grandes plataformas pagam 5% sobre a receita no Brasil",
+    "CSLL dos bancos sobe de 20% para 25%",
+    "Governo estima R$ 18 bi a mais em 2027; o texto vai ao Senado"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "Nenhuma taxa nova sobre serviços digitais é criada",
+    "CSLL dos bancos segue em 20%",
+    "Renda rural isenta segue fora do imposto mínimo"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Quem defende", "quem": "Pedro Paulo Zahluth Bastos", "cargo": "Professor de economia da Unicamp", "texto": "Defende ampliar a tributação dos lucros dos bancos e das rendas mais altas; para ele, o foco deve ser o custo dos juros.", "onde": "ICL Notícias, 08/12/2026"},
+    {"lado": "Quem critica", "quem": "Luiz Fernando Figueiredo", "cargo": "Ex-diretor de Política Monetária do Banco Central", "texto": "Diz que o custo de taxar bancos e big techs recai sobre os clientes: \"quem paga é o cliente\".", "onde": "ICL Notícias, 08/12/2026"},
+    {"lado": "Ponto de atenção", "quem": "Juliano Maranhão", "cargo": "Professor de Direito da USP", "texto": "A taxa tende a encarecer serviços digitais; o mérito depende de como o dinheiro for usado contra fraudes e na proteção de dados.", "onde": "Mobile Time, 08/12/2026"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você compra ou anuncia pela internet? Comenta SIM ou NÃO.",
+   "app_titulo": "Acompanhe o PL 6155/2026 no app",
+   "fonte": "Fontes: Câmara dos Deputados (Dados Abertos e Agência Câmara); Gazeta do Povo; Metrópoles; Mobile Time; ICL Notícias."
+  }
+ ]
+}
