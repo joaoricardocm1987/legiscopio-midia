@@ -1,0 +1,18 @@
+{
+ "selo": "TAXA DAS BIG TECHS",
+ "cenas": [
+  {"fala": "Sabe aquele anúncio que aparece toda hora no seu celular? A Câmara vota hoje uma taxa sobre o dinheiro que as grandes plataformas ganham com ele. São três mudanças.", "visual": {"tipo": "capa", "titulo": "A taxa das big techs", "subtitulo": "3 mudanças que a Câmara vota hoje"}},
+  {"fala": "É o PL seis mil cento e cinquenta e cinco. Na terça, a urgência passou por trezentos e dezoito votos a cento e cinquenta e três.", "visual": {"tipo": "numero", "titulo": "Urgência aprovada", "valor": "318 a 153", "rotulo": "PL 6155/2026 vai direto ao Plenário"}},
+  {"fala": "O que está em jogo. Se aprovar, grandes plataformas pagam cinco por cento sobre a receita no Brasil e a CSLL dos bancos sobe para vinte e cinco por cento. Se não aprovar, não há taxa nova e a CSLL segue em vinte.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se aprovar: taxa digital de 5% e CSLL de 25%", "Se não aprovar: sem taxa nova; CSLL segue 20%"]}},
+  {"fala": "Primeira mudança: a Cide-Digital. Plataformas digitais que faturam pelo menos três bilhões de reais por ano no mundo pagariam cinco por cento sobre a receita no Brasil.", "visual": {"tipo": "numero", "titulo": "1º · Big techs", "valor": "5%", "rotulo": "da receita no Brasil de quem fatura R$ 3 bi no mundo"}},
+  {"fala": "Segunda: os bancos. A CSLL, que é a contribuição sobre o lucro, sobe de vinte para vinte e cinco por cento.", "visual": {"tipo": "comparacao", "titulo": "2º · Bancos", "antes": {"valor": "20%", "rotulo": "CSLL hoje"}, "depois": {"valor": "25%", "rotulo": "com o projeto"}}},
+  {"fala": "Terceira: quem ganha mais de seiscentos mil reais por ano. A renda rural que hoje fica isenta passa a contar no imposto mínimo dessas pessoas.", "visual": {"tipo": "numero", "titulo": "3º · Altas rendas", "valor": "R$ 600 mil", "rotulo": "por ano: renda rural entra no imposto mínimo"}},
+  {"fala": "O governo fala em justiça tributária. Críticos, como a federação dos bancos e entidades das plataformas, dizem que crédito e serviços podem ficar mais caros.", "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "Governo: justiça tributária. Críticos: crédito e serviços mais caros."}},
+  {"fala": "Você sabia dessas três mudanças? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Você sabia dessas 3 mudanças? SIM ou NÃO. Acompanhe o PL 6155/2026: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Taxa de 5% para big techs: as 3 mudanças que a Câmara vota #Shorts",
+  "descricao": "Redes sociais, lojas de apps e bancos podem pagar mais imposto. A Câmara vota hoje.\nO PL 6155/2026, do pacote fiscal, cria a Cide-Digital (5% sobre a receita de grandes plataformas), sobe a CSLL dos bancos de 20% para 25% e muda o imposto mínimo de altas rendas.\nComenta aqui embaixo: você sabia dessas três mudanças? SIM ou NÃO?\nO que está em jogo: se aprovar, grandes plataformas digitais pagam 5% sobre a receita no Brasil e a CSLL dos bancos sobe para 25%; se não, nenhuma taxa nova é criada e a CSLL segue em 20%.\nVídeo completo no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/noticias/1327171-projeto-de-lei-do-novo-pacote-fiscal-do-governo-comeca-a-tramitar-na-camara\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #Economia",
+  "tags": ["shorts", "taxação das big techs", "Cide-Digital", "PL 6155/2026", "pacote fiscal"]
+ }
+}
