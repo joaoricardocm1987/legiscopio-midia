@@ -1,0 +1,667 @@
+1
+00:00:00,102 --> 00:00:02,865
+A Câmara pode votar hoje um projeto que cria uma
+
+2
+00:00:02,865 --> 00:00:05,826
+taxa de cinco por cento para as grandes plataformas
+
+3
+00:00:05,826 --> 00:00:08,800
+digitais e aumenta a contribuição dos bancos sobre
+
+4
+00:00:08,800 --> 00:00:09,538
+o lucro.
+
+5
+00:00:09,538 --> 00:00:12,473
+A urgência passou por trezentos e dezoito votos
+
+6
+00:00:12,473 --> 00:00:14,302
+a cento e cinquenta e três.
+
+7
+00:00:14,302 --> 00:00:16,960
+Fica até o final que eu explico para onde iria esse
+
+8
+00:00:16,960 --> 00:00:19,500
+dinheiro e por que há quem diga que a conta chega
+
+9
+00:00:19,500 --> 00:00:21,239
+ao consumidor.
+
+10
+00:00:21,792 --> 00:00:23,016
+Antes de começar:
+
+11
+00:00:23,016 --> 00:00:25,845
+se esse assunto te interessa, deixa o seu like,
+
+12
+00:00:25,845 --> 00:00:28,924
+se inscreve no canal e ativa o sininho pra não perder
+
+13
+00:00:28,924 --> 00:00:30,071
+os próximos.
+
+14
+00:00:30,071 --> 00:00:32,105
+Agora, vamos lá!
+
+15
+00:00:32,658 --> 00:00:35,763
+Eu sou a Lupa, do Legiscópio, e neste vídeo você
+
+16
+00:00:35,763 --> 00:00:38,790
+vai entender quem paga a nova taxa digital, o que
+
+17
+00:00:38,790 --> 00:00:41,595
+muda para os bancos e para as altas rendas, e o
+
+18
+00:00:41,595 --> 00:00:44,867
+que acontece depois da votação na Câmara.
+
+19
+00:00:45,420 --> 00:00:48,473
+Esse projeto faz parte da segunda etapa do ajuste
+
+20
+00:00:48,473 --> 00:00:51,881
+fiscal do governo, anunciada na segunda-feira, sete
+
+21
+00:00:51,881 --> 00:00:52,883
+de dezembro.
+
+22
+00:00:52,883 --> 00:00:55,002
+O pacote tem duas peças.
+
+23
+00:00:55,002 --> 00:00:58,278
+Uma proposta de emenda à Constituição, a PEC, começou
+
+24
+00:00:58,278 --> 00:01:00,975
+pelo Senado e trata de limitar gastos.
+
+25
+00:01:00,975 --> 00:01:04,212
+E um projeto de lei, o PL seis mil cento e cinquenta
+
+26
+00:01:04,212 --> 00:01:07,739
+e cinco, começou pela Câmara e trata de arrecadação.
+
+27
+00:01:07,739 --> 00:01:10,662
+Este vídeo é sobre o projeto de lei.
+
+28
+00:01:11,214 --> 00:01:14,319
+Na terça-feira, oito de dezembro, a Câmara aprovou
+
+29
+00:01:14,319 --> 00:01:17,385
+um pedido de urgência para o projeto, apresentado
+
+30
+00:01:17,385 --> 00:01:18,704
+na noite anterior.
+
+31
+00:01:18,704 --> 00:01:21,861
+Foram trezentos e dezoito votos a favor, cento e
+
+32
+00:01:21,861 --> 00:01:24,796
+cinquenta e três contra e quatro abstenções.
+
+33
+00:01:24,796 --> 00:01:27,743
+Com a urgência, o texto pula as comissões e pode
+
+34
+00:01:27,743 --> 00:01:30,383
+ser votado direto no Plenário.
+
+35
+00:01:30,936 --> 00:01:34,333
+Com os dados abertos da Câmara, fizemos as contas.
+
+36
+00:01:34,333 --> 00:01:37,176
+Sessenta e seis vírgula nove por cento dos votos
+
+37
+00:01:37,176 --> 00:01:38,347
+foram pelo sim.
+
+38
+00:01:38,347 --> 00:01:41,255
+Das quinze orientações registradas por partidos,
+
+39
+00:01:41,255 --> 00:01:44,649
+blocos e lideranças, sete foram pelo sim, cinco
+
+40
+00:01:44,649 --> 00:01:47,899
+pelo não e três ficaram sem orientação registrada.
+
+41
+00:01:47,899 --> 00:01:50,513
+É um cálculo do Legiscópio.
+
+42
+00:01:51,066 --> 00:01:53,687
+A primeira mudança cria a Cide-Digital.
+
+43
+00:01:53,687 --> 00:01:56,661
+Cide é a sigla de contribuição de intervenção no
+
+44
+00:01:56,661 --> 00:01:58,108
+domínio econômico.
+
+45
+00:01:58,108 --> 00:02:01,187
+É um tributo federal com destino definido em lei,
+
+46
+00:02:01,187 --> 00:02:03,213
+diferente de um imposto comum.
+
+47
+00:02:03,213 --> 00:02:06,016
+O Brasil já cobra uma Cide sobre combustíveis, por
+
+48
+00:02:06,016 --> 00:02:07,475
+exemplo.
+
+49
+00:02:08,028 --> 00:02:10,739
+A alíquota proposta é de cinco por cento sobre a
+
+50
+00:02:10,739 --> 00:02:12,939
+receita bruta obtida no Brasil.
+
+51
+00:02:12,939 --> 00:02:15,741
+Mas só paga quem cumpre duas condições ao mesmo
+
+52
+00:02:15,741 --> 00:02:16,439
+tempo:
+
+53
+00:02:16,439 --> 00:02:19,386
+receita global de pelo menos setecentos e cinquenta
+
+54
+00:02:19,386 --> 00:02:22,399
+milhões de euros por ano, cerca de três bilhões
+
+55
+00:02:22,399 --> 00:02:25,597
+de reais, e pelo menos cem milhões de reais de receita
+
+56
+00:02:25,597 --> 00:02:28,613
+no Brasil com serviços digitais.
+
+57
+00:02:29,166 --> 00:02:32,063
+A taxa vale para três tipos de atividade.
+
+58
+00:02:32,063 --> 00:02:35,024
+A venda e a medição de publicidade digital.
+
+59
+00:02:35,024 --> 00:02:38,063
+As plataformas que ligam vendedores e compradores,
+
+60
+00:02:38,063 --> 00:02:41,721
+como marketplaces, lojas de aplicativos, redes sociais
+
+61
+00:02:41,721 --> 00:02:43,748
+e plataformas de conteúdo.
+
+62
+00:02:43,748 --> 00:02:46,629
+E a venda ou o licenciamento de dados de usuários
+
+63
+00:02:46,629 --> 00:02:48,168
+no Brasil.
+
+64
+00:02:48,720 --> 00:02:50,933
+Algumas empresas ficam de fora.
+
+65
+00:02:50,933 --> 00:02:54,039
+Pequenas empresas e startups, pelo tamanho.
+
+66
+00:02:54,039 --> 00:02:57,394
+O texto também exclui serviços financeiros regulados
+
+67
+00:02:57,394 --> 00:03:02,157
+pelo Banco Central ou pela CVM, as empresas de telecomunicações,
+
+68
+00:03:02,157 --> 00:03:05,249
+a venda direta de produtos pelo próprio fornecedor
+
+69
+00:03:05,249 --> 00:03:08,881
+e a publicidade em veículos jornalísticos com responsabilidade
+
+70
+00:03:08,881 --> 00:03:10,481
+editorial.
+
+71
+00:03:11,034 --> 00:03:13,810
+O dinheiro vai para o Tesouro Nacional, mas fica
+
+72
+00:03:13,810 --> 00:03:16,521
+vinculado por cinco anos a algumas áreas:
+
+73
+00:03:16,521 --> 00:03:19,508
+proteção de crianças e adolescentes na internet,
+
+74
+00:03:19,508 --> 00:03:22,563
+proteção de dados pessoais, prevenção de golpes
+
+75
+00:03:22,563 --> 00:03:25,971
+e crimes digitais, saúde mental e digitalização
+
+76
+00:03:25,971 --> 00:03:29,103
+do SUS, e sustentabilidade do jornalismo.
+
+77
+00:03:29,103 --> 00:03:32,484
+Segundo reportagem do Estadão, como regra geral,
+
+78
+00:03:32,484 --> 00:03:36,036
+trinta por cento fica livre para o governo usar.
+
+79
+00:03:36,588 --> 00:03:39,457
+Sobre a arrecadação, pela estimativa do governo,
+
+80
+00:03:39,457 --> 00:03:42,788
+divulgada pela imprensa, a Cide-Digital arrecadaria
+
+81
+00:03:42,788 --> 00:03:45,591
+sete bilhões de reais em dois mil e vinte e sete
+
+82
+00:03:45,591 --> 00:03:48,209
+e vinte e nove vírgula seis bilhões até dois mil
+
+83
+00:03:48,209 --> 00:03:49,038
+e trinta.
+
+84
+00:03:49,038 --> 00:03:52,064
+Entidades das empresas de tecnologia questionam
+
+85
+00:03:52,064 --> 00:03:53,837
+essas contas.
+
+86
+00:03:54,390 --> 00:03:56,866
+A segunda mudança atinge os bancos.
+
+87
+00:03:56,866 --> 00:04:01,142
+A CSLL, a Contribuição Social sobre o Lucro Líquido,
+
+88
+00:04:01,142 --> 00:04:03,801
+sobe de vinte para vinte e cinco por cento.
+
+89
+00:04:03,801 --> 00:04:07,222
+O governo justifica com a rentabilidade alta e contínua
+
+90
+00:04:07,222 --> 00:04:08,695
+do setor financeiro.
+
+91
+00:04:08,695 --> 00:04:11,603
+A Constituição permite alíquotas diferentes para
+
+92
+00:04:11,603 --> 00:04:13,847
+setores diferentes.
+
+93
+00:04:14,400 --> 00:04:17,390
+O projeto também mexe numa regra técnica.
+
+94
+00:04:17,390 --> 00:04:20,350
+Os bancos podem transformar perdas com empréstimos
+
+95
+00:04:20,350 --> 00:04:23,258
+não pagos em créditos para abater tributos.
+
+96
+00:04:23,258 --> 00:04:26,455
+Pelo texto, quem optar até o fim deste ano só poderá
+
+97
+00:04:26,455 --> 00:04:29,245
+usar cinco por cento ao ano entre dois mil e vinte
+
+98
+00:04:29,245 --> 00:04:31,942
+e sete e dois mil e trinta, e oito por cento ao
+
+99
+00:04:31,942 --> 00:04:35,345
+ano até dois mil e quarenta, sem correção.
+
+100
+00:04:35,898 --> 00:04:38,664
+A terceira mudança é sobre altas rendas.
+
+101
+00:04:38,664 --> 00:04:41,243
+Quando o Congresso aprovou a isenção do Imposto
+
+102
+00:04:41,243 --> 00:04:44,045
+de Renda para quem ganha até cinco mil reais por
+
+103
+00:04:44,045 --> 00:04:47,388
+mês, também criou um imposto mínimo para quem recebe
+
+104
+00:04:47,388 --> 00:04:49,795
+mais de seiscentos mil reais por ano.
+
+105
+00:04:49,795 --> 00:04:52,703
+O projeto coloca na conta desse imposto mínimo a
+
+106
+00:04:52,703 --> 00:04:56,219
+parte da renda rural que hoje fica isenta.
+
+107
+00:04:56,772 --> 00:05:00,325
+Somando as medidas, a estimativa do governo, informada
+
+108
+00:05:00,325 --> 00:05:03,483
+pela Agência Câmara, é de dezoito bilhões de reais
+
+109
+00:05:03,483 --> 00:05:06,393
+em novas receitas em dois mil e vinte e sete.
+
+110
+00:05:06,393 --> 00:05:09,814
+O pacote inteiro, com a PEC dos gastos, teria impacto
+
+111
+00:05:09,814 --> 00:05:12,880
+de cem vírgula quatro bilhões no ano que vem, segundo
+
+112
+00:05:12,880 --> 00:05:14,646
+o Metrópoles.
+
+113
+00:05:15,198 --> 00:05:17,082
+O que está em jogo para você.
+
+114
+00:05:17,082 --> 00:05:20,293
+Se aprovar, as grandes plataformas pagam cinco por
+
+115
+00:05:20,293 --> 00:05:23,372
+cento sobre a receita no Brasil, os bancos pagam
+
+116
+00:05:23,372 --> 00:05:26,293
+mais sobre o lucro e a renda rural das altas rendas
+
+117
+00:05:26,293 --> 00:05:28,069
+entra no imposto mínimo.
+
+118
+00:05:28,069 --> 00:05:32,082
+Se não aprovar, nenhuma taxa nova é criada, a CSLL
+
+119
+00:05:32,082 --> 00:05:34,885
+dos bancos segue em vinte por cento e a regra das
+
+120
+00:05:34,885 --> 00:05:37,608
+altas rendas fica como está.
+
+121
+00:05:38,160 --> 00:05:40,818
+Quem defende o projeto, como o governo e partidos
+
+122
+00:05:40,818 --> 00:05:43,463
+da base, fala em justiça tributária:
+
+123
+00:05:43,463 --> 00:05:46,002
+cobrar mais de quem tem mais renda e de setores
+
+124
+00:05:46,002 --> 00:05:47,452
+muito lucrativos.
+
+125
+00:05:47,452 --> 00:05:50,479
+Sobre as plataformas, o argumento é que elas geram
+
+126
+00:05:50,479 --> 00:05:53,913
+custos para a sociedade, como golpes online, uso
+
+127
+00:05:53,913 --> 00:05:57,930
+compulsivo por jovens e perda de receita da imprensa.
+
+128
+00:05:58,482 --> 00:06:01,051
+Quem critica aponta outros efeitos.
+
+129
+00:06:01,051 --> 00:06:04,327
+A Febraban, a federação dos bancos, diz que, somada
+
+130
+00:06:04,327 --> 00:06:07,235
+ao Imposto de Renda, a alíquota nominal sobre o
+
+131
+00:06:07,235 --> 00:06:10,261
+resultado dos bancos chega a cinquenta por cento,
+
+132
+00:06:10,261 --> 00:06:12,603
+e que o crédito pode ficar mais caro.
+
+133
+00:06:12,603 --> 00:06:15,393
+Entidades das plataformas dizem que o custo vai
+
+134
+00:06:15,393 --> 00:06:17,393
+parar no preço para o consumidor.
+
+135
+00:06:17,393 --> 00:06:20,656
+E a oposição e a bancada do agro reclamam da falta
+
+136
+00:06:20,656 --> 00:06:22,860
+de corte de gastos.
+
+137
+00:06:23,412 --> 00:06:26,138
+Entre especialistas, as visões variam.
+
+138
+00:06:26,138 --> 00:06:29,704
+O economista Pedro Paulo Zahluth Bastos, da Unicamp,
+
+139
+00:06:29,704 --> 00:06:32,665
+defende ampliar a tributação dos lucros dos bancos
+
+140
+00:06:32,665 --> 00:06:34,599
+e das rendas mais altas.
+
+141
+00:06:34,599 --> 00:06:38,178
+Luiz Fernando Figueiredo, ex-diretor do Banco Central,
+
+142
+00:06:38,178 --> 00:06:41,388
+diz que imposto sobre banco quem paga é o cliente.
+
+143
+00:06:41,388 --> 00:06:44,599
+E Juliano Maranhão, professor da USP, avalia que
+
+144
+00:06:44,599 --> 00:06:47,665
+a taxa digital tende a encarecer serviços, e que
+
+145
+00:06:47,665 --> 00:06:51,437
+o mérito depende de como o dinheiro será usado.
+
+146
+00:06:51,990 --> 00:06:54,243
+Os próximos passos são rápidos.
+
+147
+00:06:54,243 --> 00:06:57,137
+Um projeto de lei precisa de maioria simples, com
+
+148
+00:06:57,137 --> 00:06:59,861
+pelo menos duzentos e cinquenta e sete deputados
+
+149
+00:06:59,861 --> 00:07:00,887
+presentes.
+
+150
+00:07:00,887 --> 00:07:04,203
+Se a Câmara aprovar, o texto vai ao Senado, onde
+
+151
+00:07:04,203 --> 00:07:06,848
+a votação está prevista para quinta-feira.
+
+152
+00:07:06,848 --> 00:07:10,309
+Depois, segue para sanção ou veto do presidente.
+
+153
+00:07:10,309 --> 00:07:13,532
+A PEC dos gastos faz o caminho inverso, do Senado
+
+154
+00:07:13,532 --> 00:07:15,191
+para a Câmara.
+
+155
+00:07:15,744 --> 00:07:19,365
+Antes de ir, siga o Legiscópio nas redes sociais.
+
+156
+00:07:19,365 --> 00:07:23,141
+No Instagram e no TikTok, a gente é @legiscopio.
+
+157
+00:07:23,141 --> 00:07:26,076
+E o aplicativo do Legiscópio já está disponível
+
+158
+00:07:26,076 --> 00:07:28,418
+para Android e iPhone, de graça:
+
+159
+00:07:28,418 --> 00:07:33,185
+é só acessar www.legiscopio.com.br/baixar.
+
+160
+00:07:33,738 --> 00:07:36,607
+As fontes deste vídeo, como os dados abertos da
+
+161
+00:07:36,607 --> 00:07:40,054
+Câmara dos Deputados, a Agência Câmara e as reportagens
+
+162
+00:07:40,054 --> 00:07:42,162
+citadas, estão na descrição.
+
+163
+00:07:42,162 --> 00:07:44,885
+Se este vídeo te ajudou, se inscreve no canal e
+
+164
+00:07:44,885 --> 00:07:48,057
+compartilha com quem quer entender o pacote fiscal.
+
+165
+00:07:48,057 --> 00:07:51,372
+O Legiscópio é independente e gratuito, e você pode
+
+166
+00:07:51,372 --> 00:07:54,385
+apoiar em apoia.se/legiscopio.
+
+167
+00:07:54,385 --> 00:07:56,243
+Até a próxima!
