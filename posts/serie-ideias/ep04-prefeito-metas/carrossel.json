@@ -1,0 +1,97 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 4",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Prefeito que não cumpre meta deveria ficar inelegível?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que propõe e como é hoje.",
+   "imagem": {
+    "busca": "city hall building facade Brazil"
+   }
+  },
+  {
+   "tipo": "numero",
+   "valor": "36%",
+   "rotulo": "das cidades analisadas estavam em situação fiscal difícil ou crítica em 2024. Nelas vivem 46 milhões de pessoas.",
+   "fonte": "Fonte: Firjan, Índice Firjan de Gestão Fiscal (IFGF) 2025, ano-base 2024, 5.129 municípios",
+   "imagem": {
+    "busca": "small town street Brazil"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Metas obrigatórias para prefeitos: Ideb, vacinação, saneamento, contas e integridade.",
+    "Comissários federais acompanhariam as prefeituras, com dupla assinatura nos casos de tutela.",
+    "Quem não cumprir pode ficar inelegível ou ser cassado por \"improbidade gerencial\"."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {
+    "busca": "classroom school desks Brazil"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "Pela Lei da Ficha Limpa, fica inelegível por 8 anos quem tem contas rejeitadas por improbidade dolosa.",
+    "Não cumprir meta, sozinho, não tira ninguém da eleição. Plano de metas é lei só em algumas cidades, como São Paulo.",
+    "Na Câmara, a PEC 10/2011 (plano de metas) aguarda o Plenário. No Senado, o PL 88/2023 cobra metas na educação."
+   ],
+   "nota": "Fontes: Lei Complementar 64/1990, Prefeitura de São Paulo, Câmara dos Deputados e Senado Federal",
+   "imagem": {
+    "commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"
+   }
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se meta virar condição para concorrer",
+   "sim": [
+    "Prefeitos teriam metas nacionais e poderiam perder o direito de concorrer",
+    "Mais controle federal sobre as prefeituras, com comissários",
+    "Risco de mais processos na Justiça contra gestores"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "Inelegibilidade segue ligada a contas rejeitadas por improbidade",
+    "Ter metas depende de cada cidade; 36% estão em situação fiscal difícil"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Caio Gama Mascarenhas",
+     "cargo": "Doutor em direito financeiro (USP), autor de livro sobre cobrança de metas",
+     "texto": "Defende cobrar governos por resultados, com metas em lei, desempenho divulgado e repasses ligados a resultados.",
+     "onde": "Congresso em Foco, 06/08/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Fernando Abrucio",
+     "cargo": "Professor da Fundação Getulio Vargas (FGV)",
+     "texto": "Considera um erro ligar resultado a punição: diz que os países avançaram com parceria, não com punição.",
+     "onde": "Agência Senado, 22/06/2023"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Gabriel Barreto Corrêa",
+     "cargo": "Diretor de Políticas Públicas do Todos Pela Educação",
+     "texto": "Alerta para o risco de judicialização e diz que gestores não devem responder por indicadores fora do seu controle.",
+     "onde": "Agência Senado, 01/06/2023"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Prefeito que não cumpre meta deveria ficar inelegível? Comenta SIM ou NÃO.",
+   "app_titulo": "Acompanhe os projetos sobre metas para prefeitos no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); Firjan; LC 64/1990; Prefeitura de São Paulo; Câmara dos Deputados; Senado Federal; Agência Senado; Congresso em Foco."
+  }
+ ]
+}

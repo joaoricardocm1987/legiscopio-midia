@@ -1,0 +1,72 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 4",
+ "cenas": [
+  {
+   "fala": "Seu prefeito prometeu creche e posto de saúde. E se ele não cumprir as metas, deveria ficar proibido de concorrer de novo?",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Prefeito sem meta, inelegível?",
+    "subtitulo": "Ideias em Debate · Ep. 4"
+   }
+  },
+  {
+   "fala": "O tamanho do problema: trinta e seis por cento das cidades analisadas pela Firjan estavam em situação fiscal difícil ou crítica em dois mil e vinte e quatro. Nelas vivem quarenta e seis milhões de pessoas.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Contas das cidades",
+    "valor": "36%",
+    "rotulo": "em situação fiscal difícil ou crítica em 2024 (Firjan)"
+   }
+  },
+  {
+   "fala": "O Livro Amarelo, plano de governo do partido Missão, propõe metas obrigatórias para prefeitos, em áreas como educação, vacinação e saneamento. Quem não cumprir poderia ficar inelegível ou até ser cassado.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que o livro propõe",
+    "itens": [
+     "Metas nacionais para prefeitos",
+     "Comissários federais nas cidades",
+     "Inelegibilidade para quem não cumprir"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje não é assim. Pela Lei da Ficha Limpa, o prefeito fica inelegível por oito anos se tiver as contas rejeitadas por improbidade. Não cumprir meta, sozinho, não tira ninguém da eleição.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Como é hoje",
+    "texto": "Inelegível por 8 anos: quem tem contas rejeitadas por improbidade. Meta não cumprida, sozinha, não pune."
+   }
+  },
+  {
+   "fala": "O que está em jogo: se mudar, prefeitos teriam metas nacionais e mais controle federal. Se nada mudar, cada cidade decide se tem metas, e a punição continua ligada às contas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se mudar: metas nacionais e risco de inelegibilidade",
+     "Se não mudar: punição só por contas rejeitadas"
+    ]
+   }
+  },
+  {
+   "fala": "No debate, há especialistas que defendem cobrar governos por resultados, com metas em lei. E há quem alerte que punir por indicadores pode encher a Justiça de processos.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O debate",
+    "itens": [
+     "A favor: cobrar resultados com metas em lei",
+     "Contra: punir pode judicializar a gestão"
+    ]
+   }
+  },
+  {
+   "fala": "E você? Prefeito que não cumpre meta deveria ficar inelegível? Comenta SIM ou NÃO. E pra acompanhar os projetos sobre o tema, baixe o Legiscópio, o link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Sim ou não? Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
