@@ -30,6 +30,12 @@ Resumos (com nossas palavras):
 - Ponto de atenção: risco de judicialização excessiva; gestores não devem responder por indicadores fora do seu controle; prefere monitoramento e apoio.
 - Outras visões lidas, não usadas no slide: Andressa Pellanda (Campanha Nacional pelo Direito à Educação), contra abordagem punitiva; Romualdo Portela de Oliveira (USP/Cenpec), com ressalvas. Prefeitos da FNP também criticaram o PL 88/2023, mas não entram por serem governantes.
 
-## Fotos
-- Slide 4: `File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg` — fachada do Congresso, sem pessoas (Agência Senado, CC BY 2.0; já usado nos Eps. 2 e 3).
-- Slides 1, 2 e 3: busca automática no Wikimedia Commons (`city hall building facade Brazil`, `small town street Brazil`, `classroom school desks Brazil`). O Commons não abriu nesta execução para conferir arquivos específicos. Créditos finais em `creditos_imagens.json`.
+## Fotos (versão final, após troca)
+- Slide 1: `File:Aerial picture of a small brazilian town - panoramio.jpg` — florent1024, CC BY-SA 3.0.
+- Slide 2: busca "Prefeitura Municipal" → `File:Prefeitura Municipal de Dom Pedrito RS (6624590343).jpg` — Pedro Belleza, CC BY 2.0.
+- Slide 3: busca "empty classroom" → `File:Empty classroom with no door.jpg` — Muzammil, CC BY-SA 4.0.
+- Slide 4: `File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg` — Agência Senado, CC BY 2.0.
+- A 1ª renderização trouxe fotos fora do tema (salão de palácio em Munique e uma oficina da Wikidata) e foi refeita. O Commons não abriu nesta execução para conferência visual. Créditos em `creditos_imagens.json`.
+
+## Rascunhos no Metricool (10/12/2026)
+- Carrossel IG e FB 11:00 · YouTube Short 15:00 · Reel IG e FB e TikTok 17:00. Arquivos no commit 05f5ab28bf66ee422e1defb2a22d401bb774fa45.
