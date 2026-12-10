@@ -1,0 +1,18 @@
+{
+ "selo": "PEC DO AJUSTE FISCAL",
+ "cenas": [
+  {"fala": "Sabe quando a conta aperta e você corta gastos? O Senado vota hoje uma regra que faz isso com o Orçamento do país, de forma automática.", "visual": {"tipo": "capa", "titulo": "O gatilho da dívida", "subtitulo": "Senado retoma a PEC às 10h"}},
+  {"fala": "É a PEC vinte e seis. Se a dívida pública crescer em relação ao PIB, o gasto do governo só pode subir menos de um vírgula oito por cento acima da inflação.", "visual": {"tipo": "numero", "titulo": "O limite", "valor": "1,8%", "rotulo": "acima da inflação, com o gatilho ligado"}},
+  {"fala": "O que está em jogo. Se o Senado aprovar, o gatilho de cortes avança e a proposta vai à Câmara. Se não aprovar, vale a regra fiscal atual, sem esses cortes.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se o Senado aprovar: gatilho de cortes avança", "Se não aprovar: regra atual, sem esses cortes"]}},
+  {"fala": "Funciona em três passos. Primeiro, o Banco Central mede a dívida. Se ela subiu, o gatilho liga. E aí entram os cortes no Orçamento.", "visual": {"tipo": "etapas", "titulo": "Como funciona", "itens": ["Banco Central mede", "Dívida subiu", "Cortes automáticos"], "atual": 1}},
+  {"fala": "Os cortes são estes. Trinta por cento no custeio da máquina pública, menos saúde e educação. Trinta por cento no Fundo Eleitoral. E dez por cento nas emendas parlamentares.", "visual": {"tipo": "lista", "titulo": "O que é cortado", "itens": ["Custeio: −30%", "Fundo Eleitoral: −30%", "Emendas: −10%"]}},
+  {"fala": "Quem defende diz que o esforço fica dividido entre os Poderes. Críticos reclamam da pressa. Uns dizem que falta cortar mais, outros que o limite aperta o investimento.", "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "Defesa: esforço dividido entre os Poderes. Críticas: pressa, cortes insuficientes ou aperto demais."}},
+  {"fala": "Para passar, a PEC precisa de quarenta e nove votos no Senado, em dois turnos. Depois, de trezentos e oito votos na Câmara.", "visual": {"tipo": "numero", "titulo": "Quantos votos", "valor": "49", "rotulo": "no Senado, em 2 turnos · depois 308 na Câmara"}},
+  {"fala": "Você sabia que o Fundo Eleitoral entra no corte? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "O Fundo Eleitoral entra no corte. Você sabia? SIM ou NÃO. Acompanhe a PEC 26/2026: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "PEC do ajuste fiscal: como funciona o gatilho da dívida #Shorts",
+  "descricao": "Dívida subiu, corte automático: é isso que o Senado vota hoje.\nA PEC 26/2026 limita o gasto a menos de 1,8% acima da inflação e corta custeio, Fundo Eleitoral e emendas quando a dívida pública cresce em relação ao PIB.\nComenta aqui embaixo: você sabia que o Fundo Eleitoral entra no corte? SIM ou NÃO?\nO que está em jogo: se o Senado aprovar, o gatilho de cortes avança e o texto vai à Câmara; se não, vale a regra atual do arcabouço fiscal, sem esses cortes automáticos.\nVídeo completo no canal Legiscópio.\n\nFonte: Agência Senado — https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #SenadoFederal",
+  "tags": ["shorts", "PEC do ajuste fiscal", "PEC 26/2026", "gatilho da dívida", "Fundo Eleitoral"]
+ }
+}
