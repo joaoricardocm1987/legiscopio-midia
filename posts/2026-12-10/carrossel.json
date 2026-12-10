@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Votação no Senado",
+   "titulo": "Se a dívida subir, o que é cortado?",
+   "destaque": "PEC 26/2026",
+   "subtitulo": "O Senado retoma a votação às 10h desta quinta (10). Se aprovar, vai à Câmara.",
+   "imagem": {"busca": "Esplanada dos Ministérios Brasília"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "1,8%",
+   "rotulo": "é o limite de crescimento do gasto acima da inflação quando o gatilho da dívida for acionado. Pela regra atual, o teto geral é de 2,5%.",
+   "fonte": "Fonte: Agência Senado; Lei Complementar 200/2023",
+   "imagem": {"busca": "calculator coins budget"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Gatilho: liga quando a dívida bruta do governo cresce em relação ao PIB.",
+    "Corte de 30% no custeio da máquina (fora saúde e educação) e no Fundo Eleitoral.",
+    "Emendas parlamentares: o relator baixou o corte de 30% para 10%.",
+    "Até 2030, fica proibido criar novas vinculações de receita e pisos de gasto."
+   ],
+   "nota": "Fontes: Agência Senado; A Tarde; Metrópoles",
+   "imagem": {"busca": "Brazil federal government ministries building"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar",
+   "sim": [
+    "Gatilho de cortes avança quando a dívida subir",
+    "Texto vai à Câmara: 308 votos em dois turnos",
+    "Governo estimava R$ 78,4 bi por ano (texto original)"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "Vale a regra atual do arcabouço fiscal",
+    "Sem cortes automáticos em custeio, emendas e Fundo Eleitoral",
+    "Novas vinculações e pisos de gasto seguem permitidos"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Quem defende", "quem": "Leonardo Mendes", "cargo": "Economista da Manchester Investimentos", "texto": "Vê como principal mérito vincular a expansão do Estado à trajetória da dívida pública.", "onde": "InfoMoney, 08/12/2026"},
+    {"lado": "Quem critica", "quem": "José Luis Oreiro", "cargo": "Economista", "texto": "Diz que o teto de 1,8% espreme o investimento público: \"nenhuma dívida se estabiliza sobre uma economia estagnada\".", "onde": "Blog do autor, 07/12/2026"},
+    {"lado": "Ponto de atenção", "quem": "Arnaldo Lima", "cargo": "Economista da Polo Capital", "texto": "Elogia o foco na dívida, mas diz que teto e gatilhos não bastam: \"Não se deve tratar a PEC como uma bala de prata\".", "onde": "InfoMoney, 08/12/2026"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Isso afeta você? Comenta SIM ou NÃO.",
+   "app_titulo": "Acompanhe a PEC 26/2026 no app",
+   "fonte": "Fontes: Senado Federal (Agência Senado e página da matéria); Lei Complementar 200/2023; Metrópoles; A Tarde; InfoMoney; blog de José Luis Oreiro."
+  }
+ ]
+}
