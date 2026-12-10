@@ -3,20 +3,20 @@
  "camara_plen": [
   {
    "id_evento": 85690,
-   "hora": "13:55",
+   "hora": "15:04",
    "tipo": "Sessão Deliberativa",
    "itens": [
     {
-     "id": "PPP 1/0",
-     "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026."
+     "id": "PPR 1/0",
+     "ementa": "Parecer Reformulado de Plenário Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026, na forma do Substitutivo adotado pela relatora da Comissão de Finanças e Tributação. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026, na forma do Substitutivo adotado pela relatora da Comissão de Finanças e Tributação. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, por sua aprovação na forma do Substitutivo adotado. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026, e do Substitutivo adotado pela relatora da Comissão de Finanças e Tributação."
     },
     {
      "id": "PEP 2/0",
      "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
     },
     {
-     "id": "PL 2979/2023",
-     "ementa": "Dispõe sobre a Campanha Nacional Pró Ensino de Educação Financeira nas escolas do ensino fundamental e do ensino médio, das redes públicas e privadas, estabelecidas no território nacional,  institui  o  Selo da “Escola Amiga da Educação Financeira”, e dá outras providências."
+     "id": "PSS 1/0",
+     "ementa": "Parecer à Emenda do Senado Federal proferido pelo Relator Dep. Maurício Carvalho (UNIÃO/RO) pela:\n• Comissão de Administração e Serviço Público, que conclui pela rejeição da alteração efetuada pela Emenda do Senado Federal ao PL nº 2.979/2023, mantida a redação final do texto aprovado pela Câmara dos Deputados quando a matéria foi remetida ao Senado em 28 de outubro de 2025.\n• Comissão de Educação, que conclui pela rejeição da alteração efetuada na matéria constante na Emenda do Senado Federal ao Projeto de Lei nº 2.979, de 2023, ficando assim mantida a redação final do texto aprovado pela Câmara dos Deputados quando a matéria foi remetida ao Senado Federal em 28 de outubro de 2025.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda do Senado Federal ao Projeto de Lei nº 2.979, de 2023."
     },
     {
      "id": "MSC 513/2026",
@@ -67,8 +67,8 @@
      "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos."
     },
     {
-     "id": "PL 4754/2024",
-     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
+     "id": "PEP 1/0",
+     "ementa": "Leitura realizada em Plenário pelo Dep. Luiz Gastão (PSD/CE) do parecer do Relator pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa das Emendas de Plenário nºs 1 e 2; e, no mérito, pela aprovação de ambas, na forma da Subemenda Substitutiva adotada."
     },
     {
      "id": "PL 657/2025",
@@ -83,8 +83,8 @@
      "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil."
     },
     {
-     "id": "PL 5478/2025",
-     "ementa": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências."
+     "id": "PPP 1/0",
+     "ementa": "Parecer proferido em Plenário pelo Relator Dep. Dr. Ismael Alexandrino (PSD/GO) pela:\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 5478, de 2025, na forma do Substitutivo adotado.\n• Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária do Projeto de Lei nº 5.478, de 2025, em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária; e, quanto ao mérito, pela aprovação, na forma do Substitutivo oferecido pelo relator da Comissão de Saúde.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.478, de 2025, e do Substitutivo oferecido pelo relator da Comissão de Saúde."
     },
     {
      "id": "PLP 226/2025",
@@ -111,20 +111,8 @@
      "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho)."
     },
     {
-     "id": "PL 5756/2026",
-     "ementa": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da\nrede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19."
-    },
-    {
-     "id": "PL 6155/2026",
-     "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária."
-    },
-    {
      "id": "PLP 131/2026",
      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
-    },
-    {
-     "id": "PDC 863/2017",
-     "ementa": "Aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, concluída no âmbito da Organização dos Estados Americanos (OEA), celebrada em Washington, em 15 de junho de 2015."
     }
    ]
   }
@@ -135,12 +123,6 @@
    "sigla": "CTRAB",
    "nome": "Trabalho",
    "tipo": "Mesa Redonda"
-  },
-  {
-   "hora": "09:00",
-   "sigla": "CREDN",
-   "nome": "Relações Exteriores e de Defesa Nacional",
-   "tipo": "Votações"
   },
   {
    "hora": "09:00",
@@ -161,13 +143,13 @@
    "tipo": "Mesa Redonda"
   },
   {
-   "hora": "09:30",
+   "hora": "09:46",
    "sigla": "CSAUDE",
    "nome": "Saúde",
    "tipo": "Votações"
   },
   {
-   "hora": "09:30",
+   "hora": "09:56",
    "sigla": "CCTI",
    "nome": "Ciência, Tecnologia e Inovação",
    "tipo": "Votações"
@@ -180,96 +162,96 @@
   },
   {
    "hora": "10:00",
-   "sigla": "CFT",
-   "nome": "Finanças e Tributação",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CTRAB",
-   "nome": "Trabalho",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CDC",
-   "nome": "Defesa do Consumidor",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CE",
-   "nome": "Educação",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CME",
-   "nome": "Minas e Energia",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CAPADR",
-   "nome": "Agropecuária",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
    "sigla": "CMADS",
    "nome": "Meio Ambiente e Desenvolvimento Sustentável",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
+   "hora": "10:03",
+   "sigla": "CFT",
+   "nome": "Finanças e Tributação",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:09",
    "sigla": "CMO",
    "nome": "Comissão Mista de Orçamento",
    "tipo": "Audiência Pública: Obras e serviços de engenharia com indícios de irregularidades graves"
   },
   {
-   "hora": "10:00",
-   "sigla": "CCJC",
-   "nome": "Constituição e Justiça e de Cidadania",
+   "hora": "10:10",
+   "sigla": "CAPADR",
+   "nome": "Agropecuária",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
-   "sigla": "CDU",
-   "nome": "Desenvolvimento Urbano",
+   "hora": "10:12",
+   "sigla": "CE",
+   "nome": "Educação",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
+   "hora": "10:14",
+   "sigla": "CME",
+   "nome": "Minas e Energia",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:19",
    "sigla": "CINDRE",
    "nome": "Integração Nacional e Desenvolvimento Regional",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
+   "hora": "10:20",
+   "sigla": "CDC",
+   "nome": "Defesa do Consumidor",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:20",
    "sigla": "CVT",
    "nome": "Viação e Transportes",
    "tipo": "Votações"
   },
   {
-   "hora": "10:00",
+   "hora": "10:21",
+   "sigla": "CTRAB",
+   "nome": "Trabalho",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:29",
+   "sigla": "CREDN",
+   "nome": "Relações Exteriores e de Defesa Nacional",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:40",
    "sigla": "CDE",
    "nome": "Desenvolvimento Econômico",
    "tipo": "Votações"
   },
   {
-   "hora": "11:00",
+   "hora": "10:43",
    "sigla": "CCJC",
    "nome": "Constituição e Justiça e de Cidadania",
    "tipo": "Votações"
   },
   {
-   "hora": "13:00",
-   "sigla": "CIDOSO",
-   "nome": "Defesa dos Direitos da Pessoa Idosa",
+   "hora": "10:54",
+   "sigla": "CDU",
+   "nome": "Desenvolvimento Urbano",
    "tipo": "Votações"
   },
   {
-   "hora": "13:00",
+   "hora": "11:14",
+   "sigla": "CCJC",
+   "nome": "Constituição e Justiça e de Cidadania",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "13:02",
    "sigla": "CESPO",
    "nome": "Esporte",
    "tipo": "Votações"
@@ -281,22 +263,16 @@
    "tipo": "Seminário: 11° Encontro Técnico da iTEC Raras - encerramento das atividades 2026 O 11° Encontro Técnico da Frente Parlamentar Mista de Inovação e Tecnologias em Saúde para Doenças Raras (ITECRaras) tem como tema a \" Implementando a Resolução da OMS será realizado no dia 09 de dezembro, das 13h às 18h, no Auditório Freitas Nobre, na Câmara dos Deputados. O evento objetiva compartilhar experiências e discutir caminhos para o aprimoramento da atenção às pessoas com doenças raras. Terá como tema “Implementando a Resolução da OMS” e reunirá especialistas, gestores e representantes da sociedade civil para discutir estratégias de implementação dessa importante diretriz global no contexto das doenças raras no Brasil."
   },
   {
-   "hora": "13:30",
+   "hora": "13:37",
+   "sigla": "CIDOSO",
+   "nome": "Defesa dos Direitos da Pessoa Idosa",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "13:42",
    "sigla": "CCULT",
    "nome": "Cultura",
    "tipo": "Votações"
-  },
-  {
-   "hora": "13:30",
-   "sigla": "CTUR",
-   "nome": "Turismo",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CSPCCO",
-   "nome": "Segurança Pública e Combate ao Crime Organizado",
-   "tipo": "Audiência Pública: Avanço do domínio territorial de facções criminosas em Pernambuco: crescimento do uso de armamento pesado e as respostas do poder público Requerimento nº 388/2026 de autoria do Deputado Federal Pedro Campos (PSB/PE), que solicita realização de Audiência Pública para discussão do tema: O avanço do domínio territorial de facções criminosas em Pernambuco: crescimento do uso de armamento pesado e as respostas do poder público. CONVIDADOS: Dr. FRANCISCO EGYDIO VIANNA ALMINHANA (confirmado) Advogado Criminalista Especialista em Direito Penal, Constitucional e Legislação Armamentista CLEITON DE ALMEIDA MEDEIROS (confirmado) Superintendente da Polícia Rodoviária Federal em Pernambuco RAFAEL PIRES GALVÃO (confirmado) Policial Rodoviário Federal do Serviço de Inteligência da Policia Rodoviária Federal (SPRF/PE) ESAÚ SAMUEL LIMA FEITOSA (confirmado) Diretor de Inteligência Interna da Agência Brasileira de Inteligência (DINT/ABIN) ÁUREO CISNEIROS (confirmado) Presidente do Sindicato dos Policiais Civis do Estado de Pernambuco (SINPOL/PE) EDNA JATOBÁ (confirmada) Coordenadora-Executiva do Gabinete de Assessoria Jurídica às Organizações Populares (GAJOP) BRUNO LANGEANI (confirmado) Consultor Sênior do Instituto Sou da Paz JOSÉ LUIZ DE AMORIM RATTON JÚNIOR (confirmado) Professor da Universidade Federal de Pernambuco (UFPE) JOSÉ ANCHIÊTA NERY NETO (confirmado) Diretor de Operações Integradas e de Inteligência da Secretaria Nacional de Segurança Pública vinculada ao Ministério da Justiça e Segurança Pública (SENASP/MJSP) EDUARDO ALEXANDRE DE FARIAS Superintendente no Estado de Pernambuco da Agência Brasileira de Inteligência (ABIN/PE) ADRIANA ALBUQUERQUE DE VASCONCELOS Superintendente Regional da Polícia Federal em Pernambuco ALESSANDRO CARVALHO LIBERATO DE MATTOS Secretário de Defesa Social do Estado de Pernambuco HOMENAGEM: \"A Comissão de Segurança Pública e Combate ao Crime Organizado (CSPCCO) da Câmara dos Deputados, em atendimento ao Requerimento nº 392/2026, de autoria do Deputado Capitão Alden (PL/BA), irá conferir ao Dr. Francisco Egydio Vianna Alminhana, Advogado Criminalista com atuação em todo o Brasil, Especialista em Direito Penal, Processo Penal, Constitucional e Legislação Armamentista, Moção de Louvor, em reconhecimento à sua participação de destaque, nos debates jurídicos e institucionais sobre segurança pública, Direito Penal e responsabilização criminal.\""
   },
   {
    "hora": "14:00",
@@ -305,46 +281,52 @@
    "tipo": "Votações"
   },
   {
-   "hora": "14:00",
+   "hora": "14:06",
+   "sigla": "CTUR",
+   "nome": "Turismo",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:23",
+   "sigla": "CSPCCO",
+   "nome": "Segurança Pública e Combate ao Crime Organizado",
+   "tipo": "Audiência Pública: Avanço do domínio territorial de facções criminosas em Pernambuco: crescimento do uso de armamento pesado e as respostas do poder público Requerimento nº 388/2026 de autoria do Deputado Federal Pedro Campos (PSB/PE), que solicita realização de Audiência Pública para discussão do tema: O avanço do domínio territorial de facções criminosas em Pernambuco: crescimento do uso de armamento pesado e as respostas do poder público. CONVIDADOS: CLEITON DE ALMEIDA MEDEIROS (confirmado) Superintendente da Polícia Rodoviária Federal em Pernambuco RAFAEL PIRES GALVÃO (confirmado) Policial Rodoviário Federal do Serviço de Inteligência da Policia Rodoviária Federal (SPRF/PE) ESAÚ SAMUEL LIMA FEITOSA (confirmado) Diretor de Inteligência Interna da Agência Brasileira de Inteligência (DINT/ABIN) ÁUREO CISNEIROS (confirmado) Presidente do Sindicato dos Policiais Civis do Estado de Pernambuco (SINPOL/PE) EDNA JATOBÁ (confirmada) Coordenadora-Executiva do Gabinete de Assessoria Jurídica às Organizações Populares (GAJOP) BRUNO LANGEANI (confirmado) Consultor Sênior do Instituto Sou da Paz JOSÉ ANCHIÊTA NERY NETO (confirmado) Diretor de Operações Integradas e de Inteligência da Secretaria Nacional de Segurança Pública vinculada ao Ministério da Justiça e Segurança Pública (SENASP/MJSP) EDUARDO ALEXANDRE DE FARIAS Superintendente no Estado de Pernambuco da Agência Brasileira de Inteligência (ABIN/PE) ADRIANA ALBUQUERQUE DE VASCONCELOS Superintendente Regional da Polícia Federal em Pernambuco ALESSANDRO CARVALHO LIBERATO DE MATTOS Secretário de Defesa Social do Estado de Pernambuco"
+  },
+  {
+   "hora": "14:41",
    "sigla": "CPASF",
    "nome": "Previdência e Assistência",
    "tipo": "Votações"
   },
   {
-   "hora": "14:00",
+   "hora": "14:44",
+   "sigla": "CCULT",
+   "nome": "Cultura",
+   "tipo": "Audiência Pública: Plano Nacional de Políticas Culturais para os Povos Indígenas <p>Em atendimento ao Requerimento 83/2026</p><p>Coordenação: Deputada Célia Xakriabá</p><p></p><p>CONVIDADOS:</p><p></p><p>1) REPRESENTANTE DO MINISTÉRIO DA CULTURA</p><p></p><p>2) KARINA MIRANDA DA GAMA (CONFIRMADA)</p><p>&nbsp;&nbsp;&nbsp;Diretora de Promoção da Diversidade Cultural - Secretaria de Cidadania e Diversidade Cultural</p><p></p><p>3) KARKAJU PATAXÓ (CONFIRMADO)</p><p>&nbsp;&nbsp;&nbsp;COORDENADOR TÉCNICO DOS JOGOS INDÍGENAS PATAXÓ</p><p></p><p>4) LUCIA ALBERTA ANDRADE DE OLIVEIRA (CONFIRMADA)</p><p>&nbsp;&nbsp;&nbsp;PRESIDENTE DA FUNAI</p><p></p><p>5) DAIARA TUKANO (CONFIRMADO)</p><p>&nbsp;&nbsp;&nbsp;ARTISTA &nbsp;E ATIVISTA INDÍGENA</p><p></p><p>6) DANIEL IBERÊ (CONFIRMADO)</p><p>&nbsp;&nbsp;&nbsp;REPRESENTANTE DO POVO GUARANI MBYÁ</p><p></p><p>7) <span style=\"font-size: 14pt; line-height: 115%; font-family: Arial, sans-serif; color: black;\">GIOVANA CRUZ MANDULÃO (CONFIRMADA)</span></p><p><span style=\"font-size: 14pt; line-height: 115%; font-family: Arial, sans-serif; color: black;\">REPRESENTANTE DO MINISTÉRIO DOS POVOS INDÍGENAS</span></p><p></p><p>8) TUPÃ MIRIM JU YAN GUARANI (CONFIRMADO)</p><p>&nbsp;&nbsp;&nbsp;COORD. PROMOÇÃO DAS CULT. INDÍGENAS - MINC</p><p></p>"
+  },
+  {
+   "hora": "14:45",
+   "sigla": "CEXEXPLO",
+   "nome": "Violência Sexual Infantojuvenil",
+   "tipo": "Audiência Pública: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil <p><strong>Tema</strong>: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil.</p><p></p><p><strong>Convidados</strong>:</p><p></p><p>NAYANA LORENA DA SILVA GOES, Oficial de Proteção do Fundo das Nações Unidas para a Infância (UNICEF) no Brasil - (confirmada)</p><p></p><p>MULLER MAIA VIEIRA, Conselheiro de Direito do Conselho Municipal dos Direitos da Criança e do Adolescente de Belém – COMDAC - (confirmado)</p><p></p><p>ALESSANDRO JOSUÉ DA CONCEIÇÃO, Conselheiro Tutelar do Conselho Municipal dos Direitos da Criança e do Adolescente de Belém – COMDAC - (confirmado)</p><p></p><p>VALDECI ALVES DO NASCIMENTO, Policial Rodoviário da Polícia Rodoviária Federal - (confirmado)</p><p></p><p>PAULO HENRIQUE DE SOUZA, Policial Rodoviário da Polícia Rodoviária Federal - (confirmado)</p><p></p><p>(Requerimento nº 23/2026, de autoria do Dep. Fernando Rodolfo)</p>"
+  },
+  {
+   "hora": "14:47",
+   "sigla": "CEXCIRS",
+   "nome": "Enchentes do RS",
+   "tipo": "Audiência Pública e Deliberação: Avaliação geral dos impactos das enchentes no Rio Grande do Sul e balanço final das atividades da Comissão Externa <p><strong>A - Audiência Pública</strong><br><br><strong>Tema:</strong> Avaliação geral dos impactos das enchentes no Rio Grande do Sul e balanço final das atividades da Comissão Externa<br><br><strong>Convidados:</strong><br></p><p>1) GIRALDO SANDRI (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Vice-Presidente</p><p>&nbsp;&nbsp;&nbsp;Fecomércio RS</p><p></p><p>2) ANTÔNIO BRANCO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Coordenador</p><p>&nbsp;&nbsp;&nbsp;Secretaria de Reconstrução Gaúcha</p><p></p><p>3) CORONEL DARCI BUGS JÚNIOR (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Coord. Reg. Proteção</p><p>&nbsp;&nbsp;&nbsp;Defesa Civil RS</p><p></p><p>4) MOISÉS BARBOSA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Presidente</p><p>&nbsp;&nbsp;&nbsp;Câmara Municipal de Porto Alegre</p><p></p><p>5) MARIANA ALMEIDA (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Analista de Políticas Públicas</p><p>&nbsp;&nbsp;&nbsp;Ministério das Mulheres</p><p></p><p>6) PAULA LEAL DOS SANTOS (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Analista Téc. Executivo</p><p>&nbsp;&nbsp;&nbsp;Ministério da Saúde</p><p></p><p>7) SABRINA ARAÚJO DE MELO (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Coord. Formação Emerg. Saúde</p><p>&nbsp;&nbsp;&nbsp;Min. da Saúde</p><p></p><p>8) ELIANA BAYER (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Deputada Estadual</p><p>&nbsp;&nbsp;&nbsp;Assembleia Legislativa RS</p><p></p><p><strong>B - Discussão e votação do Relatório Final da Comissão, apresentado pelo Relator, Deputado Pompeo de Mattos</strong></p>"
+  },
+  {
+   "hora": "15:01",
    "sigla": "CCOM",
    "nome": "Comunicação",
    "tipo": "Votações"
   },
   {
-   "hora": "14:00",
+   "hora": "15:55",
    "sigla": "PL808514",
    "nome": "Código de Trânsito Brasileiro",
    "tipo": "Votações"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CMO",
-   "nome": "Comissão Mista de Orçamento",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CCULT",
-   "nome": "Cultura",
-   "tipo": "Audiência Pública: Plano Nacional de Políticas Culturais para os Povos Indígenas <p>Em atendimento ao Requerimento 83/2026</p><p>Coordenação: Deputada Célia Xakriabá</p><p></p><p>CONVIDADOS:</p><p></p><ul><li><p>Representante do Ministério da Cultura (MINC)&nbsp;</p></li><li><p>Karina Miranda da Gama, Diretora de Promoção da Diversidade Cultural na Secretaria de Cidadania e Diversidade Cultural do MINC&nbsp;</p></li><li><p>Eloy Terena, Ministro dos Povos Indígenas (MPI)</p></li><li><p>Karkaju Pataxó Cahu Lopes, Coordenador-Geral de Promoção a Políticas Culturais da Secretaria Nacional de Articulação e Promoção de Direitos Indígenas do MPI</p></li><li><p>Lucia Alberta Andrade Baré, Presidenta da Fundação Nacional dos Povos Indígenas (CONFIRMADA)</p></li><li><p>Iberê Guarani, consultor do PNPCPI no MinC</p></li><li><p>Daiara Tukano, Ex-Conselheira Nacional de Cultura representando os Povos Indígenas no MinC</p></li><li><p>Tupã Mirim Ju Yan Guarani - Coordenador de Promoção das Culturas Indígenas - Secretaria de Cidadania e Diversidade Cultural - MinC</p></li></ul><p></p><p>1) REPRESENTANTE DO MINISTÉRIO DA CULTURA</p><p></p><p>2) KARINA MIRANDA DA GAMA (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;Diretora de Promoção da Diversidade Cultural - Secretaria de Cidadania e Diversidade Cultural</p><p>&nbsp;&nbsp;&nbsp;Secretaria de Cidadania e Diversidade Cultural</p><p></p><p>3) KARKAJU PATAXÓ (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;COORDENADOR TÉCNICO DOS JOGOS INDÍGENAS PATAXÓ</p><p>&nbsp;&nbsp;&nbsp;JOGOS INDÍGENAS PATAXÓ</p><p></p><p>4) LUCIA ALBERTA ANDRADE DE OLIVEIRA (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;PRESIDENTE DA FUNAI</p><p>&nbsp;&nbsp;&nbsp;FUNDAÇÃO NACIONAL DOS POVOS INDÍGENAS (FUNAI)</p><p></p><p>5) DAIARA TUKANO (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;ARTISTA &nbsp;E ATIVISTA INDÍGENA</p><p>&nbsp;&nbsp;&nbsp;AUTÔNOMO</p><p></p><p>6) DANIEL IBERÊ (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;REPRESENTANTE DO POVO GUARANI MBYÁ</p><p></p><p>7) ELOY TERENA (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;MINISTRO DOS POVOS INDÍGENAS</p><p></p><p>8) TUPÃ MIRIM JU YAN GUARANI (a Confirmar)</p><p>&nbsp;&nbsp;&nbsp;COORD. PROMOÇÃO DAS CULT. INDÍGENAS - MINC</p><p></p>"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CEXEXPLO",
-   "nome": "Violência Sexual Infantojuvenil",
-   "tipo": "Audiência Pública: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil <p><strong>Tema</strong>: A rede de proteção à criança e ao adolescente durante a COP30 em Belém: avaliação das ações de prevenção e enfrentamento da exploração sexual infantojuvenil.</p><p></p><p><strong>Convidados</strong>:</p><p></p><p>PATRÍCIA DE FÁTIMA DE CARVALHO ARAÚJO, Coordenadora do Centro de Apoio Operacional da Infância e Juventude do Ministério Público do Estado do Pará – MPPA - (não confirmada)</p><p></p><p>LEILA NAZARÉ GONZAGA MACHADO, Secretária-Executiva da Comissão de Defesa da 1ª Infância, Criança e Adolescente da Assembleia Legislativa do Estado do Pará – ALEPA - (não confirmada)</p><p></p><p>NAYANA LORENA DA SILVA GOES, Oficial de Proteção do Fundo das Nações Unidas para a Infância (UNICEF) no Brasil - (confirmada)</p><p></p><p>MULLER MAIA VIEIRA, Conselheiro de Direito do Conselho Municipal dos Direitos da Criança e do Adolescente de Belém – COMDAC - (confirmado)</p><p></p><p>ALESSANDRO JOSUÉ DA CONCEIÇÃO, Conselheiro Tutelar do Conselho Municipal dos Direitos da Criança e do Adolescente de Belém – COMDAC - (confirmado)</p><p></p><p>CYNTHYA PORTO DOS SANTOS, Policial Rodoviário da Polícia Rodoviária Federal - (confirmada)</p><p></p><p>VALDECI ALVES DO NASCIMENTO, Policial Rodoviário da Polícia Rodoviária Federal - (confirmado)</p><p></p><p>PAULO HENRIQUE DE SOUZA, Policial Rodoviário da Polícia Rodoviária Federal - (confirmado)</p><p></p><p>(Requerimento nº 23/2026, de autoria do Dep. Fernando Rodolfo)</p>"
-  },
-  {
-   "hora": "14:30",
-   "sigla": "CEXCIRS",
-   "nome": "Enchentes do RS",
-   "tipo": "Audiência Pública e Deliberação: Avaliação geral dos impactos das enchentes no Rio Grande do Sul e balanço final das atividades da Comissão Externa <p><strong>A - Audiência Pública</strong><br><br><strong>Tema:</strong> Avaliação geral dos impactos das enchentes no Rio Grande do Sul e balanço final das atividades da Comissão Externa<br><br><strong>Convidados:</strong><br><br>Autoridades Federais;</p><p></p><p>Autoridades estaduais e locais;</p><p></p><p>Entidades representativas empresariais; e</p><p></p><p>Representantes da sociedade civil.</p><p><br><br><strong>B - Discussão e votação do Relatório Final da Comissão, apresentado pelo Relator, Deputado Pompeo de Mattos</strong></p><table style=\"min-width: 25px;\"><colgroup><col style=\"min-width: 25px;\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\" style=\"vertical-align: top; font-size: 16px;\"><p style=\"text-align: justify; margin: 0px; padding-left: 35.5px; text-indent: -35.5px;\"><span data-numero-item=\"\" style=\"display: inline-block; width: 35.5px; text-align: right;\">1 -&nbsp;</span><strong>RELATÓRIO Nº 1/2026</strong> - do Sr. Pompeo de Mattos - \"Relatório de Atividades de dezembro de 2026 da Comissão Externa sobre os Danos Causados pelas Enchentes do Rio Grande do Sul\"</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\" style=\"vertical-align: top; text-align: left; font-size: 16px; padding-left: 35.5px;\"><p style=\"margin: 0px;\">RELATOR: Deputado Pompeo de Mattos.</p></td></tr></tbody></table><p></p>"
   },
   {
    "hora": "16:00",
@@ -353,40 +335,34 @@
    "tipo": "Homenagem"
   },
   {
-   "hora": "16:00",
+   "hora": "16:03",
+   "sigla": "CVT",
+   "nome": "Viação e Transportes",
+   "tipo": "Audiência Pública: Dia Nacional das Locadoras de Veículos 1) CAMILA PILZ (Confirmada) Gerente de Projetos Secretaria Nacional de Trânsito - Ministério dos Transportes 2) LUIZ FELIPE NEMER (Confirmado) Presidente Federação Nacional das Empresas Locadoras de Veículos Automotores (FENALOC) 3) MARCO AURÉLIO GONÇALVES NAZARÉ (Confirmado) Presidente Associação Brasileira das Locadoras de Automóveis (ABLA) 4) PAULO MIGUEL JÚNIOR (Confirmado) Vice-Presidente Associação Brasileira das Locadoras de Automóveis (ABLA) e Confederação Nacional do Transporte (CNT) MINISTÉRIO DO TURISMO (não comparecerá)"
+  },
+  {
+   "hora": "16:03",
+   "sigla": "CDHMIR",
+   "nome": "Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Audiência Pública: Pacto nacional de prevenção aos feminicídios Requerimento n. 98/2026 Autora: Dep. Alice Portugal Convidados: 1) IVANA LEAL (a Confirmar) PRESIDENTA Conselho Nacional dos Direitos Humanos 2) ESTELA BEZERRA (Confirmada) Secretária Nacional de Enfrentamento a Violência contra as Mulheres Ministério das Mulheres 3) CACICA ALICE KEREXU TAKUA (Confirmada) Fundadora Centro de Referência Indígena do Rio Grande do Sul 4) IVANA FARINA (Confirmada) Procuradora de Justiça Procuradora do MP/GO 5) LÍVIA SANTANA (a Confirmar) Promotora de Justiça e coordenadora do Grupo de Atuação Especial de Proteção dos Direitos Humanos e Combate à Discriminação do Ministério Público do Estado da Bahia Ministério Público do Estado da Bahia 6) CLAUDIA RODRIGUES (Confirmada) Presidenta da União Brasileira de Mulheres do Estado de São Paulo e Conselheira do CNDH União Brasileira de Mulheres 7) MARCELA TIMOTEO (a Confirmar) Coordenadora do programa Equidade e inclusão do Tribunal de Contas da União Tribunal de Contas da União 8) CATARINA DALLAPICULA (a Confirmar) Professora da Faculdade de Políticas Públicas e Gestão de Negócios Universidade do Estado de Minas Gerais 9) JAQUELINE GOMES DE JESUS (Confirmada) Instituto Federal do Rio de Janeiro (IFRJ) e Fundação Oswaldo Cruz UFRJ e FIOCRUZ 10) CATARINA DALLAPICULA (Confirmada) PROFESSORA DA FACULDADE DE POLÍTICAS PÚBLICAS E GESTÃO DE NEGÓCIOS DA UNIVERSIDADE DO ESTADO DE MINAS GERAIS UNIVERSIDADE DO ESTADO DE MINAS GERAIS"
+  },
+  {
+   "hora": "16:04",
+   "sigla": "CME",
+   "nome": "Minas e Energia",
+   "tipo": "Audiência Pública: Proposta da ANEEL de enquadramento automático de consumidores de baixa tensão na \"Tarifa Hora Certa\" e seus impactos econômicos <p>Em atendimento ao Req. 75/2026 de autoria do Dep. Luiz Gastão.<br><br>Participantes:</p><p></p><ol><li><p>1. Leandro Caixeta, Superintendente de Gestão Tarifária e Regulação Econômica da Agência Nacional de Energia Elétrica – ANEEL; (CONFIRMADO)</p></li></ol><p></p><ol start=\"2\"><li><p>2. Isaac Pinto Averbuch, Coordenador-Geral da Coordenação Geral de Ambiente Regulado e Tarifas de Energia Elétrica da Secretaria Nacional de Energia Elétrica do Ministério de Minas e Energia – MME; (CONFIRMADO)</p></li></ol><p></p><ol start=\"3\"><li><p>3. Bernard Fernades Kusel, Especialista de Análise da Operação do Operador Nacional do Sistema Elétrico – ONS (CONFIRMADO);</p></li></ol><p></p><p></p><ol start=\"4\"><li><p>4. <span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Onofre Neto, Assessor Regulatório d</span>a Associação Brasileira de Distribuidores de Energia Elétrica – ABRADEE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"5\"><li><p>5. Paulo Pedrosa, Presidente da Associação Brasileira de Grandes Consumidores Industriais de Energia e de Consumidores Livres – ABRACE Energia; (CONFIRMADO)</p></li></ol><p></p><ol start=\"6\"><li><p>6. Arlene Mareca, Representante do Conselho Nacional de Consumidores de Energia Elétrica - CONACEN (CONFIRMADA);</p></li></ol><p></p><ol start=\"7\"><li><p>7. Luiz Eduardo Barata, Presidente da Frente Nacional dos Consumidores de Energia - FNCE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"8\"><li><p>8. Carlos Faria, Presidente da Associação Nacional dos Consumidores de Energia– ANACE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"9\"><li><p>9. Jordana Gabriel Sara Girardello, Assessora Técnica da Confederação da Agricultura e Pecuária do Brasil - CNA; (CONFIRMADA)</p></li></ol><p></p><ol start=\"10\"><li><p>10. Thales Furtado, Presidente da Associação Brasileira de Bares e Restaurantes do Distrito Federal - ABRASEL; (CONFIRMADO)</p></li></ol><p></p><ol start=\"11\"><li><p>11. <span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Huilder Magno, </span>Representante da Associação Brasileira da Indústria de Hotéis - ABIH Nacional; (CONFIRMADO)</p></li></ol><p></p><ol start=\"12\"><li><p>12. Representante da Associação Brasileira das Academias - ACAD Brasil;</p></li></ol><p></p><ol start=\"13\"><li><p>13. Bárbara Rubim, Presidente da Associação Brasileira de Energia Solar Fotovoltaica– ABSOLAR; (CONFIRMADA)</p></li></ol><p></p><ol start=\"14\"><li><p>14. Lucas Melo de Oliveira, Representante da Associação Nacional do Movimento Solar Livre - MSL; (CONFIRMADO);</p></li></ol><p></p><ol start=\"15\"><li><p>15. Rose Santos, Presidente Executiva da Associação Brasileira de Recursos Energéticos Distribuídos - RED; (CONFIRMADA)</p></li></ol><p></p><ol start=\"16\"><li><p>16. Heber Galarce, Presidente do Instituto Nacional de Energia Limpa - INEL; (CONFIRMADO)</p></li></ol><p></p><ol start=\"17\"><li><p>17. Marisete Pereira, Presidente Executiva da Associação Brasileira das Empresas Geradoras de Energia Elétrica – ABRAGE; (CONFIRMADA)</p></li></ol><p></p><ol start=\"18\"><li><p>18. Rui Guilherme Altieri Silva, Diretor Presidente da Associação Brasileira dos Produtores Independentes de Energia Elétrica – APINE; (CONFIRMADO)</p></li></ol><p></p><p></p><ol start=\"19\"><li><p>19. <span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Daniel Pina, Diretor de Economia </span>da Associação Brasileira dos Investidores em Autoprodução de Energia – ABIAPE; (CONFIRMADO)</p><p></p></li></ol><ol start=\"20\"><li><p><span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">20. </span>Elbia Gannoum, Presidente Executiva da Associação Brasileira de Energia Eólica - ABEEólica (CONFIRMADA);</p></li></ol><p></p><ol start=\"21\"><li><p>21. Fábio Lima, Diretor Executivo da Associação Brasileira de Soluções de Armazenamento de Energia – ABSAE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"21\"><li><p>22. Representante da Associação Brasileira do Veículo Elétrico - ABVE;</p></li></ol><p><br><br></p><p></p>"
+  },
+  {
+   "hora": "16:19",
    "sigla": "CDE",
    "nome": "Desenvolvimento Econômico",
    "tipo": "Audiência Pública"
   },
   {
-   "hora": "16:00",
-   "sigla": "CVT",
-   "nome": "Viação e Transportes",
-   "tipo": "Audiência Pública: Dia Nacional das Locadoras de Veículos 1) ADRUALDO DE LIMA CATÃO (a Confirmar) Secretário Nacional de Trânsito Secretaria Nacional de Trânsito (Senatran) do Ministério dos Transportes 2) (a Confirmar) Representante Ministério do Turismo 3) PAULO MIGUEL JÚNIOR (Confirmado) Vice-Presidente Associação Brasileira das Locadoras de Automóveis (ABLA) e Confederação Nacional do Transporte (CNT) 4) LUIZ FELIPE NEMER (Confirmado) Presidente Federação Nacional das Empresas Locadoras de Veículos Automotores – FENALOC"
-  },
-  {
-   "hora": "16:00",
-   "sigla": "CME",
-   "nome": "Minas e Energia",
-   "tipo": "Audiência Pública: Proposta da ANEEL de enquadramento automático de consumidores de baixa tensão na \"Tarifa Hora Certa\" e seus impactos econômicos <p>Em atendimento ao Req. 75/2026 de autoria do Dep. Luiz Gastão.<br><br>Participantes:</p><p></p><ol><li><p>Isaac Pinto Averbuch, Coordenador-Geral da Coordenação Geral de Ambiente Regulado e Tarifas de Energia Elétrica da Secretaria Nacional de Energia Elétrica do Ministério de Minas e Energia – MME; (CONFIRMADO)</p></li></ol><p></p><ol start=\"2\"><li><p>Leandro Caixeta, Superintendente de Gestão Tarifária e Regulação Econômica da Agência Nacional de Energia Elétrica – ANEEL; (CONFIRMADO)</p></li></ol><p></p><ol start=\"3\"><li><p>3. Jordana Gabriel Sara Girardello, Assessora Técnica da Confederação da Agricultura e Pecuária do Brasil - CNA; (CONFIRMADA)</p></li></ol><p></p><ol start=\"4\"><li><p>4. <span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Onofre Neto, Assessor Regulatório d</span>a Associação Brasileira de Distribuidores de Energia Elétrica – ABRADEE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"5\"><li><p>5. Representante do Conselho Nacional de Consumidores de Energia Elétrica - CONACEN;</p></li></ol><p></p><ol start=\"6\"><li><p>6. Representante da Associação Brasileira de Bares e Restaurantes - ABRASEL;</p></li></ol><p></p><ol start=\"7\"><li><p>7. Lucas Melo de Oliveira, Representante da Associação Nacional do Movimento Solar Livre - MSL; (CONFIRMADO)</p></li></ol><p></p><ol start=\"8\"><li><p>8. Representante da Associação Brasileira das Academias - ACAD Brasil;</p></li></ol><p></p><ol start=\"9\"><li><p>9. <span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Huilder Magno, </span>Representante da Associação Brasileira da Indústria de Hotéis - ABIH Nacional; (CONFIRMADO)</p></li></ol><p></p><ol start=\"10\"><li><p>10. Representante da Associação Brasileira do Veículo Elétrico - ABVE;</p></li></ol><p></p><ol start=\"11\"><li><p>11. Heber Galarce, Presidente do Instituto Nacional de Energia Limpa - INEL; (CONFIRMADO)</p></li></ol><p></p><ol start=\"12\"><li><p>12. Rose Santos, Presidente Executiva da Associação Brasileira de Recursos Energéticos Distribuídos - RED; (CONFIRMADA)</p></li></ol><p></p><ol start=\"13\"><li><p>13. Luiz Eduardo Barata, Presidente da Frente Nacional dos Consumidores de Energia - FNCE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"14\"><li><p>14. Bárbara Rubim, Presidente da Associação Brasileira de Energia Solar Fotovoltaica– ABSOLAR; (CONFIRMADA)</p></li></ol><p></p><ol start=\"15\"><li><p>15. Paulo Pedrosa, Presidente da Associação Brasileira de Grandes Consumidores Industriais de Energia e de Consumidores Livres – ABRACE Energia; (CONFIRMADO)</p></li></ol><p></p><ol start=\"16\"><li><p>16. Representante da Associação Nacional dos Consumidores de Energia– ANACE;</p></li></ol><p></p><ol start=\"17\"><li><p>17. Fábio Lima, Diretor Executivo da Associação Brasileira de Soluções de Armazenamento de Energia – ABSAE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"18\"><li><p>18. Marisete Pereira, Presidente Executiva da Associação Brasileira das Empresas Geradoras de Energia Elétrica – ABRAGE; (CONFIRMADA)</p></li></ol><p></p><ol start=\"19\"><li><p>19. Rui Guilherme Altieri Silva, Diretor Presidente da Associação Brasileira dos Produtores Independentes de Energia Elétrica – APINE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"20\"><li><p><span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Daniel Pina, </span><span style=\"font-size: 12pt; font-family: Aptos, sans-serif;\">Diretor de Economia </span>da Associação Brasileira dos Investidores em Autoprodução de Energia – ABIAPE; (CONFIRMADO)</p></li></ol><p></p><ol start=\"21\"><li><p>21. Representante do Operador Nacional do Sistema Elétrico – ONS.<br><br></p></li></ol><p></p>"
-  },
-  {
-   "hora": "16:00",
-   "sigla": "CDHMIR",
-   "nome": "Direitos Humanos, Minorias e Igualdade Racial",
-   "tipo": "Audiência Pública: Pacto nacional de prevenção aos feminicídios Requerimento n. 98/2026 Autora: Dep. Alice Portugal Convidados: 1) IVANA LEAL (a Confirmar) PRESIDENTA Conselho Nacional dos Direitos Humanos 2) ESTELA BEZERRA (Confirmada) Secretária Nacional de Enfrentamento a Violência contra as Mulheres Ministério das Mulheres 3) CACICA ALICE KEREXU TAKUA (Confirmada) Fundadora Centro de Referência Indígena do Rio Grande do Sul 4) IVANA FARINA (Confirmada) Procuradora de Justiça Procuradora do MP/GO 5) LÍVIA SANTANA (a Confirmar) Promotora de Justiça e coordenadora do Grupo de Atuação Especial de Proteção dos Direitos Humanos e Combate à Discriminação do Ministério Público do Estado da Bahia Ministério Público do Estado da Bahia 6) CLAUDIA RODRIGUES (a Confirmar) Presidenta da União Brasileira de Mulheres do Estado de São Paulo e Conselheira do CNDH União Brasileira de Mulheres 7) MARCELA TIMOTEO (a Confirmar) Coordenadora do programa Equidade e inclusão do Tribunal de Contas da União Tribunal de Contas da União 8) CATARINA DALLAPICULA (a Confirmar) Professora da Faculdade de Políticas Públicas e Gestão de Negócios Universidade do Estado de Minas Gerais 9) JAQUELINE GOMES DE JESUS (Confirmada) Instituto Federal do Rio de Janeiro (IFRJ) e Fundação Oswaldo Cruz UFRJ e FIOCRUZ"
-  },
-  {
-   "hora": "17:00",
+   "hora": "17:21",
    "sigla": "CSAUDE",
    "nome": "Saúde",
-   "tipo": "Audiência Pública: Implementação da Rede Nacional de Hospitais e Serviços Inteligentes do SUS REQ 52/2026, da Dep. Flávia Morais (PDT-GO) 1) GILIATE CARDOSO NETO (Confirmado) Diretor de tecnologia da informação e saúde digital Empresa Brasileira de Serviços Hospitalares (Ebserh); Convidados a confirmar: Representante do Novo Banco de Desenvolvimento (NBD/BRICS); Representante do Ministério da Educação; Representante do Ministério da Saúde. Não comparecerão: Conselho Nacional de Saúde (CNS)."
-  },
-  {
-   "hora": "18:00",
-   "sigla": "CMO",
-   "nome": "Comissão Mista de Orçamento",
-   "tipo": "Votações"
+   "tipo": "Audiência Pública: Implementação da Rede Nacional de Hospitais e Serviços Inteligentes do SUS REQ 52/2026, da Dep. Flávia Morais (PDT-GO) 1) GILIATE CARDOSO NETO (Confirmado) Diretor de tecnologia da informação e saúde digital Ministério da Educação (MEC) | Empresa Brasileira de Serviços Hospitalares (HU Brasil) 2) AGUINALDO BARBIERI (Confirmado) Diretor-Geral do Escritório Regional das Américas Novo Banco de Desenvolvimento (NBD/BRICS) 3) ALEXANDRE TAKAHASHI (Confirmado) Profissional Sênior Novo Banco de Desenvolvimento (NBD/BRICS) 4) PAULO EDUARDO SELLERA (Confirmado) Secretário Adjunto da Secretaria de Informação e Saúde Digital Ministério da Saúde (MS) 5) ALINE COSTA (Confirmada) Diretora do Departamento de Cooperação Técnica, Inovação e Desenvolvimento em Saúde Ministério da Saúde (MS) 6) FERNANDO AUGUSTO FIGUEIRA (Confirmado) Diretor do Departamento de Atenção Hospitalar, Domiciliar e de Urgência Ministério da Saúde (MS) Não comparecerão: Representante do Conselho Nacional de Saúde (CNS)"
   }
  ],
  "senado_plen": [
@@ -396,6 +372,10 @@
    "casa": "SF",
    "itens": [
     {
+     "id": "PRS 63/2026",
+     "ementa": "Autoriza a contratação de operação de crédito externo no valor de até EUR 200.000.000,00 (duzentos milhões de euros), de principal, entre a República Federativa do Brasil, de interesse do Ministério das Cidades, e o KfW Entwicklungsbank, cujos recursos destinam-se para o financiamento do Programa de Apoio Financeiro Setorial - Estruturação da Mobilidade Urbana Sustentável no Brasil (P-MUS)."
+    },
+    {
      "id": "PLP 80/2026",
      "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País."
     },
@@ -404,16 +384,36 @@
      "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências."
     },
     {
+     "id": "PRS 64/2026",
+     "ementa": "Autoriza a República Federativa do Brasil a celebrar Acordo de Reescalonamento de Dívida com a República de Gana, relativo a créditos oficiais brasileiros à exportação, no valor nominal de até US$ 74.845.752,47 (setenta e quatro milhões, oitocentos e quarenta e cinco mil, setecentos e cinquenta e dois dólares dos Estados Unidos da América e quarenta e sete centavos)."
+    },
+    {
      "id": "PL 6047/2026",
      "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará."
+    },
+    {
+     "id": "PRS 66/2026",
+     "ementa": "Autoriza o Estado de Goiás a contratar operação de crédito externo, com garantia da República Federativa do Brasil, com o Banco Interamericano de Desenvolvimento (BID), no valor de US$ 90.366.254,00 (noventa milhões, trezentos e sessenta e seis mil, duzentos e cinquenta e quatro dólares dos Estados Unidos da América)."
     },
     {
      "id": "PL 2331/2022 (Substitutivo-CD)",
      "ementa": "Dispõe sobre os serviços de streaming audiovisual; altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e as Leis nºs 11.437, de 28 de dezembro de 2006, e 12.485, de 12 de setembro de 2011; e dá outras providências."
     },
     {
+     "id": "PRS 71/2026",
+     "ementa": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor de US$ 52.875.000,00 (cinquenta e dois milhões, oitocentos e setenta e cinco mil dólares dos Estados Unidos da América) entre o Governo do Estado do Maranhão e o Banco Interamericano de Desenvolvimento - BID, cujos recursos destinam-se para o financiamento do Projeto de Modernização da Gestão Fiscal do Estado do Maranhão - PROFISCO III MA."
+    },
+    {
      "id": "PL 2143/2025 (Substitutivo-CD)",
      "ementa": "Altera a Lei nº 9.456, de 25 de abril de 1997, para aumentar o prazo de vigência do direito de proteção de novas cultivares, e dá outras providências."
+    },
+    {
+     "id": "PRS 76/2026",
+     "ementa": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) e o redutor a ser aplicado sobre as alíquotas da CBS nas operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações, para o exercício de 2027."
+    },
+    {
+     "id": "PEC 26/2026",
+     "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências."
     },
     {
      "id": "PL 3984/2025",
@@ -435,13 +435,13 @@
    "hora": "09:00",
    "sigla": "CCJ",
    "nome": "Constituição, Justiça e Cidadania",
-   "tipo": "Votações (8 itens)"
+   "tipo": "Votações (15 itens)"
   },
   {
    "hora": "09:00",
    "sigla": "CAS",
    "nome": "Assuntos Sociais",
-   "tipo": "Votações (10 itens)"
+   "tipo": "Votações (20 itens)"
   },
   {
    "hora": "10:00",
@@ -453,7 +453,7 @@
    "hora": "10:30",
    "sigla": "CE",
    "nome": "Educação e Cultura",
-   "tipo": "Votações (10 itens)"
+   "tipo": "Votações (12 itens)"
   },
   {
    "hora": "10:30",
@@ -465,7 +465,7 @@
    "hora": "11:00",
    "sigla": "CDH",
    "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Votações (14 itens)"
+   "tipo": "Votações (18 itens)"
   },
   {
    "hora": "11:00",
@@ -483,7 +483,7 @@
    "hora": "14:00",
    "sigla": "CSP",
    "nome": "Segurança Pública",
-   "tipo": "Votações (12 itens)"
+   "tipo": "Votações (15 itens)"
   },
   {
    "hora": "14:00",
@@ -495,7 +495,7 @@
    "hora": "14:10",
    "sigla": "CRA",
    "nome": "Agricultura e Reforma Agrária",
-   "tipo": "Votações (8 itens)"
+   "tipo": "Votações (13 itens)"
   },
   {
    "hora": "14:30",

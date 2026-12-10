@@ -1,0 +1,755 @@
+1
+00:00:00,102 --> 00:00:03,326
+Se a dívida do país crescer, o governo vai ter que
+
+2
+00:00:03,326 --> 00:00:05,842
+cortar gastos de forma automática.
+
+3
+00:00:05,842 --> 00:00:08,842
+É isso que o Senado volta a votar hoje, às dez da
+
+4
+00:00:08,842 --> 00:00:11,289
+manhã, na PEC do ajuste fiscal.
+
+5
+00:00:11,289 --> 00:00:14,526
+O texto limita as despesas, corta trinta por cento
+
+6
+00:00:14,526 --> 00:00:17,960
+do Fundo Eleitoral e reduz as emendas parlamentares.
+
+7
+00:00:17,960 --> 00:00:20,986
+Fica até o final que eu explico o que pode ser cortado
+
+8
+00:00:20,986 --> 00:00:23,015
+e o que ficou de fora.
+
+9
+00:00:23,568 --> 00:00:24,792
+Antes de começar:
+
+10
+00:00:24,792 --> 00:00:27,621
+se esse assunto te interessa, deixa o seu like,
+
+11
+00:00:27,621 --> 00:00:30,700
+se inscreve no canal e ativa o sininho pra não perder
+
+12
+00:00:30,700 --> 00:00:31,847
+os próximos.
+
+13
+00:00:31,847 --> 00:00:33,881
+Agora, vamos lá!
+
+14
+00:00:34,434 --> 00:00:37,526
+Eu sou a Lupa, do Legiscópio, e neste vídeo você
+
+15
+00:00:37,526 --> 00:00:40,421
+vai entender como funciona o gatilho da dívida,
+
+16
+00:00:40,421 --> 00:00:43,039
+o que muda no Orçamento e quais são os próximos
+
+17
+00:00:43,039 --> 00:00:45,683
+passos até a proposta valer.
+
+18
+00:00:46,236 --> 00:00:49,052
+A proposta é a PEC vinte e seis de dois mil e vinte
+
+19
+00:00:49,052 --> 00:00:49,857
+e seis.
+
+20
+00:00:49,857 --> 00:00:53,094
+PEC quer dizer proposta de emenda à Constituição.
+
+21
+00:00:53,094 --> 00:00:56,370
+Ela foi apresentada no Senado na terça-feira, oito
+
+22
+00:00:56,370 --> 00:01:00,068
+de dezembro, com a assinatura de vinte e sete senadores.
+
+23
+00:01:00,068 --> 00:01:03,383
+É a parte de gastos da segunda etapa do ajuste fiscal
+
+24
+00:01:03,383 --> 00:01:04,370
+do governo.
+
+25
+00:01:04,370 --> 00:01:07,910
+A parte de arrecadação, com a taxa das grandes plataformas
+
+26
+00:01:07,910 --> 00:01:10,936
+digitais, é um projeto de lei que a Câmara aprovou
+
+27
+00:01:10,936 --> 00:01:12,989
+na noite de quarta.
+
+28
+00:01:13,542 --> 00:01:16,397
+Na quarta-feira, o Plenário do Senado aprovou um
+
+29
+00:01:16,397 --> 00:01:19,476
+calendário especial, que permite votar a PEC sem
+
+30
+00:01:19,476 --> 00:01:21,466
+cumprir os prazos normais.
+
+31
+00:01:21,466 --> 00:01:24,045
+O placar foi de cinquenta e dois votos a vinte e
+
+32
+00:01:24,045 --> 00:01:24,782
+três.
+
+33
+00:01:24,782 --> 00:01:28,374
+Depois vieram quase cinco horas de debate, e a sessão
+
+34
+00:01:28,374 --> 00:01:31,716
+foi suspensa de madrugada, num impasse sobre mudanças
+
+35
+00:01:31,716 --> 00:01:33,527
+de última hora.
+
+36
+00:01:34,080 --> 00:01:36,570
+Com esses números, fizemos uma conta.
+
+37
+00:01:36,570 --> 00:01:39,359
+Os cinquenta e dois votos são sessenta e nove vírgula
+
+38
+00:01:39,359 --> 00:01:41,280
+três por cento de quem votou.
+
+39
+00:01:41,280 --> 00:01:44,320
+Para aprovar uma PEC, o Senado precisa de pelo menos
+
+40
+00:01:44,320 --> 00:01:47,188
+quarenta e nove votos, três quintos dos oitenta
+
+41
+00:01:47,188 --> 00:01:49,477
+e um senadores, em dois turnos.
+
+42
+00:01:49,477 --> 00:01:52,425
+O calendário teve três votos a mais que isso.
+
+43
+00:01:52,425 --> 00:01:53,570
+Mas atenção:
+
+44
+00:01:53,570 --> 00:01:55,530
+aquilo era só um requerimento.
+
+45
+00:01:55,530 --> 00:01:58,306
+A PEC em si ainda precisa ser votada.
+
+46
+00:01:58,306 --> 00:02:00,929
+É um cálculo do Legiscópio.
+
+47
+00:02:01,482 --> 00:02:03,403
+Agora, o coração da proposta:
+
+48
+00:02:03,403 --> 00:02:04,327
+o gatilho.
+
+49
+00:02:04,327 --> 00:02:05,577
+Funciona assim.
+
+50
+00:02:05,577 --> 00:02:08,498
+Primeiro, o Banco Central mede se a dívida bruta
+
+51
+00:02:08,498 --> 00:02:11,485
+do governo cresceu em relação ao PIB, que é tudo
+
+52
+00:02:11,485 --> 00:02:12,932
+o que o país produz.
+
+53
+00:02:12,932 --> 00:02:15,406
+Se cresceu, o gatilho é acionado.
+
+54
+00:02:15,406 --> 00:02:18,748
+E aí entram regras automáticas para segurar os gastos
+
+55
+00:02:18,748 --> 00:02:20,483
+no Orçamento.
+
+56
+00:02:21,036 --> 00:02:23,026
+A primeira regra é um limite.
+
+57
+00:02:23,026 --> 00:02:26,355
+Com o gatilho ligado, as despesas do Executivo sujeitas
+
+58
+00:02:26,355 --> 00:02:29,447
+ao arcabouço fiscal só podem crescer menos de um
+
+59
+00:02:29,447 --> 00:02:32,118
+vírgula oito por cento acima da inflação.
+
+60
+00:02:32,118 --> 00:02:35,249
+Pela regra atual, a Lei Complementar duzentos, de
+
+61
+00:02:35,249 --> 00:02:38,355
+dois mil e vinte e três, esse crescimento pode chegar,
+
+62
+00:02:38,355 --> 00:02:41,526
+em geral, a dois vírgula cinco por cento ao ano.
+
+63
+00:02:41,526 --> 00:02:44,697
+No texto do relator, o limite vale para todos os
+
+64
+00:02:44,697 --> 00:02:46,253
+Poderes.
+
+65
+00:02:46,806 --> 00:02:49,098
+A segunda regra são os cortes.
+
+66
+00:02:49,098 --> 00:02:52,296
+Com o gatilho ligado, caem trinta por cento as despesas
+
+67
+00:02:52,296 --> 00:02:55,335
+de custeio administrativo, que são os gastos para
+
+68
+00:02:55,335 --> 00:02:57,204
+manter a máquina funcionando.
+
+69
+00:02:57,204 --> 00:02:59,782
+Saúde e educação ficam de fora.
+
+70
+00:02:59,782 --> 00:03:02,704
+O Fundo Eleitoral, que financia as campanhas, também
+
+71
+00:03:02,704 --> 00:03:04,335
+perde trinta por cento.
+
+72
+00:03:04,335 --> 00:03:07,282
+Segundo o jornal A Tarde, esse fundo distribuiu
+
+73
+00:03:07,282 --> 00:03:10,125
+quase cinco bilhões de reais nas eleições deste
+
+74
+00:03:10,125 --> 00:03:11,328
+ano.
+
+75
+00:03:11,880 --> 00:03:15,275
+As emendas parlamentares, a parte do Orçamento indicada
+
+76
+00:03:15,275 --> 00:03:18,922
+por deputados e senadores, tiveram a maior mudança.
+
+77
+00:03:18,922 --> 00:03:21,764
+O texto original cortava trinta por cento.
+
+78
+00:03:21,764 --> 00:03:23,817
+O relator baixou para dez.
+
+79
+00:03:23,817 --> 00:03:26,738
+Segundo o Metrópoles, a economia estimada em dois
+
+80
+00:03:26,738 --> 00:03:30,028
+mil e vinte e sete, se o gatilho for acionado, caiu
+
+81
+00:03:30,028 --> 00:03:33,278
+de dezessete bilhões para cinco vírgula sete bilhões
+
+82
+00:03:33,278 --> 00:03:34,866
+de reais.
+
+83
+00:03:35,418 --> 00:03:37,776
+O relator fez outras mudanças.
+
+84
+00:03:37,776 --> 00:03:40,566
+Ele incluiu os gastos com pessoal no gatilho:
+
+85
+00:03:40,566 --> 00:03:43,789
+quando ele estiver ligado, cada Poder só pode aumentar
+
+86
+00:03:43,789 --> 00:03:45,658
+essa despesa pela inflação.
+
+87
+00:03:45,658 --> 00:03:48,881
+E o Fundo Partidário, que mantém os partidos funcionando,
+
+88
+00:03:48,881 --> 00:03:50,802
+saiu da lista de cortes.
+
+89
+00:03:50,802 --> 00:03:53,652
+Só o Fundo Eleitoral continua.
+
+90
+00:03:54,204 --> 00:03:57,220
+Há ainda regras que valem até dois mil e trinta.
+
+91
+00:03:57,220 --> 00:04:00,194
+Fica proibido criar novas vinculações de receita
+
+92
+00:04:00,194 --> 00:04:03,825
+e novos pisos de gastos, ou seja, novos percentuais
+
+93
+00:04:03,825 --> 00:04:05,707
+obrigatórios de despesa.
+
+94
+00:04:05,707 --> 00:04:08,509
+O texto também cria um programa contra fraudes e
+
+95
+00:04:08,509 --> 00:04:11,746
+pagamentos indevidos em benefícios, e muda regras
+
+96
+00:04:11,746 --> 00:04:15,154
+de precatórios, que são dívidas do governo reconhecidas
+
+97
+00:04:15,154 --> 00:04:16,950
+pela Justiça.
+
+98
+00:04:17,502 --> 00:04:20,818
+A maior polêmica da madrugada foi o Fundeb, o fundo
+
+99
+00:04:20,818 --> 00:04:22,900
+que financia a educação básica.
+
+100
+00:04:22,900 --> 00:04:26,505
+O texto permitia usar até dez por cento da complementação
+
+101
+00:04:26,505 --> 00:04:29,334
+da União para merenda e transporte escolar.
+
+102
+00:04:29,334 --> 00:04:32,386
+Senadores críticos disseram que isso tiraria cerca
+
+103
+00:04:32,386 --> 00:04:35,492
+de sete bilhões de reais por ano, principalmente
+
+104
+00:04:35,492 --> 00:04:37,228
+do Norte e do Nordeste.
+
+105
+00:04:37,228 --> 00:04:40,281
+Depois de mais de uma hora de negociação, a base
+
+106
+00:04:40,281 --> 00:04:43,373
+do governo aceitou tirar essa regra e tratar o tema
+
+107
+00:04:43,373 --> 00:04:45,264
+em outro texto.
+
+108
+00:04:45,816 --> 00:04:48,882
+O texto do relator também trouxe temas fora da área
+
+109
+00:04:48,882 --> 00:04:49,687
+fiscal.
+
+110
+00:04:49,687 --> 00:04:52,687
+Uma das mudanças permite o financiamento de campanhas
+
+111
+00:04:52,687 --> 00:04:55,687
+por doações de empresas, por sugestão do presidente
+
+112
+00:04:55,687 --> 00:04:56,635
+do Senado.
+
+113
+00:04:56,635 --> 00:04:59,371
+Outra inclui regras sobre jornada de trabalho e
+
+114
+00:04:59,371 --> 00:05:00,779
+descanso semanal.
+
+115
+00:05:00,779 --> 00:05:03,490
+Há ainda medidas sobre transparência de salários
+
+116
+00:05:03,490 --> 00:05:06,642
+no serviço público e supersalários.
+
+117
+00:05:07,194 --> 00:05:10,694
+Sobre os valores, antes das negociações no Congresso,
+
+118
+00:05:10,694 --> 00:05:13,576
+o governo estimava uma economia de setenta e oito
+
+119
+00:05:13,576 --> 00:05:16,760
+vírgula quatro bilhões de reais por ano com as medidas
+
+120
+00:05:16,760 --> 00:05:17,776
+de gastos.
+
+121
+00:05:17,776 --> 00:05:21,039
+Somando o primeiro ajuste, já sancionado, e o projeto
+
+122
+00:05:21,039 --> 00:05:24,407
+de arrecadação, o governo projeta um impacto acima
+
+123
+00:05:24,407 --> 00:05:26,947
+de seiscentos e quarenta bilhões entre dois mil
+
+124
+00:05:26,947 --> 00:05:29,013
+e vinte e sete e dois mil e trinta.
+
+125
+00:05:29,013 --> 00:05:32,342
+São estimativas do governo, e mudanças como o corte
+
+126
+00:05:32,342 --> 00:05:36,444
+menor nas emendas já reduzem parte desses valores.
+
+127
+00:05:36,996 --> 00:05:38,880
+O que está em jogo para você.
+
+128
+00:05:38,880 --> 00:05:41,946
+Se o Senado aprovar, a regra do gatilho avança para
+
+129
+00:05:41,946 --> 00:05:42,775
+a Câmara.
+
+130
+00:05:42,775 --> 00:05:45,736
+E, se entrar na Constituição, os cortes passam a
+
+131
+00:05:45,736 --> 00:05:48,328
+ser automáticos sempre que a dívida subir.
+
+132
+00:05:48,328 --> 00:05:51,499
+Se não aprovar, continua valendo o arcabouço fiscal
+
+133
+00:05:51,499 --> 00:05:54,801
+atual, sem esses cortes automáticos em custeio,
+
+134
+00:05:54,801 --> 00:05:57,294
+emendas e Fundo Eleitoral.
+
+135
+00:05:57,846 --> 00:06:00,583
+Quem defende a PEC, como o relator e senadores da
+
+136
+00:06:00,583 --> 00:06:03,688
+base do governo, diz que ela ajusta os gastos às
+
+137
+00:06:03,688 --> 00:06:07,230
+necessidades, melhora a governança e divide o esforço
+
+138
+00:06:07,230 --> 00:06:10,270
+fiscal entre vários Poderes, inclusive o próprio
+
+139
+00:06:10,270 --> 00:06:14,640
+Congresso, com cortes nas emendas e no Fundo Eleitoral.
+
+140
+00:06:15,192 --> 00:06:17,774
+Quem critica aponta outros problemas.
+
+141
+00:06:17,774 --> 00:06:20,642
+O líder da oposição reclamou do pouco tempo para
+
+142
+00:06:20,642 --> 00:06:23,800
+debater uma mudança na Constituição, apresentada
+
+143
+00:06:23,800 --> 00:06:26,997
+na véspera e sem passar pela Comissão de Constituição
+
+144
+00:06:26,997 --> 00:06:27,971
+e Justiça.
+
+145
+00:06:27,971 --> 00:06:31,129
+Outros senadores dizem que o governo foca em arrecadar
+
+146
+00:06:31,129 --> 00:06:32,379
+em vez de cortar.
+
+147
+00:06:32,379 --> 00:06:35,247
+E há quem rejeite limites aos repasses para estados
+
+148
+00:06:35,247 --> 00:06:37,170
+e municípios.
+
+149
+00:06:37,722 --> 00:06:40,304
+Entre economistas, as visões variam.
+
+150
+00:06:40,304 --> 00:06:43,264
+Leonardo Mendes, da Manchester Investimentos, vê
+
+151
+00:06:43,264 --> 00:06:46,185
+como principal mérito ligar o crescimento do Estado
+
+152
+00:06:46,185 --> 00:06:47,896
+à trajetória da dívida.
+
+153
+00:06:47,896 --> 00:06:51,014
+O economista José Luis Oreiro critica o teto de
+
+154
+00:06:51,014 --> 00:06:53,804
+um vírgula oito por cento e diz que ele espreme
+
+155
+00:06:53,804 --> 00:06:55,343
+o investimento público.
+
+156
+00:06:55,343 --> 00:06:58,672
+E Arnaldo Lima, da Polo Capital, elogia o foco na
+
+157
+00:06:58,672 --> 00:07:01,843
+dívida, mas diz que a PEC não deve ser tratada como
+
+158
+00:07:01,843 --> 00:07:03,924
+uma bala de prata.
+
+159
+00:07:04,476 --> 00:07:07,558
+Muita gente pensa que os cortes começam amanhã.
+
+160
+00:07:07,558 --> 00:07:08,821
+Não é bem assim.
+
+161
+00:07:08,821 --> 00:07:11,808
+Os cortes dependem de o gatilho ser acionado.
+
+162
+00:07:11,808 --> 00:07:15,031
+Pelo texto original, as medidas podem valer já no
+
+163
+00:07:15,031 --> 00:07:18,150
+Orçamento de dois mil e vinte e sete, com relatórios
+
+164
+00:07:18,150 --> 00:07:21,229
+sobre a redução de despesas a cada dois meses, a
+
+165
+00:07:21,229 --> 00:07:23,166
+partir de março.
+
+166
+00:07:23,718 --> 00:07:25,287
+Os próximos passos.
+
+167
+00:07:25,287 --> 00:07:29,129
+Hoje, o Senado vota o texto principal e dois destaques,
+
+168
+00:07:29,129 --> 00:07:32,194
+que são pedidos para votar trechos em separado.
+
+169
+00:07:32,194 --> 00:07:34,958
+São dois turnos, com pelo menos quarenta e nove
+
+170
+00:07:34,958 --> 00:07:36,405
+votos em cada um.
+
+171
+00:07:36,405 --> 00:07:39,523
+Se aprovar, a PEC vai à Câmara, onde precisa de
+
+172
+00:07:39,523 --> 00:07:42,997
+trezentos e oito votos, também em dois turnos.
+
+173
+00:07:42,997 --> 00:07:44,826
+PEC não passa por sanção:
+
+174
+00:07:44,826 --> 00:07:47,997
+se as duas Casas aprovarem o mesmo texto, o Congresso
+
+175
+00:07:47,997 --> 00:07:48,866
+promulga.
+
+176
+00:07:48,866 --> 00:07:52,200
+Se a Câmara mudar algo, volta ao Senado.
+
+177
+00:07:52,752 --> 00:07:56,373
+Antes de ir, siga o Legiscópio nas redes sociais.
+
+178
+00:07:56,373 --> 00:08:00,150
+No Instagram e no TikTok, a gente é @legiscopio.
+
+179
+00:08:00,150 --> 00:08:03,084
+E o aplicativo do Legiscópio já está disponível
+
+180
+00:08:03,084 --> 00:08:05,426
+para Android e iPhone, de graça:
+
+181
+00:08:05,426 --> 00:08:10,194
+é só acessar www.legiscopio.com.br/baixar.
+
+182
+00:08:10,746 --> 00:08:13,562
+As fontes deste vídeo, como a Agência Senado, a
+
+183
+00:08:13,562 --> 00:08:17,075
+página da PEC no Senado, a lei do arcabouço fiscal
+
+184
+00:08:17,075 --> 00:08:20,196
+e as reportagens citadas, estão na descrição.
+
+185
+00:08:20,196 --> 00:08:22,933
+Se este vídeo te ajudou, se inscreve no canal e
+
+186
+00:08:22,933 --> 00:08:26,104
+compartilha com quem quer entender o ajuste fiscal.
+
+187
+00:08:26,104 --> 00:08:29,420
+O Legiscópio é independente e gratuito, e você pode
+
+188
+00:08:29,420 --> 00:08:32,433
+apoiar em apoia.se/legiscopio.
+
+189
+00:08:32,433 --> 00:08:34,284
+Até a próxima!

@@ -1,0 +1,206 @@
+{
+ "data": "2026-12-10",
+ "camara_plen": [
+  {
+   "id_evento": 85715,
+   "hora": "11:00",
+   "tipo": "Sessão Deliberativa",
+   "itens": [
+    {
+     "id": "PEP 2/0",
+     "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
+    },
+    {
+     "id": "MSC 513/2026",
+     "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024"
+    },
+    {
+     "id": "MSC 878/2026",
+     "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026."
+    },
+    {
+     "id": "PL 8132/2014",
+     "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento."
+    },
+    {
+     "id": "PL 294/2015",
+     "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+    },
+    {
+     "id": "PL 3492/2019",
+     "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos."
+    },
+    {
+     "id": "PL 5389/2019",
+     "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências."
+    },
+    {
+     "id": "PL 2611/2021",
+     "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro."
+    },
+    {
+     "id": "PL 1922/2022",
+     "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências."
+    },
+    {
+     "id": "PL 896/2023",
+     "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia."
+    },
+    {
+     "id": "PL 2374/2023",
+     "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências."
+    },
+    {
+     "id": "PL 573/2024",
+     "ementa": "Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura."
+    },
+    {
+     "id": "PL 2616/2024",
+     "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos."
+    },
+    {
+     "id": "PL 657/2025",
+     "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial."
+    },
+    {
+     "id": "PL 2500/2025",
+     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
+    },
+    {
+     "id": "PL 5430/2025",
+     "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil."
+    },
+    {
+     "id": "PLP 226/2025",
+     "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências."
+    },
+    {
+     "id": "PRC 71/2025",
+     "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências"
+    },
+    {
+     "id": "PL 2427/2026",
+     "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+    },
+    {
+     "id": "PL 2493/2026",
+     "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica"
+    },
+    {
+     "id": "PL 3716/2026",
+     "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+    },
+    {
+     "id": "PL 5538/2026",
+     "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho)."
+    },
+    {
+     "id": "PLP 131/2026",
+     "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
+    },
+    {
+     "id": "PEC 287/2016",
+     "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+    }
+   ]
+  }
+ ],
+ "camara_com": [
+  {
+   "hora": "09:30",
+   "sigla": "CAPADR",
+   "nome": "Agropecuária",
+   "tipo": "Mesa Redonda: Crise da cacauicultura brasileira: desafios e soluções <p><u><strong>Convidados:</strong></u></p><p></p><p>Governador do Estado da Bahia,</p><p>1. Governador Jerônimo Rodrigues – PT/BA.</p><p></p><p>Deputados Federais:</p><p>2. Deputado Federal Félix Mendonça Júnior – PDT/BA, Presidente da Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca;</p><p>3. Deputado Federal Thiago Flores – União Brasil/RO;</p><p>4. Deputado Federal Henderson Pinto – União Brasil/PA;</p><p>5. Deputado Federal Evair de Melo – PL/ES;</p><p>6. Deputado Federal Márcio Marinho – Republicanos/BA;</p><p>7. Deputado Federal Zé Neto – PT/BA;</p><p>8. Deputada Federal Lídice da Mata – PSB/BA;</p><p>9. Deputado Federal Airton Faleiro – PT/PA;</p><p>10.Deputado Federal Raimundo Costa – PSD/BA.</p><p>11.Deputada Federal Coronel Fernanda – PL/MT</p><p>12.Deputado Federal José Medeiros – PL/MT</p><p></p><p>Deputados Estaduais e demais autoridades políticas:</p><p>13.Deputado Estadual Rosemberg Pinto – PT/BA;</p><p>14.Deputado Estadual Ângelo Almeida – PT/BA;</p><p>15.Deputado Estadual Osni Cardoso – PT/BA;</p><p>16.Léo de Neco – Avante/BA, deputado estadual eleito para a legislatura de 2027;</p><p></p><p>Especialistas e representantes do setor produtivo:</p><p>17.Paulo Peixinho – Professor e economista;</p><p>18.Ivan Costa – Projeto Cacau 500;</p><p>19.Dr. Paulo Albuquerque – Pesquisador da Comissão Executiva do Plano da Lavoura Cacaueira (CEPLAC), no Pará.</p><p></p><p>Representantes de órgãos e entidades:</p><p>20.Representante do Ministério da Agricultura e Pecuária (MAPA);</p><p>21.Representante do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), preferencialmente da Secretaria de Comércio Exterior;</p><p>22.Representante da Secretaria Especial da Receita Federal do Brasil (RFB);</p><p>23.Representante da Comissão Executiva do Plano da Lavoura Cacaueira (CEPLAC);</p><p>24.Representante do Instituto Chocolate, organizador do IV Encontro Nacional do Projeto Cacau 500;</p><p>25.Representante da Federação da Agricultura e Pecuária do Estado da Bahia (FAEB);</p><p>26.Representante de associações e entidades representativas dos produtores de cacau;</p><p>27.Representante de cooperativas de produtores de cacau;</p><p>28.Representante da Empresa Brasileira de Pesquisa Agropecuária (Embrapa);</p><p>29.Representante da indústria processadora de cacau;</p><p>30.Representante de entidades da agricultura familiar e de instituições de pesquisa e assistência técnica.</p><p>31.Representante do Consócio Ciapra</p><p>32.Representante do Consócio Litoral Sul</p><p>33.Representante do Consócio Mata Atlântico</p><p>34.Representante do Consócio Médio sudoeste</p><p>35.Representante do Consócio Amurc</p><p></p><p></p><p></p><p>(REQ 115/26, do dep. Félix Men</p>"
+  },
+  {
+   "hora": "09:30",
+   "sigla": "CN",
+   "nome": "CONGRESSO NACIONAL",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CFT",
+   "nome": "Finanças e Tributação",
+   "tipo": "Audiência Pública: Impactos das inovações normativas relativas a ativos virtuais no Brasil Convidados: 1) Banco Central do Brasil (Não virá) 2) Comissão de Valores Mobiliários - CVM 3) Regina Pedroso, Diretora-Executiva da Associação Brasileira das Empresas Tokenizadoras de Ativos e Blockchain - Abtoken (Confirmado) 4) Julia Rosin, Diretora-Presidente da Associação Brasileira de Criptoeconomia - Abcripto (Confirmado) 5) Fernando Marques Borges, Diretor-Executivo da Associação Brasileira de Câmbio - Abracam (Confirmado) 6) Rodrigo Saraiva Marinho, Diretor do Instituto Livre Mercado - ILM (Confirmado) 7) Guilherme Jameli, Coordenador-Geral de Articulação Institucional do Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional do Ministério da Justiça e Segurança Pública - MJSP (Confirmado) 8) Secretaria Especial da Receita Federal do Brasil - RFB (Não virá) 9) Ministério da Fazenda 10) Vitor Stevam Seriacopi, Membro da Comissão Especial de Direito Bancário do Conselho Federal da Ordem dos Advogados do Brasil - OAB (Confirmado) 11) Rodrigo Cavalcanti, Professor e Representante do Grupo de Estudos em Direito e Regulação Financeira da Universidade de Brasília - UnB (Confirmado) 12) Ministério Público Federal - MPF (Não virá) (REQ 63/2026 CFT, do deputado Murilo Galdino; REQ 70/2026 CFT, do deputado Kim Kataguiri; REQ 71/2026 CFT, do deputado Vinicius Carvalho)"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CAPADR",
+   "nome": "Agropecuária",
+   "tipo": "Audiência Pública: Preservação do Galo Mura como patrimônio cultural brasileiro <p>1) NATALIE BONATO MÊS (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Criadora de aves Mura</p><p></p><p>2) ANDERSON DE SOUZA AVELINO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Zootecnista especialista em aves Mura</p><p></p><p>3) DANILO DE OLIVEIRA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Médico veterinário</p><p></p><p>4) OSCAR GALVÃO RABELO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Criador de aves Mura</p><p></p><p>5) EDER COSTA LARA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Diretor Jurídico</p><p>&nbsp;&nbsp;&nbsp;Confederação Nacional dos Animais - CONA</p><p></p><p>6) SAMUEL REZENDE PAIVA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Pesquisador</p><p>&nbsp;&nbsp;&nbsp;Embrapa Recursos Genéticos e Biotecnologia</p><p></p><p>7) SANDRO BARÉ (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Criador de aves Mura</p><p></p><p></p><p></p><p>(Req 109/26 - CAPADR, do deputado Nelson Barbudo - PODE/MT)</p><p></p>"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CEXDATAS",
+   "nome": "Tributação e Impactos Ambientais de Data Centers",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CEXEXPLO",
+   "nome": "Violência Sexual Infantojuvenil",
+   "tipo": "Audiência Pública: Violência sexual facilitada por tecnologia e material de abuso sexual infantil gerado por inteligência artificial <p><strong>Tema</strong>: Violência sexual facilitada por tecnologia e material de abuso sexual infantil gerado por Inteligência Artificial.</p><p></p><p><strong>Convidados</strong>:</p><p></p><ul style=\"box-sizing: border-box; color: rgb(51, 65, 85); font-family: Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; list-style-type: none; padding: 0px; margin: 0px;\"><li><p>BRUNO EDUARDO SAMEZIMA - Delegada de Polícia Federal e Coordenador-Geral da Cooperação Policial Internacional da Polícia Federal (CGCPOL/DCI) (confirmado)</p></li></ul><p></p><p>IANA CARLA SILVA ALVES, Delegada de Polícia Federal e Coordenadora Substituta de Repressão a Crimes Cibernéticos Relacionados ao Abuso Sexual Infantojuvenil, da Diretoria de Combate a Crimes Cibernéticos da Polícia Federal (DCiber) - (confirmada)</p><p></p><p>BENEDITO RODRIGUES DOS SANTOS, Especialista em Direitos Humanos de Crianças e Adolescentes e Professor Colaborador da Universidade de Brasília – UnB - (não confirmado)</p><p></p><p>(Requerimento nº 28/2026, do Dep. Fernando Rodolfo)</p><p></p>"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CDHMIR",
+   "nome": "Direitos Humanos, Minorias e Igualdade Racial",
+   "tipo": "Audiência Pública: Empregados do sistema bancário com transtorno do espectro autista Req. n. 75/2026 Autora: Dep. Erika Kokay 1) REPRESENTANTE DA CAIXA ECONÔMICA FEDERAL (a Confirmar) 2) REPRESENTANTE DO BANCO DO BRASIL (a Confirmar) 3) REPRESENTANTE DO MINISTÉRIO DO TRABALHO E EMPREGO (a Confirmar) 4) GLÁUCIO ARAÚJO DE OLIVEIRA (a Confirmar) Procurador Geral do Trabalho 5) LARISSA ARGENTA FERREIRA DE MELO (a Confirmar) Coletivo Caixa Autista 6) JOSÉ EYMARD LOGUERCIO (a Confirmar) Especialista em Direitos Humanos do Trabalho 7) DANIELLE CAMPELO (a Confirmar) Psicóloga especialista em adultos neurodivergentes 8) PRISCILLA REIS DE SÁ (a Confirmar) Presidente do Coletivo dos Neurodivergentes do BB Sindicatos dos Bancários de Brasília 9) EMPREGADOS E SERVIDORES PÚBLICOS COM TRANSTORNO DO ESPECTRO AUTISTA (a Confirmar)"
+  }
+ ],
+ "senado_plen": [
+  {
+   "hora": "10:00",
+   "tipo": "Sessão deliberativa ordinária",
+   "casa": "SF",
+   "itens": [
+    {
+     "id": "PEC 26/2026",
+     "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências."
+    },
+    {
+     "id": "PL 6155/2026",
+     "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária."
+    },
+    {
+     "id": "PL 3630/2025",
+     "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o tratamento e a divulgação de dados pessoais, inclusive por meio de imagens e áudios, quando a captação ocorrer em situação de flagrante de crime em estabelecimento comercial."
+    },
+    {
+     "id": "PLS 49/2015",
+     "ementa": "Institui a Política Nacional do Livro e regulação de preços."
+    }
+   ]
+  }
+ ],
+ "senado_com": [
+  {
+   "hora": "10:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CAS",
+   "nome": "Assuntos Sociais",
+   "tipo": "Extraordinária"
+  },
+  {
+   "hora": "10:15",
+   "sigla": "CAS",
+   "nome": "Assuntos Sociais",
+   "tipo": "Audiência pública"
+  }
+ ],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png",
+  "agenda_3.png",
+  "agenda_4.png",
+  "agenda_5.png",
+  "agenda_6.png"
+ ],
+ "semana_arquivos": []
+}

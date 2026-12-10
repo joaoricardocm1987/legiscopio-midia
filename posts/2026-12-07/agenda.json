@@ -256,20 +256,20 @@
    "camara_plen": [
     {
      "id_evento": 85690,
-     "hora": "13:55",
+     "hora": "15:04",
      "tipo": "Sessão Deliberativa",
      "itens": [
       {
-       "id": "PPP 1/0",
-       "ementa": "Parecer proferido em Plenário pela Relatora Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, pela aprovação. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026."
+       "id": "PPR 1/0",
+       "ementa": "Parecer Reformulado de Plenário Dep. Soraya Santos (PL/RJ) pela: • Comissão do Esporte, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026, na forma do Substitutivo adotado pela relatora da Comissão de Finanças e Tributação. • Comissão de Desenvolvimento Econômico, que conclui pela aprovação do Projeto de Lei nº 5.742, de 2026, na forma do Substitutivo adotado pela relatora da Comissão de Finanças e Tributação. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária do Projeto de Lei nº 5.742, de 2026; e, no mérito, por sua aprovação na forma do Substitutivo adotado. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.742, de 2026, e do Substitutivo adotado pela relatora da Comissão de Finanças e Tributação."
       },
       {
        "id": "PEP 2/0",
        "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
       },
       {
-       "id": "PL 2979/2023",
-       "ementa": "Dispõe sobre a Campanha Nacional Pró Ensino de Educação Financeira nas escolas do ensino fundamental e do ensino médio, das redes públicas e privadas, estabelecidas no território nacional,  institui  o  Selo da “Escola Amiga da Educação Financeira”, e dá outras providências."
+       "id": "PSS 1/0",
+       "ementa": "Parecer à Emenda do Senado Federal proferido pelo Relator Dep. Maurício Carvalho (UNIÃO/RO) pela:\n• Comissão de Administração e Serviço Público, que conclui pela rejeição da alteração efetuada pela Emenda do Senado Federal ao PL nº 2.979/2023, mantida a redação final do texto aprovado pela Câmara dos Deputados quando a matéria foi remetida ao Senado em 28 de outubro de 2025.\n• Comissão de Educação, que conclui pela rejeição da alteração efetuada na matéria constante na Emenda do Senado Federal ao Projeto de Lei nº 2.979, de 2023, ficando assim mantida a redação final do texto aprovado pela Câmara dos Deputados quando a matéria foi remetida ao Senado Federal em 28 de outubro de 2025.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda do Senado Federal ao Projeto de Lei nº 2.979, de 2023."
       },
       {
        "id": "MSC 513/2026",
@@ -320,8 +320,8 @@
        "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos."
       },
       {
-       "id": "PL 4754/2024",
-       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para prever a perda automática de cargo, função pública ou mandato eletivo em caso de condenação por estupro de vulnerável."
+       "id": "PEP 1/0",
+       "ementa": "Leitura realizada em Plenário pelo Dep. Luiz Gastão (PSD/CE) do parecer do Relator pela: • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa das Emendas de Plenário nºs 1 e 2; e, no mérito, pela aprovação de ambas, na forma da Subemenda Substitutiva adotada."
       },
       {
        "id": "PL 657/2025",
@@ -336,8 +336,8 @@
        "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil."
       },
       {
-       "id": "PL 5478/2025",
-       "ementa": "Institui a Política Nacional de Diagnóstico Laboratorial (PNDL), estabelece diretrizes para sua implementação no Sistema Único de Saúde (SUS) e dá outras providências."
+       "id": "PPP 1/0",
+       "ementa": "Parecer proferido em Plenário pelo Relator Dep. Dr. Ismael Alexandrino (PSD/GO) pela:\n• Comissão de Saúde, que conclui pela aprovação do Projeto de Lei nº 5478, de 2025, na forma do Substitutivo adotado.\n• Comissão de Finanças e Tributação, que conclui pela não implicação financeira ou orçamentária do Projeto de Lei nº 5.478, de 2025, em aumento ou diminuição da receita ou da despesa públicas, não cabendo pronunciamento quanto à adequação financeira e orçamentária; e, quanto ao mérito, pela aprovação, na forma do Substitutivo oferecido pelo relator da Comissão de Saúde.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.478, de 2025, e do Substitutivo oferecido pelo relator da Comissão de Saúde."
       },
       {
        "id": "PLP 226/2025",
@@ -364,31 +364,23 @@
        "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho)."
       },
       {
-       "id": "PL 5756/2026",
-       "ementa": "Altera a Lei nº 14.172, de 10 de junho de 2021, para ampliar o prazo para aplicação e eventual restituição dos recursos entregues pela União aos Estados e ao Distrito Federal voltados para a garantia do acesso à internet, com fins educacionais, aos estabelecimentos de ensino, aos alunos e aos professores da\nrede pública de ensino dos Estados, do Distrito Federal e dos Municípios, em virtude da calamidade pública decorrente da covid-19."
-      },
-      {
-       "id": "PL 6155/2026",
-       "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária."
-      },
-      {
        "id": "PLP 131/2026",
        "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
-      },
-      {
-       "id": "PDC 863/2017",
-       "ementa": "Aprova o texto da Convenção Interamericana sobre a Proteção dos Direitos Humanos dos Idosos, concluída no âmbito da Organização dos Estados Americanos (OEA), celebrada em Washington, em 15 de junho de 2015."
       }
      ]
     }
    ],
-   "n_camara_com": 43,
+   "n_camara_com": 41,
    "senado_plen": [
     {
      "hora": "14:00",
      "tipo": "Sessão deliberativa ordinária",
      "casa": "SF",
      "itens": [
+      {
+       "id": "PRS 63/2026",
+       "ementa": "Autoriza a contratação de operação de crédito externo no valor de até EUR 200.000.000,00 (duzentos milhões de euros), de principal, entre a República Federativa do Brasil, de interesse do Ministério das Cidades, e o KfW Entwicklungsbank, cujos recursos destinam-se para o financiamento do Programa de Apoio Financeiro Setorial - Estruturação da Mobilidade Urbana Sustentável no Brasil (P-MUS)."
+      },
       {
        "id": "PLP 80/2026",
        "ementa": "Altera a Lei nº 14.301, de 7 de janeiro de 2022, para prorrogar o prazo de vigência da não incidência do Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM) nas navegações de cabotagem, interior fluvial e lacustre, desde que a origem ou o destino seja porto localizado na Região Norte ou Nordeste do País."
@@ -398,16 +390,36 @@
        "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências."
       },
       {
+       "id": "PRS 64/2026",
+       "ementa": "Autoriza a República Federativa do Brasil a celebrar Acordo de Reescalonamento de Dívida com a República de Gana, relativo a créditos oficiais brasileiros à exportação, no valor nominal de até US$ 74.845.752,47 (setenta e quatro milhões, oitocentos e quarenta e cinco mil, setecentos e cinquenta e dois dólares dos Estados Unidos da América e quarenta e sete centavos)."
+      },
+      {
        "id": "PL 6047/2026",
        "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará."
+      },
+      {
+       "id": "PRS 66/2026",
+       "ementa": "Autoriza o Estado de Goiás a contratar operação de crédito externo, com garantia da República Federativa do Brasil, com o Banco Interamericano de Desenvolvimento (BID), no valor de US$ 90.366.254,00 (noventa milhões, trezentos e sessenta e seis mil, duzentos e cinquenta e quatro dólares dos Estados Unidos da América)."
       },
       {
        "id": "PL 2331/2022 (Substitutivo-CD)",
        "ementa": "Dispõe sobre os serviços de streaming audiovisual; altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, e as Leis nºs 11.437, de 28 de dezembro de 2006, e 12.485, de 12 de setembro de 2011; e dá outras providências."
       },
       {
+       "id": "PRS 71/2026",
+       "ementa": "Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no valor de US$ 52.875.000,00 (cinquenta e dois milhões, oitocentos e setenta e cinco mil dólares dos Estados Unidos da América) entre o Governo do Estado do Maranhão e o Banco Interamericano de Desenvolvimento - BID, cujos recursos destinam-se para o financiamento do Projeto de Modernização da Gestão Fiscal do Estado do Maranhão - PROFISCO III MA."
+      },
+      {
        "id": "PL 2143/2025 (Substitutivo-CD)",
        "ementa": "Altera a Lei nº 9.456, de 25 de abril de 1997, para aumentar o prazo de vigência do direito de proteção de novas cultivares, e dá outras providências."
+      },
+      {
+       "id": "PRS 76/2026",
+       "ementa": "Fixa a alíquota de referência da Contribuição Social sobre Bens e Serviços (CBS) e o redutor a ser aplicado sobre as alíquotas da CBS nas operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações, para o exercício de 2027."
+      },
+      {
+       "id": "PEC 26/2026",
+       "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências."
       },
       {
        "id": "PL 3984/2025",
@@ -428,9 +440,137 @@
   },
   {
    "data": "2026-12-10",
-   "camara_plen": [],
-   "n_camara_com": 11,
-   "senado_plen": [],
+   "camara_plen": [
+    {
+     "id_evento": 85715,
+     "hora": "11:00",
+     "tipo": "Sessão Deliberativa",
+     "itens": [
+      {
+       "id": "PEP 2/0",
+       "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
+      },
+      {
+       "id": "MSC 513/2026",
+       "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024"
+      },
+      {
+       "id": "MSC 878/2026",
+       "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026."
+      },
+      {
+       "id": "PL 8132/2014",
+       "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento."
+      },
+      {
+       "id": "PL 294/2015",
+       "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+      },
+      {
+       "id": "PL 3492/2019",
+       "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos."
+      },
+      {
+       "id": "PL 5389/2019",
+       "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências."
+      },
+      {
+       "id": "PL 2611/2021",
+       "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro."
+      },
+      {
+       "id": "PL 1922/2022",
+       "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências."
+      },
+      {
+       "id": "PL 896/2023",
+       "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia."
+      },
+      {
+       "id": "PL 2374/2023",
+       "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências."
+      },
+      {
+       "id": "PL 573/2024",
+       "ementa": "Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura."
+      },
+      {
+       "id": "PL 2616/2024",
+       "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos."
+      },
+      {
+       "id": "PL 657/2025",
+       "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial."
+      },
+      {
+       "id": "PL 2500/2025",
+       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
+      },
+      {
+       "id": "PL 5430/2025",
+       "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil."
+      },
+      {
+       "id": "PLP 226/2025",
+       "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências."
+      },
+      {
+       "id": "PRC 71/2025",
+       "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências"
+      },
+      {
+       "id": "PL 2427/2026",
+       "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+      },
+      {
+       "id": "PL 2493/2026",
+       "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica"
+      },
+      {
+       "id": "PL 3716/2026",
+       "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+      },
+      {
+       "id": "PL 5538/2026",
+       "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho)."
+      },
+      {
+       "id": "PLP 131/2026",
+       "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
+      },
+      {
+       "id": "PEC 287/2016",
+       "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+      }
+     ]
+    }
+   ],
+   "n_camara_com": 7,
+   "senado_plen": [
+    {
+     "hora": "10:00",
+     "tipo": "Sessão deliberativa ordinária",
+     "casa": "SF",
+     "itens": [
+      {
+       "id": "PEC 26/2026",
+       "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências."
+      },
+      {
+       "id": "PL 6155/2026",
+       "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária."
+      },
+      {
+       "id": "PL 3630/2025",
+       "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o tratamento e a divulgação de dados pessoais, inclusive por meio de imagens e áudios, quando a captação ocorrer em situação de flagrante de crime em estabelecimento comercial."
+      },
+      {
+       "id": "PLS 49/2015",
+       "ementa": "Institui a Política Nacional do Livro e regulação de preços."
+      }
+     ]
+    }
+   ],
    "n_senado_com": 3
   },
   {
