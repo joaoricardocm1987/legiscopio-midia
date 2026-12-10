@@ -137,6 +137,12 @@
    "tipo": "Votações"
   },
   {
+   "hora": "10:00",
+   "sigla": "EVENTOS",
+   "nome": "Outros Eventos",
+   "tipo": "Reunião Técnica"
+  },
+  {
    "hora": "14:00",
    "sigla": "CEXEXPLO",
    "nome": "Violência Sexual Infantojuvenil",
