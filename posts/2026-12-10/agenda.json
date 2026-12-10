@@ -3,9 +3,13 @@
  "camara_plen": [
   {
    "id_evento": 85715,
-   "hora": "11:00",
+   "hora": "17:42",
    "tipo": "Sessão Deliberativa",
    "itens": [
+    {
+     "id": "PEC 287/2016",
+     "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+    },
     {
      "id": "PEP 2/0",
      "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
@@ -33,10 +37,6 @@
     {
      "id": "PL 5389/2019",
      "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências."
-    },
-    {
-     "id": "PL 2611/2021",
-     "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro."
     },
     {
      "id": "PL 1922/2022",
@@ -97,10 +97,6 @@
     {
      "id": "PLP 131/2026",
      "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
-    },
-    {
-     "id": "PEC 287/2016",
-     "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
     }
    ]
   }
@@ -113,46 +109,46 @@
    "tipo": "Mesa Redonda: Crise da cacauicultura brasileira: desafios e soluções <p><u><strong>Convidados:</strong></u></p><p></p><p>Governador do Estado da Bahia,</p><p>1. Governador Jerônimo Rodrigues – PT/BA.</p><p></p><p>Deputados Federais:</p><p>2. Deputado Federal Félix Mendonça Júnior – PDT/BA, Presidente da Frente Parlamentar Mista em Defesa da Lavoura Cacaueira, da CEPLAC e do Cacau Cabruca;</p><p>3. Deputado Federal Thiago Flores – União Brasil/RO;</p><p>4. Deputado Federal Henderson Pinto – União Brasil/PA;</p><p>5. Deputado Federal Evair de Melo – PL/ES;</p><p>6. Deputado Federal Márcio Marinho – Republicanos/BA;</p><p>7. Deputado Federal Zé Neto – PT/BA;</p><p>8. Deputada Federal Lídice da Mata – PSB/BA;</p><p>9. Deputado Federal Airton Faleiro – PT/PA;</p><p>10.Deputado Federal Raimundo Costa – PSD/BA.</p><p>11.Deputada Federal Coronel Fernanda – PL/MT</p><p>12.Deputado Federal José Medeiros – PL/MT</p><p></p><p>Deputados Estaduais e demais autoridades políticas:</p><p>13.Deputado Estadual Rosemberg Pinto – PT/BA;</p><p>14.Deputado Estadual Ângelo Almeida – PT/BA;</p><p>15.Deputado Estadual Osni Cardoso – PT/BA;</p><p>16.Léo de Neco – Avante/BA, deputado estadual eleito para a legislatura de 2027;</p><p></p><p>Especialistas e representantes do setor produtivo:</p><p>17.Paulo Peixinho – Professor e economista;</p><p>18.Ivan Costa – Projeto Cacau 500;</p><p>19.Dr. Paulo Albuquerque – Pesquisador da Comissão Executiva do Plano da Lavoura Cacaueira (CEPLAC), no Pará.</p><p></p><p>Representantes de órgãos e entidades:</p><p>20.Representante do Ministério da Agricultura e Pecuária (MAPA);</p><p>21.Representante do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), preferencialmente da Secretaria de Comércio Exterior;</p><p>22.Representante da Secretaria Especial da Receita Federal do Brasil (RFB);</p><p>23.Representante da Comissão Executiva do Plano da Lavoura Cacaueira (CEPLAC);</p><p>24.Representante do Instituto Chocolate, organizador do IV Encontro Nacional do Projeto Cacau 500;</p><p>25.Representante da Federação da Agricultura e Pecuária do Estado da Bahia (FAEB);</p><p>26.Representante de associações e entidades representativas dos produtores de cacau;</p><p>27.Representante de cooperativas de produtores de cacau;</p><p>28.Representante da Empresa Brasileira de Pesquisa Agropecuária (Embrapa);</p><p>29.Representante da indústria processadora de cacau;</p><p>30.Representante de entidades da agricultura familiar e de instituições de pesquisa e assistência técnica.</p><p>31.Representante do Consócio Ciapra</p><p>32.Representante do Consócio Litoral Sul</p><p>33.Representante do Consócio Mata Atlântico</p><p>34.Representante do Consócio Médio sudoeste</p><p>35.Representante do Consócio Amurc</p><p></p><p></p><p></p><p>(REQ 115/26, do dep. Félix Men</p>"
   },
   {
-   "hora": "09:30",
-   "sigla": "CN",
-   "nome": "CONGRESSO NACIONAL",
-   "tipo": "Votações"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CFT",
-   "nome": "Finanças e Tributação",
-   "tipo": "Audiência Pública: Impactos das inovações normativas relativas a ativos virtuais no Brasil Convidados: 1) Banco Central do Brasil (Não virá) 2) Comissão de Valores Mobiliários - CVM 3) Regina Pedroso, Diretora-Executiva da Associação Brasileira das Empresas Tokenizadoras de Ativos e Blockchain - Abtoken (Confirmado) 4) Julia Rosin, Diretora-Presidente da Associação Brasileira de Criptoeconomia - Abcripto (Confirmado) 5) Fernando Marques Borges, Diretor-Executivo da Associação Brasileira de Câmbio - Abracam (Confirmado) 6) Rodrigo Saraiva Marinho, Diretor do Instituto Livre Mercado - ILM (Confirmado) 7) Guilherme Jameli, Coordenador-Geral de Articulação Institucional do Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional do Ministério da Justiça e Segurança Pública - MJSP (Confirmado) 8) Secretaria Especial da Receita Federal do Brasil - RFB (Não virá) 9) Ministério da Fazenda 10) Vitor Stevam Seriacopi, Membro da Comissão Especial de Direito Bancário do Conselho Federal da Ordem dos Advogados do Brasil - OAB (Confirmado) 11) Rodrigo Cavalcanti, Professor e Representante do Grupo de Estudos em Direito e Regulação Financeira da Universidade de Brasília - UnB (Confirmado) 12) Ministério Público Federal - MPF (Não virá) (REQ 63/2026 CFT, do deputado Murilo Galdino; REQ 70/2026 CFT, do deputado Kim Kataguiri; REQ 71/2026 CFT, do deputado Vinicius Carvalho)"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CAPADR",
-   "nome": "Agropecuária",
-   "tipo": "Audiência Pública: Preservação do Galo Mura como patrimônio cultural brasileiro <p>1) NATALIE BONATO MÊS (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Criadora de aves Mura</p><p></p><p>2) ANDERSON DE SOUZA AVELINO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Zootecnista especialista em aves Mura</p><p></p><p>3) DANILO DE OLIVEIRA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Médico veterinário</p><p></p><p>4) OSCAR GALVÃO RABELO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Criador de aves Mura</p><p></p><p>5) EDER COSTA LARA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Diretor Jurídico</p><p>&nbsp;&nbsp;&nbsp;Confederação Nacional dos Animais - CONA</p><p></p><p>6) SAMUEL REZENDE PAIVA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Pesquisador</p><p>&nbsp;&nbsp;&nbsp;Embrapa Recursos Genéticos e Biotecnologia</p><p></p><p>7) SANDRO BARÉ (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Criador de aves Mura</p><p></p><p></p><p></p><p>(Req 109/26 - CAPADR, do deputado Nelson Barbudo - PODE/MT)</p><p></p>"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CEXDATAS",
-   "nome": "Tributação e Impactos Ambientais de Data Centers",
-   "tipo": "Votações"
-  },
-  {
    "hora": "10:00",
    "sigla": "EVENTOS",
    "nome": "Outros Eventos",
    "tipo": "Reunião Técnica"
   },
   {
-   "hora": "14:00",
-   "sigla": "CEXEXPLO",
-   "nome": "Violência Sexual Infantojuvenil",
-   "tipo": "Audiência Pública: Violência sexual facilitada por tecnologia e material de abuso sexual infantil gerado por inteligência artificial <p><strong>Tema</strong>: Violência sexual facilitada por tecnologia e material de abuso sexual infantil gerado por Inteligência Artificial.</p><p></p><p><strong>Convidados</strong>:</p><p></p><ul style=\"box-sizing: border-box; color: rgb(51, 65, 85); font-family: Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; list-style-type: none; padding: 0px; margin: 0px;\"><li><p>BRUNO EDUARDO SAMEZIMA - Delegada de Polícia Federal e Coordenador-Geral da Cooperação Policial Internacional da Polícia Federal (CGCPOL/DCI) (confirmado)</p></li></ul><p></p><p>IANA CARLA SILVA ALVES, Delegada de Polícia Federal e Coordenadora Substituta de Repressão a Crimes Cibernéticos Relacionados ao Abuso Sexual Infantojuvenil, da Diretoria de Combate a Crimes Cibernéticos da Polícia Federal (DCiber) - (confirmada)</p><p></p><p>BENEDITO RODRIGUES DOS SANTOS, Especialista em Direitos Humanos de Crianças e Adolescentes e Professor Colaborador da Universidade de Brasília – UnB - (não confirmado)</p><p></p><p>(Requerimento nº 28/2026, do Dep. Fernando Rodolfo)</p><p></p>"
+   "hora": "10:02",
+   "sigla": "CAPADR",
+   "nome": "Agropecuária",
+   "tipo": "Audiência Pública: Preservação do Galo Mura como patrimônio cultural brasileiro <p>1) NATALIE BONATO MÊS (Confirmada)</p><p>&nbsp;&nbsp;&nbsp;Criadora de aves Mura</p><p></p><p>2) ANDERSON DE SOUZA AVELINO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Zootecnista especialista em aves Mura</p><p></p><p>3) DANILO DE OLIVEIRA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Médico veterinário</p><p></p><p>4) OSCAR GALVÃO RABELO (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Criador de aves Mura</p><p></p><p>5) EDER COSTA LARA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Diretor Jurídico</p><p>&nbsp;&nbsp;&nbsp;Confederação Nacional dos Animais - CONA</p><p></p><p>6) SAMUEL REZENDE PAIVA (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Pesquisador</p><p>&nbsp;&nbsp;&nbsp;Embrapa Recursos Genéticos e Biotecnologia</p><p></p><p>7) SANDRO BARÉ (Confirmado)</p><p>&nbsp;&nbsp;&nbsp;Criador de aves Mura</p><p></p><p></p><p></p><p>(Req 109/26 - CAPADR, do deputado Nelson Barbudo - PODE/MT)</p><p></p>"
+  },
+  {
+   "hora": "10:20",
+   "sigla": "CEXDATAS",
+   "nome": "Tributação e Impactos Ambientais de Data Centers",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:37",
+   "sigla": "CFT",
+   "nome": "Finanças e Tributação",
+   "tipo": "Audiência Pública: Impactos das inovações normativas relativas a ativos virtuais no Brasil Convidados: 1) Banco Central do Brasil (Não virá) 2) Comissão de Valores Mobiliários - CVM 3) Regina Pedroso, Diretora-Executiva da Associação Brasileira das Empresas Tokenizadoras de Ativos e Blockchain - Abtoken (Confirmado) 4) Julia Rosin, Diretora-Presidente da Associação Brasileira de Criptoeconomia - Abcripto (Confirmado) 5) Fernando Marques Borges, Diretor-Executivo da Associação Brasileira de Câmbio - Abracam (Confirmado) 6) Rodrigo Saraiva Marinho, Diretor do Instituto Livre Mercado - ILM (Confirmado) 7) Guilherme Jameli, Coordenador-Geral de Articulação Institucional do Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional do Ministério da Justiça e Segurança Pública - MJSP (Confirmado) 8) Secretaria Especial da Receita Federal do Brasil - RFB (Não virá) 9) Ministério da Fazenda 10) Vitor Stevam Seriacopi, Membro da Comissão Especial de Direito Bancário do Conselho Federal da Ordem dos Advogados do Brasil - OAB (Confirmado) 11) Rodrigo Cavalcanti, Professor e Representante do Grupo de Estudos em Direito e Regulação Financeira da Universidade de Brasília - UnB (Confirmado) 12) Ministério Público Federal - MPF (Não virá) (REQ 63/2026 CFT, do deputado Murilo Galdino; REQ 70/2026 CFT, do deputado Kim Kataguiri; REQ 71/2026 CFT, do deputado Vinicius Carvalho)"
   },
   {
    "hora": "14:00",
+   "sigla": "CEXEXPLO",
+   "nome": "Violência Sexual Infantojuvenil",
+   "tipo": "Audiência Pública: Violência sexual facilitada por tecnologia e material de abuso sexual infantil gerado por inteligência artificial <p><strong>Tema</strong>: Violência sexual facilitada por tecnologia e material de abuso sexual infantil gerado por Inteligência Artificial.</p><p></p><p><strong>Convidados</strong>:</p><p></p><ul style=\"box-sizing: border-box; color: rgb(51, 65, 85); font-family: Arial, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; list-style-type: none; padding: 0px; margin: 0px;\"><li><p>BRUNO EDUARDO SAMEZIMA - Delegada de Polícia Federal e Coordenador-Geral da Cooperação Policial Internacional da Polícia Federal (CGCPOL/DCI) (confirmado)</p></li></ul><p></p><p>IANA CARLA SILVA ALVES, Delegada de Polícia Federal e Coordenadora Substituta de Repressão a Crimes Cibernéticos Relacionados ao Abuso Sexual Infantojuvenil, da Diretoria de Combate a Crimes Cibernéticos da Polícia Federal (DCiber) - (confirmada)</p><p></p><p>LUÍS BITTENCOURT, Oficial de Proteção do Fundo das Nações Unidas para a Infância - UNICEF - (confirmado)</p><p></p><p>(Requerimento nº 28/2026, do Dep. Fernando Rodolfo)</p><p></p><p></p><p></p>"
+  },
+  {
+   "hora": "14:18",
    "sigla": "CDHMIR",
    "nome": "Direitos Humanos, Minorias e Igualdade Racial",
-   "tipo": "Audiência Pública: Empregados do sistema bancário com transtorno do espectro autista Req. n. 75/2026 Autora: Dep. Erika Kokay 1) REPRESENTANTE DA CAIXA ECONÔMICA FEDERAL (a Confirmar) 2) REPRESENTANTE DO BANCO DO BRASIL (a Confirmar) 3) REPRESENTANTE DO MINISTÉRIO DO TRABALHO E EMPREGO (a Confirmar) 4) GLÁUCIO ARAÚJO DE OLIVEIRA (a Confirmar) Procurador Geral do Trabalho 5) LARISSA ARGENTA FERREIRA DE MELO (a Confirmar) Coletivo Caixa Autista 6) JOSÉ EYMARD LOGUERCIO (a Confirmar) Especialista em Direitos Humanos do Trabalho 7) DANIELLE CAMPELO (a Confirmar) Psicóloga especialista em adultos neurodivergentes 8) PRISCILLA REIS DE SÁ (a Confirmar) Presidente do Coletivo dos Neurodivergentes do BB Sindicatos dos Bancários de Brasília 9) EMPREGADOS E SERVIDORES PÚBLICOS COM TRANSTORNO DO ESPECTRO AUTISTA (a Confirmar)"
+   "tipo": "Audiência Pública: Empregados do sistema bancário com transtorno do espectro autista Req. n. 75/2026 Autora: Dep. Erika Kokay 1) REPRESENTANTE DA CAIXA ECONÔMICA FEDERAL (a Confirmar) 2) REPRESENTANTE DO BANCO DO BRASIL (a Confirmar) 3) REPRESENTANTE DO MINISTÉRIO DO TRABALHO E EMPREGO (a Confirmar) 4) GLÁUCIO ARAÚJO DE OLIVEIRA (a Confirmar) Procurador Geral do Trabalho 5) LARISSA ARGENTA FERREIRA DE MELO (Confirmada) Coletivo Caixa Autista 6) RENATA SILVEIRA VEIGA CABRAL (Confirmada) Advogada Especialista em Direitos Humanos do Trabalho 7) DANIELLE CAMPELO (a Confirmar) Psicóloga especialista em adultos neurodivergentes 8) PRISCILLA REIS DE SÁ (Confirmada) Presidente do Coletivo dos Neurodivergentes do BB Sindicatos dos Bancários de Brasília 9) EMPREGADOS E SERVIDORES PÚBLICOS COM TRANSTORNO DO ESPECTRO AUTISTA (a Confirmar) 10) CHARLES LIMA (Confirmado) Coordenador Geral do Movimento Coletivo Caixa Movimento Coletivo Caixa 11) ANTÔNIO VIDIGAL (Confirmado) Coordenador Coletivo Servidores Públicos Autistas 12) RUTE RODRIGUES (Confirmada) Diretora de Operações da Specialisterne 13) KAUAN GOMES MANSUR (Confirmado) Professor da Secretaria de Educação do DF Professor 14) OSWALDO FREIRE (Confirmado) ESCRITOR E PESQUISADOR"
+  },
+  {
+   "hora": "15:30",
+   "sigla": "EVENTOS",
+   "nome": "Outros Eventos",
+   "tipo": "Simpósio"
   }
  ],
  "senado_plen": [

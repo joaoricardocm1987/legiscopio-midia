@@ -443,9 +443,13 @@
    "camara_plen": [
     {
      "id_evento": 85715,
-     "hora": "11:00",
+     "hora": "17:42",
      "tipo": "Sessão Deliberativa",
      "itens": [
+      {
+       "id": "PEC 287/2016",
+       "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
+      },
       {
        "id": "PEP 2/0",
        "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
@@ -473,10 +477,6 @@
       {
        "id": "PL 5389/2019",
        "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências."
-      },
-      {
-       "id": "PL 2611/2021",
-       "ementa": "Institui o Dia Nacional do Nascituro e de Conscientização sobre os Riscos do Aborto, a ser comemorado, anualmente, em 8 de outubro."
       },
       {
        "id": "PL 1922/2022",
@@ -537,10 +537,6 @@
       {
        "id": "PLP 131/2026",
        "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
-      },
-      {
-       "id": "PEC 287/2016",
-       "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
       }
      ]
     }

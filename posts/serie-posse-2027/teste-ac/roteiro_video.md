@@ -14,7 +14,7 @@ Tempo sugerido: 30 a 40 s por pessoa. Leia em tom de apresentação, sem opiniã
 - **Trajetória:** Vice-prefeita de Rio Branco (2017–2018); Prefeita de Rio Branco (2018–2020); Deputada federal (2023–2027)
 - **Partidos:** PSB → PP
 - **Eleições no TSE:** 2016 · vice-prefeito(a) · PSB · eleito(a); 2020 · prefeito(a) · PSB · não eleito; 2022 · dep. federal · PP · eleito(a); 2026 · dep. federal · PP · eleito(a)
-- **Propostas próprias (PL, PLP e PEC só dele/dela):** 39 ()
+- **Propostas próprias (PL, PLP e PEC só dele/dela):** 39
 - **Perfil:** Pedagoga e professora, doutora em Educação, 60 anos na posse
 
 Sugestão de fala:
@@ -28,7 +28,7 @@ Sugestão de fala:
 - **Trajetória:** Deputado federal como suplente (dez/2023–abr/2024); Secretário de Representação do Governo do Acre em Brasília
 - **Partidos:** UNIÃO
 - **Eleições no TSE:** 2022 · dep. federal · UNIÃO · suplente; 2026 · dep. federal · UNIÃO · eleito(a)
-- **Propostas próprias (PL, PLP e PEC só dele/dela):** 3 ()
+- **Propostas próprias (PL, PLP e PEC só dele/dela):** 3
 - **Perfil:** Médico cirurgião cardiovascular, 49 anos na posse
 
 Sugestão de fala:
@@ -42,7 +42,7 @@ Sugestão de fala:
 - **Trajetória:** Comandante-geral da PM do Acre; Candidato a governador (2018); Deputado federal (2023–2027)
 - **Partidos:** PSL → UNIÃO
 - **Eleições no TSE:** 2018 · governador(a) · PSL · não eleito; 2022 · dep. federal · UNIÃO · eleito(a); 2026 · dep. federal · UNIÃO · eleito(a)
-- **Propostas próprias (PL, PLP e PEC só dele/dela):** 24 ()
+- **Propostas próprias (PL, PLP e PEC só dele/dela):** 24
 - **Perfil:** Coronel da Polícia Militar, 54 anos na posse
 
 Sugestão de fala:
@@ -70,7 +70,7 @@ Sugestão de fala:
 - **Trajetória:** Vereador de Rio Branco (eleito em 2016); Deputado estadual (2019–2023); Deputado federal (2023–2027)
 - **Partidos:** PMN → MDB → REPUBLICANOS
 - **Eleições no TSE:** 2014 · senador(a) · PMN · não eleito; 2016 · vereador(a) · PMDB · eleito(a); 2018 · dep. estadual · MDB · eleito(a); 2020 · prefeito(a) · MDB · não eleito; 2022 · dep. federal · REPUBLICANOS · eleito(a); 2026 · dep. federal · REPUBLICANOS · eleito(a)
-- **Propostas próprias (PL, PLP e PEC só dele/dela):** 60 ()
+- **Propostas próprias (PL, PLP e PEC só dele/dela):** 60
 - **Perfil:** Advogado, 51 anos na posse
 
 Sugestão de fala:
@@ -84,7 +84,7 @@ Sugestão de fala:
 - **Trajetória:** Suplente em 2022; assumiu a vaga em 2025; Deputado federal (2025–2027)
 - **Partidos:** PDT → PP
 - **Eleições no TSE:** 2018 · dep. federal · PDT · suplente; 2022 · dep. federal · PP · suplente; 2026 · dep. federal · PP · eleito(a)
-- **Propostas próprias (PL, PLP e PEC só dele/dela):** 9 ()
+- **Propostas próprias (PL, PLP e PEC só dele/dela):** 9
 - **Perfil:** Empresário, 60 anos na posse
 
 Sugestão de fala:
@@ -122,7 +122,7 @@ Sugestão de fala:
 ## Marcio Bittar — PL (tela yt_10)
 
 - **Situação:** Reeleito · senador(a)
-- **Votos em 2026:** 25,59% · 1º mais votado ao Senado no AC
+- **Votos em 2026:** 223.972 · 25,59% · 1º mais votado ao Senado no AC
 - **Trajetória:** Deputado estadual (1995–1999); Deputado federal (1999–2003 e 2011–2015); 1º-secretário da Câmara (2013–2015); Senador (2019–2027)
 - **Partidos:** PMDB → PCB → PMDB → PPS → PSDB → MDB → UNIÃO → PL
 - **Eleições no TSE:** 2004 · prefeito(a) · PPS · não eleito; 2006 · governador(a) · PPS · não eleito; 2010 · dep. federal · PSDB · eleito(a); 2014 · governador(a) · PSDB · não eleito; 2018 · senador(a) · MDB · eleito(a); 2022 · governador(a) · UNIÃO · não eleito; 2026 · senador(a) · PL · eleito(a)
@@ -136,11 +136,11 @@ Sugestão de fala:
 ## Mara Rocha — REPUBLICANOS (tela yt_11)
 
 - **Situação:** Volta ao Congresso · senador(a)
-- **Votos em 2026:** 17,95% · 2ª mais votada ao Senado no AC
+- **Votos em 2026:** 157.104 · 17,95% · 2ª mais votada ao Senado no AC
 - **Trajetória:** Deputada federal (2019–2023); Candidata a governadora (2022)
 - **Partidos:** PSDB → MDB → REPUBLICANOS
 - **Eleições no TSE:** 2018 · dep. federal · PSDB · eleito(a); 2022 · governador(a) · MDB · não eleito; 2026 · senador(a) · REPUBLICANOS · eleito(a)
-- **Propostas próprias (PL, PLP e PEC só dele/dela):** 39 ()
+- **Propostas próprias (PL, PLP e PEC só dele/dela):** 39
 - **Perfil:** Jornalista e empresária, 53 anos na posse
 
 Sugestão de fala:

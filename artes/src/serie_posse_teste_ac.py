@@ -474,7 +474,7 @@ def roteiro(dados, ap):
               f"- **Trajetória:** " + "; ".join(p["cargos"]),
               f"- **Partidos:** " + " → ".join(p["partidos"]),
               f"- **Eleições no TSE:** " + ("; ".join(fmt_eleicao(h) for h in (ap["pessoas"].get(p["slug"], {}).get("tse") or {}).get("eleicoes", [])) or "[a apurar]"),
-              f"- **Propostas próprias (PL, PLP e PEC só dele/dela):** " + (f"{total} ({det})" if total is not None else "sem mandato anterior no Congresso / em apuração"),
+              f"- **Propostas próprias (PL, PLP e PEC só dele/dela):** " + (f"{total}" + (f" ({det})" if det else "") if total is not None else "sem mandato anterior no Congresso / em apuração"),
               f"- **Perfil:** {p.get('profissao') or '[a completar]'}, {p['idade_posse']} anos na posse", "",
               "Sugestão de fala:", "",
               f"\"{p['nome']}, do {p['partido']}, {p['situacao'].lower()}. Teve {p['pct']} dos votos válidos, {p['posicao']}. "
