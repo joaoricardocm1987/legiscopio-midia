@@ -1,0 +1,62 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Votação na Câmara",
+   "titulo": "Dívida subiu, corte automático: vai valer?",
+   "destaque": "PEC 26/2026",
+   "subtitulo": "A Câmara vota o 2º turno nesta sexta (11). Se aprovar, vai à promulgação.",
+   "imagem": {"commons": "File:Congresso Nacional.jpg"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "30%",
+   "rotulo": "é o corte no custeio da máquina pública (fora saúde e educação) e no Fundo Eleitoral quando o gatilho da dívida for acionado. Nas emendas, 10%.",
+   "fonte": "Fonte: Agência Senado; Agência Câmara",
+   "imagem": {"busca": "Esplanada dos Ministérios Brasília"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Gatilho: liga quando a dívida pública cresce em relação ao PIB.",
+    "Aí o gasto só pode subir até 1,8% acima da inflação; salários, só pela inflação.",
+    "Empresas podem doar a campanhas até o valor do corte no Fundo Eleitoral.",
+    "Senado: 66 a 8. Câmara, 1º turno: 356 a 116. Hoje: 2º turno (308 votos)."
+   ],
+   "nota": "Fontes: Agência Câmara; Agência Senado",
+   "imagem": {"busca": "Brazilian real coins money"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se a Câmara aprovar",
+   "sim": [
+    "PEC vai à promulgação e entra na Constituição",
+    "Cortes automáticos quando a dívida subir",
+    "Governo projeta economia de cerca de R$ 70 bi/ano"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "Vale a regra atual do arcabouço fiscal",
+    "Sem cortes automáticos no custeio e no Fundo Eleitoral",
+    "Doações de empresas a campanhas seguem proibidas"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Quem defende", "quem": "Sérgio Goldenstein", "cargo": "Sócio da Eytse Estratégia, ex-Banco Central", "texto": "Vê como principal mérito da PEC vincular o ritmo do gasto à trajetória da dívida pública.", "onde": "IstoÉ Dinheiro, 08/12/2026"},
+    {"lado": "Quem critica", "quem": "Luis Otávio Leal", "cargo": "Economista-chefe da G5 Partners", "texto": "Diz que o pacote serve para \"ganhar tempo\": o novo limite alcança só cerca de 42% das despesas.", "onde": "Money Times, 10/12/2026"},
+    {"lado": "Ponto de atenção", "quem": "Fernando Neisser", "cargo": "Professor da FGV Direito SP", "texto": "Diz ser difícil prever o efeito da volta das doações de empresas, pois não se sabe quando o gatilho seria acionado.", "onde": "Folha de S.Paulo, 10/12/2026"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Isso afeta você? Comenta SIM ou NÃO.",
+   "app_titulo": "Acompanhe a PEC 26/2026 no app",
+   "fonte": "Fontes: Câmara dos Deputados e Senado Federal (agências de notícias); CNN Brasil; InfoMoney; Money Times; IstoÉ Dinheiro; Folha de S.Paulo."
+  }
+ ]
+}
