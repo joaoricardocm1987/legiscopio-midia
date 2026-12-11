@@ -1,0 +1,42 @@
+{
+ "selo": "PEC DO AJUSTE FISCAL",
+ "cenas": [
+  {
+   "fala": "Sabe quando o jornal fala em gatilho fiscal? Esse gatilho pode cortar o Fundo Eleitoral. E a Câmara decide hoje se ele entra na Constituição.",
+   "visual": {"tipo": "capa", "titulo": "Gatilho fiscal", "subtitulo": "A Câmara vota o 2º turno hoje"}
+  },
+  {
+   "fala": "É a PEC do ajuste fiscal. O Senado aprovou por sessenta e seis a oito. Na mesma noite, a Câmara aprovou o texto-base em primeiro turno: trezentos e cinquenta e seis a cento e dezesseis.",
+   "visual": {"tipo": "numero", "titulo": "1º turno na Câmara", "valor": "356", "rotulo": "votos a 116. Hoje, o 2º turno precisa de 308."}
+  },
+  {
+   "fala": "Agora, o que está em jogo. Se a Câmara aprovar em segundo turno, a PEC vai à promulgação e os cortes entram na Constituição. Se não aprovar, vale a regra fiscal atual, sem esses gatilhos.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se aprovar: gatilhos entram na Constituição", "Se não aprovar: vale a regra fiscal atual"]}
+  },
+  {
+   "fala": "Funciona assim. A dívida pública cresce em relação ao PIB. Então, o gatilho liga. E o gasto do governo só pode subir um vírgula oito por cento acima da inflação.",
+   "visual": {"tipo": "etapas", "titulo": "Como funciona", "itens": ["Dívida sobe", "Gatilho liga", "Gasto até 1,8%"], "atual": 2}
+  },
+  {
+   "fala": "Mas não para aí. O custeio da máquina pública, fora saúde e educação, cai trinta por cento. O Fundo Eleitoral também. E as emendas parlamentares caem dez por cento.",
+   "visual": {"tipo": "numero", "titulo": "Corte de 30%", "valor": "30%", "rotulo": "no custeio e no Fundo Eleitoral. Emendas: 10%."}
+  },
+  {
+   "fala": "Então vem a parte que mais gerou debate. Com o Fundo Eleitoral menor, empresas poderiam doar para campanhas até o valor do corte. Hoje, essas doações são proibidas.",
+   "visual": {"tipo": "texto", "titulo": "Doação de empresa", "texto": "Empresas poderiam doar a campanhas até o valor do corte no Fundo Eleitoral."}
+  },
+  {
+   "fala": "Quem defende diz que o gasto passa a acompanhar a dívida. Críticos dizem que o limite aperta o investimento público, ou que o ajuste é pequeno.",
+   "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "A favor: o gasto segue a dívida. Contra: aperta o investimento ou o ajuste é pequeno."}
+  },
+  {
+   "fala": "Você sabia que a PEC mexe nas doações de campanha? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Sabia que a PEC mexe nas doações de campanha? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"}
+  }
+ ],
+ "youtube": {
+  "titulo": "PEC do ajuste fiscal: como funciona o gatilho que a Câmara vota hoje #Shorts",
+  "descricao": "Se a dívida subir, o gasto é cortado na hora: a Câmara vota hoje o 2º turno da PEC do ajuste fiscal.\nA PEC 26/2026 foi aprovada no Senado por 66 a 8, e o texto-base passou em 1º turno na Câmara por 356 a 116. Ela limita o gasto a 1,8% acima da inflação quando a dívida sobe, corta 30% do custeio e do Fundo Eleitoral e 10% das emendas.\nComenta aqui embaixo: você sabia que a PEC mexe nas doações de campanha? SIM ou NÃO?\nO que está em jogo: se a Câmara aprovar, a PEC vai à promulgação e os cortes automáticos entram na Constituição; se não, vale a regra atual do arcabouço fiscal, sem esses gatilhos.\nMais explicações no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Economia",
+  "tags": ["shorts", "PEC do ajuste fiscal", "PEC 26/2026", "gatilho fiscal", "Fundo Eleitoral", "doação de empresas campanha"]
+ }
+}
