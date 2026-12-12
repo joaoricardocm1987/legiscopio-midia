@@ -1,0 +1,97 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 5",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Aposentadoria e BPC deveriam deixar de seguir o salário mínimo?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que propõe e como é hoje.",
+   "imagem": {
+    "busca": "elderly people Brazil"
+   }
+  },
+  {
+   "tipo": "numero",
+   "valor": "69%",
+   "rotulo": "dos benefícios pagos pelo INSS valem exatamente um salário mínimo: 29,6 milhões em setembro de 2026.",
+   "fonte": "Fonte: Boletim Estatístico da Previdência Social, set/2026, Ministério da Previdência Social",
+   "imagem": {
+    "busca": "Brazilian real banknotes"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Aposentadorias, pensões e BPC seriam corrigidos só pela inflação, sem o ganho real do mínimo.",
+    "Pisos de saúde e educação deixariam de seguir a receita. Abono salarial e isenções seriam revistos.",
+    "O livro projeta economia de R$ 1,1 trilhão até 2031, com fim de supersalários e mudanças nas emendas."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {
+    "busca": "INSS Previdência Social agência"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "Pela Constituição, nenhuma aposentadoria fica abaixo do mínimo, e o BPC vale um mínimo. Mudar exige PEC.",
+    "O mínimo (R$ 1.621 em 2026) sobe pela inflação mais o PIB, com ganho real de 0,6% a 2,5% ao ano.",
+    "A PEC 26/2026, do ajuste fiscal, passou no Senado e vai à Câmara. Ela mantém a regra do mínimo."
+   ],
+   "nota": "Fontes: Constituição (arts. 201 e 203), Lei 15.077/2024, Ministério da Fazenda e Senado",
+   "imagem": {
+    "commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"
+   }
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se os benefícios seguirem só a inflação",
+   "sim": [
+    "O governo gastaria menos: R$ 91 bi por ano, segundo técnicos da Câmara",
+    "Quem recebe o piso deixaria de ter o ganho real do mínimo",
+    "Com o tempo, o benefício ficaria abaixo do salário mínimo"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "Aposentadoria no piso segue subindo junto com o mínimo",
+    "Cada R$ 1 a mais no mínimo soma cerca de R$ 413 milhões em gastos"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Bráulio Borges",
+     "cargo": "Pesquisador do Ibre/FGV e economista da LCA Consultores",
+     "texto": "Vê a desvinculação como peça crucial para conter o déficit da Previdência; defende reajuste só pela inflação.",
+     "onde": "Agência Brasil, 07/07/2024"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Yoshiaki Yamamoto",
+     "cargo": "Diretor do Instituto de Estudos Previdenciários (IEPREV)",
+     "texto": "Diz que a economia sairia de quem ganha o piso: em dez anos, o benefício valeria cerca de 78% do mínimo.",
+     "onde": "IEPREV, 21/10/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Túlio Cambraia",
+     "cargo": "Consultor de Orçamento da Câmara dos Deputados",
+     "texto": "A medida reduz gastos, mas pode ampliar a desigualdade entre quem trabalha e quem se aposentou.",
+     "onde": "Estudo técnico da Câmara, ago/2025"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Aposentadoria e BPC: seguir o salário mínimo ou só a inflação? Comenta MÍNIMO ou INFLAÇÃO.",
+   "app_titulo": "Acompanhe os projetos sobre aposentadoria e salário mínimo no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); Ministério da Previdência Social; Ministério da Fazenda; Lei 15.077/2024; Senado Federal; Câmara dos Deputados; Agência Brasil; IEPREV."
+  }
+ ]
+}

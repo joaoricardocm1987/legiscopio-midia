@@ -1,0 +1,72 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 5",
+ "cenas": [
+  {
+   "fala": "Sete em cada dez benefícios do INSS valem exatamente um salário mínimo. Quando o mínimo sobe, eles sobem junto. Tem gente propondo mudar isso.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Aposentadoria sem seguir o mínimo?",
+    "subtitulo": "Ideias em Debate · Ep. 5"
+   }
+  },
+  {
+   "fala": "Em setembro de dois mil e vinte e seis, eram vinte e nove vírgula seis milhões de benefícios no valor do piso, segundo o Ministério da Previdência.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Benefícios no piso",
+    "valor": "29,6 mi",
+    "rotulo": "69% dos benefícios do INSS (set/2026)"
+   }
+  },
+  {
+   "fala": "O Livro Amarelo, plano de governo do partido Missão, propõe corrigir aposentadorias, pensões e BPC só pela inflação, sem o ganho real do mínimo. Segundo o livro, a economia chegaria a um vírgula um trilhão de reais até dois mil e trinta e um.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que o livro propõe",
+    "itens": [
+     "Benefícios corrigidos só pela inflação",
+     "Revisão do abono e de isenções",
+     "R$ 1,1 tri até 2031, segundo o livro"
+    ]
+   }
+  },
+  {
+   "fala": "Hoje, pela Constituição, nenhuma aposentadoria fica abaixo do mínimo, e o BPC vale um mínimo. E o mínimo sobe pela inflação mais um ganho real de até dois e meio por cento ao ano. Mudar isso exige emenda à Constituição.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Como é hoje",
+    "texto": "Piso = 1 salário mínimo (R$ 1.621 em 2026). O mínimo sobe pela inflação + até 2,5% de ganho real."
+   }
+  },
+  {
+   "fala": "O que está em jogo: se mudar, o governo gasta menos, mas quem ganha o piso perde o ganho real. Se nada mudar, cada real a mais no mínimo segue pesando nas contas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se mudar: menos gasto, piso sem ganho real",
+     "Se não mudar: piso acompanha o mínimo"
+    ]
+   }
+  },
+  {
+   "fala": "No debate, há economistas que veem a mudança como peça-chave contra o déficit da Previdência. E há especialistas que alertam que a conta cairia sobre quem ganha menos.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O debate",
+    "itens": [
+     "A favor: conter o déficit da Previdência",
+     "Contra: perda para quem ganha o piso"
+    ]
+   }
+  },
+  {
+   "fala": "E você? Aposentadoria e BPC devem seguir o mínimo ou só a inflação? Comenta MÍNIMO ou INFLAÇÃO. E pra acompanhar os projetos sobre o tema, baixe o Legiscópio, o link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Mínimo ou inflação? Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
