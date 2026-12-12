@@ -1,0 +1,327 @@
+{
+ "id": 10002545228,
+ "nomeUrna": "CORONEL ULYSSES",
+ "numero": 4422,
+ "idCandidatoSuperior": 0,
+ "nomeCompleto": "ULYSSES FREITAS PEREIRA DE ARAUJO",
+ "descricaoSexo": "MASC.",
+ "dataDeNascimento": "1972-10-19",
+ "tituloEleitor": "002406702453",
+ "cpf": "40598560297",
+ "descricaoEstadoCivil": "Casado(a)",
+ "descricaoCorRaca": "PRETA",
+ "descricaoSituacao": "Deferido",
+ "nacionalidade": "Brasileira nata",
+ "grauInstrucao": "Superior completo",
+ "ocupacao": "Deputada/Deputado",
+ "gastoCampanha1T": 3176572.53,
+ "gastoCampanha2T": null,
+ "sgUfNascimento": "AC",
+ "nomeMunicipioNascimento": "RIO BRANCO",
+ "localCandidatura": "ACRE",
+ "ufCandidatura": "AC",
+ "ufSuperiorCandidatura": "BR",
+ "codigoSituacaoCandidatoSuperior": 12,
+ "dataUltimaAtualizacao": "2026-10-04 21:08",
+ "fotoUrl": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002545228/AC",
+ "fotoUrlPublicavel": true,
+ "fotoDataUltimaAtualizacao": null,
+ "descricaoTotalizacao": "Eleito por QP",
+ "nomeColigacao": "FEDERAÇÃO UNIÃO PROGRESSISTA(44-UNIÃO/11-PP)",
+ "composicaoColigacao": "**",
+ "descricaoTipoDrap": "Federação",
+ "numeroProcessoDrap": "06004374820266010000",
+ "numeroProcessoDrapEncrypt": "2a36e4e3c1e1bb478adaa9deec869858679dcb29dbf5677a1507084ddce35b48204925651d8bfeb5",
+ "numeroProcesso": "06004418520266010000",
+ "numeroProcessoEncrypt": "d4043b9047f7fcee293b34fa64634b1e679dcb29dbf5677a1507084ddce35b48204925651d8bfeb5",
+ "numeroProcessoPrestContas": "06007752220266010000",
+ "numeroProcessoPrestContasEncrypt": "1ac8cc4f7915ffb4fbfd8449fb41c6f0679dcb29dbf5677a1507084ddce35b48204925651d8bfeb5",
+ "numeroProtocolo": null,
+ "processosCassacao": [],
+ "processosDesconstituicao": [],
+ "processosjulgamento": [
+  {
+   "nrProcesso": "06004418520266010000",
+   "sqProcessoCandidato": 2280509,
+   "cdTipoProcessoCandidato": "J",
+   "codigoSituacao": 2,
+   "nomeSituacao": "Deferido",
+   "tipo": "DEFERIDO",
+   "tipokey": 2,
+   "tipoDescricao": "Julgamento"
+  }
+ ],
+ "cargo": {
+  "codigo": 6,
+  "sigla": null,
+  "nome": "Deputado Federal",
+  "codSuperior": 0,
+  "titular": true,
+  "contagem": 0
+ },
+ "bens": [
+  {
+   "ordem": 8,
+   "descricao": "OUTRAS PARTICIPAÇÃO SOCIETÁRIAS SICOOB",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 81491.45,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 3,
+   "descricao": "SALDO EM CONRA CORRENTE BANCO ITAU UNIBANCO S.A",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 1.0,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 13,
+   "descricao": "SALDO EM CONTA SALARIO BANCO DO BRASIL",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 64418.16,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 1,
+   "descricao": "SALDO EM CONTA CORRENTE DA CAIXA ECONOMICA FEDERAL",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 87.24,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 4,
+   "descricao": "SALDO EM CONTA CORRENTE SICCOB",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 59.22,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 6,
+   "descricao": "SALDO EM CONTA CORRENTE BANCO BRADESCO",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 1.0,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 7,
+   "descricao": "POUPANÇA CAIXA ECONOMICA FEDERAL",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 2225.4,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 2,
+   "descricao": "POUPANÇA BANCO DO BRASIL",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 70.03,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 9,
+   "descricao": "SALDO EM RDB/CDB NO BANCO ITAU",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 496.09,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 5,
+   "descricao": "AUTO DE MARCA VOLKSWAGEN DE MODELO AMAROK V6 HIGHLINE 258CV, DE COR BRANCA, ANO 2022/2023",
+   "descricaoDeTipoDeBem": "Veículo automotor terrestre: caminhão, automóvel, moto, etc.",
+   "valor": 329000.0,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 12,
+   "descricao": "SALDO EM CONTA CORRENTE - BANCO DO BRASIL AG: 2358 CC 12847",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 64418.16,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 11,
+   "descricao": "SALDO EM CONTA CORRENTE BANCO DO BRASIL AG: 3596 CC:25356-1",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 1302.08,
+   "dataUltimaAtualizacao": "2026-08-10"
+  },
+  {
+   "ordem": 10,
+   "descricao": "SALDO EM APLICACAO EM RENDA FIXA CDB BANCO BRADESCO",
+   "descricaoDeTipoDeBem": "OUTROS BENS E DIREITOS",
+   "valor": 192.17,
+   "dataUltimaAtualizacao": "2026-08-10"
+  }
+ ],
+ "totalDeBens": 543762.0,
+ "vices": null,
+ "partido": {
+  "numero": 44,
+  "sigla": "UNIÃO",
+  "nome": "UNIÃO BRASIL",
+  "sqPrestadorConta": null
+ },
+ "eleicao": {
+  "id": 20322002026,
+  "siglaUF": null,
+  "localidadeSgUe": null,
+  "ano": 2026,
+  "codigo": null,
+  "nomeEleicao": null,
+  "tipoEleicao": null,
+  "turno": null,
+  "tipoAbrangencia": null,
+  "dataEleicao": null,
+  "codSituacaoEleicao": null,
+  "descricaoSituacaoEleicao": null,
+  "descricaoEleicao": "2026"
+ },
+ "emails": null,
+ "sites": [
+  "https://www.facebook.com/coronelulysses",
+  "http://www.tiktok.com/@coronelulysses1",
+  "https://www.instagram.com/coronelulysses"
+ ],
+ "arquivos": [
+  {
+   "idArquivo": 10017030981,
+   "nome": "CERTIDAO CRIMINAL FEDERAL 1 E 2 GRAU  Copia.pdf",
+   "url": "candidaturas/oficial/2026/BR/AC/6259/candidatos/16144/",
+   "tipo": "pdf",
+   "codTipo": "12",
+   "fullFilePath": null,
+   "anonimizado": "S",
+   "fileInputStream": null,
+   "fileByteArray": null
+  },
+  {
+   "idArquivo": 10017030980,
+   "nome": "CERTIDAO CRIMINAL 1.pdf",
+   "url": "candidaturas/oficial/2026/BR/AC/6259/candidatos/16144/",
+   "tipo": "pdf",
+   "codTipo": "13",
+   "fullFilePath": null,
+   "anonimizado": "S",
+   "fileInputStream": null,
+   "fileByteArray": null
+  },
+  {
+   "idArquivo": 10017030979,
+   "nome": "CERTIDAO CRIMINAL FEDERAL 1 E 2 GRAU.pdf",
+   "url": "candidaturas/oficial/2026/BR/AC/6259/candidatos/16144/",
+   "tipo": "pdf",
+   "codTipo": "11",
+   "fullFilePath": null,
+   "anonimizado": "S",
+   "fileInputStream": null,
+   "fileByteArray": null
+  },
+  {
+   "idArquivo": 10017030978,
+   "nome": "CERTIDAO CRIMINAL 2.pdf",
+   "url": "candidaturas/oficial/2026/BR/AC/6259/candidatos/16144/",
+   "tipo": "pdf",
+   "codTipo": "14",
+   "fullFilePath": null,
+   "anonimizado": "S",
+   "fileInputStream": null,
+   "fileByteArray": null
+  }
+ ],
+ "eleicoesAnteriores": [
+  {
+   "nrAno": 2026,
+   "id": "10002545228",
+   "nomeUrna": "CORONEL ULYSSES",
+   "nomeCandidato": "ULYSSES FREITAS PEREIRA DE ARAUJO",
+   "idEleicao": "20322002026",
+   "sgUe": "AC",
+   "local": "ACRE",
+   "cargo": "Deputado Federal",
+   "partido": "UNIÃO",
+   "situacaoTotalizacao": "Eleito por QP",
+   "nrCandidato": 4422,
+   "txLink": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2026/20322002026/AC/10002545228"
+  },
+  {
+   "nrAno": 2022,
+   "id": "10001612487",
+   "nomeUrna": "CORONEL ULYSSES",
+   "nomeCandidato": "ULYSSES FREITAS PEREIRA DE ARAUJO",
+   "idEleicao": "2040602022",
+   "sgUe": "AC",
+   "local": "ACRE",
+   "cargo": "Deputado Federal",
+   "partido": "UNIÃO",
+   "situacaoTotalizacao": "Eleito por média",
+   "nrCandidato": 4422,
+   "txLink": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2022/2040602022/AC/10001612487"
+  },
+  {
+   "nrAno": 2018,
+   "id": "10000600234",
+   "nomeUrna": "CORONEL ULYSSES",
+   "nomeCandidato": "ULYSSES FREITAS PEREIRA DE ARAÚJO",
+   "idEleicao": "2022802018",
+   "sgUe": "AC",
+   "local": "ACRE",
+   "cargo": "Governador",
+   "partido": "PSL",
+   "situacaoTotalizacao": "Não eleito",
+   "nrCandidato": 17,
+   "txLink": "https://divulgacandcontas.tse.jus.br/divulga/#/candidato/2018/2022802018/AC/10000600234"
+  }
+ ],
+ "substituto": null,
+ "motivos": null,
+ "motivoSituacao": null,
+ "fundamentosLegais": [],
+ "codigoSituacaoCandidato": 2,
+ "descricaoSituacaoCandidato": "Consta da urna",
+ "isCandidatoInapto": false,
+ "codigoSituacaoPartido": "D",
+ "descricaoSituacaoPartido": "Deferido",
+ "isCandFechado": true,
+ "infoComplementar": {
+  "generoPublicavel": false,
+  "orientacaoSexualPublicavel": false,
+  "identidadeGenero": null,
+  "orientacaoSexual": null,
+  "dsTipoEtniaIndigena": "Não informada",
+  "quilombola": "Não",
+  "nmEncarregadoDados": "LIVIO VERAS",
+  "txCanalComunicacao": "PARTIDOPROGRESSISTA11AC@HOTMAIL.COM",
+  "tpEncarregadoDados": "Pessoa Física"
+ },
+ "cdSituacaoCassacao": null,
+ "cdSituacaoDiploma": null,
+ "legenda": {
+  "sgUeSuperior": null,
+  "sgUe": null,
+  "sqDrap": null,
+  "nomeLegenda": null,
+  "legenda": null,
+  "tpPartido": null,
+  "telefones": null,
+  "emails": null,
+  "nmEncarregadoDados": "LIVIO VERAS",
+  "txCanalComunicacao": "PARTIDOPROGRESSISTA11AC@HOTMAIL.COM",
+  "tpEncarregadoDados": "Pessoa Física"
+ },
+ "cnpjcampanha": "68499852000109",
+ "descricaoNaturalidade": "AC-RIO BRANCO",
+ "gastoCampanha": 0.0,
+ "st_SUBSTITUIDO": false,
+ "st_MOTIVO_FICHA_LIMPA": false,
+ "st_MOTIVO_ABUSO_PODER": false,
+ "st_MOTIVO_COMPRA_VOTO": false,
+ "st_MOTIVO_CONDUTA_VEDADA": false,
+ "st_MOTIVO_GASTO_ILICITO": false,
+ "ds_MOTIVO_OUTROS": null,
+ "st_MOTIVO_AUSENCIA_REQUISITO": false,
+ "st_MOTIVO_IND_PARTIDO": false,
+ "st_DIVULGA": true,
+ "st_DIVULGA_BENS": true,
+ "st_REELEICAO": false,
+ "st_DIVULGA_ARQUIVOS": true,
+ "candidatoApto": true
+}

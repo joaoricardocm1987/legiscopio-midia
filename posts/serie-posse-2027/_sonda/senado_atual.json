@@ -1,0 +1,1009 @@
+{
+ "ListaParlamentarEmExercicio": {
+  "noNamespaceSchemaLocation": "https://legis.senado.leg.br/dadosabertos/dados/ListaParlamentarEmExerciciov4.xsd",
+  "Metadados": {
+   "Versao": "12/12/2026 19:36:39",
+   "VersaoServico": "4",
+   "DataVersaoServico": "2020-07-15",
+   "DescricaoDataSet": "Lista dos Parlamentares que estão atualmente em Exercício. Informações atuais sobre o Parlamentar."
+  },
+  "Parlamentares": {
+   "Parlamentar": [
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5672",
+      "CodigoPublicoNaLegAtual": "800",
+      "NomeParlamentar": "Alan Rick",
+      "NomeCompletoParlamentar": "Alan Rick Miranda",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5672.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5672",
+      "EmailParlamentar": "sen.alanrick@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33036333",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "REPUBLICANOS",
+      "UfParlamentar": "AC",
+      "Bloco": {
+       "CodigoBloco": "346",
+       "NomeBloco": "Bloco Parlamentar Aliança",
+       "NomeApelido": "BLALIANÇA",
+       "DataCriacao": "2023-03-20"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Sim"
+     },
+     "Mandato": {
+      "CodigoMandato": "596",
+      "UfParlamentar": "AC",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "58",
+       "DataInicio": "2027-02-01",
+       "DataFim": "2031-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "6343",
+         "NomeParlamentar": "Gemil Junior"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "6344",
+         "NomeParlamentar": "Coronel Casagrande"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3028",
+         "DataInicio": "2023-02-01"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5982",
+      "CodigoPublicoNaLegAtual": "829",
+      "NomeParlamentar": "Alessandro Vieira",
+      "NomeCompletoParlamentar": "Alessandro Vieira",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5982",
+      "EmailParlamentar": "sen.alessandrovieira@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33039011",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        },
+        {
+         "NumeroTelefone": "33039014",
+         "OrdemPublicacao": "2",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "MDB",
+      "UfParlamentar": "SE",
+      "Bloco": {
+       "CodigoBloco": "358",
+       "NomeBloco": "Bloco Parlamentar Democracia",
+       "NomeApelido": "BLDEM",
+       "DataCriacao": "2025-02-18"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Não"
+     },
+     "Mandato": {
+      "CodigoMandato": "559",
+      "UfParlamentar": "SE",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "56",
+       "DataInicio": "2019-02-01",
+       "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "5980",
+         "NomeParlamentar": "Fernando Carvalho"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "5981",
+         "NomeParlamentar": "Major Ildomario"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "2888",
+         "DataInicio": "2019-02-01"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "6358",
+      "CodigoPublicoNaLegAtual": "920",
+      "NomeParlamentar": "Ana Paula Lobato",
+      "NomeCompletoParlamentar": "Ana Paula Dias Lobato Nova Alves",
+      "SexoParlamentar": "Feminino",
+      "FormaTratamento": "Senadora ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6358.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6358",
+      "EmailParlamentar": "sen.anapaulalobato@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33032967",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PSB",
+      "UfParlamentar": "MA",
+      "Bloco": {
+       "CodigoBloco": "335",
+       "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+       "NomeApelido": "BLPRD",
+       "DataCriacao": "2023-02-01"
+      },
+      "MembroMesa": "Sim",
+      "MembroLideranca": "Não"
+     },
+     "Mandato": {
+      "CodigoMandato": "602",
+      "UfParlamentar": "MA",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "58",
+       "DataInicio": "2027-02-01",
+       "DataFim": "2031-01-31"
+      },
+      "DescricaoParticipacao": "1º Suplente",
+      "Titular": {
+       "DescricaoParticipacao": "Titular",
+       "CodigoParlamentar": "4605",
+       "NomeParlamentar": "Flávio Dino"
+      },
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "6359",
+         "NomeParlamentar": "Lourdinha Pereira"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3111",
+         "DataInicio": "2026-10-06"
+        },
+        {
+         "CodigoExercicio": "3057",
+         "DataInicio": "2024-02-21",
+         "DataFim": "2026-07-30",
+         "SiglaCausaAfastamento": "LCS",
+         "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+        },
+        {
+         "CodigoExercicio": "3038",
+         "DataInicio": "2023-02-02",
+         "DataFim": "2024-01-31",
+         "SiglaCausaAfastamento": "RET",
+         "DescricaoCausaAfastamento": "Retorno do titular"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5967",
+      "CodigoPublicoNaLegAtual": "832",
+      "NomeParlamentar": "Angelo Coronel",
+      "NomeCompletoParlamentar": "Angelo Mario Coronel de Azevedo Martins",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5967.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5967",
+      "EmailParlamentar": "sen.angelocoronel@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33036103",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        },
+        {
+         "NumeroTelefone": "33036105",
+         "OrdemPublicacao": "3",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "REPUBLICANOS",
+      "UfParlamentar": "BA",
+      "Bloco": {
+       "CodigoBloco": "346",
+       "NomeBloco": "Bloco Parlamentar Aliança",
+       "NomeApelido": "BLALIANÇA",
+       "DataCriacao": "2023-03-20"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Não"
+     },
+     "Mandato": {
+      "CodigoMandato": "554",
+      "UfParlamentar": "BA",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "56",
+       "DataInicio": "2019-02-01",
+       "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "5837",
+         "NomeParlamentar": "Davidson Magalhães"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "5056",
+         "NomeParlamentar": "Silvia Nascimento Cardoso dos Santos Cerqueira"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "2889",
+         "DataInicio": "2019-02-01"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "6009",
+      "CodigoPublicoNaLegAtual": "902",
+      "NomeParlamentar": "Astronauta Marcos Pontes",
+      "NomeCompletoParlamentar": "Marcos Cesar Pontes",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6009.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6009",
+      "EmailParlamentar": "sen.astronautamarcospontes@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33031177",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        },
+        {
+         "NumeroTelefone": "33031797",
+         "OrdemPublicacao": "2",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PL",
+      "UfParlamentar": "SP",
+      "Bloco": {
+       "CodigoBloco": "357",
+       "NomeBloco": "Bloco Parlamentar Vanguarda",
+       "NomeApelido": "BLVANG",
+       "DataCriacao": "2025-02-03"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Sim"
+     },
+     "Mandato": {
+      "CodigoMandato": "617",
+      "UfParlamentar": "SP",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "58",
+       "DataInicio": "2027-02-01",
+       "DataFim": "2031-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "6385",
+         "NomeParlamentar": "Professor Alberto"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "6386",
+         "NomeParlamentar": "Sirlange Manga"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3017",
+         "DataInicio": "2023-02-01"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "4639",
+      "CodigoPublicoNaLegAtual": "877",
+      "NomeParlamentar": "Beto Faro",
+      "NomeCompletoParlamentar": "José Roberto Oliveira Faro",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador4639.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/4639",
+      "EmailParlamentar": "sen.betofaro@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33035220",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PT",
+      "UfParlamentar": "PA",
+      "Bloco": {
+       "CodigoBloco": "359",
+       "NomeBloco": "Bloco Parlamentar Pelo Brasil",
+       "NomeApelido": "BLPBR",
+       "DataCriacao": "2025-02-18"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Sim"
+     },
+     "Mandato": {
+      "CodigoMandato": "604",
+      "UfParlamentar": "PA",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "58",
+       "DataInicio": "2027-02-01",
+       "DataFim": "2031-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "6364",
+         "NomeParlamentar": "Josenir"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "6365",
+         "NomeParlamentar": "Leny Campêlo"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3020",
+         "DataInicio": "2023-02-01"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "6336",
+      "CodigoPublicoNaLegAtual": "805",
+      "NomeParlamentar": "Camilo Santana",
+      "NomeCompletoParlamentar": "Camilo Sobreira de Santana",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6336.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6336",
+      "EmailParlamentar": "sen.camilosantana@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33035940",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PT",
+      "UfParlamentar": "CE",
+      "Bloco": {
+       "CodigoBloco": "359",
+       "NomeBloco": "Bloco Parlamentar Pelo Brasil",
+       "NomeApelido": "BLPBR",
+       "DataCriacao": "2025-02-18"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Sim"
+     },
+     "Mandato": {
+      "CodigoMandato": "598",
+      "UfParlamentar": "CE",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "58",
+       "DataInicio": "2027-02-01",
+       "DataFim": "2031-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "6350",
+         "NomeParlamentar": "Augusta Brito"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "6351",
+         "NomeParlamentar": "Janaína Farias"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3102",
+         "DataInicio": "2026-04-02"
+        },
+        {
+         "CodigoExercicio": "3083",
+         "DataInicio": "2025-02-01",
+         "DataFim": "2025-02-03",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3050",
+         "DataInicio": "2023-12-12",
+         "DataFim": "2023-12-13",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3035",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2023-02-02",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "6295",
+      "CodigoPublicoNaLegAtual": "945",
+      "NomeParlamentar": "Carlos Fávaro",
+      "NomeCompletoParlamentar": "Carlos Henrique Baqueta Fávaro",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador6295.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/6295",
+      "EmailParlamentar": "sen.carlosfavaro@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33036408",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PSD",
+      "UfParlamentar": "MT",
+      "Bloco": {
+       "CodigoBloco": "335",
+       "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+       "NomeApelido": "BLPRD",
+       "DataCriacao": "2023-02-01"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Não"
+     },
+     "Mandato": {
+      "CodigoMandato": "592",
+      "UfParlamentar": "MT",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "56",
+       "DataInicio": "2019-02-01",
+       "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "6304",
+         "NomeParlamentar": "Margareth Buzetti"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "6305",
+         "NomeParlamentar": "José Lacerda"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3100",
+         "DataInicio": "2026-03-31"
+        },
+        {
+         "CodigoExercicio": "3098",
+         "DataInicio": "2026-03-27",
+         "DataFim": "2026-03-30",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3092",
+         "DataInicio": "2025-11-13",
+         "DataFim": "2025-11-14",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3084",
+         "DataInicio": "2025-02-01",
+         "DataFim": "2025-02-02",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3079",
+         "DataInicio": "2024-12-18",
+         "DataFim": "2024-12-22",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3077",
+         "DataInicio": "2024-12-03",
+         "DataFim": "2024-12-04",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3048",
+         "DataInicio": "2023-12-12",
+         "DataFim": "2023-12-20",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3046",
+         "DataInicio": "2023-11-22",
+         "DataFim": "2023-11-23",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "3088",
+         "DataInicio": "2023-02-01",
+         "DataFim": "2023-02-02",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "2993",
+         "DataInicio": "2022-10-06",
+         "DataFim": "2023-01-01",
+         "SiglaCausaAfastamento": "AFO",
+         "DescricaoCausaAfastamento": "Afastamento do exercício"
+        },
+        {
+         "CodigoExercicio": "2960",
+         "DataInicio": "2020-12-15",
+         "DataFim": "2022-06-07",
+         "SiglaCausaAfastamento": "LCS",
+         "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5936",
+      "CodigoPublicoNaLegAtual": "949",
+      "NomeParlamentar": "Carlos Portinho",
+      "NomeCompletoParlamentar": "Carlos Francisco Portinho",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5936.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5936",
+      "EmailParlamentar": "sen.carlosportinho@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33036640",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        },
+        {
+         "NumeroTelefone": "33036613",
+         "OrdemPublicacao": "2",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PL",
+      "UfParlamentar": "RJ",
+      "Bloco": {
+       "CodigoBloco": "357",
+       "NomeBloco": "Bloco Parlamentar Vanguarda",
+       "NomeApelido": "BLVANG",
+       "DataCriacao": "2025-02-03"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Sim"
+     },
+     "Mandato": {
+      "CodigoMandato": "545",
+      "UfParlamentar": "RJ",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "56",
+       "DataInicio": "2019-02-01",
+       "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "1º Suplente",
+      "Titular": {
+       "DescricaoParticipacao": "Titular",
+       "CodigoParlamentar": "751",
+       "NomeParlamentar": "Arolde de Oliveira"
+      },
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "5934",
+         "NomeParlamentar": "Renata Guerra"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "2959",
+         "DataInicio": "2020-11-03"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5990",
+      "CodigoPublicoNaLegAtual": "843",
+      "NomeParlamentar": "Carlos Viana",
+      "NomeCompletoParlamentar": "Carlos Alberto Dias Viana",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5990.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5990",
+      "EmailParlamentar": "sen.carlosviana@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33033100",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        },
+        {
+         "NumeroTelefone": "33033116",
+         "OrdemPublicacao": "2",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PSD",
+      "UfParlamentar": "MG",
+      "Bloco": {
+       "CodigoBloco": "335",
+       "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+       "NomeApelido": "BLPRD",
+       "DataCriacao": "2023-02-01"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Não"
+     },
+     "Mandato": {
+      "CodigoMandato": "563",
+      "UfParlamentar": "MG",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "56",
+       "DataInicio": "2019-02-01",
+       "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "5991",
+         "NomeParlamentar": "Castellar Neto"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "5992",
+         "NomeParlamentar": "Danilo Martins de Oliveira"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3073",
+         "DataInicio": "2024-11-16"
+        },
+        {
+         "CodigoExercicio": "2892",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2024-07-17",
+         "SiglaCausaAfastamento": "LCS",
+         "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "470",
+      "CodigoPublicoNaLegAtual": "815",
+      "NomeParlamentar": "Chico Rodrigues",
+      "NomeCompletoParlamentar": "Francisco de Assis Rodrigues",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador470.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/470",
+      "EmailParlamentar": "sen.chicorodrigues@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33032281",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PSB",
+      "UfParlamentar": "RR",
+      "Bloco": {
+       "CodigoBloco": "335",
+       "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+       "NomeApelido": "BLPRD",
+       "DataCriacao": "2023-02-01"
+      },
+      "MembroMesa": "Sim",
+      "MembroLideranca": "Não"
+     },
+     "Mandato": {
+      "CodigoMandato": "577",
+      "UfParlamentar": "RR",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "56",
+       "DataInicio": "2019-02-01",
+       "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "6023",
+         "NomeParlamentar": "Pedro Arthur"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "6024",
+         "NomeParlamentar": "Onésimo Cruz"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "2965",
+         "DataInicio": "2021-02-18"
+        },
+        {
+         "CodigoExercicio": "2905",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2020-10-20",
+         "SiglaCausaAfastamento": "LP ",
+         "DescricaoCausaAfastamento": "Licença Particular"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "5973",
+      "CodigoPublicoNaLegAtual": "825",
+      "NomeParlamentar": "Cid Gomes",
+      "NomeCompletoParlamentar": "Cid Ferreira Gomes",
+      "SexoParlamentar": "Masculino",
+      "FormaTratamento": "Senador ",
+      "UrlFotoParlamentar": "http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5973.jpg",
+      "UrlPaginaParlamentar": "http://www25.senado.leg.br/web/senadores/senador/-/perfil/5973",
+      "UrlPaginaParticular": "https://cidgomes.com.br/",
+      "EmailParlamentar": "sen.cidgomes@senado.leg.br",
+      "Telefones": {
+       "Telefone": [
+        {
+         "NumeroTelefone": "33036460",
+         "OrdemPublicacao": "1",
+         "IndicadorFax": "Não"
+        },
+        {
+         "NumeroTelefone": "33036399",
+         "OrdemPublicacao": "2",
+         "IndicadorFax": "Não"
+        }
+       ]
+      },
+      "SiglaPartidoParlamentar": "PSB",
+      "UfParlamentar": "CE",
+      "Bloco": {
+       "CodigoBloco": "335",
+       "NomeBloco": "Bloco Parlamentar da Resistência Democrática",
+       "NomeApelido": "BLPRD",
+       "DataCriacao": "2023-02-01"
+      },
+      "MembroMesa": "Não",
+      "MembroLideranca": "Sim"
+     },
+     "Mandato": {
+      "CodigoMandato": "556",
+      "UfParlamentar": "CE",
+      "PrimeiraLegislaturaDoMandato": {
+       "NumeroLegislatura": "56",
+       "DataInicio": "2019-02-01",
+       "DataFim": "2023-01-31"
+      },
+      "SegundaLegislaturaDoMandato": {
+       "NumeroLegislatura": "57",
+       "DataInicio": "2023-02-01",
+       "DataFim": "2027-01-31"
+      },
+      "DescricaoParticipacao": "Titular",
+      "Suplentes": {
+       "Suplente": [
+        {
+         "DescricaoParticipacao": "1º Suplente",
+         "CodigoParlamentar": "5971",
+         "NomeParlamentar": "Prisco Bezerra"
+        },
+        {
+         "DescricaoParticipacao": "2º Suplente",
+         "CodigoParlamentar": "5972",
+         "NomeParlamentar": "Julio Ventura"
+        }
+       ]
+      },
+      "Exercicios": {
+       "Exercicio": [
+        {
+         "CodigoExercicio": "3006",
+         "DataInicio": "2023-01-04"
+        },
+        {
+         "CodigoExercicio": "2953",
+         "DataInicio": "2020-04-11",
+         "DataFim": "2022-09-05",
+         "SiglaCausaAfastamento": "LCS",
+         "DescricaoCausaAfastamento": "Licença com convocação de suplente (sup 120 dias)"
+        },
+        {
+         "CodigoExercicio": "2895",
+         "DataInicio": "2019-02-01",
+         "DataFim": "2019-12-11",
+         "SiglaCausaAfastamento": "LP ",
+         "DescricaoCausaAfastamento": "Licença Particular"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "IdentificacaoParlamentar": {
+      "CodigoParlamentar": "6337",
+      "CodigoPublicoNaLegAtual": "873",
+      "NomeParlamentar": "Cleitinho",
+      "NomeCompletoParla
