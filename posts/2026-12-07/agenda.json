@@ -578,20 +578,16 @@
    "camara_plen": [
     {
      "id_evento": 85725,
-     "hora": "10:00",
+     "hora": "10:36",
      "tipo": "Sessão Deliberativa",
      "itens": [
-      {
-       "id": "PEC 287/2016",
-       "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
-      },
       {
        "id": "PEP 2/0",
        "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
       },
       {
-       "id": "MSC 513/2026",
-       "ementa": "Submete à consideração do Congresso Nacional o Texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, assinado em Genebra no dia 24 de maio de 2024"
+       "id": "PPP 1/0",
+       "ementa": "Parecer proferido em Plenário pelo Relator Dep. Bruno Ganem (PODE/SP) pela: • Comissão de Relações Exteriores e de Defesa Nacional, que conclui pela aprovação do texto do “Tratado da OMPI sobre Propriedade Intelectual, Recursos Genéticos e Conhecimentos Tradicionais Associados a Recursos Genéticos”, nos termos do Projeto de Decreto Legislativo adotado. • Comissão de Meio Ambiente e Desenvolvimento Sustentável, que conclui pela aprovação do Tratado. • Comissão da Amazônia e dos Povos Originários e Tradicionais, que conclui pela aprovação do Tratado. • Comissão de Indústria, Comércio e Serviços, que conclui pela aprovação do Tratado. • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação orçamentária e financeira do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Tratado e do Projeto de Decreto Legislativo adotado pelo relator da Comissão de Relações Exteriores e de Defesa Nacional."
       },
       {
        "id": "MSC 878/2026",
@@ -672,11 +668,15 @@
       {
        "id": "PLP 131/2026",
        "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
+      },
+      {
+       "id": "PEC 287/2016",
+       "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências"
       }
      ]
     }
    ],
-   "n_camara_com": 0,
+   "n_camara_com": 1,
    "senado_plen": [],
    "n_senado_com": 1
   }
