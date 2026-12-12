@@ -1,0 +1,17 @@
+{
+ "selo": "SEMANA NO CONGRESSO",
+ "cenas": [
+  {"fala": "Três decisões desta semana mexem com o seu investimento, com o Orçamento do país e com a idade para responder por crimes.", "visual": {"tipo": "numero", "titulo": "3 decisões da semana", "valor": "3", "rotulo": "Câmara e Senado · 7 a 11/12/2026"}},
+  {"fala": "Em primeiro, a renda fixa. O Congresso aprovou cinco por cento de Imposto de Renda para novas LCI e LCA, que hoje são isentas. Quem comprar até trinta e um de dezembro segue isento.", "visual": {"tipo": "numero", "titulo": "1º · LCI e LCA", "valor": "5%", "rotulo": "de IR para títulos novos, a partir de 2027 · PL 6.155/2026"}},
+  {"fala": "O que está em jogo agora é a sanção. Se o presidente sancionar, os títulos emitidos a partir de dois mil e vinte e sete pagam cinco por cento. Se vetar esse trecho, LCI e LCA seguem isentas.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se sancionar: LCI e LCA novas pagam 5%", "Se vetar: seguem isentas de IR"]}},
+  {"fala": "O economista Felipe Salto diz que o custo do crédito depende mais dos juros do que da isenção. O advogado Alexandre Clapis avalia que o financiamento imobiliário pode ficar mais caro.", "visual": {"tipo": "texto", "titulo": "Os dois lados", "texto": "Juro pesa mais que a isenção, diz Salto. Financiamento pode encarecer, diz Clapis."}},
+  {"fala": "Em segundo, a PEC do ajuste fiscal virou a Emenda cento e quarenta e três. Se a dívida subir, o gasto só cresce até um vírgula oito por cento acima da inflação.", "visual": {"tipo": "numero", "titulo": "2º · Ajuste fiscal", "valor": "362 a 121", "rotulo": "2º turno na Câmara · promulgada em 11/12"}},
+  {"fala": "Em terceiro, a comissão especial da Câmara aprovou, por vinte e dois a sete, a PEC que reduz a maioridade penal para dezesseis anos. Agora vai ao Plenário.", "visual": {"tipo": "numero", "titulo": "3º · Maioridade penal", "valor": "22 a 7", "rotulo": "comissão especial · PEC 32/2015 · vai ao Plenário"}},
+  {"fala": "Você tem dinheiro em LCI ou LCA? Comenta SIM ou NÃO. E pra acompanhar essas propostas, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Você tem dinheiro em LCI ou LCA? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Semana no Congresso: IR na LCI e LCA e corte automático #Shorts",
+  "descricao": "Sua LCI ou LCA vai pagar imposto? O Congresso aprovou a mudança nesta semana.\nResumo da semana de 07 a 11/12/2026: o PL 6.155/2026, que cobra 5% de IR das novas LCI e LCA, vai à sanção; a PEC do ajuste fiscal virou a Emenda Constitucional 143; e a redução da maioridade penal passou na comissão especial por 22 a 7.\nComenta aqui embaixo: você tem dinheiro em LCI ou LCA? SIM ou NÃO.\nO que está em jogo: se o presidente sancionar, LCI e LCA emitidas a partir de 2027 pagam 5% de IR; se vetar esse trecho, elas seguem isentas.\nVídeo completo no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #Economia",
+  "tags": ["semana no Congresso", "imposto LCI LCA", "PL 6155/2026", "PEC do ajuste fiscal", "maioridade penal", "shorts"]
+ }
+}
