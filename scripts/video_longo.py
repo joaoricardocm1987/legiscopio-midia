@@ -139,7 +139,7 @@ def pose_da_cena(v, t, i, n_cenas, nivel):
     Regra editorial: nada de comemorar resultado de votação (neutralidade)."""
     tipo = v.get("tipo", "texto")
     titulo = (v.get("titulo") or "") + " " + (v.get("texto") or "")
-    if tipo in ("capa", "capa_semana"):
+    if tipo in ("capa", "capa_semana") or v.get("tela_cheia"):
         nome = "acenando" if t < 2.6 else "explicando"
     elif tipo == "numero":
         nome = "surpresa" if t < 1.6 else "apontando"
@@ -424,6 +424,19 @@ def desenhar_visual(img, v, p, t, dur):
             y += 10
             d.text((px, y), v["periodo"], font=RG(46), fill=LIMA_TX)
 
+    elif tipo == "imagem":  # tela pronta (PNG) dentro do painel, com cantos arredondados e sombra
+        im = Image.open(ROOT / v["arquivo"]).convert("RGB")
+        bw, bh = x1 - x0, y1 - y0 - 10
+        esc = min(bw / im.width, bh / im.height)
+        im = im.resize((round(im.width * esc), round(im.height * esc)), Image.LANCZOS)
+        px, py = x0 + (bw - im.width) // 2, y0 + off
+        sombra = Image.new("RGB", (im.width, im.height), (200, 210, 202))
+        m = Image.new("L", im.size, 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], radius=28, fill=255)
+        img.paste(sombra, (px + 8, py + 10), m)
+        img.paste(im, (px, py), m)
+        d.rounded_rectangle([px, py, px + im.width - 1, py + im.height - 1], radius=28, outline=BORDA, width=3)
+
     elif tipo == "capa":
         f = BK(96)
         y = y0 + 120 + off
@@ -595,7 +608,16 @@ def deslocamento(v, dur):
     return max(0, alvo_top - bbox[1])
 
 
+_cheia_cache = {}
+
+
 def visual_em(base, v, p, t, dur, dy):
+    if v.get("tipo") == "imagem" and v.get("tela_cheia"):  # capa em tela cheia (a Lupa entra por cima)
+        if v["arquivo"] not in _cheia_cache:
+            _cheia_cache[v["arquivo"]] = Image.open(ROOT / v["arquivo"]).convert("RGB").resize((W, H), Image.LANCZOS)
+        im = _cheia_cache[v["arquivo"]]
+        a = suave(p)
+        return Image.blend(base, im, a) if a < 1 else im.copy()
     tela = Image.new("RGB", (W, H), FUNDO)
     desenhar_visual(tela, v, p, t, dur)
     out = base.copy()
@@ -800,7 +822,7 @@ def gerar(caminho_json):
             if atual != chave_leg:
                 cache_leg = legenda_img(atual) if atual else None
                 chave_leg = atual
-            if cache_leg:
+            if cache_leg and not v.get("tela_cheia"):
                 li, hh = cache_leg
                 quadro.paste(li, (0, H - 70 - hh), li)
 
