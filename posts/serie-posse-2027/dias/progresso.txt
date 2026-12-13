@@ -49,3 +49,4 @@
 2026-12-13 21:46:27 dia 14: pronto em 34 min
 2026-12-13 21:46:36 dia 15 (PA): começando
 2026-12-13 22:14:25 dia 15: pronto em 28 min
+2026-12-13 22:14:31 parei por tempo; altere a linha 'rodada' para continuar
