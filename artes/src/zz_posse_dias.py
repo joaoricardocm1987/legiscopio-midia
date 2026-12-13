@@ -2,7 +2,7 @@
 # Cada dia: carrosséis, telas, capa, Short e vídeo longo com a Lupa. Commit e push a cada dia.
 # Para depois de ~5 h; se faltar dia, basta alterar a linha "rodada" deste arquivo para continuar.
 # Quando todos os 31 dias estiverem prontos, se apaga.
-# rodada: 3
+# rodada: 3b
 # Só roda quando ESTE arquivo muda no push (ou disparo manual): os pushes da rotina diária não iniciam outra geração.
 # Cada dia roda em processo separado, com limite proporcional ao tamanho do dia (até 150 min).
 import json, subprocess, sys, time, traceback
@@ -10,6 +10,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "posts" / "serie-posse-2027"
 INICIO = time.time()
+
+
+def _erro_geral(tipo, valor, tb):
+    # se o gerador cair, o motivo fica em progresso.txt (o commit automático do fim do workflow leva)
+    with open(BASE / "dias" / "progresso.txt", "a", encoding="utf-8") as f:
+        f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + "GERADOR CAIU:\n" + "".join(traceback.format_exception(tipo, valor, tb))[-2000:] + "\n")
+    sys.__excepthook__(tipo, valor, tb)
+
+
+sys.excepthook = _erro_geral
 LIMITE = int(5.6 * 3600)  # o GitHub encerra o job em 6 h
 
 
@@ -19,15 +29,26 @@ def limite_dia(item):
 
 
 def disparado_por_mim():
+    """Roda em disparo manual ou quando o push mexe neste arquivo (ou a mensagem do commit pede uma rodada)."""
     import os
     try:
         ev = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
     except Exception:  # noqa: BLE001
-        return True  # fora do Actions ou disparo manual
-    if "commits" not in ev:
-        return True
+        return True  # fora do Actions
+    if "commits" not in ev and "head_commit" not in ev:
+        return True  # disparo manual
     eu = "artes/src/zz_posse_dias.py"
-    return any(eu in (c.get("added", []) + c.get("modified", [])) for c in ev["commits"])
+    commits = list(ev.get("commits") or [])
+    if ev.get("head_commit"):
+        commits.append(ev["head_commit"])
+    if any(eu in ((c.get("added") or []) + (c.get("modified") or [])) for c in commits):
+        return True
+    if any("posse 2027: rodada" in (c.get("message") or "").lower() for c in commits):
+        return True
+    # registro para conferir o gatilho (vai no commit automático do fim do workflow)
+    resumo = [{"msg": (c.get("message") or "")[:80], "mod": (c.get("modified") or [])[:5], "add": (c.get("added") or [])[:5]} for c in commits]
+    (BASE / "dias" / "_gatilho.txt").write_text(time.strftime("%Y-%m-%d %H:%M ") + json.dumps(resumo, ensure_ascii=False) + "\n", encoding="utf-8")
+    return False
 
 
 if not disparado_por_mim():
@@ -65,15 +86,15 @@ subprocess.run([sys.executable, "-m", "playwright", "install", "--with-deps", "c
 sys.path.insert(0, str(ROOT / "scripts"))
 import posse_dia  # noqa: E402  (só para ler o calendário)
 
-# Uma vez só (rodada 3): refaz os dias 1 a 4, gerados antes da correção de gênero e de "mais votado da Bahia".
+# Uma vez só (rodada 3): refaz os dias 1 a 5 (gênero, nome do estado e, na Bahia, carrosséis 13+13+13).
 # Mantém apuracao.json e fotos; só as artes e o vídeo são refeitos.
 marca = BASE / "dias" / ".r3"
 if not marca.exists():
-    for d in sorted((BASE / "dias").glob("0[1-4]-*")):
+    for d in sorted((BASE / "dias").glob("0[1-5]-*")):
         (d / "pronto.txt").unlink(missing_ok=True)
         progresso(f"{d.name}: marcado para regerar (gênero e nome do estado)")
     marca.write_text("ok\n", encoding="utf-8")
-    salvar("Série posse 2027: dias 1 a 4 marcados para regerar")
+    salvar("Série posse 2027: dias 1 a 5 marcados para regerar")
 
 itens = posse_dia.calendario()
 for item in itens:
