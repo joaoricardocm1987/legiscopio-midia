@@ -1,0 +1,607 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "MT",
+ "estado": "Mato Grosso",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "coronel-fernanda",
+   "nome": "Coronel Fernanda",
+   "nome_civil": "Rubia Fernanda Diniz Robson Santos de Siqueira",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "205.064",
+   "pct": "10,77%",
+   "posicao": "1ª mais votada do MT",
+   "nascimento": "13/11/1974",
+   "idade_posse": 52,
+   "naturalidade": "Cuiabá (MT)",
+   "profissao": "Policial militar",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PATRIOTA",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PATRIOTA",
+     "situacao": "Não eleito",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso"
+    }
+   ],
+   "camara_id": 220595,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220595
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "professora-rosa-neide",
+   "nome": "Professora Rosa Neide",
+   "nome_civil": "Rosa Neide Sandes de Almeida",
+   "partido": "PT",
+   "situacao": "Volta à Câmara",
+   "votos": "140.351",
+   "pct": "7,37%",
+   "posicao": "2ª mais votada do MT",
+   "nascimento": "08/08/1963",
+   "idade_posse": 63,
+   "naturalidade": "Amargosa (BA)",
+   "profissao": "Professora/professor de ensino superior",
+   "cargos": [
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (2019–2023)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Mato Grosso"
+    }
+   ],
+   "camara_id": 204467,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 204467
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "fabio-garcia",
+   "nome": "Fábio Garcia",
+   "nome_civil": "Fabio Paulino Garcia",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "139.777",
+   "pct": "7,34%",
+   "posicao": "3º mais votado do MT",
+   "nascimento": "29/06/1977",
+   "idade_posse": 49,
+   "naturalidade": "Brasília (DF)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "1º suplente (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2018,
+     "cargo": "1º Suplente",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso"
+    }
+   ],
+   "camara_id": 178905,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178905
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "coronel-assis",
+   "nome": "Coronel Assis",
+   "nome_civil": "Jonildo José de Assis",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "128.697",
+   "pct": "6,76%",
+   "posicao": "4º mais votado do MT",
+   "nascimento": "16/04/1976",
+   "idade_posse": 50,
+   "naturalidade": "Cuiabá (MT)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "UNIÃO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso"
+    }
+   ],
+   "camara_id": 220594,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220594
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "virginia-mendes",
+   "nome": "Virginia Mendes",
+   "nome_civil": "Virginia Raquel Taveira e Silva Mendes Ferreira",
+   "partido": "UNIÃO",
+   "situacao": "Novata na Câmara",
+   "votos": "102.120",
+   "pct": "5,36%",
+   "posicao": "5ª mais votada do MT",
+   "nascimento": "31/05/1971",
+   "idade_posse": 55,
+   "naturalidade": "Cuiabá (MT)",
+   "profissao": "Empresária/empresário",
+   "cargos": [],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002550866/MT"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "juarez-costa",
+   "nome": "Juarez Costa",
+   "nome_civil": "Juarez Alves da Costa",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "83.728",
+   "pct": "4,40%",
+   "posicao": "6º mais votado do MT",
+   "nascimento": "20/01/1960",
+   "idade_posse": 67,
+   "naturalidade": "Londrina (PR)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Sinop (eleito em 2004)",
+    "Deputado estadual (eleito em 2006)",
+    "Prefeito de Sinop (eleito em 2008)",
+    "Prefeito de Sinop (eleito em 2012)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Sinop"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Sinop"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Sinop"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "MDB",
+     "situacao": "Não eleito",
+     "local": "Sinop"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso"
+    }
+   ],
+   "camara_id": 204474,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204474
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "thiago-boava-hey-roy",
+   "nome": "Thiago Boava Hey Roy",
+   "nome_civil": "Thiago dos Santos Boava",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "72.375",
+   "pct": "3,80%",
+   "posicao": "7º mais votado do MT",
+   "nascimento": "23/05/1982",
+   "idade_posse": 44,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Pecuarista",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002538413/MT"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "coronel-roveri",
+   "nome": "Coronel Roveri",
+   "nome_civil": "Cesar Augusto de Camargo Roveri",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "47.195",
+   "pct": "2,48%",
+   "posicao": "8º mais votado do MT",
+   "nascimento": "20/08/1978",
+   "idade_posse": 48,
+   "naturalidade": "São José dos Pinhais (MT)",
+   "profissao": "",
+   "cargos": [],
+   "partidos": [
+    "PODE"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002540128/MT"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "mauro-mendes",
+   "nome": "Mauro Mendes",
+   "nome_civil": "Mauro Mendes Ferreira",
+   "partido": "UNIÃO",
+   "situacao": "Estreia no Congresso",
+   "votos": "1.187.352",
+   "pct": "33,21%",
+   "posicao": "1º mais votado ao Senado no MT",
+   "nascimento": "12/04/1964",
+   "idade_posse": 62,
+   "naturalidade": "Anápolis (GO)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Governador (eleito em 2018)",
+    "Governador (eleito em 2022)"
+   ],
+   "partidos": [
+    "PR",
+    "PSB",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "2º turno",
+     "local": "Cuiabá"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "2º turno",
+     "local": "Cuiabá"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Governador",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "UNIÃO",
+     "situacao": "Eleito",
+     "local": "Mato Grosso"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002551966/MT"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "ze-medeiros",
+   "nome": "Zé Medeiros",
+   "nome_civil": "Jose Antonio dos Santos Medeiros",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "977.777",
+   "pct": "27,35%",
+   "posicao": "2º mais votado ao Senado no MT",
+   "nascimento": "19/03/1970",
+   "idade_posse": 56,
+   "naturalidade": "Caicó (RN)",
+   "profissao": "Servidora pública civil aposentada/servidor público civil aposentado",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "PODE",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PPS",
+     "situacao": "Média",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PPS",
+     "situacao": "Concorrendo",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2010,
+     "cargo": "1º Suplente Senador",
+     "partido": "PPS",
+     "situacao": "Concorrendo",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PODE",
+     "situacao": "Não eleito",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso"
+    }
+   ],
+   "camara_id": 204472,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002552693/MT"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/mt/mt-c0006-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 8
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/mt/mt-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}

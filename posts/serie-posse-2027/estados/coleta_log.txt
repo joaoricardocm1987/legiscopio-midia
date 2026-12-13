@@ -139,3 +139,8 @@ MG FALHOU: HTTP Error 404: Not Found
   MS dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "222", "sqcand": "120002535764", "nm": "REINALDO AZAMBUJA SILVA", "nmu": "REINALDO AZAMBUJA", "dt": "13/05/1963", "dvt": "Válido", "seq": "1", "e": "s", "st": "Eleito", "vap": "903554", "pvap": "34,64", "pvapn": "34,644691704"}
   MS sen: 2 eleitos
+== MT
+  exemplo de candidato no arquivo: {"n": "1414", "sqcand": "110002543956", "nm": "BERNARDO SABINO DE SOUZA MATOS", "nmu": "BERNARDO SABE", "dt": "04/09/2005", "dvt": "Válido", "seq": "54", "e": "n", "st": "Não eleito", "vap": "5359", "pvap": "0,28", "pvapn": "0,281370235"}
+  MT dep: 8 eleitos
+  exemplo de candidato no arquivo: {"n": "150", "sqcand": "110002552698", "nm": "JANAINA GREYCE RIVA FAGUNDES", "nmu": "JANAINA RIVA", "dt": "27/01/1989", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "519434", "pvap": "14,53", "pvapn": "14,528549500"}
+  MT sen: 2 eleitos
