@@ -173,6 +173,9 @@ def apurar(dados, pasta):
             except Exception as ex:  # noqa: BLE001
                 G.log("senado falhou", p["slug"], ex)
         ap["pessoas"][p["slug"]] = r
+        # salva a cada pessoa: se o dia for interrompido, a próxima tentativa continua daqui
+        parcial = dict(ap, pessoas={**antigo, **ap["pessoas"]})
+        (pasta / "apuracao.json").write_text(json.dumps(parcial, ensure_ascii=False, indent=1), encoding="utf-8")
     (pasta / "_senado_autorias_bruto.json").unlink(missing_ok=True)
     return ap
 

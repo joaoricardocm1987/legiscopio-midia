@@ -2,15 +2,37 @@
 # Cada dia: carrosséis, telas, capa, Short e vídeo longo com a Lupa. Commit e push a cada dia.
 # Para depois de ~5 h; se faltar dia, basta alterar a linha "rodada" deste arquivo para continuar.
 # Quando todos os 31 dias estiverem prontos, se apaga.
-# rodada: 2
-# Cada dia roda em processo separado com limite de 75 min: se travar, registra e segue para o próximo.
+# rodada: 3
+# Só roda quando ESTE arquivo muda no push (ou disparo manual): os pushes da rotina diária não iniciam outra geração.
+# Cada dia roda em processo separado, com limite proporcional ao tamanho do dia (até 150 min).
 import json, subprocess, sys, time, traceback
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "posts" / "serie-posse-2027"
 INICIO = time.time()
-LIMITE = int(4.5 * 3600)
-LIMITE_DIA = 75 * 60
+LIMITE = int(5.6 * 3600)  # o GitHub encerra o job em 6 h
+
+
+def limite_dia(item):
+    n = item["deputados"][1] - item["deputados"][0] + (3 if item.get("senadores") else 0)
+    return int(min(150, 25 + 2.5 * n) * 60)
+
+
+def disparado_por_mim():
+    import os
+    try:
+        ev = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return True  # fora do Actions ou disparo manual
+    if "commits" not in ev:
+        return True
+    eu = "artes/src/zz_posse_dias.py"
+    return any(eu in (c.get("added", []) + c.get("modified", [])) for c in ev["commits"])
+
+
+if not disparado_por_mim():
+    print("zz_posse_dias: push sem mudança neste arquivo; não inicia outra geração")
+    sys.exit(0)
 
 
 def git(*a):
@@ -24,7 +46,7 @@ def salvar(msg):
     if git("diff", "--cached", "--quiet").returncode != 0:
         git("commit", "-m", msg)
         for _ in range(3):
-            git("pull", "--rebase", "-X", "theirs")
+            git("pull", "--rebase", "--autostash", "-X", "theirs")
             if git("push").returncode == 0:
                 break
 
@@ -35,59 +57,56 @@ def progresso(txt):
         f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + txt + "\n")
 
 
+# descarta o que os outros scripts deste job re-renderizaram (já está no repositório), para o pull não falhar
+git("reset", "-q", "--hard", "HEAD")
+git("clean", "-fdq", "--", "posts", "videos", "artes")
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "numpy", "edge-tts", "playwright"], check=False)
 subprocess.run([sys.executable, "-m", "playwright", "install", "--with-deps", "chromium"], check=False)
 sys.path.insert(0, str(ROOT / "scripts"))
 import posse_dia  # noqa: E402  (só para ler o calendário)
 
-# Uma vez só (rodada 2): aplica as correções de dados e refaz o que foi gerado com o código antigo,
-# aproveitando a contagem de propostas já apurada (só as fotos são baixadas de novo).
-marca = BASE / "dias" / ".refinado_r2"
+# Uma vez só (rodada 3): refaz os dias 1 a 4, gerados antes da correção de gênero e de "mais votado da Bahia".
+# Mantém apuracao.json e fotos; só as artes e o vídeo são refeitos.
+marca = BASE / "dias" / ".r3"
 if not marca.exists():
-    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "posse_refinar.py")], capture_output=True, text=True)
-    progresso("refinar: " + ("ok" if r.returncode == 0 else "ERRO " + r.stderr[-800:]))
-    import shutil
-    for d in sorted((BASE / "dias").glob("[0-3][0-9]-*")):
-        ap = d / "apuracao.json"
-        guardar = None
-        if ap.exists():
-            j = json.loads(ap.read_text(encoding="utf-8"))
-            for v in j.get("pessoas", {}).values():
-                v.pop("foto", None)
-            guardar = json.dumps(j, ensure_ascii=False, indent=1)
-        shutil.rmtree(d)
-        if guardar:
-            d.mkdir(parents=True)
-            ap.write_text(guardar, encoding="utf-8")
-        progresso(f"{d.name}: apagado para regerar com o código novo")
+    for d in sorted((BASE / "dias").glob("0[1-4]-*")):
+        (d / "pronto.txt").unlink(missing_ok=True)
+        progresso(f"{d.name}: marcado para regerar (gênero e nome do estado)")
     marca.write_text("ok\n", encoding="utf-8")
-    git("add", "-A", str(ROOT / "posts" / "serie-posse-2027"))
-    salvar("Série posse 2027: dados refinados (fotos do TSE, trajetória) e dias antigos marcados para regerar")
+    salvar("Série posse 2027: dias 1 a 4 marcados para regerar")
 
 itens = posse_dia.calendario()
 for item in itens:
     if any((BASE / "dias").glob(f"{item['dia']:02d}-*/pronto.txt")):
         continue
-    if time.time() - INICIO > LIMITE:
+    if time.time() - INICIO + limite_dia(item) > LIMITE:
         progresso("parei por tempo; altere a linha 'rodada' para continuar")
         salvar("Série posse 2027: progresso")
         break
     t0 = time.time()
     progresso(f"dia {item['dia']} ({item['uf']}{' parte ' + str(item['parte'][0]) if item.get('parte') else ''}): começando")
     salvar(f"Série posse 2027: começando dia {item['dia']}")
+    # saída vai para arquivo (não para pipe) e o dia roda em grupo próprio: no limite de tempo, mata tudo
+    # (inclusive chromium/ffmpeg/edge-tts), sem risco de o job ficar preso esperando
+    import os, signal
     try:
-        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "posse_dia.py"), str(item["dia"])],
-                           cwd=ROOT, capture_output=True, text=True, timeout=LIMITE_DIA)
-        if r.returncode == 0:
+        with open("/tmp/posse_dia.log", "w", encoding="utf-8") as lf:
+            pr = subprocess.Popen([sys.executable, str(ROOT / "scripts" / "posse_dia.py"), str(item["dia"])],
+                                  cwd=ROOT, stdout=lf, stderr=subprocess.STDOUT, start_new_session=True)
+            try:
+                rc = pr.wait(timeout=limite_dia(item))
+                travou = False
+            except subprocess.TimeoutExpired:
+                os.killpg(pr.pid, signal.SIGKILL)
+                pr.wait()
+                rc, travou = -9, True
+        log_txt = Path("/tmp/posse_dia.log").read_text(encoding="utf-8", errors="ignore")
+        if travou:
+            progresso(f"dia {item['dia']}: TRAVOU (passou de {limite_dia(item) // 60} min); último log:\n" + log_txt[-1500:])
+        elif rc == 0:
             progresso(f"dia {item['dia']}: pronto em {(time.time() - t0) / 60:.0f} min")
         else:
-            progresso(f"dia {item['dia']}: ERRO\n" + (r.stdout[-700:] + r.stderr[-1500:]))
-    except subprocess.TimeoutExpired as ex:
-        out = (ex.stdout or b"")
-        out = out.decode("utf-8", "ignore") if isinstance(out, bytes) else out
-        err = (ex.stderr or b"")
-        err = err.decode("utf-8", "ignore") if isinstance(err, bytes) else err
-        progresso(f"dia {item['dia']}: TRAVOU (passou de {LIMITE_DIA // 60} min); último log:\n" + out[-700:] + err[-1200:])
+            progresso(f"dia {item['dia']}: ERRO\n" + log_txt[-2000:])
     except Exception:  # noqa: BLE001
         progresso(f"dia {item['dia']}: ERRO\n" + traceback.format_exc()[-1500:])
     salvar(f"Série posse 2027: dia {item['dia']} ({item['uf']})")
