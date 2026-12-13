@@ -18,3 +18,8 @@
 2026-12-13 11:18:12 dia 7 (DF): começando
 2026-12-13 11:34:32 dia 7: pronto em 16 min
 2026-12-13 11:34:36 dia 8 (ES): começando
+2026-12-13 17:34:58 01-ac: marcado para regerar (gênero e nome do estado)
+2026-12-13 17:34:58 02-al: marcado para regerar (gênero e nome do estado)
+2026-12-13 17:34:58 03-ap: marcado para regerar (gênero e nome do estado)
+2026-12-13 17:34:58 04-am: marcado para regerar (gênero e nome do estado)
+2026-12-13 17:34:58 05-ba: marcado para regerar (gênero e nome do estado)
