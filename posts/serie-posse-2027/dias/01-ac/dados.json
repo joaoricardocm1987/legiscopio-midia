@@ -15,7 +15,7 @@
    "situacao": "Reeleita",
    "votos": "39.587",
    "pct": "8,45%",
-   "posicao": "1ª mais votada do AC",
+   "posicao": "1ª mais votada do Acre",
    "nascimento": "19/05/1966",
    "idade_posse": 60,
    "naturalidade": "Tarauacá (AC)",
@@ -68,7 +68,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": true
   },
   {
    "slug": "fabio-rueda",
@@ -78,7 +79,7 @@
    "situacao": "Era suplente; agora eleito",
    "votos": "33.203",
    "pct": "7,09%",
-   "posicao": "2º mais votado do AC",
+   "posicao": "2º mais votado do Acre",
    "nascimento": "17/07/1977",
    "idade_posse": 49,
    "naturalidade": "Recife (PE)",
@@ -114,7 +115,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "coronel-ulysses",
@@ -124,7 +126,7 @@
    "situacao": "Reeleito",
    "votos": "33.155",
    "pct": "7,08%",
-   "posicao": "3º mais votado do AC",
+   "posicao": "3º mais votado do Acre",
    "nascimento": "19/10/1972",
    "idade_posse": 54,
    "naturalidade": "Rio Branco (AC)",
@@ -169,7 +171,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "pedro-longo",
@@ -179,7 +182,7 @@
    "situacao": "Novato na Câmara",
    "votos": "26.263",
    "pct": "5,60%",
-   "posicao": "4º mais votado do AC",
+   "posicao": "4º mais votado do Acre",
    "nascimento": "14/05/1962",
    "idade_posse": 64,
    "naturalidade": "União da Vitória (PR)",
@@ -226,7 +229,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "roberto-duarte",
@@ -236,7 +240,7 @@
    "situacao": "Reeleito",
    "votos": "24.854",
    "pct": "5,30%",
-   "posicao": "5º mais votado do AC",
+   "posicao": "5º mais votado do Acre",
    "nascimento": "25/04/1975",
    "idade_posse": 51,
    "naturalidade": "Porto Alegre (RS)",
@@ -304,7 +308,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "ze-adriano",
@@ -314,7 +319,7 @@
    "situacao": "Era suplente; agora eleito",
    "votos": "23.810",
    "pct": "5,08%",
-   "posicao": "6º mais votado do AC",
+   "posicao": "6º mais votado do Acre",
    "nascimento": "18/03/1966",
    "idade_posse": 60,
    "naturalidade": "Rio Branco (AC)",
@@ -358,7 +363,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "perpetua-almeida",
@@ -368,7 +374,7 @@
    "situacao": "Volta à Câmara",
    "votos": "15.800",
    "pct": "3,37%",
-   "posicao": "7ª mais votada do AC",
+   "posicao": "7ª mais votada do Acre",
    "nascimento": "28/12/1964",
    "idade_posse": 62,
    "naturalidade": "Cruzeiro do Sul (AC)",
@@ -444,7 +450,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": true
   },
   {
    "slug": "junior-betao",
@@ -454,7 +461,7 @@
    "situacao": "Volta à Câmara",
    "votos": "13.732",
    "pct": "2,93%",
-   "posicao": "8º mais votado do AC",
+   "posicao": "8º mais votado do Acre",
    "nascimento": "10/03/1977",
    "idade_posse": 49,
    "naturalidade": "Rio Branco (AC)",
@@ -497,7 +504,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   }
  ],
  "senadores": [
@@ -509,7 +517,7 @@
    "situacao": "Reeleito",
    "votos": "223.972",
    "pct": "25,59%",
-   "posicao": "1º mais votado ao Senado no AC",
+   "posicao": "1º mais votado ao Senado no Acre",
    "nascimento": "28/06/1963",
    "idade_posse": 63,
    "naturalidade": "Franca (SP)",
@@ -592,7 +600,8 @@
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
    ],
-   "senado_id": 285
+   "senado_id": 285,
+   "fem": false
   },
   {
    "slug": "mara-rocha",
@@ -602,7 +611,7 @@
    "situacao": "Volta ao Congresso",
    "votos": "157.104",
    "pct": "17,95%",
-   "posicao": "2ª mais votada ao Senado no AC",
+   "posicao": "2ª mais votada ao Senado no Acre",
    "nascimento": "04/09/1973",
    "idade_posse": 53,
    "naturalidade": "Rio Branco (AC)",
@@ -647,7 +656,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": true
   }
  ],
  "parte": null,
