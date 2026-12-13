@@ -76,16 +76,21 @@ def fmt_int(v):
 # ---------------------------------------------------------------- TSE
 
 def resultados(uf, cargo):
-    """{numero: {votos, pct, eleito, situacao, nome}} e total de votos válidos."""
+    """{numero: {votos, pct, eleito, situacao, nome}} e totais (arquivo -u.json de resultados.tse.jus.br)."""
     u = uf.lower()
-    url = (f"https://resultados.tse.jus.br/oficial/ele2026/{CD_RESULTADO}/dados-simplificados/{u}/"
-           f"{u}-c{cargo:04d}-e{int(CD_RESULTADO):06d}-r.json")
-    j = get(url)
+    url = (f"https://resultados.tse.jus.br/oficial/ele2026/{CD_RESULTADO}/dados/{u}/"
+           f"{u}-c{cargo:04d}-e{int(CD_RESULTADO):06d}-u.json")
+    try:
+        j = get(url)
+    except Exception as ex:  # noqa: BLE001
+        log("  resultados indisponíveis", url, ex)
+        return {}, {"url": url, "erro": str(ex)}
     cands = []
+    CHAVES_VOTO = ("vap", "v", "qtv", "tv", "vot")
 
     def achar(o):
         if isinstance(o, dict):
-            if "n" in o and "vap" in o:
+            if "n" in o and any(k in o for k in CHAVES_VOTO) and str(o.get("n", "")).isdigit() and len(str(o["n"])) >= 2:
                 cands.append(o)
             for v in o.values():
                 achar(v)
@@ -93,13 +98,19 @@ def resultados(uf, cargo):
             for v in o:
                 achar(v)
     achar(j)
+    if cands:
+        log("  exemplo de candidato no arquivo:", json.dumps({k: v for k, v in cands[0].items() if not isinstance(v, (list, dict))}, ensure_ascii=False)[:400])
+    else:
+        log("  nenhum candidato reconhecido; trecho:", json.dumps(j.get("carg", j), ensure_ascii=False)[:1500])
     out = {}
     for c in cands:
-        out[str(c["n"])] = {"votos": int(c.get("vap") or 0), "pct": c.get("pvap") or "",
-                            "eleito": (c.get("e") == "s") or ("eleito" in (c.get("st") or "").lower()
-                                                               and "não" not in (c.get("st") or "").lower()),
-                            "situacao": c.get("st") or "", "nome": c.get("nm") or ""}
-    return out, {"vv": j.get("vv"), "pst": j.get("pst"), "dt": j.get("dg") or j.get("dt"), "url": url}
+        votos = next((c[k] for k in CHAVES_VOTO if k in c), 0)
+        st = (c.get("st") or c.get("dvt") or "")
+        eleito = (str(c.get("e", "")).lower() == "s") or ("eleito" in st.lower() and "não" not in st.lower())
+        out[str(c["n"])] = {"votos": int(str(votos or 0).replace(".", "") or 0), "pct": c.get("pvap") or c.get("pv") or "",
+                            "eleito": eleito, "situacao": st, "nome": c.get("nm") or ""}
+    tot = {"url": url, "dt": j.get("dt") or j.get("dg")}
+    return out, tot
 
 
 def divulgacand(uf, cargo):
@@ -283,7 +294,7 @@ def pessoa(uf, num, res, cand, cargo, posicao, feminino_hint=None):
         cargos.append(f"Senador{a} (mandato atual)")
     slug = "-".join(norm(nome_urna).lower().split())
     p = {"slug": slug, "nome": titulo(nome_urna), "nome_civil": titulo(nome_civil), "partido": partido,
-         "situacao": situacao, "votos": fmt_int(res["votos"]), "pct": (res["pct"] + "%") if res["pct"] else "",
+         "situacao": situacao, "votos": fmt_int(res["votos"]) if res["votos"] else "", "pct": (res["pct"] + "%") if res["pct"] else "",
          "posicao": pos, "nascimento": "/".join(reversed(nasc.split("-"))) if nasc else "", "idade_posse": idade,
          "naturalidade": natural, "profissao": titulo(ocup).capitalize() if ocup else "", "cargos": cargos,
          "partidos": partidos(hist, partido), "eleicoes_tse": hist, "camara_id": cam_id,
@@ -308,6 +319,12 @@ def coletar(uf):
         res, tot = resultados(uf, cd)
         dc = divulgacand(uf, cd)
         eleitos = sorted([(n, r) for n, r in res.items() if r["eleito"]], key=lambda x: -x[1]["votos"])
+        if not eleitos:
+            log(f"  {uf} {cargo}: sem votos do arquivo de resultados; usando a totalização do DivulgaCand")
+            eleitos = [(n, {"votos": 0, "pct": "", "eleito": True, "situacao": c.get("descricaoTotalizacao"),
+                            "nome": c.get("nomeUrna")}) for n, c in dc.items()
+                       if "eleito" in (c.get("descricaoTotalizacao") or "").lower()
+                       and "não" not in (c.get("descricaoTotalizacao") or "").lower()]
         dados["totais"][cargo] = {**tot, "eleitos": len(eleitos)}
         for k, (n, r) in enumerate(eleitos, 1):
             c = dc.get(n)

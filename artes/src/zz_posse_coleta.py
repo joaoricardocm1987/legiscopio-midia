@@ -1,7 +1,7 @@
 # Coleta os eleitos da série posse 2027, um estado por vez, com commit e push a cada estado
 # (assim o progresso fica salvo mesmo se a rodada for interrompida). Estados já coletados são pulados.
 # Quando os 27 estados estiverem prontos, compara o Acre com o teste e se apaga.
-# rodada: 2
+# rodada: 3
 import json, subprocess, sys, time
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
