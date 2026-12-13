@@ -1,0 +1,899 @@
+{
+ "gerado_em": "2026-12-13 18:52 UTC",
+ "pessoas": {
+  "bruno-peixoto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PT do B",
+      "situacao": "Eleito",
+      "local": "Goiânia"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Goiânia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/bruno-peixoto.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543237/GO"
+   }
+  },
+  "delegada-adriana-accorsi": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Goiânia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Goiânia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Goiânia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegada-adriana-accorsi.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220565.jpg"
+   },
+   "camara": {
+    "PL": 60,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 98,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fred-rodrigues": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "DC",
+      "situacao": "Suplente",
+      "local": "Goiânia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "DC",
+      "situacao": "Não eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "2º turno",
+      "local": "Goiânia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fred-rodrigues.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002542618/GO"
+   }
+  },
+  "flavia-morais": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Trindade"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/flavia-morais.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160598.jpg"
+   },
+   "camara": {
+    "PL": 67,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 145,
+    "viraram_lei": 6,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "magda-mofatto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Caldas Novas"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Caldas Novas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Suplente",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/magda-mofatto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/166402.jpg"
+   },
+   "camara": {
+    "PL": 7,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 27,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "lucas-vale": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucas-vale.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543470/GO"
+   }
+  },
+  "adriano-baldy": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/adriano-baldy.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/121948.jpg"
+   },
+   "camara": {
+    "PL": 18,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 22,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "daniel-agrobom": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vice-Prefeito",
+      "partido": "PTB",
+      "situacao": "Concorrendo",
+      "local": "Bom Jesus de Goiás"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Bom Jesus de Goiás"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Bom Jesus de Goiás"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Bom Jesus de Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/daniel-agrobom.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220571.jpg"
+   },
+   "camara": {
+    "PL": 30,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 82,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "jose-nelto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Senador Canedo"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Indeferido com Recurso",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jose-nelto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204391.jpg"
+   },
+   "camara": {
+    "PL": 59,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 76,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "lucas-calil": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucas-calil.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543566/GO"
+   }
+  },
+  "celio-silveira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Luziânia"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Luziânia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/celio-silveira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178876.jpg"
+   },
+   "camara": {
+    "PL": 23,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 52,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "major-vitor-hugo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Goiânia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/major-vitor-hugo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002542626/GO"
+   },
+   "camara": {
+    "PL": 27,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 49,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "rubens-otoni": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Anápolis"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rubens-otoni.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74371.jpg"
+   },
+   "camara": {
+    "PL": 49,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 86,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "glaustin-fokus": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/glaustin-fokus.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204419.jpg"
+   },
+   "camara": {
+    "PL": 10,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 21,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marussa-boldrin": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PTN",
+      "situacao": "Eleito por média",
+      "local": "Rio Verde"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Rio Verde"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marussa-boldrin.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220572.jpg"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 43,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "silvye-alves": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/silvye-alves.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220569.jpg"
+   },
+   "camara": {
+    "PL": 97,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 159,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fabio-sousa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Goiânia"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Suplente",
+      "local": "Goiás"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Suplente",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabio-sousa.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002542616/GO"
+   },
+   "camara": {
+    "PL": 28,
+    "PLP": 0,
+    "PEC": 3,
+    "total_autor_ou_coautor": 32,
+    "viraram_lei": 1,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  "gustavo-gayer": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "DC",
+      "situacao": "Não eleito",
+      "local": "Goiânia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Goiás"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gustavo-gayer.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543556/GO"
+   },
+   "camara": {
+    "PL": 24,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 86,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "gracinha-caiado": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/gracinha-caiado.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002540997/GO"
+   }
+  }
+ }
+}

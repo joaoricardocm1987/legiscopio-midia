@@ -1,0 +1,189 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Goiás",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Goiás: 17 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_01.png"
+   }
+  },
+  {
+   "fala": "Bruno Peixoto, do União Brasil, teve 207.899 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do União Brasil, passou por Avante e MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_02.png"
+   }
+  },
+  {
+   "fala": "Delegada Adriana Accorsi, do PT, foi reeleita com 177.103 votos. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Deputada estadual (eleita em 2014); Deputada estadual (eleita em 2018). No último mandato, apresentou 60 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_03.png"
+   }
+  },
+  {
+   "fala": "Fred Rodrigues, do PL, teve 152.380 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: outros. Antes do PL, passou por DC. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_04.png"
+   }
+  },
+  {
+   "fala": "Flávia Morais, do MDB, foi reeleita com 143.497 votos. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Deputada estadual (eleita em 2006); Deputada federal (2011–2027). Antes do MDB, passou por PSDB e PDT. No último mandato, apresentou 70 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_05.png"
+   }
+  },
+  {
+   "fala": "Magda Mofatto, do PL, foi reeleita com 131.983 votos. Profissão declarada à Justiça Eleitoral: empresária. Na trajetória: Prefeita de Caldas Novas (eleita em 2004); Vereadora de Caldas Novas (eleita em 2008); Deputada federal (2011–2027). Antes do PL, passou por PTB. No último mandato, apresentou 7 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_06.png"
+   }
+  },
+  {
+   "fala": "Lucas do Vale, do PSD, teve 126.679 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado estadual (eleito em 2022). Antes do PSD, passou por MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_07.png"
+   }
+  },
+  {
+   "fala": "Adriano do Baldy, do PP, foi reeleito com 123.011 votos. Profissão declarada à Justiça Eleitoral: servidor público federal. Na trajetória: Deputado federal (2019–2027). No último mandato, apresentou 18 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_08.png"
+   }
+  },
+  {
+   "fala": "Daniel Agrobom, do PSD, foi reeleito com 116.842 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Prefeito de Bom Jesus de Goiás (eleito em 2012); Prefeito de Bom Jesus de Goiás (eleito em 2016). Antes do PSD, passou por PTB e PL. No último mandato, apresentou 31 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_09.png"
+   }
+  },
+  {
+   "fala": "Jose Nelto, do União Brasil, foi reeleito com 115.504 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do União Brasil, passou por PMDB, Podemos e PP. No último mandato, apresentou 60 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_10.png"
+   }
+  },
+  {
+   "fala": "Lucas Calil, do PRD, teve 109.025 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PRD, passou por PSL, PSD e MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_11.png"
+   }
+  },
+  {
+   "fala": "Célio Silveira, do MDB, foi reeleito com 105.256 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Prefeito de Luziânia (eleito em 2004); Prefeito de Luziânia (eleito em 2008); Deputado federal (2015–2027). Antes do MDB, passou por PSDB. No último mandato, apresentou 23 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_12.png"
+   }
+  },
+  {
+   "fala": "Major Vitor Hugo, do PL, volta à Câmara com 104.378 votos. Na trajetória: Deputado federal (2019–2023); Vereador de Goiânia (eleito em 2024). Antes do PL, passou por PSL. No último mandato, apresentou 28 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_13.png"
+   }
+  },
+  {
+   "fala": "Rubens Otoni, do PT, foi reeleito com 101.902 votos. Na trajetória: Deputado federal (2003–2027). No último mandato, apresentou 49 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_14.png"
+   }
+  },
+  {
+   "fala": "Glaustin da Fokus, do Podemos, foi reeleito com 98.652 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2019–2027). Antes do Podemos, passou por PSC. No último mandato, apresentou 10 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_15.png"
+   }
+  },
+  {
+   "fala": "Marussa Boldrin, do Republicanos, foi reeleita com 88.888 votos. Profissão declarada à Justiça Eleitoral: agricultora. Na trajetória: Vereadora de Rio Verde (eleita em 2016); Vereadora de Rio Verde (eleita em 2020). Antes do Republicanos, passou por PTN e MDB. No último mandato, apresentou 17 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_16.png"
+   }
+  },
+  {
+   "fala": "Silvye Alves, do União Brasil, foi reeleita com 78.332 votos. Profissão declarada à Justiça Eleitoral: jornalista e redatora. No último mandato, apresentou 97 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_17.png"
+   }
+  },
+  {
+   "fala": "Fábio Sousa, do PL, volta à Câmara com 43.643 votos. Profissão declarada à Justiça Eleitoral: redator. Na trajetória: Vereador de Goiânia (eleito em 2004); Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado federal (2015–2019). Antes do PL, passou por PSDB. No último mandato, apresentou 31 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_18.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Gustavo Gayer, do PL, deixa a Câmara: foi eleito senador com 1.639.247 votos. Profissão declarada à Justiça Eleitoral: empresário. Antes do PL, passou por DC. No último mandato, apresentou 24 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_19.png"
+   }
+  },
+  {
+   "fala": "Gracinha Caiado, do União Brasil, foi eleita senadora com 1.458.522 votos. Profissão declarada à Justiça Eleitoral: advogada. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/09-go/yt_20.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Goiás que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
