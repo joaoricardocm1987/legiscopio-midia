@@ -69,7 +69,7 @@
    "profissao": "",
    "cargos": [
     "Vereadora de São Paulo (eleita em 2020)",
-    "Deputada federal (eleita em 2022)"
+    "Deputada federal (2023–2027)"
    ],
    "partidos": [
     "PSOL"
@@ -97,10 +97,15 @@
      "local": "São Paulo"
     }
    ],
-   "camara_id": null,
-   "anos_camara": [],
+   "camara_id": 220645,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
    "foto": {
-    "url": null
+    "camara": 220645
    },
    "fontes": [
     "TSE (resultados oficiais e DivulgaCandContas)",
@@ -109,7 +114,7 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão",
-    "vínculo com a Câmara removido (nome civil diferente)"
+    "vínculo com a Câmara restaurado à mão (nome civil abreviado ou nome social)"
    ]
   },
   {

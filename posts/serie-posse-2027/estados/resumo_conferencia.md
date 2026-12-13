@@ -7,3 +7,7 @@
   - SP Erika Hilton: Câmara diz 'ERIKA SANTOS SILVA', TSE diz 'Erika Hilton' → vínculo removido
 - Refinamento: ok
 - Total: 513 deputados e 54 senadores em 27 estados.
+
+## Ajuste manual
+- PE Pedro Campos: id 220667, legislaturas [57]
+- SP Erika Hilton: id 220645, legislaturas [57]
