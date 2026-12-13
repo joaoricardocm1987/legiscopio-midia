@@ -1,0 +1,585 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "RO",
+ "estado": "Rondônia",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "lucio-mosquini",
+   "nome": "Lucio Mosquini",
+   "nome_civil": "Lucio Antonio Mosquini",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "158.421",
+   "pct": "16,93%",
+   "posicao": "1º mais votado do RO",
+   "nascimento": "23/07/1969",
+   "idade_posse": 57,
+   "naturalidade": "Rondonópolis (MT)",
+   "profissao": "Engenheira/engenheiro",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Rondônia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Rondônia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": 178954,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178954
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "coronel-chrisostomo",
+   "nome": "Coronel Chrisóstomo",
+   "nome_civil": "Joao Chrisostomo de Moura",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "51.487",
+   "pct": "5,50%",
+   "posicao": "2º mais votado do RO",
+   "nascimento": "23/06/1959",
+   "idade_posse": 67,
+   "naturalidade": "Tefé (AM)",
+   "profissao": "Membra/membro das forças armadas",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Lages"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por média",
+     "local": "Rondônia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": 204378,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204378
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "thiago-flores",
+   "nome": "Thiago Flores",
+   "nome_civil": "Thiago Leite Flores Pereira",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "43.143",
+   "pct": "4,61%",
+   "posicao": "3º mais votado do RO",
+   "nascimento": "03/07/1980",
+   "idade_posse": 46,
+   "naturalidade": "Ribeirão Preto (SP)",
+   "profissao": "Policial civil",
+   "cargos": [
+    "Prefeito de Ariquemes (eleito em 2016)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Rondônia"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Ariquemes"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": 220597,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220597
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "joliane-furia",
+   "nome": "Joliane Furia",
+   "nome_civil": "Joliane Tamires Duran Simões",
+   "partido": "PSD",
+   "situacao": "Novata na Câmara",
+   "votos": "42.528",
+   "pct": "4,55%",
+   "posicao": "4ª mais votada do RO",
+   "nascimento": "21/12/1989",
+   "idade_posse": 37,
+   "naturalidade": "Cacoal (RO)",
+   "profissao": "Enfermeira/enfermeiro",
+   "cargos": [],
+   "partidos": [
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002540003/RO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "sofia-andrade",
+   "nome": "Sofia Andrade",
+   "nome_civil": "Sofia Andrade de Aguiar Gomes",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "37.984",
+   "pct": "4,06%",
+   "posicao": "5ª mais votada do RO",
+   "nascimento": "11/09/1990",
+   "idade_posse": 36,
+   "naturalidade": "Cacoal (RO)",
+   "profissao": "Dona/dono de casa",
+   "cargos": [
+    "Vereadora de Porto Velho (eleitoa em 2024)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Suplente",
+     "local": "Rondônia"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Porto Velho"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002536886/RO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "cristiane-lopes",
+   "nome": "Cristiane Lopes",
+   "nome_civil": "Cristiane Lopes da Luz",
+   "partido": "PODE",
+   "situacao": "Reeleita",
+   "votos": "37.005",
+   "pct": "3,95%",
+   "posicao": "6ª mais votada do RO",
+   "nascimento": "17/11/1983",
+   "idade_posse": 43,
+   "naturalidade": "Porto Velho (RO)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Porto Velho (eleitoa em 2016)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "UNIÃO",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Porto Velho"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Rondônia"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Porto Velho"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por média",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": 220608,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220608
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "mauricio-carvalho",
+   "nome": "Maurício Carvalho",
+   "nome_civil": "Mauricio Fonseca Ribeiro Carvalho de Moraes",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "36.242",
+   "pct": "3,87%",
+   "posicao": "7º mais votado do RO",
+   "nascimento": "25/06/1988",
+   "idade_posse": 38,
+   "naturalidade": "Porto Velho (RO)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Vereador de Porto Velho (eleito em 2016)",
+    "Vice-prefeito de Porto Velho (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "Porto Velho"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Vice-governador",
+     "partido": "PSDB",
+     "situacao": "2º turno",
+     "local": "Rondônia"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Porto Velho"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por média",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": 220609,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220609
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "jaime-gazola",
+   "nome": "Dr. Jaime Gazola",
+   "nome_civil": "Jaime Gazola Filho",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "35.398",
+   "pct": "3,78%",
+   "posicao": "8º mais votado do RO",
+   "nascimento": "05/10/1979",
+   "idade_posse": 47,
+   "naturalidade": "São José dos Campos (SP)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Vereador de Porto Velho (eleito em 2008)"
+   ],
+   "partidos": [
+    "PV",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Porto Velho"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Suplente",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002536041/RO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "fernando-maximo",
+   "nome": "Dr. Fernando Máximo",
+   "nome_civil": "Fernando Rodrigues Máximo",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "570.799",
+   "pct": "31,97%",
+   "posicao": "1º mais votado ao Senado no RO",
+   "nascimento": "04/10/1979",
+   "idade_posse": 47,
+   "naturalidade": "Ceres (GO)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "UNIÃO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Rondônia"
+    }
+   ],
+   "camara_id": 220610,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002539996/RO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "bruno-scheid",
+   "nome": "Bruno Scheid",
+   "nome_civil": "Bruno Scheid",
+   "partido": "PL",
+   "situacao": "Estreia no Congresso",
+   "votos": "474.226",
+   "pct": "26,56%",
+   "posicao": "2º mais votado ao Senado no RO",
+   "nascimento": "13/04/1983",
+   "idade_posse": 43,
+   "naturalidade": "Paragominas (PA)",
+   "profissao": "Administradora/administrador",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002539995/RO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/ro/ro-c0006-e006259-u.json",
+   "dt": "23/10/2026",
+   "eleitos": 8
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/ro/ro-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}

@@ -179,3 +179,8 @@ MG FALHOU: HTTP Error 404: Not Found
   RN dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "166", "sqcand": "200002542483", "nm": "ROSALIA MARIA FERNANDES", "nmu": "ROSÁLIA FERNANDES", "dt": "16/08/1967", "dvt": "Válido", "seq": "10", "e": "n", "st": "Não eleito", "vap": "3795", "pvap": "0,11", "pvapn": "0,105217747"}
   RN sen: 2 eleitos
+== RO
+  exemplo de candidato no arquivo: {"n": "1000", "sqcand": "220002547356", "nm": "REGIS WELLINGTON BRAGUIN SILVERIO", "nmu": "CORONEL BRAGUIN", "dt": "09/03/1982", "dvt": "Válido", "seq": "39", "e": "n", "st": "Não eleito", "vap": "13152", "pvap": "1,41", "pvapn": "1,405583218"}
+  RO dep: 8 eleitos
+  exemplo de candidato no arquivo: {"n": "221", "sqcand": "220002539996", "nm": "FERNANDO RODRIGUES MÁXIMO", "nmu": "DR. FERNANDO MÁXIMO", "dt": "04/10/1979", "dvt": "Válido", "seq": "1", "e": "s", "st": "Eleito", "vap": "570799", "pvap": "31,97", "pvapn": "31,973701752"}
+  RO sen: 2 eleitos
