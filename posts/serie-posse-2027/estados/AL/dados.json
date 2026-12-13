@@ -1,0 +1,668 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "AL",
+ "estado": "Alagoas",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "alvinho-lira",
+   "nome": "Alvinho Lira",
+   "nome_civil": "Alvaro Lins Pereira de Lira",
+   "partido": "PP",
+   "situacao": "Novato na Câmara",
+   "votos": "172.628",
+   "pct": "9,60%",
+   "posicao": "1º mais votado do AL",
+   "nascimento": "17/03/2006",
+   "idade_posse": 20,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "Empresária/empresário",
+   "cargos": [],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002547843/AL"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "delegado-fabio-costa",
+   "nome": "Delegado Fabio Costa",
+   "nome_civil": "Fabio Michey Costa da Silva",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "165.649",
+   "pct": "9,21%",
+   "posicao": "2º mais votado do AL",
+   "nascimento": "15/10/1980",
+   "idade_posse": 46,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Servidor público federal",
+   "cargos": [
+    "Vereador de Maceió (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Maceió"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Alagoas"
+    }
+   ],
+   "camara_id": 220583,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220583
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "luciano-amaral",
+   "nome": "Luciano Amaral",
+   "nome_civil": "Luciano Suruagy do Amaral Filho",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "155.915",
+   "pct": "8,67%",
+   "posicao": "3º mais votado do AL",
+   "nascimento": "27/06/1986",
+   "idade_posse": 40,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PV",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    }
+   ],
+   "camara_id": 220581,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220581
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rafael-brito",
+   "nome": "Rafael Brito",
+   "nome_civil": "Rafael de Goes Brito",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "117.115",
+   "pct": "6,51%",
+   "posicao": "4º mais votado do AL",
+   "nascimento": "25/08/1981",
+   "idade_posse": 45,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "MDB",
+     "situacao": "Não eleito",
+     "local": "Maceió"
+    }
+   ],
+   "camara_id": 220586,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220586
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "isnaldo-bulhoes-jr",
+   "nome": "Isnaldo Bulhões Jr",
+   "nome_civil": "Isnaldo Bulhoes Barros Junior",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "112.261",
+   "pct": "6,24%",
+   "posicao": "5º mais votado do AL",
+   "nascimento": "30/10/1976",
+   "idade_posse": 50,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMN",
+    "PDT",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMN",
+     "situacao": "Eleito",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    }
+   ],
+   "camara_id": 204436,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204436
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "daniel-barbosa",
+   "nome": "Daniel Barbosa",
+   "nome_civil": "Daniel Barbosa de Almeida Silva",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "101.172",
+   "pct": "5,63%",
+   "posicao": "6º mais votado do AL",
+   "nascimento": "27/10/1984",
+   "idade_posse": 42,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Alagoas"
+    }
+   ],
+   "camara_id": 220582,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220582
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marx-beltrao",
+   "nome": "Marx Beltrão",
+   "nome_civil": "Marx Beltrão Lima Siqueira",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "100.705",
+   "pct": "5,60%",
+   "posicao": "7º mais votado do AL",
+   "nascimento": "28/11/1979",
+   "idade_posse": 47,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Prefeito de Coruripe (eleito em 2004)",
+    "Prefeito de Coruripe (eleito em 2008)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PSD",
+    "PP",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Coruripe"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Coruripe"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    }
+   ],
+   "camara_id": 178843,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178843
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "julia-nunes",
+   "nome": "Julia Nunes",
+   "nome_civil": "Julia Nunes Bentes Leal",
+   "partido": "PSD",
+   "situacao": "Novata na Câmara",
+   "votos": "71.825",
+   "pct": "3,99%",
+   "posicao": "8ª mais votada do AL",
+   "nascimento": "16/11/1988",
+   "idade_posse": 38,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "Advogada/advogado",
+   "cargos": [],
+   "partidos": [
+    "UNIÃO",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "UNIÃO",
+     "situacao": "Suplente",
+     "local": "Maceió"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002540489/AL"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "gilvan-barros",
+   "nome": "Gilvan Barros",
+   "nome_civil": "Gilvan Gomes Barros",
+   "partido": "PSDB",
+   "situacao": "Novato na Câmara",
+   "votos": "63.061",
+   "pct": "3,51%",
+   "posicao": "9º mais votado do AL",
+   "nascimento": "17/10/1960",
+   "idade_posse": 66,
+   "naturalidade": "Campo Alegre (AL)",
+   "profissao": "Produtora/produtor agropecuário",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)"
+   ],
+   "partidos": [
+    "PMN",
+    "PSDB",
+    "PP",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMN",
+     "situacao": "Eleito",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Vice-governador",
+     "partido": "PSDB",
+     "situacao": "Concorrendo",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Alagoas"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002553681/AL"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "arthur-lira",
+   "nome": "Arthur Lira",
+   "nome_civil": "Arthur Cesar Pereira de Lira",
+   "partido": "PP",
+   "situacao": "Volta ao Congresso",
+   "votos": "948.703",
+   "pct": "28,87%",
+   "posicao": "1º mais votado ao Senado no AL",
+   "nascimento": "25/06/1969",
+   "idade_posse": 57,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMN",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMN",
+     "situacao": "Eleito",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Alagoas"
+    }
+   ],
+   "camara_id": 160541,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002553272/AL"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marina-jhc",
+   "nome": "Marina Jhc",
+   "nome_civil": "Marina Antunes Candia e Figueiredo",
+   "partido": "PSDB",
+   "situacao": "Estreia no Congresso",
+   "votos": "926.860",
+   "pct": "28,20%",
+   "posicao": "2ª mais votada ao Senado no AL",
+   "nascimento": "27/12/1990",
+   "idade_posse": 36,
+   "naturalidade": "Cuiabá (MT)",
+   "profissao": "Empresária/empresário",
+   "cargos": [],
+   "partidos": [
+    "PSDB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002553711/AL"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/al/al-c0006-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 9
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/al/al-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}

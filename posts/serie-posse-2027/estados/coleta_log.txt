@@ -83,3 +83,8 @@ MG FALHOU: HTTP Error 404: Not Found
   AC dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "277", "sqcand": "10002536710", "nm": "RIBAMAR DE SOUSA FEITOZA JÚNIOR", "nmu": "DR. JUNIOR FEITOSA", "dt": "09/05/1982", "dvt": "Válido", "seq": "8", "e": "n", "st": "Não eleito", "vap": "19283", "pvap": "2,20", "pvapn": "2,203011075"}
   AC sen: 2 eleitos
+== AL
+  exemplo de candidato no arquivo: {"n": "5522", "sqcand": "20002540490", "nm": "RUI SOARES PALMEIRA", "nmu": "RUI PALMEIRA", "dt": "13/09/1976", "dvt": "Válido", "seq": "17", "e": "n", "st": "Suplente", "vap": "25584", "pvap": "1,42", "pvapn": "1,422512438"}
+  AL dep: 9 eleitos
+  exemplo de candidato no arquivo: {"n": "151", "sqcand": "20002553727", "nm": "JOSE RENAN VASCONCELOS CALHEIROS", "nmu": "RENAN", "dt": "16/09/1955", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "731045", "pvap": "22,24", "pvapn": "22,243192891"}
+  AL sen: 2 eleitos
