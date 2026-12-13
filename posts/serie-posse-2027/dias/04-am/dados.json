@@ -1,0 +1,725 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "AM",
+ "estado": "Amazonas",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Amazonas",
+ "estado_art": "do Amazonas",
+ "deputados": [
+  {
+   "slug": "sargento-salazar",
+   "nome": "Sargento Salazar",
+   "nome_civil": "Alexandre da Silva Salazar",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "212.948",
+   "pct": "10,05%",
+   "posicao": "1º mais votado do AM",
+   "nascimento": "21/05/1983",
+   "idade_posse": 43,
+   "naturalidade": "Manaus (AM)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Manaus (eleito em 2024)"
+   ],
+   "partidos": [
+    "PATRIOTA",
+    "PMN",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PATRIOTA",
+     "situacao": "Suplente",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PMN",
+     "situacao": "Não eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Manaus"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/40002540480/AM"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "sidney-leite",
+   "nome": "Sidney Leite",
+   "nome_civil": "Sidney Ricardo de Oliveira Leite",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "138.498",
+   "pct": "6,53%",
+   "posicao": "2º mais votado do AM",
+   "nascimento": "08/04/1967",
+   "idade_posse": 59,
+   "naturalidade": "Manaus (AM)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Maués (eleito em 2004)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "PHS",
+    "DEM",
+    "PROS",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Eleito",
+     "local": "Maués"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Vice-Governador",
+     "partido": "PHS",
+     "situacao": "Concorrendo",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PROS",
+     "situacao": "Eleito por QP",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": 204557,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204557
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "adail-filho",
+   "nome": "Adail Filho",
+   "nome_civil": "Adail José Figueiredo Pinheiro",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "137.148",
+   "pct": "6,47%",
+   "posicao": "3º mais votado do AM",
+   "nascimento": "16/02/1992",
+   "idade_posse": 34,
+   "naturalidade": "Manaus (AM)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Coari (eleito em 2016)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "REPUBLICANOS",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Coari"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Coari"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": 220714,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220714
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "fausto-jr",
+   "nome": "Fausto Jr",
+   "nome_civil": "Fausto Vieira dos Santos Junior",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "122.197",
+   "pct": "5,77%",
+   "posicao": "4º mais votado do AM",
+   "nascimento": "20/12/1992",
+   "idade_posse": 34,
+   "naturalidade": "Manaus (AM)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PV",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por média",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": 220712,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220712
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "amom-mandel",
+   "nome": "Amom Mandel",
+   "nome_civil": "Amom Mandel Lins Filho",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "119.480",
+   "pct": "5,64%",
+   "posicao": "5º mais votado do AM",
+   "nascimento": "02/01/2001",
+   "idade_posse": 26,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Manaus (eleito em 2020)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PODE",
+    "CIDADANIA",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "CIDADANIA",
+     "situacao": "Eleito por QP",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "CIDADANIA",
+     "situacao": "Não eleito",
+     "local": "Manaus"
+    }
+   ],
+   "camara_id": 220715,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220715
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "saullo-vianna",
+   "nome": "Saullo Vianna",
+   "nome_civil": "Saullo Velame Vianna",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "91.726",
+   "pct": "4,33%",
+   "posicao": "6º mais votado do AM",
+   "nascimento": "22/06/1984",
+   "idade_posse": 42,
+   "naturalidade": "Manaus (AM)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "UNIÃO",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PPS",
+     "situacao": "Eleito por QP",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": 220713,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220713
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "joana-darc",
+   "nome": "Joana Darc",
+   "nome_civil": "Joana Darc Cordeiro de Lima",
+   "partido": "UNIÃO",
+   "situacao": "Novata na Câmara",
+   "votos": "85.461",
+   "pct": "4,03%",
+   "posicao": "7ª mais votada do AM",
+   "nascimento": "03/08/1989",
+   "idade_posse": 37,
+   "naturalidade": "Manaus (AM)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Manaus (eleita em 2016)",
+    "Deputada estadual (eleita em 2018)",
+    "Deputada estadual (eleita em 2022)"
+   ],
+   "partidos": [
+    "PR",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/40002542676/AM"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "alfredo-nascimento",
+   "nome": "Alfredo Nascimento",
+   "nome_civil": "Alfredo Pereira do Nascimento",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "59.271",
+   "pct": "2,80%",
+   "posicao": "8º mais votado do AM",
+   "nascimento": "05/05/1952",
+   "idade_posse": 74,
+   "naturalidade": "Martins (RN)",
+   "profissao": "Servidora pública)",
+   "cargos": [
+    "Senador (eleito em 2006)",
+    "Deputado federal (2015–2019)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Senador",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PR",
+     "situacao": "Não eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PR",
+     "situacao": "Não eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Suplente",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": 178846,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 178846
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "eduardo-braga",
+   "nome": "Eduardo Braga",
+   "nome_civil": "Carlos Eduardo de Souza Braga",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "1.240.471",
+   "pct": "32,29%",
+   "posicao": "1º mais votado ao Senado no AM",
+   "nascimento": "06/12/1960",
+   "idade_posse": 66,
+   "naturalidade": "Belém (PA)",
+   "profissao": "",
+   "cargos": [
+    "Governador (eleito em 2006)",
+    "Senador (eleito em 2010)",
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Governador",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Senador",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PMDB",
+     "situacao": "2º turno",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "MDB",
+     "situacao": "Eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "MDB",
+     "situacao": "2º turno",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "senado": 4994
+   },
+   "fontes": [
+    "TSE",
+    "Senado Federal"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 4994
+  },
+  {
+   "slug": "plinio-valerio",
+   "nome": "Plinio Valério",
+   "nome_civil": "Francisco Plinio Valerio Tomaz",
+   "partido": "PSDB",
+   "situacao": "Reeleito",
+   "votos": "948.793",
+   "pct": "24,70%",
+   "posicao": "2º mais votado ao Senado no AM",
+   "nascimento": "31/01/1955",
+   "idade_posse": 72,
+   "naturalidade": "Eirunepé (AM)",
+   "profissao": "Redator",
+   "cargos": [
+    "Deputado federal (2011–2015)",
+    "Vereador de Manaus (eleito em 2012)",
+    "Vereador de Manaus (eleito em 2016)",
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "PV",
+    "DEM",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Não eleito",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Senador",
+     "partido": "PV",
+     "situacao": "Não eleito",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Suplente",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Amazonas"
+    }
+   ],
+   "camara_id": 172711,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "foto": {
+    "senado": 5502
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados",
+    "Senado Federal"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "senado_id": 5502
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 8,
+ "faixa": [
+  1,
+  8
+ ]
+}

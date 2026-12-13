@@ -1,0 +1,494 @@
+{
+ "gerado_em": "2026-12-13 08:33 UTC",
+ "pessoas": {
+  "sargento-salazar": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PATRIOTA",
+      "situacao": "Suplente",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PMN",
+      "situacao": "Não eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Manaus"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sargento-salazar.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/40002540480/AM"
+   }
+  },
+  "sidney-leite": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Eleito",
+      "local": "Maués"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Vice-Governador",
+      "partido": "PHS",
+      "situacao": "Concorrendo",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PROS",
+      "situacao": "Eleito por QP",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sidney-leite.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204557.jpg"
+   },
+   "camara": {
+    "PL": 64,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 98,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "adail-filho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Coari"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Não eleito",
+      "local": "Coari"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/adail-filho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220714.jpg"
+   },
+   "camara": {
+    "PL": 36,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 57,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fausto-jr": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por média",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fausto-jr.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220712.jpg"
+   },
+   "camara": {
+    "PL": 38,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 62,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "amom-mandel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "CIDADANIA",
+      "situacao": "Eleito por QP",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "CIDADANIA",
+      "situacao": "Não eleito",
+      "local": "Manaus"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/amom-mandel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220715.jpg"
+   }
+  },
+  "saullo-vianna": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PPS",
+      "situacao": "Eleito por QP",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/saullo-vianna.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220713.jpg"
+   },
+   "camara": {
+    "PL": 59,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 87,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "joana-darc": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joana-darc.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/40002542676/AM"
+   }
+  },
+  "alfredo-nascimento": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Senador",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PR",
+      "situacao": "Não eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PR",
+      "situacao": "Não eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Suplente",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/alfredo-nascimento.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/40002540481/AM"
+   },
+   "camara": {
+    "PL": 70,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 71,
+    "viraram_lei": 0,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  "eduardo-braga": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Governador",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Senador",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PMDB",
+      "situacao": "2º turno",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "MDB",
+      "situacao": "Eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "MDB",
+      "situacao": "2º turno",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/eduardo-braga.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador4994.jpg"
+   },
+   "senado": {
+    "PL": 75,
+    "PLP": 5,
+    "PEC": 5,
+    "total_autor_ou_coautor": 241,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "plinio-valerio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PV",
+      "situacao": "Não eleito",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Senador",
+      "partido": "PV",
+      "situacao": "Não eleito",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Suplente",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Suplente",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Amazonas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/plinio-valerio.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5502.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 1,
+    "total_autor_ou_coautor": 9,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   },
+   "senado": {
+    "PL": 50,
+    "PLP": 2,
+    "PEC": 2,
+    "total_autor_ou_coautor": 328,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  }
+ }
+}

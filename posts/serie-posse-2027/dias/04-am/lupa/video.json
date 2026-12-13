@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Amazonas",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Amazonas: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_01.png"
+   }
+  },
+  {
+   "fala": "Sargento Salazar, do PL, teve 212.948 votos e vai estrear na Câmara. Na trajetória: Vereador de Manaus (eleito em 2024). Antes do PL, passou por Patriota e PMN. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_02.png"
+   }
+  },
+  {
+   "fala": "Sidney Leite, do PSD, foi reeleito com 138.498 votos. Na trajetória: Prefeito de Maués (eleito em 2004); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PSD, passou por PHS, DEM e PROS. No último mandato, apresentou 68 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_03.png"
+   }
+  },
+  {
+   "fala": "Adail Filho, do MDB, foi reeleito com 137.148 votos. Na trajetória: Prefeito de Coari (eleito em 2016). Antes do MDB, passou por PP e Republicanos. No último mandato, apresentou 38 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_04.png"
+   }
+  },
+  {
+   "fala": "Fausto Jr, do União Brasil, foi reeleito com 122.197 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do União Brasil, passou por PV. No último mandato, apresentou 40 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_05.png"
+   }
+  },
+  {
+   "fala": "Amom Mandel, do Republicanos, foi reeleito com 119.480 votos. Na trajetória: Vereador de Manaus (eleito em 2020). Antes do Republicanos, passou por Podemos e Cidadania.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_06.png"
+   }
+  },
+  {
+   "fala": "Saullo Vianna, do MDB, foi reeleito com 91.726 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do MDB, passou por PPS e União Brasil. No último mandato, apresentou 59 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_07.png"
+   }
+  },
+  {
+   "fala": "Joana Darc, do União Brasil, teve 85.461 votos e vai estrear na Câmara. Na trajetória: Vereadora de Manaus (eleita em 2016); Deputada estadual (eleita em 2018); Deputada estadual (eleita em 2022). Antes do União Brasil, passou por PR. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_08.png"
+   }
+  },
+  {
+   "fala": "Alfredo Nascimento, do PL, volta à Câmara com 59.271 votos. Profissão declarada à Justiça Eleitoral: servidora pública). Na trajetória: Senador (eleito em 2006); Deputado federal (2015–2019). No último mandato, apresentou 71 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Eduardo Braga, do MDB, foi reeleito senador com 1.240.471 votos. Na trajetória: Governador (eleito em 2006); Senador (eleito em 2010); Senador (eleito em 2018). No último mandato, apresentou 85 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_10.png"
+   }
+  },
+  {
+   "fala": "Plinio Valério, do PSDB, foi reeleito senador com 948.793 votos. Profissão declarada à Justiça Eleitoral: redator. Na trajetória: Deputado federal (2011–2015); Vereador de Manaus (eleito em 2012); Vereador de Manaus (eleito em 2016); Senador (eleito em 2018). Antes do PSDB, passou por PV e DEM. No último mandato, apresentou 58 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/04-am/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Amazonas que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
