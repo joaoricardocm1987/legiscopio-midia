@@ -1,0 +1,456 @@
+{
+ "gerado_em": "2026-12-13 01:37 UTC",
+ "pessoas": {
+  "socorro-neri": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vice-prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Rio Branco"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Rio Branco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/socorro-neri.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/104552.jpg"
+   },
+   "camara": {
+    "PL": 36,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 96,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fabio-rueda": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Suplente",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabio-rueda.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/227401.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 5,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "coronel-ulysses": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por média",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-ulysses.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220590.jpg"
+   },
+   "camara": {
+    "PL": 24,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 68,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "pedro-longo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "2º Suplente",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Suplente",
+      "local": "Acre"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pedro-longo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002532422/AC"
+   }
+  },
+  "roberto-duarte": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "PMN",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Rio Branco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Acre"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Rio Branco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/roberto-duarte.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220588.jpg"
+   },
+   "camara": {
+    "PL": 54,
+    "PLP": 6,
+    "PEC": 0,
+    "total_autor_ou_coautor": 105,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ze-adriano": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Suplente",
+      "local": "Acre"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ze-adriano.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/230768.jpg"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 15,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "perpetua-almeida": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Acre"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/perpetua-almeida.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/73943.jpg"
+   },
+   "camara": {
+    "PL": 21,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 110,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "junior-betao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Média",
+      "local": "Acre"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Suplente",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/junior-betao.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/73942.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 167,
+    "viraram_lei": 0,
+    "anos": [
+     2003,
+     2004,
+     2005,
+     2006
+    ]
+   }
+  },
+  "marcio-bittar": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "Rio Branco"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Governador",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "MDB",
+      "situacao": "Eleito",
+      "local": "Acre"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "UNIÃO",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcio-bittar.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg"
+   },
+   "camara": {
+    "PL": 13,
+    "PLP": 0,
+    "PEC": 3,
+    "total_autor_ou_coautor": 17,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   },
+   "senado": {
+    "PL": 32,
+    "PLP": 3,
+    "PEC": 6,
+    "total_autor_ou_coautor": 134,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "mara-rocha": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Acre"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Acre"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mara-rocha.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002533895/AC"
+   },
+   "camara": {
+    "PL": 38,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 65,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Acre",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Acre: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_01.png"
+   }
+  },
+  {
+   "fala": "Socorro Neri, do PP, foi reeleita com 39.587 votos. Na trajetória: Vice-prefeita de Rio Branco (eleita em 2016). Antes do PP, passou por PSB. No último mandato, apresentou 39 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_02.png"
+   }
+  },
+  {
+   "fala": "Dr. Fábio Rueda, do União Brasil, exerceu o mandato atual como suplente e agora foi eleito com 33.203 votos. Profissão declarada à Justiça Eleitoral: médico. No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_03.png"
+   }
+  },
+  {
+   "fala": "Coronel Ulysses, do União Brasil, foi reeleito com 33.155 votos. Antes do União Brasil, passou por PSL. No último mandato, apresentou 24 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_04.png"
+   }
+  },
+  {
+   "fala": "Pedro Longo, do MDB, teve 26.263 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2022). Antes do MDB, passou por PSL, PV e PDT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_05.png"
+   }
+  },
+  {
+   "fala": "Roberto Duarte, do Republicanos, foi reeleito com 24.854 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Vereador de Rio Branco (eleito em 2016); Deputado estadual (eleito em 2018). Antes do Republicanos, passou por PMN e MDB. No último mandato, apresentou 60 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_06.png"
+   }
+  },
+  {
+   "fala": "Zé Adriano, do PP, exerceu o mandato atual como suplente e agora foi eleito com 23.810 votos. Profissão declarada à Justiça Eleitoral: empresário. Antes do PP, passou por PDT. No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_07.png"
+   }
+  },
+  {
+   "fala": "Perpétua Almeida, do PC do B, volta à Câmara com 15.800 votos. Profissão declarada à Justiça Eleitoral: servidor público estadual. Na trajetória: Deputada federal (2003–2015 e 2019–2023). No último mandato, apresentou 24 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_08.png"
+   }
+  },
+  {
+   "fala": "Júnior Betão, do PL, volta à Câmara com 13.732 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2003–2007). No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Marcio Bittar, do PL, foi reeleito senador com 223.972 votos. Na trajetória: Deputado federal (1999–2003 e 2011–2015); Senador (eleito em 2018). Antes do PL, passou por PSDB, MDB e União Brasil. No último mandato, apresentou 57 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_10.png"
+   }
+  },
+  {
+   "fala": "Mara Rocha, do Republicanos, foi eleita senadora com 157.104 votos. Profissão declarada à Justiça Eleitoral: jornalista e redatora. Na trajetória: Deputada federal (2019–2023). Antes do Republicanos, passou por PSDB e MDB. No último mandato, apresentou 39 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/01-ac/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Acre que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
