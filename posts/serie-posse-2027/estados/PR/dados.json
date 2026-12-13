@@ -1,0 +1,2264 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "PR",
+ "estado": "Paraná",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "jeffrey-chiquini",
+   "nome": "Jeffrey Chiquini",
+   "nome_civil": "Jeffrey Chiquini da Costa",
+   "partido": "NOVO",
+   "situacao": "Novato na Câmara",
+   "votos": "425.399",
+   "pct": "6,81%",
+   "posicao": "1º mais votado do PR",
+   "nascimento": "15/02/1990",
+   "idade_posse": 36,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "Advogada/advogado",
+   "cargos": [],
+   "partidos": [
+    "NOVO"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542287/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "guilherme-kilter",
+   "nome": "Guilherme Kilter",
+   "nome_civil": "Guilherme Ferreira Kilter Lira",
+   "partido": "NOVO",
+   "situacao": "Novato na Câmara",
+   "votos": "269.832",
+   "pct": "4,32%",
+   "posicao": "2º mais votado do PR",
+   "nascimento": "08/12/2001",
+   "idade_posse": 25,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Vereador de Curitiba (eleito em 2024)"
+   ],
+   "partidos": [
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "Curitiba"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542296/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "sargento-fahur",
+   "nome": "Sargento Fahur",
+   "nome_civil": "Gilson Cardoso Fahur",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "242.643",
+   "pct": "3,88%",
+   "posicao": "3º mais votado do PR",
+   "nascimento": "06/11/1963",
+   "idade_posse": 63,
+   "naturalidade": "Londrina (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDC",
+    "PSD",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDC",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 204387,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204387
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "ana-julia",
+   "nome": "Ana Júlia",
+   "nome_civil": "Ana Julia Pires Ribeiro",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "184.691",
+   "pct": "2,96%",
+   "posicao": "4ª mais votada do PR",
+   "nascimento": "30/06/2000",
+   "idade_posse": 26,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputada estadual (eleitoa em 2022)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Curitiba"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002536516/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "beto-preto",
+   "nome": "Beto Preto",
+   "nome_civil": "Carlos Alberto Gebrim Preto",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "177.032",
+   "pct": "2,83%",
+   "posicao": "5º mais votado do PR",
+   "nascimento": "17/02/1968",
+   "idade_posse": 58,
+   "naturalidade": "Londrina (PR)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Apucarana (eleito em 2012)",
+    "Prefeito de Apucarana (eleito em 2016)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "PT",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Não eleito",
+     "local": "Apucarana"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PPS",
+     "situacao": "Média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Apucarana"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Apucarana"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Apucarana"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 220698,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220698
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "zeca-dirceu",
+   "nome": "Zeca Dirceu",
+   "nome_civil": "Jose Carlos Becker de Oliveira e Silva",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "160.650",
+   "pct": "2,57%",
+   "posicao": "6º mais votado do PR",
+   "nascimento": "21/06/1978",
+   "idade_posse": 48,
+   "naturalidade": "Umuarama (PR)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Cruzeiro do Oeste (eleito em 2004)",
+    "Prefeito de Cruzeiro do Oeste (eleito em 2008)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Cruzeiro do Oeste"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Cruzeiro do Oeste"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 160592,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160592
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rosangela-moro",
+   "nome": "Rosangela Moro",
+   "nome_civil": "Rosangela Maria Wolff de Quadros Moro",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "146.417",
+   "pct": "2,34%",
+   "posicao": "7ª mais votada do PR",
+   "nascimento": "28/05/1974",
+   "idade_posse": 52,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)"
+   ],
+   "partidos": [
+    "UNIÃO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vice-prefeito",
+     "partido": "UNIÃO",
+     "situacao": "Não eleito",
+     "local": "Curitiba"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547585/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "aliel-machado",
+   "nome": "Aliel Machado",
+   "nome_civil": "Aliel Machado Bark",
+   "partido": "PV",
+   "situacao": "Reeleito",
+   "votos": "118.691",
+   "pct": "1,90%",
+   "posicao": "8º mais votado do PR",
+   "nascimento": "26/02/1989",
+   "idade_posse": 37,
+   "naturalidade": "Ponta Grossa (PR)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Ponta Grossa (eleito em 2012)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PC do B",
+    "REDE",
+    "PSB",
+    "PV"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PC do B",
+     "situacao": "Suplente",
+     "local": "Ponta Grossa"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Ponta Grossa"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "REDE",
+     "situacao": "2º turno",
+     "local": "Ponta Grossa"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Não eleito",
+     "local": "Ponta Grossa"
+    }
+   ],
+   "camara_id": 178927,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178927
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "renato-freitas",
+   "nome": "Renato Freitas",
+   "nome_civil": "Renato de Almeida Freitas Junior",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "115.227",
+   "pct": "1,84%",
+   "posicao": "9º mais votado do PR",
+   "nascimento": "12/12/1983",
+   "idade_posse": 43,
+   "naturalidade": "Sorocaba (SP)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Curitiba (eleito em 2020)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSOL",
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Curitiba"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Curitiba"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002536522/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "delegado-matheus-laiola",
+   "nome": "Delegado Matheus Laiola",
+   "nome_civil": "Matheus Araujo Laiola",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "113.690",
+   "pct": "1,82%",
+   "posicao": "10º mais votado do PR",
+   "nascimento": "24/12/1982",
+   "idade_posse": 44,
+   "naturalidade": "Cândido Mota (SP)",
+   "profissao": "Policial civil",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 220701,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220701
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "pedro-lupion",
+   "nome": "Pedro Lupion",
+   "nome_civil": "Pedro Deboni Lupion Mello",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "109.874",
+   "pct": "1,76%",
+   "posicao": "11º mais votado do PR",
+   "nascimento": "04/06/1983",
+   "idade_posse": 43,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "DEM",
+    "PP",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 204395,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204395
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "felipe-francischini",
+   "nome": "Felipe Francischini",
+   "nome_civil": "Luis Felipe Bonatto Francischini",
+   "partido": "PODE",
+   "situacao": "Reeleito",
+   "votos": "106.907",
+   "pct": "1,71%",
+   "posicao": "12º mais votado do PR",
+   "nascimento": "02/10/1991",
+   "idade_posse": 35,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "SD",
+    "PSL",
+    "UNIÃO",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "SD",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 204398,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204398
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "carol-dartora",
+   "nome": "Carol Dartora",
+   "nome_civil": "Ana Carolina Moura Melo Dartora",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "101.823",
+   "pct": "1,63%",
+   "posicao": "13ª mais votada do PR",
+   "nascimento": "01/05/1983",
+   "idade_posse": 43,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "Professora/professor de ensino médio",
+   "cargos": [
+    "Vereadora de Curitiba (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Curitiba"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 220704,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220704
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "paranhos",
+   "nome": "Paranhos",
+   "nome_civil": "Leonaldo Paranhos da Silva",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "99.070",
+   "pct": "1,59%",
+   "posicao": "14º mais votado do PR",
+   "nascimento": "25/05/1966",
+   "idade_posse": 60,
+   "naturalidade": "Paraíso do Norte (PR)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Prefeito de Cascavel (eleito em 2016)",
+    "Prefeito de Cascavel (eleito em 2020)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PTB",
+    "PSC",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Cascavel"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Concorrendo",
+     "local": "Cascavel"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSC",
+     "situacao": "Eleito",
+     "local": "Cascavel"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSC",
+     "situacao": "Eleito",
+     "local": "Cascavel"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542324/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "ricardo-barros",
+   "nome": "Ricardo Barros",
+   "nome_civil": "Ricardo Jose Magalhães Barros",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "94.050",
+   "pct": "1,50%",
+   "posicao": "15º mais votado do PR",
+   "nascimento": "15/11/1959",
+   "idade_posse": 67,
+   "naturalidade": "Maringá (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (1999–2003)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Senador",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 73788,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 73788
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "leandre",
+   "nome": "Leandre",
+   "nome_civil": "Leandre Dal Ponte",
+   "partido": "PSD",
+   "situacao": "Reeleita",
+   "votos": "90.185",
+   "pct": "1,44%",
+   "posicao": "16ª mais votada do PR",
+   "nascimento": "20/12/1975",
+   "idade_posse": 51,
+   "naturalidade": "Pato Branco (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (eleitoa em 2014)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2015–2019)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PV",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 178832,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178832
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "paulo-litro",
+   "nome": "Paulo Litro",
+   "nome_civil": "Paulo Henrique Coletti Fernandes",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "88.601",
+   "pct": "1,42%",
+   "posicao": "17º mais votado do PR",
+   "nascimento": "30/10/1991",
+   "idade_posse": 35,
+   "naturalidade": "Pato Branco (PR)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PSD",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 220685,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220685
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "toninho-wandscheer",
+   "nome": "Toninho Wandscheer",
+   "nome_civil": "Antonio Wandscheer",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "88.157",
+   "pct": "1,41%",
+   "posicao": "18º mais votado do PR",
+   "nascimento": "31/08/1950",
+   "idade_posse": 76,
+   "naturalidade": "Foz do Iguaçu (PR)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Fazenda Rio Grande (eleito em 2004)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "PT",
+    "PROS",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Eleito",
+     "local": "Fazenda Rio Grande"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PROS",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PROS",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 178934,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178934
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "costa-perdeu-pia",
+   "nome": "Da Costa do Perdeu Piá",
+   "nome_civil": "Gustavo Silveira da Costa",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "86.070",
+   "pct": "1,38%",
+   "posicao": "19º mais votado do PR",
+   "nascimento": "24/01/1990",
+   "idade_posse": 37,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Curitiba (eleito em 2024)"
+   ],
+   "partidos": [
+    "PROS",
+    "UNIÃO",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PROS",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Curitiba"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547466/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "tiao-medeiros",
+   "nome": "Tião Medeiros",
+   "nome_civil": "Sebastião Henrique de Medeiros",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "85.951",
+   "pct": "1,38%",
+   "posicao": "20º mais votado do PR",
+   "nascimento": "08/01/1983",
+   "idade_posse": 44,
+   "naturalidade": "Paranavaí (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 220684,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220684
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "marcelo-belinati",
+   "nome": "Marcelo Belinati",
+   "nome_civil": "Marcelo Belinati Martins",
+   "partido": "PP",
+   "situacao": "Volta à Câmara",
+   "votos": "83.906",
+   "pct": "1,34%",
+   "posicao": "21º mais votado do PR",
+   "nascimento": "22/07/1971",
+   "idade_posse": 55,
+   "naturalidade": "Londrina (PR)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Vereador de Londrina (eleito em 2004)",
+    "Vereador de Londrina (eleito em 2008)",
+    "Deputado federal (eleito em 2014)",
+    "Prefeito de Londrina (eleito em 2016)",
+    "Prefeito de Londrina (eleito em 2020)",
+    "Deputado federal (2015–2019)"
+   ],
+   "partidos": [
+    "PSL",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PSL",
+     "situacao": "Eleito",
+     "local": "Londrina"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Londrina"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Londrina"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Londrina"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Londrina"
+    }
+   ],
+   "camara_id": 178932,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 178932
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "arilson-chiorato",
+   "nome": "Arilson Chiorato",
+   "nome_civil": "Arilson Maroldi Chiorato",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "77.671",
+   "pct": "1,24%",
+   "posicao": "22º mais votado do PR",
+   "nascimento": "01/01/1978",
+   "idade_posse": 49,
+   "naturalidade": "Mandaguaçu (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002536499/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "vermelho",
+   "nome": "Vermelho",
+   "nome_civil": "Nelsi Coguetto Maria",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "72.166",
+   "pct": "1,15%",
+   "posicao": "23º mais votado do PR",
+   "nascimento": "01/03/1959",
+   "idade_posse": 67,
+   "naturalidade": "Francisco Beltrão (PR)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PTB",
+    "PSD",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 204396,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204396
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "sergio-souza",
+   "nome": "Sergio Souza",
+   "nome_civil": "Sergio de Souza",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "69.791",
+   "pct": "1,12%",
+   "posicao": "24º mais votado do PR",
+   "nascimento": "13/03/1971",
+   "idade_posse": 55,
+   "naturalidade": "Ivaiporã (PR)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "1º Suplente Senador",
+     "partido": "PMDB",
+     "situacao": "Concorrendo",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 178933,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178933
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "henrique-mecabo",
+   "nome": "Henrique Mecabô",
+   "nome_civil": "Henrique Antunes Mecabô",
+   "partido": "NOVO",
+   "situacao": "Novato na Câmara",
+   "votos": "65.706",
+   "pct": "1,05%",
+   "posicao": "25º mais votado do PR",
+   "nascimento": "19/05/1996",
+   "idade_posse": 30,
+   "naturalidade": "Cascavel (PR)",
+   "profissao": "Economista",
+   "cargos": [
+    "Vice-prefeito de Cascavel (eleito em 2024)"
+   ],
+   "partidos": [
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Não eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vice-prefeito",
+     "partido": "NOVO",
+     "situacao": "Eleito",
+     "local": "Cascavel"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542291/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "luizao-goulart",
+   "nome": "Luizão Goulart",
+   "nome_civil": "Luiz Goularte Alves",
+   "partido": "PSD",
+   "situacao": "Volta à Câmara",
+   "votos": "63.480",
+   "pct": "1,02%",
+   "posicao": "26º mais votado do PR",
+   "nascimento": "06/06/1962",
+   "idade_posse": 64,
+   "naturalidade": "Jandaia do Sul (PR)",
+   "profissao": "Professora/professor de ensino médio",
+   "cargos": [
+    "Prefeito de Pinhais (eleito em 2008)",
+    "Prefeito de Pinhais (eleito em 2012)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PT",
+    "PRB",
+    "SOLIDARIEDADE",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Pinhais"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Pinhais"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Pinhais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Não eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Não eleito",
+     "local": "Curitiba"
+    }
+   ],
+   "camara_id": 204418,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 204418
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "newton-bonin",
+   "nome": "Newton Bonin",
+   "nome_civil": "Newton Bonin",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "54.935",
+   "pct": "0,88%",
+   "posicao": "27º mais votado do PR",
+   "nascimento": "29/08/1960",
+   "idade_posse": 66,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PODE",
+    "UNIÃO",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PODE",
+     "situacao": "Não eleito",
+     "local": "Pinhais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 229939,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 229939
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "delegado-francischini",
+   "nome": "Delegado Francischini",
+   "nome_civil": "Fernando Destito Francischini",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "53.207",
+   "pct": "0,85%",
+   "posicao": "28º mais votado do PR",
+   "nascimento": "26/03/1970",
+   "idade_posse": 56,
+   "naturalidade": "Londrina (PR)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)"
+   ],
+   "partidos": [
+    "PSDB",
+    "SD",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "SD",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Não eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSL",
+     "situacao": "Não eleito",
+     "local": "Curitiba"
+    }
+   ],
+   "camara_id": 160646,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 160646
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "ricardo-arruda",
+   "nome": "Ricardo Arruda",
+   "nome_civil": "Ricardo Arruda Nunes",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "51.663",
+   "pct": "0,83%",
+   "posicao": "29º mais votado do PR",
+   "nascimento": "24/04/1962",
+   "idade_posse": 64,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)",
+    "Deputado federal (2011–2015)"
+   ],
+   "partidos": [
+    "PSC",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por média",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 172945,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "foto": {
+    "camara": 172945
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "paulo-martins",
+   "nome": "Paulo Martins",
+   "nome_civil": "Paulo Eduardo Lima Martins",
+   "partido": "NOVO",
+   "situacao": "Volta à Câmara",
+   "votos": "44.029",
+   "pct": "0,70%",
+   "posicao": "30º mais votado do PR",
+   "nascimento": "20/04/1981",
+   "idade_posse": 45,
+   "naturalidade": "Presidente Venceslau (SP)",
+   "profissao": "Jornalista e redatora/redator",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Vice-prefeito de Curitiba (eleito em 2024)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PSC",
+    "PL",
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Suplente",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Senador",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vice-prefeito",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Curitiba"
+    }
+   ],
+   "camara_id": 193726,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 193726
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "filipe-barros",
+   "nome": "Filipe Barros",
+   "nome_civil": "Filipe Barros Baptista de Toledo Ribeiro",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "3.148.583",
+   "pct": "27,25%",
+   "posicao": "1º mais votado ao Senado no PR",
+   "nascimento": "29/05/1991",
+   "idade_posse": 35,
+   "naturalidade": "Londrina (PR)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Vereador de Londrina (eleito em 2016)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PRB",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PRB",
+     "situacao": "Eleito por média",
+     "local": "Londrina"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 204411,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547660/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "deltan-dallagnol",
+   "nome": "Deltan Dallagnol",
+   "nome_civil": "Deltan Martinazzo Dallagnol",
+   "partido": "NOVO",
+   "situacao": "Volta ao Congresso",
+   "votos": "2.904.594",
+   "pct": "25,14%",
+   "posicao": "2º mais votado ao Senado no PR",
+   "nascimento": "15/01/1980",
+   "idade_posse": 47,
+   "naturalidade": "Pato Branco (PR)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PODE",
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Paraná"
+    }
+   ],
+   "camara_id": 220705,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547661/PR"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pr/pr-c0006-e006259-u.json",
+   "dt": "11/11/2026",
+   "eleitos": 30
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pr/pr-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}

@@ -164,3 +164,8 @@ MG FALHOU: HTTP Error 404: Not Found
   PI dep: 10 eleitos
   exemplo de candidato no arquivo: {"n": "800", "sqcand": "180002541938", "nm": "PEDRO LAURENTINO REIS PEREIRA", "nmu": "PEDRO LAURENTINO", "dt": "06/09/1956", "dvt": "Válido", "seq": "13", "e": "n", "st": "Não eleito", "vap": "5909", "pvap": "0,16", "pvapn": "0,161163058"}
   PI sen: 2 eleitos
+== PR
+  exemplo de candidato no arquivo: {"n": "2038", "sqcand": "160002547469", "nm": "TANIA MARA ABRAO GUERREIRO", "nmu": "SARGENTO TÂNIA GUERREIRO", "dt": "29/08/1959", "dvt": "Válido", "seq": "88", "e": "n", "st": "Suplente", "vap": "7512", "pvap": "0,12", "pvapn": "0,120198135"}
+  PR dep: 30 eleitos
+  exemplo de candidato no arquivo: {"n": "290", "sqcand": "160002552563", "nm": "MARCELO GONCALVES MARCELINO", "nmu": "MARCELO MARCELINO", "dt": "13/03/1968", "dvt": "Anulado sub judice", "seq": "9", "e": "n", "st": "Não eleito", "vap": "9194", "pvap": "0,08", "pvapn": "0,079582212"}
+  PR sen: 2 eleitos
