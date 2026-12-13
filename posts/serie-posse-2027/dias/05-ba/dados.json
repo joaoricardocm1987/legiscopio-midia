@@ -1,0 +1,3019 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "BA",
+ "estado": "Bahia",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pela Bahia",
+ "estado_art": "da Bahia",
+ "deputados": [
+  {
+   "slug": "pastor-sargento-isidorio",
+   "nome": "Pastor Sargento Isidório",
+   "nome_civil": "Manoel Isidorio de Santana Junior",
+   "partido": "AVANTE",
+   "situacao": "Reeleito",
+   "votos": "248.147",
+   "pct": "3,00%",
+   "posicao": "1º mais votado da Bahia",
+   "nascimento": "28/07/1962",
+   "idade_posse": 64,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2007–2011 e 2019–2027)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)"
+   ],
+   "partidos": [
+    "PT",
+    "PSC",
+    "PSB",
+    "PSC",
+    "PDT",
+    "AVANTE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Candeias"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Candeias"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "AVANTE",
+     "situacao": "Não eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 204553,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204553
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "antonio-brito",
+   "nome": "Antonio Brito",
+   "nome_civil": "Antonio Luiz Paranhos Ribeiro Leite de Brito",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "205.815",
+   "pct": "2,49%",
+   "posicao": "2º mais votado da Bahia",
+   "nascimento": "17/01/1969",
+   "idade_posse": 58,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 160553,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160553
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "neto-carletto",
+   "nome": "Neto Carletto",
+   "nome_civil": "Orlando Sulz de Almeida Neto",
+   "partido": "AVANTE",
+   "situacao": "Reeleito",
+   "votos": "197.240",
+   "pct": "2,38%",
+   "posicao": "3º mais votado da Bahia",
+   "nascimento": "28/05/1996",
+   "idade_posse": 30,
+   "naturalidade": "Teixeira de Freitas (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "AVANTE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220703,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220703
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "daniel-alencar",
+   "nome": "Daniel Alencar",
+   "nome_civil": "Daniel Figueiredo de Alencar",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "192.492",
+   "pct": "2,32%",
+   "posicao": "4º mais votado da Bahia",
+   "nascimento": "25/06/1980",
+   "idade_posse": 46,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Médico",
+   "cargos": [],
+   "partidos": [
+    "PSD"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002532625/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "lucas-reis",
+   "nome": "Lucas Reis",
+   "nome_civil": "Lucas Araujo dos Reis",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "192.080",
+   "pct": "2,32%",
+   "posicao": "5º mais votado da Bahia",
+   "nascimento": "06/08/1987",
+   "idade_posse": 39,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Advogado",
+   "cargos": [],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Salvador"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002538780/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "sandro-filho",
+   "nome": "Sandro Filho",
+   "nome_civil": "Sandro Alex dos Santos Silva Filho",
+   "partido": "PP",
+   "situacao": "Novato na Câmara",
+   "votos": "167.394",
+   "pct": "2,02%",
+   "posicao": "6º mais votado da Bahia",
+   "nascimento": "06/08/2005",
+   "idade_posse": 21,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Salvador (eleito em 2024)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Salvador"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002535008/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "ivoneide-caetano",
+   "nome": "Ivoneide Caetano",
+   "nome_civil": "Ivoneide Souza Caetano",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "163.055",
+   "pct": "1,97%",
+   "posicao": "7ª mais votada da Bahia",
+   "nascimento": "10/09/1972",
+   "idade_posse": 54,
+   "naturalidade": "Biritinga (BA)",
+   "profissao": "Advogada",
+   "cargos": [
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Camaçari"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220696,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220696
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "doutora-raissa-soares",
+   "nome": "Doutora Raissa Soares",
+   "nome_civil": "Raissa Oliveira Azevedo de Melo Soares",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "162.370",
+   "pct": "1,96%",
+   "posicao": "8ª mais votada da Bahia",
+   "nascimento": "30/01/1970",
+   "idade_posse": 57,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Médica",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Senador",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002532883/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "roberta-roma",
+   "nome": "Roberta Roma",
+   "nome_civil": "Roberta de Araujo Costa Roma",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "156.108",
+   "pct": "1,88%",
+   "posicao": "9ª mais votada da Bahia",
+   "nascimento": "11/05/1980",
+   "idade_posse": 46,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Servidor público federal",
+   "cargos": [
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220693,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220693
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "gabriel-nunes",
+   "nome": "Gabriel Nunes",
+   "nome_civil": "Gabriel José Moura Nunes Soares",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "155.060",
+   "pct": "1,87%",
+   "posicao": "10º mais votado da Bahia",
+   "nascimento": "23/07/1983",
+   "idade_posse": 43,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220708,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220708
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "jorge-solla",
+   "nome": "Jorge Solla",
+   "nome_civil": "Jorge José Santos Pereira Solla",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "152.049",
+   "pct": "1,84%",
+   "posicao": "11º mais votado da Bahia",
+   "nascimento": "11/04/1961",
+   "idade_posse": 65,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Médico",
+   "cargos": [
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 178857,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178857
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "valmir-assuncao",
+   "nome": "Valmir Assunção",
+   "nome_civil": "Valmir Carlos da Assunção",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "148.941",
+   "pct": "1,80%",
+   "posicao": "12º mais votado da Bahia",
+   "nascimento": "17/12/1964",
+   "idade_posse": 62,
+   "naturalidade": "Itamaraju (BA)",
+   "profissao": "Trabalhador rural",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 160610,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160610
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "sergio-brito",
+   "nome": "Sergio Brito",
+   "nome_civil": "Sérgio Luis Lacerda Brito",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "148.775",
+   "pct": "1,80%",
+   "posicao": "13º mais votado da Bahia",
+   "nascimento": "08/06/1961",
+   "idade_posse": 65,
+   "naturalidade": "Vitória da Conquista (BA)",
+   "profissao": "Advogado",
+   "cargos": [
+    "Vereador de Salvador (eleito em 2004)",
+    "Deputado federal (2007–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PSC",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 73808,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 73808
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "ricardo-maia",
+   "nome": "Ricardo Maia",
+   "nome_civil": "Ricardo Maia Chaves de Souza",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "147.981",
+   "pct": "1,79%",
+   "posicao": "14º mais votado da Bahia",
+   "nascimento": "26/08/1975",
+   "idade_posse": 51,
+   "naturalidade": "Ribeira do Pombal (BA)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Ribeira do Pombal (eleito em 2008)",
+    "Prefeito de Ribeira do Pombal (eleito em 2016)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTC",
+    "PSD",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PTC",
+     "situacao": "Eleito",
+     "local": "Ribeira do Pombal"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Concorrendo",
+     "local": "Ribeira do Pombal"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Ribeira do Pombal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220694,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220694
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "diego-coronel",
+   "nome": "Diego Coronel",
+   "nome_civil": "Diego Henrique Silva Cerqueira Martins",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "144.890",
+   "pct": "1,75%",
+   "posicao": "15º mais votado da Bahia",
+   "nascimento": "22/01/1983",
+   "idade_posse": 44,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Coração de Maria (eleito em 2008)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "PSD",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Coração de Maria"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Coração de Maria"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220691,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220691
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "carlos-muniz",
+   "nome": "Carlos Muniz",
+   "nome_civil": "Carlos da Silva Muniz Filho",
+   "partido": "PSDB",
+   "situacao": "Novato na Câmara",
+   "votos": "141.762",
+   "pct": "1,71%",
+   "posicao": "16º mais votado da Bahia",
+   "nascimento": "23/07/2001",
+   "idade_posse": 25,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Médico",
+   "cargos": [],
+   "partidos": [
+    "PSDB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002532649/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "afonso-florence",
+   "nome": "Afonso Florence",
+   "nome_civil": "Afonso Bandeira Florence",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "138.163",
+   "pct": "1,67%",
+   "posicao": "17º mais votado da Bahia",
+   "nascimento": "15/10/1960",
+   "idade_posse": 66,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Historiador",
+   "cargos": [
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 160508,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160508
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "elmar",
+   "nome": "Elmar",
+   "nome_civil": "Elmar José Vieira Nascimento",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "134.235",
+   "pct": "1,62%",
+   "posicao": "18º mais votado da Bahia",
+   "nascimento": "06/07/1970",
+   "idade_posse": 56,
+   "naturalidade": "Campo Formoso (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 178854,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178854
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "olivia",
+   "nome": "Olivia",
+   "nome_civil": "Maria Olivia Santana",
+   "partido": "PCdoB",
+   "situacao": "Novata na Câmara",
+   "votos": "123.359",
+   "pct": "1,49%",
+   "posicao": "19ª mais votada da Bahia",
+   "nascimento": "25/03/1967",
+   "idade_posse": 59,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (2007–2011)",
+    "Vereadora de Salvador (eleita em 2008)",
+    "Deputada estadual (eleita em 2018)",
+    "Deputada estadual (eleita em 2022)"
+   ],
+   "partidos": [
+    "PCdoB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PC do B",
+     "situacao": "Suplente",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PC do B",
+     "situacao": "2º turno",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PC do B",
+     "situacao": "Suplente",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002538769/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "dal-barreto",
+   "nome": "Dal Barreto",
+   "nome_civil": "Adalberto Rosa Barreto",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "122.667",
+   "pct": "1,48%",
+   "posicao": "20º mais votado da Bahia",
+   "nascimento": "16/03/1979",
+   "idade_posse": 47,
+   "naturalidade": "Amargosa (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "DEM",
+    "PCdoB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "DEM",
+     "situacao": "Não eleito",
+     "local": "Amargosa"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220692,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220692
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "adolfo-viana",
+   "nome": "Adolfo Viana",
+   "nome_civil": "Adolfo Viana de Castro Neto",
+   "partido": "PSDB",
+   "situacao": "Reeleito",
+   "votos": "119.865",
+   "pct": "1,45%",
+   "posicao": "21º mais votado da Bahia",
+   "nascimento": "02/02/1981",
+   "idade_posse": 45,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PFL",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 204560,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204560
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "daniel",
+   "nome": "Daniel",
+   "nome_civil": "Daniel Gomes de Almeida",
+   "partido": "PCdoB",
+   "situacao": "Reeleito",
+   "votos": "114.552",
+   "pct": "1,38%",
+   "posicao": "22º mais votado da Bahia",
+   "nascimento": "21/01/1955",
+   "idade_posse": 72,
+   "naturalidade": "Mairi (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2003–2027)"
+   ],
+   "partidos": [
+    "PCdoB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Simões Filho"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 74060,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74060
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "alice-portugal",
+   "nome": "Alice Portugal",
+   "nome_civil": "Alice Mazzuco Portugal",
+   "partido": "PCdoB",
+   "situacao": "Reeleita",
+   "votos": "114.395",
+   "pct": "1,38%",
+   "posicao": "23ª mais votada da Bahia",
+   "nascimento": "16/05/1959",
+   "idade_posse": 67,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Farmacêutica",
+   "cargos": [
+    "Deputada federal (2003–2027)"
+   ],
+   "partidos": [
+    "PCdoB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 74057,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74057
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "ditinho-avivip",
+   "nome": "Ditinho Avivip",
+   "nome_civil": "Benedito de Souza Lemos Filho",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "111.025",
+   "pct": "1,34%",
+   "posicao": "24º mais votado da Bahia",
+   "nascimento": "08/06/1971",
+   "idade_posse": 55,
+   "naturalidade": "Santo Antônio de Jesus (BA)",
+   "profissao": "Empresário",
+   "cargos": [],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002534977/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "claudio-cajado",
+   "nome": "Claudio Cajado",
+   "nome_civil": "Claudio Cajado Sampaio",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "110.384",
+   "pct": "1,33%",
+   "posicao": "25º mais votado da Bahia",
+   "nascimento": "01/12/1963",
+   "idade_posse": 63,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Advogado",
+   "cargos": [
+    "Deputado federal (1999–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "DEM",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PFL",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 74537,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74537
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "leur-lomanto-junior",
+   "nome": "Leur Lomanto Junior",
+   "nome_civil": "Leur Antonio de Britto Lomanto Junior",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "108.893",
+   "pct": "1,31%",
+   "posicao": "26º mais votado da Bahia",
+   "nascimento": "28/10/1976",
+   "idade_posse": 50,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 92102,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 92102
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "maria-marighella",
+   "nome": "Maria Marighella",
+   "nome_civil": "Maria Fernandes Marighella",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "108.870",
+   "pct": "1,31%",
+   "posicao": "27ª mais votada da Bahia",
+   "nascimento": "16/01/1976",
+   "idade_posse": 51,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Outros",
+   "cargos": [
+    "Vereadora de Salvador (eleita em 2020)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002538774/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "joseildo",
+   "nome": "Joseildo",
+   "nome_civil": "Joseildo Ribeiro Ramos",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "108.200",
+   "pct": "1,31%",
+   "posicao": "28º mais votado da Bahia",
+   "nascimento": "23/08/1957",
+   "idade_posse": 69,
+   "naturalidade": "Alagoinhas (BA)",
+   "profissao": "Engenheiro",
+   "cargos": [
+    "Prefeito de Alagoinhas (eleito em 2004)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Alagoinhas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Alagoinhas"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Alagoinhas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 209189,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 209189
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "joao-bacelar",
+   "nome": "João Bacelar",
+   "nome_civil": "João Carlos Paolilo Bacelar Filho",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "107.232",
+   "pct": "1,29%",
+   "posicao": "29º mais votado da Bahia",
+   "nascimento": "08/10/1972",
+   "idade_posse": 54,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Deputado federal (2007–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Renúncia/falecimento/cassação antes da eleição",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 141458,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 141458
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "paulo-azi",
+   "nome": "Paulo Azi",
+   "nome_civil": "Paulo Velloso Dantas Azi",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "105.797",
+   "pct": "1,28%",
+   "posicao": "30º mais votado da Bahia",
+   "nascimento": "14/01/1963",
+   "idade_posse": 64,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PFL",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 178860,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178860
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "capitao-alden",
+   "nome": "Capitão Alden",
+   "nome_civil": "Alden José Lazaro da Silva",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "105.110",
+   "pct": "1,27%",
+   "posicao": "31º mais votado da Bahia",
+   "nascimento": "19/04/1980",
+   "idade_posse": 46,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTN",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PTN",
+     "situacao": "Suplente",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 220690,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220690
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "manuel-rocha",
+   "nome": "Manuel Rocha",
+   "nome_civil": "Manuel Azevedo Rocha",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "104.969",
+   "pct": "1,27%",
+   "posicao": "32º mais votado da Bahia",
+   "nascimento": "27/12/1983",
+   "idade_posse": 43,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2007–2011)",
+    "Prefeito de Coribe (eleito em 2012)",
+    "Prefeito de Coribe (eleito em 2016)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PFL",
+    "PR",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PFL",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Suplente",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Coribe"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Coribe"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002534999/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "leo-prates",
+   "nome": "Léo Prates",
+   "nome_civil": "Leonardo Silva Prates",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "103.794",
+   "pct": "1,25%",
+   "posicao": "33º mais votado da Bahia",
+   "nascimento": "05/04/1978",
+   "idade_posse": 48,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Salvador (eleito em 2012)",
+    "Vereador de Salvador (eleito em 2016)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "DEM",
+    "PDT",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 80815,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 80815
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "raimundo-costa",
+   "nome": "Raimundo Costa",
+   "nome_civil": "Raimundo Magalhães Costa",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "102.907",
+   "pct": "1,24%",
+   "posicao": "34º mais votado da Bahia",
+   "nascimento": "09/03/1961",
+   "idade_posse": 65,
+   "naturalidade": "Valença (BA)",
+   "profissao": "Servidora pública)",
+   "cargos": [
+    "Vereador de Valença (eleito em 2004)",
+    "Vereador de Valença (eleito em 2008)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "PRP",
+    "PODE",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Valença"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Valença"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRP",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 204567,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204567
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "mario-negromonte-jr",
+   "nome": "Mario Negromonte Jr",
+   "nome_civil": "Mario Silvio Mendes Negromonte Junior",
+   "partido": "PSB",
+   "situacao": "Reeleito",
+   "votos": "101.536",
+   "pct": "1,23%",
+   "posicao": "35º mais votado da Bahia",
+   "nascimento": "31/08/1980",
+   "idade_posse": 46,
+   "naturalidade": "Paulo Afonso (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 178858,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178858
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "marcio-marinho",
+   "nome": "Márcio Marinho",
+   "nome_civil": "Márcio Carlos Marinho",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "97.458",
+   "pct": "1,18%",
+   "posicao": "36º mais votado da Bahia",
+   "nascimento": "12/12/1970",
+   "idade_posse": 56,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2007–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vice-Prefeito",
+     "partido": "PR",
+     "situacao": "Concorrendo",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PRB",
+     "situacao": "Não eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 150418,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 150418
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "charles-fernandes",
+   "nome": "Charles Fernandes",
+   "nome_civil": "Charles Fernandes Silveira Santana",
+   "partido": "PSD",
+   "situacao": "Era suplente; agora eleito",
+   "votos": "87.945",
+   "pct": "1,06%",
+   "posicao": "37º mais votado da Bahia",
+   "nascimento": "15/03/1965",
+   "idade_posse": 61,
+   "naturalidade": "Guanambi (BA)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Guanambi (eleito em 2012)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PP",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vice-Prefeito",
+     "partido": "PSDB",
+     "situacao": "Concorrendo",
+     "local": "Guanambi"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vice-Prefeito",
+     "partido": "PP",
+     "situacao": "Concorrendo",
+     "local": "Guanambi"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Guanambi"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Suplente",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 205476,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 205476
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "elmo-vaz",
+   "nome": "Elmo Vaz",
+   "nome_civil": "Elmo Vaz Bastos de Matos",
+   "partido": "AVANTE",
+   "situacao": "Novato na Câmara",
+   "votos": "65.558",
+   "pct": "0,79%",
+   "posicao": "38º mais votado da Bahia",
+   "nascimento": "25/11/1966",
+   "idade_posse": 60,
+   "naturalidade": "Ibititá (BA)",
+   "profissao": "Engenheiro",
+   "cargos": [
+    "Prefeito de Irecê (eleito em 2016)",
+    "Prefeito de Irecê (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSB",
+    "AVANTE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Irecê"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Irecê"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002534762/BA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "felix-mendonca",
+   "nome": "Felix Mendonça",
+   "nome_civil": "Felix de Almeida Mendonça Junior",
+   "partido": "PDT",
+   "situacao": "Reeleito",
+   "votos": "60.159",
+   "pct": "0,73%",
+   "posicao": "39º mais votado da Bahia",
+   "nascimento": "29/11/1963",
+   "idade_posse": 63,
+   "naturalidade": "Itabuna (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (1999–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "PDT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PFL",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 74542,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74542
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "rui-costa",
+   "nome": "Rui Costa",
+   "nome_civil": "Rui Costa dos Santos",
+   "partido": "PT",
+   "situacao": "Volta ao Congresso",
+   "votos": "4.335.196",
+   "pct": "30,07%",
+   "posicao": "1º mais votado ao Senado na Bahia",
+   "nascimento": "18/01/1963",
+   "idade_posse": 64,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Economista",
+   "cargos": [
+    "Vereador de Salvador (eleito em 2004)",
+    "Deputado federal (2007–2015)",
+    "Governador (eleito em 2014)",
+    "Governador (eleito em 2018)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Salvador"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Média",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 104254,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002536321/BA"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "jaques-wagner",
+   "nome": "Jaques Wagner",
+   "nome_civil": "Jaques Wagner",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "3.986.690",
+   "pct": "27,65%",
+   "posicao": "2º mais votado ao Senado na Bahia",
+   "nascimento": "16/03/1951",
+   "idade_posse": 75,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (1999–2003)",
+    "Governador (eleito em 2006)",
+    "Governador (eleito em 2010)",
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Bahia"
+    }
+   ],
+   "camara_id": 74548,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002
+   ],
+   "foto": {
+    "senado": 581
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados",
+    "Senado Federal"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 581,
+   "fem": false
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 39,
+ "faixa": [
+  1,
+  39
+ ]
+}

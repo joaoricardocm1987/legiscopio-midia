@@ -1,0 +1,343 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Bahia",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez da Bahia: 39 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_01.png"
+   }
+  },
+  {
+   "fala": "Pastor Sargento Isidório, do Avante, foi reeleito com 248.147 votos. Na trajetória: Deputado federal (2007–2011 e 2019–2027); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014). Antes do Avante, passou por PSB, PSC e PDT. No último mandato, apresentou 61 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_02.png"
+   }
+  },
+  {
+   "fala": "Antonio Brito, do PSD, foi reeleito com 205.815 votos. Na trajetória: Deputado federal (2011–2027). Antes do PSD, passou por PTB. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_03.png"
+   }
+  },
+  {
+   "fala": "Neto Carletto, do Avante, foi reeleito com 197.240 votos. Antes do Avante, passou por PP. No último mandato, apresentou 36 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_04.png"
+   }
+  },
+  {
+   "fala": "Daniel Alencar, do PSD, teve 192.492 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_05.png"
+   }
+  },
+  {
+   "fala": "Lucas Reis, do PT, teve 192.080 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_06.png"
+   }
+  },
+  {
+   "fala": "Sandro Filho, do PP, teve 167.394 votos e vai estrear na Câmara. Na trajetória: Vereador de Salvador (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_07.png"
+   }
+  },
+  {
+   "fala": "Ivoneide Caetano, do PT, foi reeleita com 163.055 votos. Profissão declarada à Justiça Eleitoral: advogada. No último mandato, apresentou 17 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_08.png"
+   }
+  },
+  {
+   "fala": "Doutora Raissa Soares, do PL, teve 162.370 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médica. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_09.png"
+   }
+  },
+  {
+   "fala": "Roberta Roma, do PL, foi reeleita com 156.108 votos. Profissão declarada à Justiça Eleitoral: servidor público federal. No último mandato, apresentou 17 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_10.png"
+   }
+  },
+  {
+   "fala": "Gabriel Nunes, do PSD, foi reeleito com 155.060 votos. No último mandato, apresentou 15 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_11.png"
+   }
+  },
+  {
+   "fala": "Jorge Solla, do PT, foi reeleito com 152.049 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado federal (2015–2027). No último mandato, apresentou 14 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_12.png"
+   }
+  },
+  {
+   "fala": "Valmir Assunção, do PT, foi reeleito com 148.941 votos. Profissão declarada à Justiça Eleitoral: trabalhador rural. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 7 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_13.png"
+   }
+  },
+  {
+   "fala": "Sergio Brito, do PSD, foi reeleito com 148.775 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Vereador de Salvador (eleito em 2004); Deputado federal (2007–2027). Antes do PSD, passou por PDT e PSC. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_14.png"
+   }
+  },
+  {
+   "fala": "Ricardo Maia, do MDB, foi reeleito com 147.981 votos. Na trajetória: Vereador de Ribeira do Pombal (eleito em 2008); Prefeito de Ribeira do Pombal (eleito em 2016). Antes do MDB, passou por PTC e PSD. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_15.png"
+   }
+  },
+  {
+   "fala": "Diego Coronel, do Republicanos, foi reeleito com 144.890 votos. Na trajetória: Prefeito de Coração de Maria (eleito em 2008); Deputado estadual (eleito em 2018). Antes do Republicanos, passou por PL e PSD. No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_16.png"
+   }
+  },
+  {
+   "fala": "Carlos Muniz, do PSDB, teve 141.762 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_17.png"
+   }
+  },
+  {
+   "fala": "Afonso Florence, do PT, foi reeleito com 138.163 votos. Profissão declarada à Justiça Eleitoral: historiador. Na trajetória: Deputado federal (2011–2027). No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_18.png"
+   }
+  },
+  {
+   "fala": "Elmar, do União Brasil, foi reeleito com 134.235 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do União Brasil, passou por PL e DEM. No último mandato, apresentou 2 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_19.png"
+   }
+  },
+  {
+   "fala": "Olivia, do PC do B, teve 123.359 votos e vai estrear na Câmara. Na trajetória: Deputada federal (2007–2011); Vereadora de Salvador (eleita em 2008); Deputada estadual (eleita em 2018); Deputada estadual (eleita em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_20.png"
+   }
+  },
+  {
+   "fala": "Dal Barreto, do União Brasil, foi reeleito com 122.667 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do União Brasil, passou por DEM e PC do B. No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_21.png"
+   }
+  },
+  {
+   "fala": "Adolfo Viana, do PSDB, foi reeleito com 119.865 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PSDB, passou por PFL. No último mandato, apresentou 6 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_22.png"
+   }
+  },
+  {
+   "fala": "Daniel, do PC do B, foi reeleito com 114.552 votos. Na trajetória: Deputado federal (2003–2027). No último mandato, apresentou 12 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_23.png"
+   }
+  },
+  {
+   "fala": "Alice Portugal, do PC do B, foi reeleita com 114.395 votos. Profissão declarada à Justiça Eleitoral: farmacêutica. Na trajetória: Deputada federal (2003–2027). No último mandato, apresentou 28 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_24.png"
+   }
+  },
+  {
+   "fala": "Ditinho Avivip, do União Brasil, teve 111.025 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_25.png"
+   }
+  },
+  {
+   "fala": "Claudio Cajado, do PP, foi reeleito com 110.384 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (1999–2027). Antes do PP, passou por PFL e DEM. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_26.png"
+   }
+  },
+  {
+   "fala": "Leur Lomanto Junior, do União Brasil, foi reeleito com 108.893 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do União Brasil, passou por PMDB e DEM. No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_27.png"
+   }
+  },
+  {
+   "fala": "Maria Marighella, do PT, teve 108.870 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: outros. Na trajetória: Vereadora de Salvador (eleita em 2020). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_28.png"
+   }
+  },
+  {
+   "fala": "Joseildo, do PT, foi reeleito com 108.200 votos. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Prefeito de Alagoinhas (eleito em 2004); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_29.png"
+   }
+  },
+  {
+   "fala": "João Bacelar, do PL, foi reeleito com 107.232 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2007–2027). No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_30.png"
+   }
+  },
+  {
+   "fala": "Paulo Azi, do União Brasil, foi reeleito com 105.797 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do União Brasil, passou por PFL e DEM. No último mandato, apresentou 5 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_31.png"
+   }
+  },
+  {
+   "fala": "Capitão Alden, do PL, foi reeleito com 105.110 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do PL, passou por PTN e PSL. No último mandato, apresentou 134 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_32.png"
+   }
+  },
+  {
+   "fala": "Manuel Rocha, do União Brasil, teve 104.969 votos e vai estrear na Câmara. Na trajetória: Deputado federal (2007–2011); Prefeito de Coribe (eleito em 2012); Prefeito de Coribe (eleito em 2016); Deputado estadual (eleito em 2022). Antes do União Brasil, passou por PFL e PR. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_33.png"
+   }
+  },
+  {
+   "fala": "Léo Prates, do Republicanos, foi reeleito com 103.794 votos. Na trajetória: Vereador de Salvador (eleito em 2012); Vereador de Salvador (eleito em 2016); Deputado estadual (eleito em 2018). Antes do Republicanos, passou por DEM e PDT. No último mandato, apresentou 75 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_34.png"
+   }
+  },
+  {
+   "fala": "Raimundo Costa, do PSD, foi reeleito com 102.907 votos. Profissão declarada à Justiça Eleitoral: servidora pública). Na trajetória: Vereador de Valença (eleito em 2004); Vereador de Valença (eleito em 2008); Deputado federal (2019–2027). Antes do PSD, passou por PP, PRP e Podemos. No último mandato, apresentou 8 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_35.png"
+   }
+  },
+  {
+   "fala": "Mario Negromonte Jr, do PSB, foi reeleito com 101.536 votos. Na trajetória: Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do PSB, passou por PP. No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_36.png"
+   }
+  },
+  {
+   "fala": "Márcio Marinho, do Republicanos, foi reeleito com 97.458 votos. Na trajetória: Deputado federal (2007–2027). Antes do Republicanos, passou por PL. No último mandato, apresentou 29 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_37.png"
+   }
+  },
+  {
+   "fala": "Charles Fernandes, do PSD, exerceu o mandato atual como suplente e agora foi eleito com 87.945 votos. Na trajetória: Prefeito de Guanambi (eleito em 2012); Deputado federal (2019–2027). Antes do PSD, passou por PSDB e PP. No último mandato, apresentou 25 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_38.png"
+   }
+  },
+  {
+   "fala": "Elmo Vaz, do Avante, teve 65.558 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Prefeito de Irecê (eleito em 2016); Prefeito de Irecê (eleito em 2020). Antes do Avante, passou por PSB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_39.png"
+   }
+  },
+  {
+   "fala": "Felix Mendonça, do PDT, foi reeleito com 60.159 votos. Na trajetória: Deputado federal (1999–2027). Antes do PDT, passou por PFL. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_40.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Rui Costa, do PT, foi eleito senador com 4.335.196 votos. Profissão declarada à Justiça Eleitoral: economista. Na trajetória: Vereador de Salvador (eleito em 2004); Deputado federal (2007–2015); Governador (eleito em 2014); Governador (eleito em 2018). No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_41.png"
+   }
+  },
+  {
+   "fala": "Jaques Wagner, do PT, foi reeleito senador com 3.986.690 votos. Na trajetória: Deputado federal (1999–2003); Governador (eleito em 2006); Governador (eleito em 2010); Senador (eleito em 2018). No último mandato, apresentou 116 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/05-ba/yt_42.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos da Bahia que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

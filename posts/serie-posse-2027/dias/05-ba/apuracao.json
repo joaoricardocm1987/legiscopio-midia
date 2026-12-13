@@ -1,0 +1,1962 @@
+{
+ "gerado_em": "2026-12-13 10:09 UTC",
+ "pessoas": {
+  "pastor-sargento-isidorio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Candeias"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Candeias"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "AVANTE",
+      "situacao": "Não eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pastor-sargento-isidorio.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204553.jpg"
+   },
+   "camara": {
+    "PL": 61,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 82,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "antonio-brito": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/antonio-brito.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160553.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 19,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "neto-carletto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/neto-carletto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220703.jpg"
+   },
+   "camara": {
+    "PL": 35,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 47,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "daniel-alencar": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/daniel-alencar.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002532625/BA"
+   }
+  },
+  "lucas-reis": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Salvador"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucas-reis.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002538780/BA"
+   }
+  },
+  "sandro-filho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Salvador"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sandro-filho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002535008/BA"
+   }
+  },
+  "ivoneide-caetano": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Camaçari"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ivoneide-caetano.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220696.jpg"
+   },
+   "camara": {
+    "PL": 17,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 54,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "doutora-raissa-soares": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Senador",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/doutora-raissa-soares.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002532883/BA"
+   }
+  },
+  "roberta-roma": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/roberta-roma.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220693.jpg"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 64,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "gabriel-nunes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gabriel-nunes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220708.jpg"
+   },
+   "camara": {
+    "PL": 13,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 29,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "jorge-solla": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jorge-solla.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178857.jpg"
+   },
+   "camara": {
+    "PL": 14,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 84,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "valmir-assuncao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/valmir-assuncao.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160610.jpg"
+   },
+   "camara": {
+    "PL": 7,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 73,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "sergio-brito": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sergio-brito.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/73808.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ricardo-maia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PTC",
+      "situacao": "Eleito",
+      "local": "Ribeira do Pombal"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Concorrendo",
+      "local": "Ribeira do Pombal"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Ribeira do Pombal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ricardo-maia.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220694.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 23,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "diego-coronel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Coração de Maria"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Coração de Maria"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/diego-coronel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220691.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 27,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "carlos-muniz": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/carlos-muniz.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002532649/BA"
+   }
+  },
+  "afonso-florence": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/afonso-florence.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160508.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 17,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "elmar": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/elmar.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178854.jpg"
+   },
+   "camara": {
+    "PL": 2,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 17,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "olivia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PC do B",
+      "situacao": "Suplente",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PC do B",
+      "situacao": "2º turno",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PC do B",
+      "situacao": "Suplente",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/olivia.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002538769/BA"
+   }
+  },
+  "dal-barreto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "DEM",
+      "situacao": "Não eleito",
+      "local": "Amargosa"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/dal-barreto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220692.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 14,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "adolfo-viana": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PFL",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/adolfo-viana.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204560.jpg"
+   },
+   "camara": {
+    "PL": 6,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 19,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "daniel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Simões Filho"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/daniel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74060.jpg"
+   },
+   "camara": {
+    "PL": 12,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 58,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "alice-portugal": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/alice-portugal.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74057.jpg"
+   },
+   "camara": {
+    "PL": 28,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 67,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ditinho-avivip": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/ditinho-avivip.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002534977/BA"
+   }
+  },
+  "claudio-cajado": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PFL",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/claudio-cajado.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74537.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 16,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "leur-lomanto-junior": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/leur-lomanto-junior.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/92102.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 19,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "maria-marighella": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/maria-marighella.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002538774/BA"
+   }
+  },
+  "joseildo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Alagoinhas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Alagoinhas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Alagoinhas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joseildo.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/209189.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 39,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "joao-bacelar": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Renúncia/falecimento/cassação antes da eleição",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joao-bacelar.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/141458.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 29,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "paulo-azi": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PFL",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/paulo-azi.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178860.jpg"
+   },
+   "camara": {
+    "PL": 5,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 23,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "capitao-alden": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PTN",
+      "situacao": "Suplente",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/capitao-alden.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220690.jpg"
+   },
+   "camara": {
+    "PL": 128,
+    "PLP": 6,
+    "PEC": 0,
+    "total_autor_ou_coautor": 208,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "manuel-rocha": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PFL",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Suplente",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Coribe"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Coribe"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/manuel-rocha.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002534999/BA"
+   }
+  },
+  "leo-prates": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/leo-prates.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/80815.jpg"
+   },
+   "camara": {
+    "PL": 70,
+    "PLP": 5,
+    "PEC": 0,
+    "total_autor_ou_coautor": 108,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "raimundo-costa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Valença"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Valença"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRP",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/raimundo-costa.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204567.jpg"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 26,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "mario-negromonte-jr": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mario-negromonte-jr.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178858.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 18,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcio-marinho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vice-Prefeito",
+      "partido": "PR",
+      "situacao": "Concorrendo",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PRB",
+      "situacao": "Não eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcio-marinho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/150418.jpg"
+   },
+   "camara": {
+    "PL": 29,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 49,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "charles-fernandes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vice-Prefeito",
+      "partido": "PSDB",
+      "situacao": "Concorrendo",
+      "local": "Guanambi"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vice-Prefeito",
+      "partido": "PP",
+      "situacao": "Concorrendo",
+      "local": "Guanambi"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Guanambi"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Suplente",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/charles-fernandes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg"
+   },
+   "camara": {
+    "PL": 21,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 40,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "elmo-vaz": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Irecê"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Irecê"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/elmo-vaz.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002534762/BA"
+   }
+  },
+  "felix-mendonca": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PFL",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/felix-mendonca.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74542.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rui-costa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Salvador"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Média",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rui-costa.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/50002536321/BA"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   }
+  },
+  "jaques-wagner": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Bahia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jaques-wagner.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador581.jpg"
+   },
+   "camara": {
+    "PL": 33,
+    "PLP": 1,
+    "PEC": 2,
+    "total_autor_ou_coautor": 38,
+    "viraram_lei": 1,
+    "anos": [
+     1999,
+     2000,
+     2001,
+     2002
+    ]
+   },
+   "senado": {
+    "PL": 68,
+    "PLP": 6,
+    "PEC": 6,
+    "total_autor_ou_coautor": 179,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  }
+ }
+}
