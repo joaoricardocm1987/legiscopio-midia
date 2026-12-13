@@ -1,0 +1,2692 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "RS",
+ "estado": "Rio Grande do Sul",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "mauricio-marcon",
+   "nome": "Maurício Marcon",
+   "nome_civil": "Mauricio Bedin Marcon",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "379.834",
+   "pct": "6,22%",
+   "posicao": "1º mais votado do RS",
+   "nascimento": "24/01/1987",
+   "idade_posse": 40,
+   "naturalidade": "Caxias do Sul (RS)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Caxias do Sul (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "NOVO",
+    "PODE",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Caxias do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "Caxias do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 220550,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220550
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "fernanda-melchionna",
+   "nome": "Fernanda Melchionna",
+   "nome_civil": "Fernanda Melchionna e Silva",
+   "partido": "PSOL",
+   "situacao": "Reeleita",
+   "votos": "280.262",
+   "pct": "4,59%",
+   "posicao": "2ª mais votada do RS",
+   "nascimento": "02/02/1984",
+   "idade_posse": 42,
+   "naturalidade": "Alegrete (RS)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Porto Alegre (eleitoa em 2008)",
+    "Vereadora de Porto Alegre (eleitoa em 2012)",
+    "Vereadora de Porto Alegre (eleitoa em 2016)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSOL",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 204407,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204407
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "giovani-cherini",
+   "nome": "Giovani Cherini",
+   "nome_civil": "Giovani Cherini",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "234.171",
+   "pct": "3,83%",
+   "posicao": "3º mais votado do RS",
+   "nascimento": "23/06/1960",
+   "idade_posse": 66,
+   "naturalidade": "Soledade (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PR",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 160673,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160673
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rony-gabriel",
+   "nome": "Rony Gabriel",
+   "nome_civil": "Rony de Assis Gabriel",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "223.643",
+   "pct": "3,66%",
+   "posicao": "4º mais votado do RS",
+   "nascimento": "11/07/1994",
+   "idade_posse": 32,
+   "naturalidade": "Vitória (ES)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Erechim (eleito em 2024)"
+   ],
+   "partidos": [
+    "PDT",
+    "REPUBLICANOS",
+    "PL",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Suplente",
+     "local": "Erechim"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "REPUBLICANOS",
+     "situacao": "Suplente",
+     "local": "Erechim"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Erechim"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002534270/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "alceu-moreira",
+   "nome": "Alceu Moreira",
+   "nome_civil": "Alceu Moreira da Silva",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "217.208",
+   "pct": "3,56%",
+   "posicao": "5º mais votado do RS",
+   "nascimento": "04/06/1954",
+   "idade_posse": 72,
+   "naturalidade": "Osório (RS)",
+   "profissao": "Comerciante",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 160559,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160559
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "maria-rosario",
+   "nome": "Maria do Rosario",
+   "nome_civil": "Maria do Rosario Nunes",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "173.788",
+   "pct": "2,84%",
+   "posicao": "6ª mais votada do RS",
+   "nascimento": "22/11/1966",
+   "idade_posse": 60,
+   "naturalidade": "Veranópolis (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (eleitoa em 2006)",
+    "Deputada federal (eleitoa em 2010)",
+    "Deputada federal (eleitoa em 2014)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2003–2007)",
+    "Deputada federal (2007–2011)",
+    "Deputada federal (2011–2015)",
+    "Deputada federal (2015–2019)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vice-Prefeito",
+     "partido": "PT",
+     "situacao": "Concorrendo",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "2º turno",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Porto Alegre"
+    }
+   ],
+   "camara_id": 74398,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74398
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "afonso-hamm",
+   "nome": "Afonso Hamm",
+   "nome_civil": "Jose Alfonso Ebert Hamm",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "152.762",
+   "pct": "2,50%",
+   "posicao": "7º mais votado do RS",
+   "nascimento": "25/04/1962",
+   "idade_posse": 64,
+   "naturalidade": "Bagé (RS)",
+   "profissao": "Agrônoma/agrônomo",
+   "cargos": [
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Renúncia/falecimento/cassação antes da eleição",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 136811,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 136811
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "any-ortiz",
+   "nome": "Any Ortiz",
+   "nome_civil": "Any Machado Ortiz",
+   "partido": "PP",
+   "situacao": "Reeleita",
+   "votos": "151.433",
+   "pct": "2,48%",
+   "posicao": "8ª mais votada do RS",
+   "nascimento": "19/10/1983",
+   "idade_posse": 43,
+   "naturalidade": "Canoas (RS)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Porto Alegre (eleitoa em 2012)",
+    "Deputada estadual (eleitoa em 2014)",
+    "Deputada estadual (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PPS",
+    "CIDADANIA",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PPS",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PPS",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PPS",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "CIDADANIA",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 220549,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220549
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "pedro-westphalen",
+   "nome": "Pedro Westphalen",
+   "nome_civil": "Pedro Bandarra Westphalen",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "128.095",
+   "pct": "2,10%",
+   "posicao": "9º mais votado do RS",
+   "nascimento": "19/12/1950",
+   "idade_posse": 76,
+   "naturalidade": "Cruz Alta (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 204406,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204406
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "covatti-filho",
+   "nome": "Covatti Filho",
+   "nome_civil": "Luis Antonio Franciscatto Covatti",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "123.360",
+   "pct": "2,02%",
+   "posicao": "10º mais votado do RS",
+   "nascimento": "25/07/1987",
+   "idade_posse": 39,
+   "naturalidade": "Frederico Westphalen (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 178963,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178963
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "osmar-terra",
+   "nome": "Osmar Terra",
+   "nome_civil": "Osmar Gasparini Terra",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "116.647",
+   "pct": "1,91%",
+   "posicao": "11º mais votado do RS",
+   "nascimento": "18/02/1950",
+   "idade_posse": 76,
+   "naturalidade": "Porto Alegre (RS)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (1999–2003)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 73692,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 73692
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "daiana-santos",
+   "nome": "Daiana Santos",
+   "nome_civil": "Daiana Silva dos Santos",
+   "partido": "PCDOB",
+   "situacao": "Reeleita",
+   "votos": "114.315",
+   "pct": "1,87%",
+   "posicao": "12ª mais votada do RS",
+   "nascimento": "29/01/1982",
+   "idade_posse": 45,
+   "naturalidade": "Júlio de Castilhos (RS)",
+   "profissao": "Agente de saúde e sanitarista",
+   "cargos": [
+    "Vereadora de Porto Alegre (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PC do B",
+    "PCDOB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 220555,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220555
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "bohn-gass",
+   "nome": "Bohn Gass",
+   "nome_civil": "Elvino Jose Bohn Gass",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "111.196",
+   "pct": "1,82%",
+   "posicao": "13º mais votado do RS",
+   "nascimento": "05/02/1962",
+   "idade_posse": 64,
+   "naturalidade": "Santo Cristo (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 160538,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160538
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "danrlei",
+   "nome": "Danrlei",
+   "nome_civil": "Danrlei de Deus Hinterholz",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "105.079",
+   "pct": "1,72%",
+   "posicao": "14º mais votado do RS",
+   "nascimento": "18/04/1973",
+   "idade_posse": 53,
+   "naturalidade": "Crissiumal (RS)",
+   "profissao": "Atleta profissional e técnica/técnico em desportos",
+   "cargos": [
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 160552,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160552
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcelo-moraes",
+   "nome": "Marcelo Moraes",
+   "nome_civil": "Marcelo Pires Moraes",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "103.292",
+   "pct": "1,69%",
+   "posicao": "15º mais votado do RS",
+   "nascimento": "07/08/1979",
+   "idade_posse": 47,
+   "naturalidade": "Porto Alegre (RS)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Santa Cruz do Sul (eleito em 2008)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Santa Cruz do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 133810,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 133810
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "denise-pessoa",
+   "nome": "Denise Pessôa",
+   "nome_civil": "Denise da Silva Pessôa",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "100.893",
+   "pct": "1,65%",
+   "posicao": "16ª mais votada do RS",
+   "nascimento": "17/06/1983",
+   "idade_posse": 43,
+   "naturalidade": "Caxias do Sul (RS)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Caxias do Sul (eleitoa em 2008)",
+    "Vereadora de Caxias do Sul (eleitoa em 2012)",
+    "Vereadora de Caxias do Sul (eleitoa em 2016)",
+    "Vereadora de Caxias do Sul (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Caxias do Sul"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Caxias do Sul"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Caxias do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Caxias do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Caxias do Sul"
+    }
+   ],
+   "camara_id": 220553,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220553
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "lucas-redecker",
+   "nome": "Lucas Redecker",
+   "nome_civil": "Lucas Bello Redecker",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "99.817",
+   "pct": "1,63%",
+   "posicao": "17º mais votado do RS",
+   "nascimento": "26/05/1981",
+   "idade_posse": 45,
+   "naturalidade": "Novo Hamburgo (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Novo Hamburgo"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vice-Prefeito",
+     "partido": "PSDB",
+     "situacao": "Concorrendo",
+     "local": "Novo Hamburgo"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 204404,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204404
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "marcon",
+   "nome": "Marcon",
+   "nome_civil": "Dionilso Mateus Marcon",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "99.566",
+   "pct": "1,63%",
+   "posicao": "18º mais votado do RS",
+   "nascimento": "21/09/1964",
+   "idade_posse": 62,
+   "naturalidade": "Ronda Alta (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 160535,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160535
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "jesse-sangalli",
+   "nome": "Jessé Sangalli",
+   "nome_civil": "Jessé Sangalli de Mello",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "94.625",
+   "pct": "1,55%",
+   "posicao": "19º mais votado do RS",
+   "nascimento": "01/10/1987",
+   "idade_posse": 39,
+   "naturalidade": "Porto Alegre (RS)",
+   "profissao": "Servidor público federal",
+   "cargos": [
+    "Vereador de Viamão (eleito em 2016)",
+    "Vereador de Porto Alegre (eleito em 2020)",
+    "Vereador de Porto Alegre (eleito em 2024)"
+   ],
+   "partidos": [
+    "PSDB",
+    "CIDADANIA",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Viamão"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "CIDADANIA",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "CIDADANIA",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002534664/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "gustavo-victorino",
+   "nome": "Gustavo Victorino",
+   "nome_civil": "Gustavo Adolfo Victorino Grehs",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "94.428",
+   "pct": "1,55%",
+   "posicao": "20º mais votado do RS",
+   "nascimento": "18/01/1956",
+   "idade_posse": 71,
+   "naturalidade": "Porto Alegre (RS)",
+   "profissao": "Jornalista e redatora/redator",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002536933/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "valdeci-oliveira",
+   "nome": "Valdeci Oliveira",
+   "nome_civil": "Antonio Valdeci Oliveira de Oliveira",
+   "partido": "PT",
+   "situacao": "Volta à Câmara",
+   "votos": "93.419",
+   "pct": "1,53%",
+   "posicao": "21º mais votado do RS",
+   "nascimento": "07/09/1957",
+   "idade_posse": 69,
+   "naturalidade": "Dilermando de Aguiar (RS)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Santa Maria (eleito em 2004)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)",
+    "Deputado federal (1999–2003)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Santa Maria"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Santa Maria"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Santa Maria"
+    }
+   ],
+   "camara_id": 74136,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002
+   ],
+   "foto": {
+    "camara": 74136
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "diogo-siqueira",
+   "nome": "Diogo Siqueira",
+   "nome_civil": "Diogo Segabinazzi Siqueira",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "93.067",
+   "pct": "1,52%",
+   "posicao": "22º mais votado do RS",
+   "nascimento": "29/08/1979",
+   "idade_posse": 47,
+   "naturalidade": "Joaçaba (SC)",
+   "profissao": "Odontóloga/odontólogo",
+   "cargos": [
+    "Prefeito de Santa Tereza (eleito em 2008)",
+    "Prefeito de Santa Tereza (eleito em 2012)",
+    "Prefeito de Bento Gonçalves (eleito em 2020)",
+    "Prefeito de Bento Gonçalves (eleito em 2024)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Santa Tereza"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Santa Tereza"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Bento Gonçalves"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Bento Gonçalves"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002534899/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "felipe-camozzato",
+   "nome": "Felipe Camozzato",
+   "nome_civil": "Felipe Zortéa Camozzato",
+   "partido": "NOVO",
+   "situacao": "Novato na Câmara",
+   "votos": "85.167",
+   "pct": "1,39%",
+   "posicao": "23º mais votado do RS",
+   "nascimento": "09/01/1988",
+   "idade_posse": 39,
+   "naturalidade": "Nova Bassano (RS)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Porto Alegre (eleito em 2016)",
+    "Vereador de Porto Alegre (eleito em 2020)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "NOVO",
+     "situacao": "Não eleito",
+     "local": "Porto Alegre"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002533002/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "pompeo-mattos",
+   "nome": "Pompeo de Mattos",
+   "nome_civil": "Darci Pompeo de Mattos",
+   "partido": "PDT",
+   "situacao": "Reeleito",
+   "votos": "83.934",
+   "pct": "1,37%",
+   "posicao": "24º mais votado do RS",
+   "nascimento": "12/07/1958",
+   "idade_posse": 68,
+   "naturalidade": "Santo Augusto (RS)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (1999–2003)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PDT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Vice-Governador",
+     "partido": "PDT",
+     "situacao": "Concorrendo",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 73486,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 73486
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "carlos-gomes",
+   "nome": "Carlos Gomes",
+   "nome_civil": "Antonio Carlos Gomes da Silva",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "82.245",
+   "pct": "1,35%",
+   "posicao": "25º mais votado do RS",
+   "nascimento": "13/06/1972",
+   "idade_posse": 54,
+   "naturalidade": "Saúde (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "PRB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PPS",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PRB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 178962,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178962
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "juvir-costella",
+   "nome": "Juvir Costella",
+   "nome_civil": "Juvir Costella",
+   "partido": "MDB",
+   "situacao": "Novato na Câmara",
+   "votos": "77.933",
+   "pct": "1,28%",
+   "posicao": "26º mais votado do RS",
+   "nascimento": "11/06/1959",
+   "idade_posse": 67,
+   "naturalidade": "Guaporé (RS)",
+   "profissao": "Bancária/bancário e economiária/economiário",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Esteio"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002541510/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "bibo-nunes",
+   "nome": "Bibo Nunes",
+   "nome_civil": "Alcibio Mesquita Bibo Nunes",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "74.207",
+   "pct": "1,21%",
+   "posicao": "27º mais votado do RS",
+   "nascimento": "09/01/1957",
+   "idade_posse": 70,
+   "naturalidade": "Cruz Alta (RS)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSD",
+    "PMDB",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Porto Alegre"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 204388,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204388
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "perondi",
+   "nome": "Perondi",
+   "nome_civil": "Marciano Perondi",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "73.974",
+   "pct": "1,21%",
+   "posicao": "28º mais votado do RS",
+   "nascimento": "26/06/1983",
+   "idade_posse": 43,
+   "naturalidade": "Descanso (SC)",
+   "profissao": "Empresária/empresário",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Pelotas"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002534898/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "busato",
+   "nome": "Busato",
+   "nome_civil": "Luiz Carlos Ghiorzzi Busato",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "60.127",
+   "pct": "0,98%",
+   "posicao": "29º mais votado do RS",
+   "nascimento": "06/11/1948",
+   "idade_posse": 78,
+   "naturalidade": "Caçador (SC)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Prefeito de Canoas (eleito em 2016)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Média",
+     "local": "Canoas"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Renúncia/falecimento/cassação antes da eleição",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Canoas"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Canoas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 141485,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 141485
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "sergio-zambiasi",
+   "nome": "Sergio Zambiasi",
+   "nome_civil": "Sergio Pedro Zambiasi",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "44.929",
+   "pct": "0,74%",
+   "posicao": "30º mais votado do RS",
+   "nascimento": "09/09/1949",
+   "idade_posse": 77,
+   "naturalidade": "Encantado (RS)",
+   "profissao": "Outros",
+   "cargos": [],
+   "partidos": [
+    "PODE"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002534277/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "vilmar-zanchin",
+   "nome": "Vilmar Zanchin",
+   "nome_civil": "Vilmar Perin Zanchin",
+   "partido": "MDB",
+   "situacao": "Novato na Câmara",
+   "votos": "40.406",
+   "pct": "0,66%",
+   "posicao": "31º mais votado do RS",
+   "nascimento": "13/02/1972",
+   "idade_posse": 54,
+   "naturalidade": "Marau (RS)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Prefeito de Marau (eleito em 2004)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Marau"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002541512/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "sanderson",
+   "nome": "Sanderson",
+   "nome_civil": "Ubiratan Antunes Sanderson",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "3.453.316",
+   "pct": "30,11%",
+   "posicao": "1º mais votado ao Senado no RS",
+   "nascimento": "01/12/1969",
+   "idade_posse": 57,
+   "naturalidade": "Erechim (RS)",
+   "profissao": "Servidora pública civil aposentada/servidor público civil aposentado",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 204416,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002547816/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcel-van-hattem",
+   "nome": "Marcel Van Hattem",
+   "nome_civil": "Marcel Van Hattem",
+   "partido": "NOVO",
+   "situacao": "Volta ao Congresso",
+   "votos": "3.449.053",
+   "pct": "30,08%",
+   "posicao": "2º mais votado ao Senado no RS",
+   "nascimento": "08/11/1985",
+   "idade_posse": 41,
+   "naturalidade": "São Leopoldo (RS)",
+   "profissao": "Cientista político/política",
+   "cargos": [
+    "Vereador de Dois Irmãos (eleito em 2004)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Dois Irmãos"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Média",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Sul"
+    }
+   ],
+   "camara_id": 156190,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/210002547819/RS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/rs/rs-c0006-e006259-u.json",
+   "dt": "13/11/2026",
+   "eleitos": 31
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/rs/rs-c0005-e006259-u.json",
+   "dt": "05/11/2026",
+   "eleitos": 2
+  }
+ }
+}

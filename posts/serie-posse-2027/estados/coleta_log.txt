@@ -189,3 +189,8 @@ MG FALHOU: HTTP Error 404: Not Found
   RR dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "155", "sqcand": "230002553006", "nm": "MARIA TERESA SAENZ SURITA GUIMARÃES", "nmu": "TERESA SURITA", "dt": "14/08/1956", "dvt": "Válido", "seq": "2", "e": "s", "st": "Eleito", "vap": "117270", "pvap": "19,24", "pvapn": "19,236794491"}
   RR sen: 2 eleitos
+== RS
+  exemplo de candidato no arquivo: {"n": "1600", "sqcand": "210002538975", "nm": "MARLISE JANETE FERREIRA", "nmu": "MARLISE JANETE", "dt": "10/10/1962", "dvt": "Válido", "seq": "373", "e": "n", "st": "Não eleito", "vap": "307", "pvap": "0,01", "pvapn": "0,005025552"}
+  RS dep: 31 eleitos
+  exemplo de candidato no arquivo: {"n": "131", "sqcand": "210002533584", "nm": "PAULO ROBERTO SEVERO PIMENTA", "nmu": "PIMENTA", "dt": "19/03/1965", "dvt": "Válido", "seq": "4", "e": "n", "st": "Não eleito", "vap": "1870301", "pvap": "16,31", "pvapn": "16,308737321"}
+  RS sen: 2 eleitos
