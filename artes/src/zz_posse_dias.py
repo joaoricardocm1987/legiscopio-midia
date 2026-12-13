@@ -2,7 +2,7 @@
 # Cada dia: carrosséis, telas, capa, Short e vídeo longo com a Lupa. Commit e push a cada dia.
 # Para depois de ~5 h; se faltar dia, basta alterar a linha "rodada" deste arquivo para continuar.
 # Quando todos os 31 dias estiverem prontos, se apaga.
-# rodada: 3b
+# rodada: 4
 # Só roda quando ESTE arquivo muda no push (ou disparo manual): os pushes da rotina diária não iniciam outra geração.
 # Cada dia roda em processo separado, com limite proporcional ao tamanho do dia (até 150 min).
 import json, subprocess, sys, time, traceback
@@ -86,15 +86,17 @@ subprocess.run([sys.executable, "-m", "playwright", "install", "--with-deps", "c
 sys.path.insert(0, str(ROOT / "scripts"))
 import posse_dia  # noqa: E402  (só para ler o calendário)
 
-# Uma vez só (rodada 3): refaz os dias 1 a 5 (gênero, nome do estado e, na Bahia, carrosséis 13+13+13).
-# Mantém apuracao.json e fotos; só as artes e o vídeo são refeitos.
-marca = BASE / "dias" / ".r3"
+# Uma vez só (rodada 4): refaz os dias 1 a 9 com a capa do carrossel em grade equilibrada e centralizada
+# (o vídeo só é refeito se as telas mudarem) e força o vídeo de AC, AL e AP, que ficaram com telas antigas.
+marca = BASE / "dias" / ".r4"
 if not marca.exists():
-    for d in sorted((BASE / "dias").glob("0[1-5]-*")):
+    for d in sorted((BASE / "dias").glob("0[1-9]-*")):
         (d / "pronto.txt").unlink(missing_ok=True)
-        progresso(f"{d.name}: marcado para regerar (gênero e nome do estado)")
+        progresso(f"{d.name}: marcado para regerar (capa do carrossel)")
+    for nome in ("01-ac", "02-al", "03-ap"):
+        (BASE / "dias" / nome / "lupa" / ".video_render").unlink(missing_ok=True)
     marca.write_text("ok\n", encoding="utf-8")
-    salvar("Série posse 2027: dias 1 a 5 marcados para regerar")
+    salvar("Série posse 2027: dias 1 a 9 marcados para regerar")
 
 itens = posse_dia.calendario()
 for item in itens:
