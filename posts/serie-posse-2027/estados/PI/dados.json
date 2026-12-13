@@ -1,0 +1,840 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "PI",
+ "estado": "Piauí",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "georgiano",
+   "nome": "Georgiano",
+   "nome_civil": "Georgiano Fernandes Lima Neto",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "234.254",
+   "pct": "11,08%",
+   "posicao": "1º mais votado do PI",
+   "nascimento": "23/11/1993",
+   "idade_posse": 33,
+   "naturalidade": "Teresina (PI)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSD",
+    "MDB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/180002533196/PI"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "delegado-charles",
+   "nome": "Delegado Charles",
+   "nome_civil": "Charles de Holanda Pessoa",
+   "partido": "PV",
+   "situacao": "Novato na Câmara",
+   "votos": "184.763",
+   "pct": "8,74%",
+   "posicao": "2º mais votado do PI",
+   "nascimento": "31/08/1983",
+   "idade_posse": 43,
+   "naturalidade": "Rio Grande do Piauí (PI)",
+   "profissao": "Servidor público estadual",
+   "cargos": [],
+   "partidos": [
+    "PV"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/180002532478/PI"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "castro-neto",
+   "nome": "Castro Neto",
+   "nome_civil": "José Dias de Castro Neto",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "168.080",
+   "pct": "7,95%",
+   "posicao": "3º mais votado do PI",
+   "nascimento": "23/04/1974",
+   "idade_posse": 52,
+   "naturalidade": "Teresina (PI)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "PSD",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Média",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 220699,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220699
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "ze-santana",
+   "nome": "Zé Santana",
+   "nome_civil": "Jose Ribamar Noleto de Santana",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "132.210",
+   "pct": "6,25%",
+   "posicao": "4º mais votado do PI",
+   "nascimento": "05/02/1964",
+   "idade_posse": 62,
+   "naturalidade": "Paraibano (MA)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "2º Suplente Senador",
+     "partido": "PMDB",
+     "situacao": "Concorrendo",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/180002532473/PI"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "francisco",
+   "nome": "Dr. Francisco",
+   "nome_civil": "Francisco de Assis de Oliveira Costa",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "124.515",
+   "pct": "5,89%",
+   "posicao": "5º mais votado do PI",
+   "nascimento": "14/10/1979",
+   "idade_posse": 47,
+   "naturalidade": "São Francisco do Piauí (PI)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de São Francisco do Piauí (eleito em 2008)",
+    "Prefeito de São Francisco do Piauí (eleito em 2012)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "São Francisco do Piauí"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "São Francisco do Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 220688,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220688
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "jadyel",
+   "nome": "Jadyel",
+   "nome_civil": "Jadyel Silva Alencar",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "123.893",
+   "pct": "5,86%",
+   "posicao": "6º mais votado do PI",
+   "nascimento": "23/07/1987",
+   "idade_posse": 39,
+   "naturalidade": "Teresina (PI)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PV",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por média",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 220697,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220697
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "julio-arcoverde",
+   "nome": "Julio Arcoverde",
+   "nome_civil": "Julio Ferraz Arcoverde",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "101.799",
+   "pct": "4,81%",
+   "posicao": "7º mais votado do PI",
+   "nascimento": "14/02/1966",
+   "idade_posse": 60,
+   "naturalidade": "Teresina (PI)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 66385,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 66385
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcos-aurelio",
+   "nome": "Marcos Aurélio",
+   "nome_civil": "Marcos Aurélio Pádua Ribeiro Gonçalves de Sampaio",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "98.097",
+   "pct": "4,64%",
+   "posicao": "8º mais votado do PI",
+   "nascimento": "19/09/1991",
+   "idade_posse": 35,
+   "naturalidade": "Teresina (PI)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "PSD",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 204431,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204431
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "flavio-nogueira",
+   "nome": "Flávio Nogueira",
+   "nome_civil": "Flavio Rodrigues Nogueira",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "97.584",
+   "pct": "4,61%",
+   "posicao": "9º mais votado do PI",
+   "nascimento": "27/02/1953",
+   "idade_posse": 73,
+   "naturalidade": "Alto Santo (CE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Vice-Governador",
+     "partido": "PDT",
+     "situacao": "Concorrendo",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Suplente",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 191923,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 191923
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "wilson-martins",
+   "nome": "Wilson Martins",
+   "nome_civil": "Wilson Nunes Martins",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "82.543",
+   "pct": "3,90%",
+   "posicao": "10º mais votado do PI",
+   "nascimento": "17/05/1953",
+   "idade_posse": 73,
+   "naturalidade": "Oeiras (PI)",
+   "profissao": "Médica/médico",
+   "cargos": [],
+   "partidos": [
+    "PSB",
+    "PT",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Vice-Governador",
+     "partido": "PSB",
+     "situacao": "Concorrendo",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "2º turno",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Senador",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/180002533192/PI"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "marcelo-castro",
+   "nome": "Marcelo Castro",
+   "nome_civil": "Marcelo Costa e Castro",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "1.307.833",
+   "pct": "35,67%",
+   "posicao": "1º mais votado ao Senado no PI",
+   "nascimento": "09/06/1950",
+   "idade_posse": 76,
+   "naturalidade": "São Raimundo Nonato (PI)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Senador (eleito em 2018)",
+    "Deputado federal (1999–2003)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Senador (mandato atual)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "MDB",
+     "situacao": "Eleito",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 74460,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "senado": 742
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)",
+    "Senado Federal (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 742
+  },
+  {
+   "slug": "julio-cesar-o-julim-lula",
+   "nome": "Júlio César O Julim do Lula",
+   "nome_civil": "Julio Cesar de Carvalho Lima",
+   "partido": "PSD",
+   "situacao": "Volta ao Congresso",
+   "votos": "989.146",
+   "pct": "26,98%",
+   "posicao": "2º mais votado ao Senado no PI",
+   "nascimento": "25/08/1948",
+   "idade_posse": 78,
+   "naturalidade": "Guadalupe (PI)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "DEM",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PFL",
+     "situacao": "Eleito",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Piauí"
+    }
+   ],
+   "camara_id": 74317,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/180002533964/PI"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pi/pi-c0006-e006259-u.json",
+   "dt": "27/11/2026",
+   "eleitos": 10
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pi/pi-c0005-e006259-u.json",
+   "dt": "12/11/2026",
+   "eleitos": 2
+  }
+ }
+}

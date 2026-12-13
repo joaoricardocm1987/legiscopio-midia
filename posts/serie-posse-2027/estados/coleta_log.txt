@@ -159,3 +159,8 @@ MG FALHOU: HTTP Error 404: Not Found
   PE dep: 25 eleitos
   exemplo de candidato no arquivo: {"n": "801", "sqcand": "170002537335", "nm": "MARIA GORETT BITU", "nmu": "GORETT BITU", "dt": "02/03/1957", "dvt": "Válido", "seq": "8", "e": "n", "st": "Não eleito", "vap": "6945", "pvap": "0,07", "pvapn": "0,074735456"}
   PE sen: 2 eleitos
+== PI
+  exemplo de candidato no arquivo: {"n": "1273", "sqcand": "180002536998", "nm": "ARTÊNIO FERREIRA DA SILVA", "nmu": "ARTÊNIO DO AXÉ", "dt": "07/02/1973", "dvt": "Válido", "seq": "83", "e": "n", "st": "Não eleito", "vap": "411", "pvap": "0,02", "pvapn": "0,019435454"}
+  PI dep: 10 eleitos
+  exemplo de candidato no arquivo: {"n": "800", "sqcand": "180002541938", "nm": "PEDRO LAURENTINO REIS PEREIRA", "nmu": "PEDRO LAURENTINO", "dt": "06/09/1956", "dvt": "Válido", "seq": "13", "e": "n", "st": "Não eleito", "vap": "5909", "pvap": "0,16", "pvapn": "0,161163058"}
+  PI sen: 2 eleitos
