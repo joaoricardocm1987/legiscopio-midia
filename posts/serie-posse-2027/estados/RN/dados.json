@@ -17,13 +17,10 @@
    "nascimento": "15/06/1988",
    "idade_posse": 38,
    "naturalidade": "Natal (RN)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Vereadora de Natal (eleitoa em 2016)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Vereadora de Natal (eleita em 2016)",
+    "Deputada federal (2019–2027)"
    ],
    "partidos": [
     "PT"
@@ -94,9 +91,9 @@
    "naturalidade": "Natal (RN)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Natal (eleitoa em 2016)",
-    "Vereadora de Natal (eleitoa em 2020)",
-    "Vereadora de Natal (eleitoa em 2024)"
+    "Vereadora de Natal (eleita em 2016)",
+    "Vereadora de Natal (eleita em 2020)",
+    "Vereadora de Natal (eleita em 2024)"
    ],
    "partidos": [
     "PATRIOTA",
@@ -159,14 +156,11 @@
    "nascimento": "22/04/1966",
    "idade_posse": 60,
    "naturalidade": "Santana do Matos (RN)",
-   "profissao": "Produtora/produtor agropecuário",
+   "profissao": "Produtor agropecuário",
    "cargos": [
     "Prefeito de Lajes (eleito em 2008)",
     "Prefeito de Lajes (eleito em 2012)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PP",
@@ -240,7 +234,6 @@
    "naturalidade": "Campina Grande (PB)",
    "profissao": "Policial militar",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -301,12 +294,9 @@
    "nascimento": "08/05/1955",
    "idade_posse": 71,
    "naturalidade": "Fortaleza (CE)",
-   "profissao": "Membra/membro das forças armadas",
+   "profissao": "Membro das forças armadas",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSL",
@@ -424,18 +414,9 @@
    "naturalidade": "Brejo do Cruz (PB)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2015 e 2019–2027)"
    ],
    "partidos": [
-    "PL",
-    "PR",
     "PL",
     "PP"
    ],
@@ -521,8 +502,8 @@
    "naturalidade": "Carnaúba dos Dantas (RN)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Carnaúba dos Dantas (eleitoa em 2020)",
-    "Vereadora de Natal (eleitoa em 2024)"
+    "Vereadora de Carnaúba dos Dantas (eleita em 2020)",
+    "Vereadora de Natal (eleita em 2024)"
    ],
    "partidos": [
     "PSDB",
@@ -590,8 +571,7 @@
    "naturalidade": "Rio Branco (AC)",
    "profissao": "",
    "cargos": [
-    "Senador (eleito em 2018)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "REDE",
@@ -642,7 +622,7 @@
    "naturalidade": "Mossoró (RN)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Natal (eleitoa em 2024)"
+    "Vereadora de Natal (eleita em 2024)"
    ],
    "partidos": [
     "PT"

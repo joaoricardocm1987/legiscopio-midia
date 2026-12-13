@@ -17,10 +17,9 @@
    "nascimento": "28/10/1995",
    "idade_posse": 31,
    "naturalidade": "Recife (PE)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheiro",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (eleito em 2022)"
    ],
    "partidos": [
     "PSB"
@@ -34,22 +33,18 @@
      "local": "Pernambuco"
     }
    ],
-   "camara_id": 220667,
-   "anos_camara": [
-    2023,
-    2024,
-    2025,
-    2026
-   ],
+   "camara_id": null,
+   "anos_camara": [],
    "foto": {
-    "camara": 220667
+    "url": null
    },
    "fontes": [
     "TSE (resultados oficiais e DivulgaCandContas)",
     "Câmara dos Deputados (dados abertos)"
    ],
    "revisar": [
-    "trajetória montada automaticamente (TSE + mandatos)"
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "vínculo com a Câmara removido (nome civil diferente)"
    ]
   },
   {
@@ -64,7 +59,7 @@
    "nascimento": "09/01/1990",
    "idade_posse": 37,
    "naturalidade": "Recife (PE)",
-   "profissao": "Escritora/escritor e crítica/crítico",
+   "profissao": "Crítico",
    "cargos": [],
    "partidos": [
     "PCB",
@@ -103,15 +98,12 @@
    "nascimento": "10/12/1972",
    "idade_posse": 54,
    "naturalidade": "Recife (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Prefeito de Jaboatão dos Guararapes (eleito em 2020)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)"
+    "Deputado federal (2011–2019)",
+    "Prefeito de Jaboatão dos Guararapes (eleito em 2020)"
    ],
    "partidos": [
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -185,7 +177,7 @@
    "nascimento": "28/10/1985",
    "idade_posse": 41,
    "naturalidade": "Recife (PE)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheiro",
    "cargos": [
     "Prefeito de Paudalho (eleito em 2016)",
     "Prefeito de Paudalho (eleito em 2020)"
@@ -234,7 +226,7 @@
    "nascimento": "27/04/1985",
    "idade_posse": 41,
    "naturalidade": "Recife (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [],
    "partidos": [
     "PL",
@@ -280,21 +272,16 @@
    "nascimento": "05/03/1982",
    "idade_posse": 44,
    "naturalidade": "Recife (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Vereador de Recife (eleito em 2004)",
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMN",
     "PTB",
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -382,7 +369,7 @@
    "nascimento": "12/05/1968",
    "idade_posse": 58,
    "naturalidade": "Recife (PE)",
-   "profissao": "Produtora/produtor agropecuário",
+   "profissao": "Produtor agropecuário",
    "cargos": [],
    "partidos": [
     "PL",
@@ -428,14 +415,9 @@
    "nascimento": "16/04/1975",
    "idade_posse": 51,
    "naturalidade": "Recife (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PSB"
@@ -503,7 +485,6 @@
    "naturalidade": "Recife (PE)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -551,7 +532,7 @@
    "naturalidade": "Caruaru (PE)",
    "profissao": "",
    "cargos": [
-    "Deputada estadual (eleitoa em 2022)"
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PT"
@@ -592,10 +573,7 @@
    "naturalidade": "Solidão (PE)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PT"
@@ -660,16 +638,7 @@
    "naturalidade": "Recife (PE)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2027)"
    ],
    "partidos": [
     "PSB",
@@ -767,7 +736,7 @@
    "nascimento": "19/05/1993",
    "idade_posse": 33,
    "naturalidade": "Recife (PE)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [],
    "partidos": [
     "PSB"
@@ -797,13 +766,9 @@
    "nascimento": "17/09/1976",
    "idade_posse": 50,
    "naturalidade": "Recife (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PP",
@@ -913,8 +878,7 @@
    "naturalidade": "Recife (PE)",
    "profissao": "",
    "cargos": [
-    "Deputada estadual (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
+    "Deputada estadual (eleita em 2018)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -977,7 +941,6 @@
    "naturalidade": "Vitória de Santo Antão (PE)",
    "profissao": "Fisioterapeuta e terapeuta ocupacional",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -1022,12 +985,12 @@
    "nascimento": "16/01/1975",
    "idade_posse": 52,
    "naturalidade": "Ouricuri (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresária",
    "cargos": [
-    "Prefeita de Santa Cruz (eleitoa em 2004)",
-    "Prefeita de Santa Cruz (eleitoa em 2008)",
-    "Prefeita de Santa Cruz (eleitoa em 2016)",
-    "Prefeita de Santa Cruz (eleitoa em 2020)"
+    "Prefeita de Santa Cruz (eleita em 2004)",
+    "Prefeita de Santa Cruz (eleita em 2008)",
+    "Prefeita de Santa Cruz (eleita em 2016)",
+    "Prefeita de Santa Cruz (eleita em 2020)"
    ],
    "partidos": [
     "PFL",
@@ -1082,7 +1045,7 @@
    "nome": "Guilherme Uchoa Junior",
    "nome_civil": "Guilherme Aristoteles Uchoa Cavalcanti Pessoa de Melo Junior",
    "partido": "PSD",
-   "situacao": "Novato na Câmara",
+   "situacao": "Reeleito",
    "votos": "98.569",
    "pct": "1,87%",
    "posicao": "19º mais votado do PE",
@@ -1156,10 +1119,9 @@
    "nascimento": "29/11/1972",
    "idade_posse": 54,
    "naturalidade": "Recife (PE)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "1º suplente (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1215,17 +1177,11 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PFL",
     "DEM",
-    "SD",
     "SOLIDARIEDADE",
     "REPUBLICANOS"
    ],
@@ -1309,13 +1265,11 @@
    "nascimento": "13/11/1975",
    "idade_posse": 51,
    "naturalidade": "Palmares (PE)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1432,10 +1386,10 @@
    "nascimento": "10/07/1971",
    "idade_posse": 55,
    "naturalidade": "Porto Alegre (RS)",
-   "profissao": "Professora/professor de ensino superior",
+   "profissao": "Professora",
    "cargos": [
-    "Vereadora de Recife (eleitoa em 2020)",
-    "Vereadora de Recife (eleitoa em 2024)"
+    "Vereadora de Recife (eleita em 2020)",
+    "Vereadora de Recife (eleita em 2024)"
    ],
    "partidos": [
     "PT"
@@ -1494,15 +1448,12 @@
    "nascimento": "18/10/1965",
    "idade_posse": 61,
    "naturalidade": "Limoeiro (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
     "Prefeito de Limoeiro (eleito em 2008)",
     "Prefeito de Limoeiro (eleito em 2012)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)"
+    "Deputado federal (2015–2023)"
    ],
    "partidos": [
     "PMDB",
@@ -1600,8 +1551,7 @@
    "profissao": "",
    "cargos": [
     "Senador (eleito em 2010)",
-    "Senador (eleito em 2018)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PT"
@@ -1663,12 +1613,11 @@
    "nascimento": "12/04/1984",
    "idade_posse": 42,
    "naturalidade": "Recife (PE)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Vereadora de Recife (eleitoa em 2008)",
-    "Vereadora de Recife (eleitoa em 2012)",
-    "Vereadora de Recife (eleitoa em 2016)",
-    "Deputada federal (eleitoa em 2018)",
+    "Vereadora de Recife (eleita em 2008)",
+    "Vereadora de Recife (eleita em 2012)",
+    "Vereadora de Recife (eleita em 2016)",
     "Deputada federal (2019–2023)"
    ],
    "partidos": [

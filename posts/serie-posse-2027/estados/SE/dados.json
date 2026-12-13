@@ -17,9 +17,8 @@
    "nascimento": "25/04/1994",
    "idade_posse": 32,
    "naturalidade": "Aracaju (SE)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -71,7 +70,7 @@
    "nascimento": "26/02/1976",
    "idade_posse": 50,
    "naturalidade": "Aracaju (SE)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [],
    "partidos": [
     "PSB"
@@ -101,15 +100,10 @@
    "nascimento": "22/08/1967",
    "idade_posse": 59,
    "naturalidade": "São Lourenço do Oeste (SC)",
-   "profissao": "Agricultora/agricultor",
+   "profissao": "Agricultor",
    "cargos": [
     "Deputado estadual (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PT"
@@ -184,16 +178,9 @@
    "naturalidade": "Lagarto (SE)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
-    "PMDB",
     "MDB",
     "PSD"
    ],
@@ -279,8 +266,7 @@
    "naturalidade": "Aracaju (SE)",
    "profissao": "",
    "cargos": [
-    "Vice-prefeita de Aracaju (eleitoa em 2020)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vice-prefeita de Aracaju (eleita em 2020)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -333,9 +319,8 @@
    "nascimento": "10/04/2001",
    "idade_posse": 25,
    "naturalidade": "Itabaiana (SE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -374,7 +359,7 @@
    "nome": "Capitão Samuel",
    "nome_civil": "Samuel Alves Barreto",
    "partido": "UNIÃO",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "66.342",
    "pct": "5,12%",
    "posicao": "7º mais votado do SE",
@@ -462,14 +447,11 @@
    "nascimento": "16/02/1982",
    "idade_posse": 44,
    "naturalidade": "Lagarto (SE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vereador de Lagarto (eleito em 2008)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PV",
@@ -554,10 +536,8 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Senador (eleito em 2018)",
     "Deputado federal (2011–2015)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PT"
@@ -634,8 +614,7 @@
    "naturalidade": "Passo Fundo (RS)",
    "profissao": "",
    "cargos": [
-    "Senador (eleito em 2018)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "REDE",

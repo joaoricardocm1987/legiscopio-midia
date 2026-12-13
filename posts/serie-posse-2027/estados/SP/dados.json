@@ -68,9 +68,8 @@
    "naturalidade": "Franco da Rocha (SP)",
    "profissao": "",
    "cargos": [
-    "Vereadora de São Paulo (eleitoa em 2020)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2023–2027)"
+    "Vereadora de São Paulo (eleita em 2020)",
+    "Deputada federal (eleita em 2022)"
    ],
    "partidos": [
     "PSOL"
@@ -98,15 +97,10 @@
      "local": "São Paulo"
     }
    ],
-   "camara_id": 220645,
-   "anos_camara": [
-    2023,
-    2024,
-    2025,
-    2026
-   ],
+   "camara_id": null,
+   "anos_camara": [],
    "foto": {
-    "camara": 220645
+    "url": null
    },
    "fontes": [
     "TSE (resultados oficiais e DivulgaCandContas)",
@@ -114,7 +108,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
-    "profissão"
+    "profissão",
+    "vínculo com a Câmara removido (nome civil diferente)"
    ]
   },
   {
@@ -122,7 +117,7 @@
    "nome": "Sâmia Bomfim",
    "nome_civil": "Sâmia de Souza Bomfim",
    "partido": "PSOL",
-   "situacao": "Novata na Câmara",
+   "situacao": "Reeleita",
    "votos": "583.107",
    "pct": "2,46%",
    "posicao": "3ª mais votada do SP",
@@ -131,9 +126,9 @@
    "naturalidade": "Presidente Prudente (SP)",
    "profissao": "",
    "cargos": [
-    "Vereadora de São Paulo (eleitoa em 2016)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)"
+    "Vereadora de São Paulo (eleita em 2016)",
+    "Deputada federal (eleita em 2018)",
+    "Deputada federal (eleita em 2022)"
    ],
    "partidos": [
     "PSOL"
@@ -188,10 +183,7 @@
    "naturalidade": "Salto (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "DEM",
@@ -242,7 +234,7 @@
    "nome": "Tabata Amaral",
    "nome_civil": "Tabata Cláudia Amaral de Pontes",
    "partido": "PSB",
-   "situacao": "Novata na Câmara",
+   "situacao": "Reeleita",
    "votos": "476.383",
    "pct": "2,01%",
    "posicao": "5ª mais votada do SP",
@@ -251,8 +243,8 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)"
+    "Deputada federal (eleita em 2018)",
+    "Deputada federal (eleita em 2022)"
    ],
    "partidos": [
     "PDT",
@@ -306,12 +298,11 @@
    "nascimento": "05/05/1964",
    "idade_posse": 62,
    "naturalidade": "Jundiaí (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [],
    "partidos": [
     "PTB",
     "PSL",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -433,7 +424,6 @@
    "profissao": "",
    "cargos": [
     "Vereador de São Paulo (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -487,7 +477,7 @@
    "nascimento": "16/12/1997",
    "idade_posse": 29,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Deputado estadual (eleito em 2022)"
    ],
@@ -541,9 +531,8 @@
    "nascimento": "05/11/1979",
    "idade_posse": 47,
    "naturalidade": "São Caetano do Sul (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -588,19 +577,13 @@
    "nascimento": "14/06/1969",
    "idade_posse": 57,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [
     "Prefeito de Guararema (eleito em 2008)",
     "Prefeito de Guararema (eleito em 2012)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -671,7 +654,7 @@
    "nome": "Professora Luciene Cavalcante",
    "nome_civil": "Luciene Cavalcante da Silva",
    "partido": "PSOL",
-   "situacao": "Reeleita",
+   "situacao": "Era suplente; agora eleita",
    "votos": "253.778",
    "pct": "1,07%",
    "posicao": "12ª mais votada do SP",
@@ -734,7 +717,7 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Vereadora de São Paulo (eleitoa em 2024)"
+    "Vereadora de São Paulo (eleita em 2024)"
    ],
    "partidos": [
     "PODE"
@@ -773,19 +756,13 @@
    "nascimento": "09/06/1972",
    "idade_posse": 54,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
-    "PMDB",
     "MDB"
    ],
    "eleicoes_tse": [
@@ -872,7 +849,7 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Vereadora de São Paulo (eleitoa em 2024)"
+    "Vereadora de São Paulo (eleita em 2024)"
    ],
    "partidos": [
     "PT"
@@ -959,7 +936,6 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1016,8 +992,6 @@
    "naturalidade": "Santos (SP)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -1080,13 +1054,9 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
-    "PTN",
     "PODE"
    ],
    "eleicoes_tse": [
@@ -1145,13 +1115,9 @@
    "naturalidade": "Linhares (ES)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -1205,12 +1171,9 @@
    "nascimento": "03/04/1969",
    "idade_posse": 57,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSL",
@@ -1266,7 +1229,7 @@
    "nascimento": "28/03/1990",
    "idade_posse": 36,
    "naturalidade": "Presidente Prudente (SP)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [],
    "partidos": [
     "PTB",
@@ -1328,7 +1291,7 @@
    "nascimento": "20/06/1981",
    "idade_posse": 45,
    "naturalidade": "Curitiba (PR)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vereador de Itapevi (eleito em 2008)",
     "Deputado estadual (eleito em 2014)",
@@ -1339,7 +1302,6 @@
     "PPS",
     "PP",
     "PSC",
-    "PTN",
     "PODE",
     "PSD"
    ],
@@ -1411,13 +1373,11 @@
    "nascimento": "09/01/1979",
    "idade_posse": 48,
    "naturalidade": "Santos (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
     "Prefeito de Santos (eleito em 2012)",
     "Prefeito de Santos (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1494,7 +1454,6 @@
    "profissao": "",
    "cargos": [
     "Vereador de São Paulo (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1556,7 +1515,7 @@
     "Vice-prefeito de Guarulhos (eleito em 2024)"
    ],
    "partidos": [
-    "PC do B",
+    "PCdoB",
     "PRTB",
     "PSD",
     "NOVO",
@@ -1628,10 +1587,7 @@
     "Vereador de Guarulhos (eleito em 2008)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PT"
@@ -1724,17 +1680,11 @@
    "naturalidade": "Ourinhos (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PV",
     "PSB",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -1822,12 +1772,7 @@
    "naturalidade": "Corbélia (PR)",
    "profissao": "Outros",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2015 e 2023–2027)"
    ],
    "partidos": [
     "PT"
@@ -1907,22 +1852,12 @@
    "nascimento": "20/08/1956",
    "idade_posse": 70,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Redator",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (1999–2011 e 2015–2027)"
    ],
    "partidos": [
     "PP",
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -2033,7 +1968,7 @@
    "nascimento": "20/01/1988",
    "idade_posse": 39,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [],
    "partidos": [
     "PT"
@@ -2071,7 +2006,7 @@
    "nascimento": "06/05/1973",
    "idade_posse": 53,
    "naturalidade": "Santo André (SP)",
-   "profissao": "Professora/professor de ensino superior",
+   "profissao": "Professor de ensino superior",
    "cargos": [
     "Vereador de Santo André (eleito em 2008)",
     "Prefeito de Santo André (eleito em 2016)",
@@ -2200,14 +2135,14 @@
    "nome": "João Cury",
    "nome_civil": "Joao Cury Neto",
    "partido": "MDB",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "130.915",
    "pct": "0,55%",
    "posicao": "34º mais votado do SP",
    "nascimento": "22/10/1973",
    "idade_posse": 53,
    "naturalidade": "Botucatu (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Prefeito de Botucatu (eleito em 2008)",
     "Prefeito de Botucatu (eleito em 2012)",
@@ -2270,14 +2205,12 @@
    "nascimento": "08/10/1977",
    "idade_posse": 49,
    "naturalidade": "Patos de Minas (MG)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Vereador de Jundiaí (eleito em 2004)",
-    "Deputado federal (eleito em 2010)",
+    "Deputado federal (2011–2015)",
     "Deputado estadual (eleito em 2014)",
     "Prefeito de Jundiaí (eleito em 2016)",
-    "Prefeito de Jundiaí (eleito em 2020)",
-    "Deputado federal (2011–2015)"
+    "Prefeito de Jundiaí (eleito em 2020)"
    ],
    "partidos": [
     "PSDC",
@@ -2372,20 +2305,9 @@
    "nascimento": "24/12/1949",
    "idade_posse": 77,
    "naturalidade": "Serra Azul (SP)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (1999–2027)"
    ],
    "partidos": [
     "PT"
@@ -2474,7 +2396,7 @@
    "nome": "Pastor Marco Feliciano",
    "nome_civil": "Marco Antonio Feliciano",
    "partido": "PL",
-   "situacao": "Volta à Câmara",
+   "situacao": "Reeleito",
    "votos": "122.119",
    "pct": "0,52%",
    "posicao": "37º mais votado do SP",
@@ -2483,10 +2405,6 @@
    "naturalidade": "Orlândia (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2011–2015)"
    ],
    "partidos": [
@@ -2563,7 +2481,6 @@
    ],
    "partidos": [
     "PSC",
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -2622,16 +2539,7 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2027)"
    ],
    "partidos": [
     "PT"
@@ -2727,7 +2635,7 @@
    "nascimento": "20/06/1965",
    "idade_posse": 61,
    "naturalidade": "Pontes Gestal (SP)",
-   "profissao": "Professora/professor de ensino superior",
+   "profissao": "Professor de ensino superior",
    "cargos": [
     "Prefeito de Araraquara (eleito em 2004)",
     "Deputado estadual (eleito em 2010)",
@@ -2793,11 +2701,7 @@
    "naturalidade": "Frederico Westphalen (RS)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2019 e 2023–2027)"
    ],
    "partidos": [
     "PT"
@@ -2860,7 +2764,7 @@
    "nascimento": "21/09/1987",
    "idade_posse": 39,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [],
    "partidos": [
     "PSOL"
@@ -2894,7 +2798,6 @@
    "cargos": [
     "Prefeito de Franco da Rocha (eleito em 2012)",
     "Prefeito de Franco da Rocha (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -2969,14 +2872,10 @@
    "naturalidade": "Ribeirão Preto (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PTB",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -3039,11 +2938,9 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "Outros",
    "cargos": [
-    "Vereadora de São Paulo (eleitoa em 2008)",
-    "Vereadora de São Paulo (eleitoa em 2012)",
-    "Vereadora de São Paulo (eleitoa em 2016)",
-    "Vereadora de São Paulo (eleitoa em 2020)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vereadora de São Paulo (eleita em 2012)",
+    "Vereadora de São Paulo (eleita em 2016)",
+    "Vereadora de São Paulo (eleita em 2020)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -3123,14 +3020,9 @@
    "nascimento": "06/06/1958",
    "idade_posse": 68,
    "naturalidade": "Caraguatatuba (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)"
+    "Deputado federal (1999–2015)"
    ],
    "partidos": [
     "PT"
@@ -3203,7 +3095,6 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -3257,12 +3148,12 @@
    "nascimento": "29/03/1956",
    "idade_posse": 70,
    "naturalidade": "Guarulhos (SP)",
-   "profissao": "Médica/médico",
+   "profissao": "Médica",
    "cargos": [
-    "Vereadora de São Paulo (eleitoa em 2012)",
-    "Vereadora de São Paulo (eleitoa em 2016)",
-    "Vereadora de São Paulo (eleitoa em 2020)",
-    "Vereadora de São Paulo (eleitoa em 2024)"
+    "Vereadora de São Paulo (eleita em 2012)",
+    "Vereadora de São Paulo (eleita em 2016)",
+    "Vereadora de São Paulo (eleita em 2020)",
+    "Vereadora de São Paulo (eleita em 2024)"
    ],
    "partidos": [
     "PMDB",
@@ -3345,9 +3236,8 @@
    "nascimento": "06/08/1994",
    "idade_posse": 32,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
     "Deputado federal (2019–2023)"
    ],
    "partidos": [
@@ -3393,7 +3283,7 @@
    "nome": "Coronel Telhada",
    "nome_civil": "Paulo Adriano Lopes Lucinda Telhada",
    "partido": "PP",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "104.513",
    "pct": "0,44%",
    "posicao": "50º mais votado do SP",
@@ -3473,17 +3363,10 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2019 e 2023–2027)"
    ],
    "partidos": [
     "PFL",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -3562,9 +3445,8 @@
    "nascimento": "17/02/1975",
    "idade_posse": 51,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [
-    "Vereador de Carapicuíba (eleito em 2004)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
     "Prefeito de Carapicuíba (eleito em 2016)",
@@ -3663,11 +3545,8 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Prefeito de Campinas (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2015 e 2023–2027)",
+    "Prefeito de Campinas (eleito em 2016)"
    ],
    "partidos": [
     "PSB"
@@ -3763,16 +3642,9 @@
     "Vereador de Limeira (eleito em 2004)",
     "Vereador de Limeira (eleito em 2008)",
     "Vereador de Limeira (eleito em 2012)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
-    "PL",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -3858,7 +3730,7 @@
    "nascimento": "21/01/1983",
    "idade_posse": 44,
    "naturalidade": "Bragança Paulista (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Prefeito de Atibaia (eleito em 2012)",
     "Prefeito de Atibaia (eleito em 2016)"
@@ -3943,7 +3815,6 @@
     "Deputado estadual (eleito em 2022)"
    ],
    "partidos": [
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -3987,18 +3858,9 @@
    "nascimento": "26/10/1964",
    "idade_posse": 62,
    "naturalidade": "Ourinhos (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2003–2027)"
    ],
    "partidos": [
     "PTB",
@@ -4096,17 +3958,7 @@
    "naturalidade": "Campinas (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2003–2027)"
    ],
    "partidos": [
     "PSDB",
@@ -4216,13 +4068,9 @@
    "naturalidade": "Angra dos Reis (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada federal (2019–2027)"
    ],
    "partidos": [
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -4276,9 +4124,8 @@
    "nascimento": "09/10/1971",
    "idade_posse": 55,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Atriz/ator e diretora/diretor de espetáculos públicos",
+   "profissao": "Diretor de espetáculos públicos",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -4325,7 +4172,6 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -4373,7 +4219,6 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Vereador de São Paulo (eleito em 2004)",
     "Vereador de São Paulo (eleito em 2008)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
@@ -4466,9 +4311,9 @@
    "nascimento": "18/01/1979",
    "idade_posse": 48,
    "naturalidade": "Sorocaba (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresária",
    "cargos": [
-    "2º suplente (eleitoa em 2022)"
+    "2º suplente (eleita em 2022)"
    ],
    "partidos": [
     "PL",
@@ -4581,12 +4426,9 @@
    "nascimento": "06/03/1969",
    "idade_posse": 57,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Professora/professor de ensino superior",
+   "profissao": "Professora",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada federal (2019–2027)"
    ],
    "partidos": [
     "NOVO"
@@ -4641,14 +4483,11 @@
    "nascimento": "19/09/1963",
    "idade_posse": 63,
    "naturalidade": "São José dos Campos (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Prefeito de São José dos Campos (eleito em 2004)",
     "Prefeito de São José dos Campos (eleito em 2008)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)"
+    "Deputado federal (2015–2023)"
    ],
    "partidos": [
     "PSDB",
@@ -4732,7 +4571,7 @@
    "nascimento": "07/07/1981",
    "idade_posse": 45,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [],
    "partidos": [
     "PSDB",
@@ -4829,20 +4668,15 @@
    "nascimento": "30/07/1949",
    "idade_posse": 77,
    "naturalidade": "Santa Fé do Sul (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
+    "Deputado federal (1999–2003 e 2011–2019)",
     "Prefeito de São José do Rio Preto (eleito em 2004)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
     "Prefeito de São José do Rio Preto (eleito em 2016)",
-    "Prefeito de São José do Rio Preto (eleito em 2020)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)"
+    "Prefeito de São José do Rio Preto (eleito em 2020)"
    ],
    "partidos": [
     "PPS",
-    "PMDB",
     "MDB",
     "PRD"
    ],
@@ -4914,7 +4748,7 @@
    "nome": "Sônia Guajajara",
    "nome_civil": "Sônia Bone de Sousa Silva",
    "partido": "PSOL",
-   "situacao": "Novata na Câmara",
+   "situacao": "Reeleita",
    "votos": "54.207",
    "pct": "0,23%",
    "posicao": "70ª mais votada do SP",
@@ -4923,7 +4757,7 @@
    "naturalidade": "Amarante do Maranhão (MA)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)"
+    "Deputada federal (eleita em 2022)"
    ],
    "partidos": [
     "PSOL"
@@ -4973,10 +4807,7 @@
    "naturalidade": "Sorocaba (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PP",
@@ -5036,15 +4867,12 @@
    "naturalidade": "Guararema (SP)",
    "profissao": "",
    "cargos": [
-    "Prefeito de Guararema (eleito em 2004)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
     "Deputado estadual (eleito em 2022)"
    ],
    "partidos": [
-    "PL",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [

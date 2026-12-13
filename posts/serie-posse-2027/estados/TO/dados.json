@@ -17,10 +17,10 @@
    "nascimento": "18/03/1984",
    "idade_posse": 42,
    "naturalidade": "Goiânia (GO)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresária",
    "cargos": [
-    "Vereadora de Palmas (eleitoa em 2020)",
-    "Deputada estadual (eleitoa em 2022)"
+    "Vereadora de Palmas (eleita em 2020)",
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PMB",
@@ -89,7 +89,6 @@
     "Deputado estadual (eleito em 2022)"
    ],
    "partidos": [
-    "PMDB",
     "MDB",
     "UNIÃO"
    ],
@@ -155,7 +154,7 @@
    "nascimento": "13/01/1992",
    "idade_posse": 35,
    "naturalidade": "Araguaína (TO)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vereador de Araguaína (eleito em 2024)"
    ],
@@ -200,7 +199,6 @@
    "cargos": [
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -336,11 +334,10 @@
    "nascimento": "01/04/1984",
    "idade_posse": 42,
    "naturalidade": "Goiânia (GO)",
-   "profissao": "Produtora/produtor agropecuário",
+   "profissao": "Produtor agropecuário",
    "cargos": [
     "Vereador de Palmas (eleito em 2016)",
     "Vereador de Palmas (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -415,7 +412,7 @@
    ],
    "partidos": [
     "PMDB",
-    "SD",
+    "SOLIDARIEDADE",
     "PODE"
    ],
    "eleicoes_tse": [
@@ -465,7 +462,7 @@
    "nascimento": "19/03/1986",
    "idade_posse": 40,
    "naturalidade": "Goiânia (GO)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vereador de Palmas (eleito em 2012)"
    ],
@@ -510,17 +507,11 @@
    "naturalidade": "Estância (SE)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Senador (eleito em 2018)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Senador (mandato atual)"
+    "Deputado federal (2003–2015)",
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PSDB",
-    "SD",
     "SOLIDARIEDADE",
     "PL"
    ],
@@ -605,7 +596,6 @@
    "profissao": "",
    "cargos": [
     "Vice-prefeito de Novo Repartimento (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [

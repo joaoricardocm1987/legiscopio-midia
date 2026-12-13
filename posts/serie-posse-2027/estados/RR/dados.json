@@ -24,7 +24,6 @@
    "partidos": [
     "PRONA",
     "PTN",
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -140,7 +139,7 @@
    "nascimento": "13/05/1995",
    "idade_posse": 31,
    "naturalidade": "Boa Vista (RR)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [],
    "partidos": [
     "PODE"
@@ -234,7 +233,6 @@
    "naturalidade": "Benjamin Constant (AM)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -299,7 +297,6 @@
    "naturalidade": "Cuiabá (MT)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -353,7 +350,7 @@
    "nascimento": "28/02/1974",
    "idade_posse": 52,
    "naturalidade": "Santa Rosa (RS)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vice-prefeito de Bonfim (eleito em 2012)",
     "Prefeito de Bonfim (eleito em 2016)",
@@ -413,7 +410,6 @@
    "naturalidade": "Boa Vista (RR)",
    "profissao": "Servidor público estadual",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -461,12 +457,9 @@
    "nascimento": "21/07/1981",
    "idade_posse": 45,
    "naturalidade": "Ijuí (RS)",
-   "profissao": "Membra/membro das forças armadas",
+   "profissao": "Membro das forças armadas",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSL",
@@ -537,17 +530,15 @@
    "nascimento": "14/08/1956",
    "idade_posse": 70,
    "naturalidade": "São Manuel (SP)",
-   "profissao": "Publicitária/publicitário",
+   "profissao": "Publicitária",
    "cargos": [
-    "Prefeita de Boa Vista (eleitoa em 2004)",
-    "Deputada federal (eleitoa em 2010)",
-    "Prefeita de Boa Vista (eleitoa em 2012)",
-    "Prefeita de Boa Vista (eleitoa em 2016)",
-    "Deputada federal (2011–2015)"
+    "Prefeita de Boa Vista (eleita em 2004)",
+    "Deputada federal (2011–2015)",
+    "Prefeita de Boa Vista (eleita em 2012)",
+    "Prefeita de Boa Vista (eleita em 2016)"
    ],
    "partidos": [
     "PPS",
-    "PMDB",
     "MDB"
    ],
    "eleicoes_tse": [

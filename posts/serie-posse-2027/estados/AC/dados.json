@@ -19,8 +19,7 @@
    "naturalidade": "Tarauacá (AC)",
    "profissao": "",
    "cargos": [
-    "Vice-prefeita de Rio Branco (eleitoa em 2016)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vice-prefeita de Rio Branco (eleita em 2016)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -74,14 +73,14 @@
    "nome": "Dr. Fábio Rueda",
    "nome_civil": "Fabio Gonçalves de Rueda",
    "partido": "UNIÃO",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "33.203",
    "pct": "7,09%",
    "posicao": "2º mais votado do AC",
    "nascimento": "17/07/1977",
    "idade_posse": 49,
    "naturalidade": "Recife (PE)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Deputado federal (2023–2027)"
    ],
@@ -129,7 +128,6 @@
    "naturalidade": "Rio Branco (AC)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -183,7 +181,7 @@
    "nascimento": "14/05/1962",
    "idade_posse": 64,
    "naturalidade": "União da Vitória (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Deputado estadual (eleito em 2022)"
    ],
@@ -240,16 +238,14 @@
    "nascimento": "25/04/1975",
    "idade_posse": 51,
    "naturalidade": "Porto Alegre (RS)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Vereador de Rio Branco (eleito em 2016)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
     "PMN",
-    "PMDB",
     "MDB",
     "REPUBLICANOS"
    ],
@@ -313,14 +309,14 @@
    "nome": "Zé Adriano",
    "nome_civil": "Jose Adriano Ribeiro da Silva",
    "partido": "PP",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "23.810",
    "pct": "5,08%",
    "posicao": "6º mais votado do AC",
    "nascimento": "18/03/1966",
    "idade_posse": 60,
    "naturalidade": "Rio Branco (AC)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Deputado federal (2023–2027)"
    ],
@@ -366,7 +362,7 @@
    "slug": "perpetua-almeida",
    "nome": "Perpétua Almeida",
    "nome_civil": "Maria Perpetua de Almeida",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Volta à Câmara",
    "votos": "15.800",
    "pct": "3,37%",
@@ -376,17 +372,10 @@
    "naturalidade": "Cruzeiro do Sul (AC)",
    "profissao": "Servidor público estadual",
    "cargos": [
-    "Deputada federal (eleitoa em 2006)",
-    "Deputada federal (eleitoa em 2010)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (2003–2007)",
-    "Deputada federal (2007–2011)",
-    "Deputada federal (2011–2015)",
-    "Deputada federal (2019–2023)"
+    "Deputada federal (2003–2015 e 2019–2023)"
    ],
    "partidos": [
-    "PC do B",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -467,13 +456,11 @@
    "nascimento": "10/03/1977",
    "idade_posse": 49,
    "naturalidade": "Rio Branco (AC)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Deputado federal (2003–2007)"
    ],
    "partidos": [
-    "PL",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -526,11 +513,8 @@
    "naturalidade": "Franca (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Senador (eleito em 2018)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2011–2015)",
-    "Senador (mandato atual)"
+    "Deputado federal (1999–2003 e 2011–2015)",
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PPS",
@@ -620,9 +604,8 @@
    "nascimento": "04/09/1973",
    "idade_posse": 53,
    "naturalidade": "Rio Branco (AC)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Jornalista e redatora",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
     "Deputada federal (2019–2023)"
    ],
    "partidos": [

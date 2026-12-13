@@ -20,7 +20,6 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -93,14 +92,7 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PP"
@@ -185,7 +177,7 @@
    "nascimento": "18/11/1960",
    "idade_posse": 66,
    "naturalidade": "João Pessoa (PB)",
-   "profissao": "Farmacêutica/farmacêutico",
+   "profissao": "Farmacêutico",
    "cargos": [
     "Prefeito de João Pessoa (eleito em 2004)",
     "Prefeito de João Pessoa (eleito em 2008)",
@@ -263,10 +255,9 @@
    "nascimento": "02/07/1980",
    "idade_posse": 46,
    "naturalidade": "Pocinhos (PB)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Vereador de Campina Grande (eleito em 2012)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -321,18 +312,10 @@
    "naturalidade": "João Pessoa (PB)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PMDB",
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -408,15 +391,9 @@
    "nascimento": "10/06/1957",
    "idade_posse": 69,
    "naturalidade": "Uiraúna (PB)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2003–2011 e 2019–2027)"
    ],
    "partidos": [
     "PMDB",
@@ -505,12 +482,7 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2015 e 2019–2027)"
    ],
    "partidos": [
     "PSDB",
@@ -606,7 +578,7 @@
    "slug": "gervasio-maia",
    "nome": "Gervásio Maia",
    "nome_civil": "Gervasio Agripino Maia",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Reeleito",
    "votos": "96.918",
    "pct": "4,03%",
@@ -619,15 +591,12 @@
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMDB",
     "PSB",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -703,21 +672,9 @@
    "naturalidade": "São José de Piranhas (PB)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2003–2027)"
    ],
    "partidos": [
-    "PL",
-    "PR",
     "PL",
     "PSD"
    ],
@@ -809,20 +766,9 @@
    "nascimento": "28/04/1952",
    "idade_posse": 74,
    "naturalidade": "Campina Grande (PB)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (1999–2027)"
    ],
    "partidos": [
     "PL",
@@ -962,11 +908,11 @@
    "nascimento": "18/07/1977",
    "idade_posse": 49,
    "naturalidade": "Natal (RN)",
-   "profissao": "Veterinária/veterinário",
+   "profissao": "Veterinária",
    "cargos": [
-    "Prefeita de Pombal (eleitoa em 2008)",
-    "Prefeita de Pombal (eleitoa em 2012)",
-    "Deputada estadual (eleitoa em 2018)"
+    "Prefeita de Pombal (eleita em 2008)",
+    "Prefeita de Pombal (eleita em 2012)",
+    "Deputada estadual (eleita em 2018)"
    ],
    "partidos": [
     "PT",
@@ -1029,7 +975,7 @@
    "nascimento": "14/08/1953",
    "idade_posse": 73,
    "naturalidade": "João Pessoa (PB)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheiro",
    "cargos": [
     "Governador (eleito em 2018)",
     "Governador (eleito em 2022)"
@@ -1077,13 +1023,11 @@
    "nascimento": "17/07/1970",
    "idade_posse": 56,
    "naturalidade": "Campina Grande (PB)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Prefeito de Campina Grande (eleito em 2004)",
-    "Deputado federal (eleito em 2014)",
-    "Senador (eleito em 2018)",
     "Deputado federal (2015–2019)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PMDB",

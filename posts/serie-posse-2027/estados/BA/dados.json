@@ -21,10 +21,7 @@
    "cargos": [
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PT",
@@ -136,14 +133,7 @@
    "naturalidade": "Salvador (BA)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PTB",
@@ -224,7 +214,6 @@
    "naturalidade": "Teixeira de Freitas (BA)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -271,7 +260,7 @@
    "nascimento": "25/06/1980",
    "idade_posse": 46,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [],
    "partidos": [
     "PSD"
@@ -301,7 +290,7 @@
    "nascimento": "06/08/1987",
    "idade_posse": 39,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [],
    "partidos": [
     "PT"
@@ -380,9 +369,8 @@
    "nascimento": "10/09/1972",
    "idade_posse": 54,
    "naturalidade": "Biritinga (BA)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -434,7 +422,7 @@
    "nascimento": "30/01/1970",
    "idade_posse": 57,
    "naturalidade": "Belo Horizonte (MG)",
-   "profissao": "Médica/médico",
+   "profissao": "Médica",
    "cargos": [],
    "partidos": [
     "PL"
@@ -474,7 +462,6 @@
    "naturalidade": "Salvador (BA)",
    "profissao": "Servidor público federal",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -521,7 +508,6 @@
    "naturalidade": "Recife (PE)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -567,14 +553,9 @@
    "nascimento": "11/04/1961",
    "idade_posse": 65,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PT"
@@ -640,17 +621,10 @@
    "nascimento": "17/12/1964",
    "idade_posse": 62,
    "naturalidade": "Itamaraju (BA)",
-   "profissao": "Trabalhadora/trabalhador rural",
+   "profissao": "Trabalhador rural",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PT"
@@ -734,19 +708,10 @@
    "nascimento": "08/06/1961",
    "idade_posse": 65,
    "naturalidade": "Vitória da Conquista (BA)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Vereador de Salvador (eleito em 2004)",
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2027)"
    ],
    "partidos": [
     "PDT",
@@ -847,7 +812,6 @@
    "cargos": [
     "Vereador de Ribeira do Pombal (eleito em 2008)",
     "Prefeito de Ribeira do Pombal (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -920,12 +884,10 @@
    "cargos": [
     "Prefeito de Coração de Maria (eleito em 2008)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
     "PL",
-    "PR",
     "PSD",
     "REPUBLICANOS"
    ],
@@ -990,7 +952,7 @@
    "nascimento": "23/07/2001",
    "idade_posse": 25,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [],
    "partidos": [
     "PSDB"
@@ -1020,16 +982,9 @@
    "nascimento": "15/10/1960",
    "idade_posse": 66,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Historiadora/historiador",
+   "profissao": "Historiador",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PT"
@@ -1109,16 +1064,10 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PL",
-    "PR",
     "DEM",
     "UNIÃO"
    ],
@@ -1190,7 +1139,7 @@
    "slug": "olivia",
    "nome": "Olivia",
    "nome_civil": "Maria Olivia Santana",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Novata na Câmara",
    "votos": "123.359",
    "pct": "1,49%",
@@ -1200,14 +1149,13 @@
    "naturalidade": "Salvador (BA)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Salvador (eleitoa em 2004)",
-    "Vereadora de Salvador (eleitoa em 2008)",
-    "Deputada estadual (eleitoa em 2018)",
-    "Deputada estadual (eleitoa em 2022)"
+    "Vereadora de Salvador (eleita em 2004)",
+    "Vereadora de Salvador (eleita em 2008)",
+    "Deputada estadual (eleita em 2018)",
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
-    "PC do B",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -1302,12 +1250,11 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
     "DEM",
-    "PC do B",
+    "PCdoB",
     "UNIÃO"
    ],
    "eleicoes_tse": [
@@ -1368,10 +1315,7 @@
    "cargos": [
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PFL",
@@ -1441,7 +1385,7 @@
    "slug": "daniel",
    "nome": "Daniel",
    "nome_civil": "Daniel Gomes de Almeida",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Reeleito",
    "votos": "114.552",
    "pct": "1,38%",
@@ -1451,21 +1395,10 @@
    "naturalidade": "Mairi (BA)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2003–2027)"
    ],
    "partidos": [
-    "PC do B",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -1554,7 +1487,7 @@
    "slug": "alice-portugal",
    "nome": "Alice Portugal",
    "nome_civil": "Alice Mazzuco Portugal",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Reeleita",
    "votos": "114.395",
    "pct": "1,38%",
@@ -1562,23 +1495,12 @@
    "nascimento": "16/05/1959",
    "idade_posse": 67,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Farmacêutica/farmacêutico",
+   "profissao": "Farmacêutica",
    "cargos": [
-    "Deputada federal (eleitoa em 2006)",
-    "Deputada federal (eleitoa em 2010)",
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2003–2007)",
-    "Deputada federal (2007–2011)",
-    "Deputada federal (2011–2015)",
-    "Deputada federal (2015–2019)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada federal (2003–2027)"
    ],
    "partidos": [
-    "PC do B",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -1674,7 +1596,7 @@
    "nascimento": "08/06/1971",
    "idade_posse": 55,
    "naturalidade": "Santo Antônio de Jesus (BA)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [],
    "partidos": [
     "UNIÃO"
@@ -1704,20 +1626,9 @@
    "nascimento": "01/12/1963",
    "idade_posse": 63,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (1999–2027)"
    ],
    "partidos": [
     "PFL",
@@ -1820,10 +1731,7 @@
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMDB",
@@ -1904,7 +1812,7 @@
    "naturalidade": "Salvador (BA)",
    "profissao": "Outros",
    "cargos": [
-    "Vereadora de Salvador (eleitoa em 2020)"
+    "Vereadora de Salvador (eleita em 2020)"
    ],
    "partidos": [
     "PT"
@@ -1949,14 +1857,12 @@
    "nascimento": "23/08/1957",
    "idade_posse": 69,
    "naturalidade": "Alagoinhas (BA)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheiro",
    "cargos": [
     "Prefeito de Alagoinhas (eleito em 2004)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PT"
@@ -2046,21 +1952,11 @@
    "nascimento": "08/10/1972",
    "idade_posse": 54,
    "naturalidade": "Salvador (BA)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2027)"
    ],
    "partidos": [
-    "PL",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -2149,12 +2045,7 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PFL",
@@ -2240,7 +2131,6 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -2380,7 +2270,6 @@
     "Vereador de Salvador (eleito em 2012)",
     "Vereador de Salvador (eleito em 2016)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -2449,14 +2338,11 @@
    "nascimento": "09/03/1961",
    "idade_posse": 65,
    "naturalidade": "Valença (BA)",
-   "profissao": "Aposentada/aposentado (exceto servidor público/servidora pública)",
+   "profissao": "Servidora pública)",
    "cargos": [
     "Vereador de Valença (eleito em 2004)",
     "Vereador de Valença (eleito em 2008)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PP",
@@ -2531,12 +2417,7 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PP",
@@ -2613,20 +2494,10 @@
    "naturalidade": "Rio de Janeiro (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2027)"
    ],
    "partidos": [
     "PL",
-    "PR",
-    "PRB",
     "REPUBLICANOS"
    ],
    "eleicoes_tse": [
@@ -2720,7 +2591,7 @@
    "nome": "Charles Fernandes",
    "nome_civil": "Charles Fernandes Silveira Santana",
    "partido": "PSD",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "87.945",
    "pct": "1,06%",
    "posicao": "37º mais votado do BA",
@@ -2730,9 +2601,7 @@
    "profissao": "",
    "cargos": [
     "Prefeito de Guanambi (eleito em 2012)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSDB",
@@ -2811,7 +2680,7 @@
    "nascimento": "25/11/1966",
    "idade_posse": 60,
    "naturalidade": "Ibititá (BA)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheiro",
    "cargos": [
     "Prefeito de Irecê (eleito em 2016)",
     "Prefeito de Irecê (eleito em 2020)"
@@ -2862,17 +2731,7 @@
    "naturalidade": "Itabuna (BA)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (1999–2027)"
    ],
    "partidos": [
     "PFL",
@@ -2975,10 +2834,9 @@
    "profissao": "Economista",
    "cargos": [
     "Vereador de Salvador (eleito em 2004)",
-    "Deputado federal (eleito em 2010)",
+    "Deputado federal (2011–2015)",
     "Governador (eleito em 2014)",
-    "Governador (eleito em 2018)",
-    "Deputado federal (2011–2015)"
+    "Governador (eleito em 2018)"
    ],
    "partidos": [
     "PT"
@@ -3052,11 +2910,10 @@
    "naturalidade": "Rio de Janeiro (RJ)",
    "profissao": "",
    "cargos": [
+    "Deputado federal (1999–2003)",
     "Governador (eleito em 2006)",
     "Governador (eleito em 2010)",
-    "Senador (eleito em 2018)",
-    "Deputado federal (1999–2003)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PT"

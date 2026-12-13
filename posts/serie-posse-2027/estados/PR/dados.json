@@ -17,7 +17,7 @@
    "nascimento": "15/02/1990",
    "idade_posse": 36,
    "naturalidade": "Curitiba (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [],
    "partidos": [
     "NOVO"
@@ -47,7 +47,7 @@
    "nascimento": "08/12/2001",
    "idade_posse": 25,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vereador de Curitiba (eleito em 2024)"
    ],
@@ -89,10 +89,7 @@
    "naturalidade": "Londrina (PR)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSDC",
@@ -157,9 +154,9 @@
    "nascimento": "30/06/2000",
    "idade_posse": 26,
    "naturalidade": "Curitiba (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Deputada estadual (eleitoa em 2022)"
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PT"
@@ -208,7 +205,6 @@
    "cargos": [
     "Prefeito de Apucarana (eleito em 2012)",
     "Prefeito de Apucarana (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -295,14 +291,7 @@
    "cargos": [
     "Prefeito de Cruzeiro do Oeste (eleito em 2004)",
     "Prefeito de Cruzeiro do Oeste (eleito em 2008)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PT"
@@ -387,7 +376,7 @@
    "nome": "Rosangela Moro",
    "nome_civil": "Rosangela Maria Wolff de Quadros Moro",
    "partido": "PL",
-   "situacao": "Novata na Câmara",
+   "situacao": "Reeleita",
    "votos": "146.417",
    "pct": "2,34%",
    "posicao": "7ª mais votada do PR",
@@ -396,7 +385,7 @@
    "naturalidade": "Curitiba (PR)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)"
+    "Deputada federal (eleita em 2022)"
    ],
    "partidos": [
     "UNIÃO",
@@ -446,15 +435,10 @@
    "profissao": "",
    "cargos": [
     "Vereador de Ponta Grossa (eleito em 2012)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
-    "PC do B",
+    "PCdoB",
     "REDE",
     "PSB",
     "PV"
@@ -615,7 +599,6 @@
    "naturalidade": "Cândido Mota (SP)",
    "profissao": "Policial civil",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -663,10 +646,7 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "DEM",
@@ -741,13 +721,10 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
-    "SD",
+    "SOLIDARIEDADE",
     "PSL",
     "UNIÃO",
     "PODE"
@@ -810,10 +787,9 @@
    "nascimento": "01/05/1983",
    "idade_posse": 43,
    "naturalidade": "Curitiba (PR)",
-   "profissao": "Professora/professor de ensino médio",
+   "profissao": "Professora",
    "cargos": [
-    "Vereadora de Curitiba (eleitoa em 2020)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vereadora de Curitiba (eleita em 2020)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -872,7 +848,7 @@
    "nascimento": "25/05/1966",
    "idade_posse": 60,
    "naturalidade": "Paraíso do Norte (PR)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Deputado estadual (eleito em 2014)",
     "Prefeito de Cascavel (eleito em 2016)",
@@ -961,16 +937,7 @@
    "naturalidade": "Maringá (PR)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (1999–2003)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (1999–2011 e 2015–2027)"
    ],
    "partidos": [
     "PP"
@@ -1065,12 +1032,7 @@
    "naturalidade": "Pato Branco (PR)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2015–2019)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada federal (2015–2027)"
    ],
    "partidos": [
     "PV",
@@ -1145,11 +1107,10 @@
    "nascimento": "30/10/1991",
    "idade_posse": 35,
    "naturalidade": "Pato Branco (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1214,12 +1175,7 @@
    "cargos": [
     "Prefeito de Fazenda Rio Grande (eleito em 2004)",
     "Deputado estadual (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PPS",
@@ -1357,7 +1313,6 @@
    "cargos": [
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1418,14 +1373,12 @@
    "nascimento": "22/07/1971",
    "idade_posse": 55,
    "naturalidade": "Londrina (PR)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Vereador de Londrina (eleito em 2004)",
     "Vereador de Londrina (eleito em 2008)",
-    "Deputado federal (eleito em 2014)",
+    "Deputado federal (2015–2019)",
     "Prefeito de Londrina (eleito em 2016)",
-    "Prefeito de Londrina (eleito em 2020)",
-    "Deputado federal (2015–2019)"
+    "Prefeito de Londrina (eleito em 2020)"
    ],
    "partidos": [
     "PSL",
@@ -1561,12 +1514,9 @@
    "nascimento": "01/03/1959",
    "idade_posse": 67,
    "naturalidade": "Francisco Beltrão (PR)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSDB",
@@ -1638,17 +1588,11 @@
    "nascimento": "13/03/1971",
    "idade_posse": 55,
    "naturalidade": "Ivaiporã (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
-    "PMDB",
     "MDB"
    ],
    "eleicoes_tse": [
@@ -1766,11 +1710,10 @@
    "nascimento": "06/06/1962",
    "idade_posse": 64,
    "naturalidade": "Jandaia do Sul (PR)",
-   "profissao": "Professora/professor de ensino médio",
+   "profissao": "Professor de ensino médio",
    "cargos": [
     "Prefeito de Pinhais (eleito em 2008)",
     "Prefeito de Pinhais (eleito em 2012)",
-    "Deputado federal (eleito em 2018)",
     "Deputado federal (2019–2023)"
    ],
    "partidos": [
@@ -1853,14 +1796,14 @@
    "nome": "Newton Bonin",
    "nome_civil": "Newton Bonin",
    "partido": "REPUBLICANOS",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "54.935",
    "pct": "0,88%",
    "posicao": "27º mais votado do PR",
    "nascimento": "29/08/1960",
    "idade_posse": 66,
    "naturalidade": "Curitiba (PR)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Deputado federal (2023–2027)"
    ],
@@ -1915,16 +1858,13 @@
    "nascimento": "26/03/1970",
    "idade_posse": 56,
    "naturalidade": "Londrina (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)"
+    "Deputado federal (2011–2019)"
    ],
    "partidos": [
     "PSDB",
-    "SD",
+    "SOLIDARIEDADE",
     "PSL",
     "PL"
    ],
@@ -1992,12 +1932,12 @@
    "nascimento": "24/04/1962",
    "idade_posse": 64,
    "naturalidade": "São Paulo (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
+    "Deputado federal (2011–2015)",
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
-    "Deputado estadual (eleito em 2022)",
-    "Deputado federal (2011–2015)"
+    "Deputado estadual (eleito em 2022)"
    ],
    "partidos": [
     "PSC",
@@ -2064,12 +2004,10 @@
    "nascimento": "20/04/1981",
    "idade_posse": 45,
    "naturalidade": "Presidente Venceslau (SP)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Redator",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Vice-prefeito de Curitiba (eleito em 2024)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)"
+    "Deputado federal (2015–2023)",
+    "Vice-prefeito de Curitiba (eleito em 2024)"
    ],
    "partidos": [
     "PSC",
@@ -2142,13 +2080,10 @@
    "nascimento": "29/05/1991",
    "idade_posse": 35,
    "naturalidade": "Londrina (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Vereador de Londrina (eleito em 2016)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PRB",
@@ -2212,9 +2147,8 @@
    "nascimento": "15/01/1980",
    "idade_posse": 47,
    "naturalidade": "Pato Branco (PR)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [

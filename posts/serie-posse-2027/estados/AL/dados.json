@@ -17,7 +17,7 @@
    "nascimento": "17/03/2006",
    "idade_posse": 20,
    "naturalidade": "Maceió (AL)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [],
    "partidos": [
     "PP"
@@ -50,7 +50,6 @@
    "profissao": "Servidor público federal",
    "cargos": [
     "Vereador de Maceió (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -105,7 +104,6 @@
    "naturalidade": "Maceió (AL)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -154,7 +152,6 @@
    "naturalidade": "Maceió (AL)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -212,10 +209,7 @@
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMN",
@@ -294,9 +288,8 @@
    "nascimento": "27/10/1984",
    "idade_posse": 42,
    "naturalidade": "Maceió (AL)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -341,16 +334,11 @@
    "nascimento": "28/11/1979",
    "idade_posse": 47,
    "naturalidade": "Maceió (AL)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Prefeito de Coruripe (eleito em 2004)",
     "Prefeito de Coruripe (eleito em 2008)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PMDB",
@@ -433,7 +421,7 @@
    "nascimento": "16/11/1988",
    "idade_posse": 38,
    "naturalidade": "Maceió (AL)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [],
    "partidos": [
     "UNIÃO",
@@ -472,7 +460,7 @@
    "nascimento": "17/10/1960",
    "idade_posse": 66,
    "naturalidade": "Campo Alegre (AL)",
-   "profissao": "Produtora/produtor agropecuário",
+   "profissao": "Produtor agropecuário",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)"
@@ -539,17 +527,10 @@
    "nascimento": "25/06/1969",
    "idade_posse": 57,
    "naturalidade": "Maceió (AL)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PMN",
@@ -634,7 +615,7 @@
    "nascimento": "27/12/1990",
    "idade_posse": 36,
    "naturalidade": "Cuiabá (MT)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresária",
    "cargos": [],
    "partidos": [
     "PSDB"

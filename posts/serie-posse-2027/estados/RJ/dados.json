@@ -10,7 +10,7 @@
    "nome": "Dr. Luizinho",
    "nome_civil": "Luiz Antonio de Souza Teixeira Junior",
    "partido": "PP",
-   "situacao": "Novato na Câmara",
+   "situacao": "Reeleito",
    "votos": "213.904",
    "pct": "2,41%",
    "posicao": "1º mais votado do RJ",
@@ -112,10 +112,7 @@
     "Prefeito de Nova Iguaçu (eleito em 2004)",
     "Prefeito de Nova Iguaçu (eleito em 2008)",
     "Senador (eleito em 2010)",
-    "Vereador de Rio de Janeiro (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2023–2027)"
+    "Vereador de Rio de Janeiro (eleito em 2020)"
    ],
    "partidos": [
     "PT"
@@ -209,7 +206,6 @@
    "profissao": "",
    "cargos": [
     "Vereador de Rio de Janeiro (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -268,17 +264,11 @@
    "cargos": [
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PMDB",
     "PT",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -371,12 +361,11 @@
    "nascimento": "12/04/1967",
    "idade_posse": 59,
    "naturalidade": "Niterói (RJ)",
-   "profissao": "Historiadora/historiador",
+   "profissao": "Historiador",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
     "Deputado federal (2019–2023)"
    ],
    "partidos": [
@@ -467,9 +456,6 @@
    "naturalidade": "Maceió (AL)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -531,7 +517,7 @@
    "nascimento": "05/08/1975",
    "idade_posse": 51,
    "naturalidade": "Recife (PE)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [],
    "partidos": [
     "UNIÃO"
@@ -561,7 +547,7 @@
    "nascimento": "03/05/1984",
    "idade_posse": 42,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Ministra/ministro de estado",
+   "profissao": "Ministra",
    "cargos": [],
    "partidos": [
     "PT"
@@ -593,7 +579,6 @@
    "naturalidade": "Rio de Janeiro (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -639,12 +624,9 @@
    "nascimento": "09/09/1979",
    "idade_posse": 47,
    "naturalidade": "Duque de Caxias (RJ)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "MDB"
@@ -701,14 +683,10 @@
    "naturalidade": "Macaé (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
     "PMDB",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -767,18 +745,10 @@
    "naturalidade": "Duque de Caxias (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PRTB",
-    "SD",
     "SOLIDARIEDADE"
    ],
    "eleicoes_tse": [
@@ -893,9 +863,7 @@
    "naturalidade": "Niterói (RJ)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Niterói (eleitoa em 2016)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vereadora de Niterói (eleita em 2016)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -969,10 +937,10 @@
    "nascimento": "23/08/1980",
    "idade_posse": 46,
    "naturalidade": "Araruama (RJ)",
-   "profissao": "Odontóloga/odontólogo",
+   "profissao": "Odontóloga",
    "cargos": [
-    "Prefeita de Saquarema (eleitoa em 2016)",
-    "Prefeita de Saquarema (eleitoa em 2020)"
+    "Prefeita de Saquarema (eleita em 2016)",
+    "Prefeita de Saquarema (eleita em 2020)"
    ],
    "partidos": [
     "PTN",
@@ -1021,7 +989,6 @@
    "naturalidade": "Rio de Janeiro (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -1076,9 +1043,8 @@
    "nascimento": "16/02/1979",
    "idade_posse": 47,
    "naturalidade": "Vassouras (RJ)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1123,7 +1089,7 @@
    "nascimento": "28/02/2002",
    "idade_posse": 24,
    "naturalidade": "São João de Meriti (RJ)",
-   "profissao": "Historiadora/historiador",
+   "profissao": "Historiadora",
    "cargos": [],
    "partidos": [
     "PL"
@@ -1145,7 +1111,7 @@
    "slug": "elias-jabbour",
    "nome": "Elias Jabbour",
    "nome_civil": "Elias Marco Khalil Jabbour",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Novato na Câmara",
    "votos": "103.219",
    "pct": "1,17%",
@@ -1156,7 +1122,7 @@
    "profissao": "Servidor público estadual",
    "cargos": [],
    "partidos": [
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [],
    "camara_id": null,
@@ -1183,7 +1149,7 @@
    "nascimento": "16/12/1977",
    "idade_posse": 49,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Prefeito de Resende (eleito em 2016)",
     "Prefeito de Resende (eleito em 2020)"
@@ -1226,7 +1192,7 @@
    "nome": "Renan Ferreirinha",
    "nome_civil": "Renan Ferreirinha Carneiro",
    "partido": "PSD",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "93.504",
    "pct": "1,06%",
    "posicao": "22º mais votado do RJ",
@@ -1331,15 +1297,7 @@
    "naturalidade": "Nova Friburgo (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2027)"
    ],
    "partidos": [
     "PSB",
@@ -1429,20 +1387,19 @@
    "nome": "Renato Cozzolino",
    "nome_civil": "Renato Cozzolino Harb",
    "partido": "PP",
-   "situacao": "Volta à Câmara",
+   "situacao": "Novato na Câmara",
    "votos": "84.516",
    "pct": "0,95%",
    "posicao": "25º mais votado do RJ",
    "nascimento": "21/02/1991",
    "idade_posse": 35,
    "naturalidade": "Magé (RJ)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
     "Prefeito de Magé (eleito em 2020)",
-    "Prefeito de Magé (eleito em 2024)",
-    "Deputado federal (2007–2011)"
+    "Prefeito de Magé (eleito em 2024)"
    ],
    "partidos": [
     "PR",
@@ -1486,22 +1443,18 @@
      "local": "Magé"
     }
    ],
-   "camara_id": 74257,
-   "anos_camara": [
-    2007,
-    2008,
-    2009,
-    2010
-   ],
+   "camara_id": null,
+   "anos_camara": [],
    "foto": {
-    "camara": 74257
+    "url": null
    },
    "fontes": [
     "TSE (resultados oficiais e DivulgaCandContas)",
     "Câmara dos Deputados (dados abertos)"
    ],
    "revisar": [
-    "trajetória montada automaticamente (TSE + mandatos)"
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "vínculo com a Câmara removido (nome civil diferente)"
    ]
   },
   {
@@ -1516,14 +1469,12 @@
    "nascimento": "25/08/1974",
    "idade_posse": 52,
    "naturalidade": "Niterói (RJ)",
-   "profissao": "Veterinária/veterinário",
+   "profissao": "Veterinário",
    "cargos": [
-    "Vereador de Maricá (eleito em 2008)",
     "Vereador de Maricá (eleito em 2012)",
-    "Deputado federal (eleito em 2014)",
+    "Deputado federal (2015–2019)",
     "Prefeito de Maricá (eleito em 2016)",
-    "Prefeito de Maricá (eleito em 2020)",
-    "Deputado federal (2015–2019)"
+    "Prefeito de Maricá (eleito em 2020)"
    ],
    "partidos": [
     "PT"
@@ -1604,10 +1555,7 @@
    "naturalidade": "Rio de Janeiro (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada federal (2019–2027)"
    ],
    "partidos": [
     "PSL",
@@ -1731,7 +1679,7 @@
    "nascimento": "13/01/1985",
    "idade_posse": 42,
    "naturalidade": "Campos dos Goytacazes (RJ)",
-   "profissao": "Publicitária/publicitário",
+   "profissao": "Publicitário",
    "cargos": [
     "Deputado federal (eleito em 2018)",
     "Prefeito de Campos dos Goytacazes (eleito em 2024)"
@@ -1848,10 +1796,7 @@
    "naturalidade": "Rio de Janeiro (RJ)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSL",
@@ -1919,7 +1864,6 @@
    "profissao": "",
    "cargos": [
     "Vereador de Niterói (eleito em 2012)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1979,7 +1923,7 @@
    "nascimento": "27/08/1972",
    "idade_posse": 54,
    "naturalidade": "São Gonçalo (RJ)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [],
    "partidos": [
     "PSD"
@@ -2001,7 +1945,7 @@
    "slug": "jandira-feghali",
    "nome": "Jandira Feghali",
    "nome_civil": "Jandira Feghali",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Reeleita",
    "votos": "74.409",
    "pct": "0,84%",
@@ -2009,22 +1953,12 @@
    "nascimento": "17/05/1957",
    "idade_posse": 69,
    "naturalidade": "Curitiba (PR)",
-   "profissao": "Médica/médico",
+   "profissao": "Médica",
    "cargos": [
-    "Deputada federal (eleitoa em 2010)",
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (1999–2003)",
-    "Deputada federal (2003–2007)",
-    "Deputada federal (2011–2015)",
-    "Deputada federal (2015–2019)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada federal (1999–2007 e 2011–2027)"
    ],
    "partidos": [
-    "PC do B",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -2168,14 +2102,14 @@
    "nome": "Luis Carlos Gomes",
    "nome_civil": "Luis Carlos Gomes da Silva",
    "partido": "REPUBLICANOS",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "70.331",
    "pct": "0,79%",
    "posicao": "36º mais votado do RJ",
    "nascimento": "05/05/1966",
    "idade_posse": 60,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Locutora/locutor e comentarista de rádio e televisão e radialista",
+   "profissao": "Locutor e comentarista de rádio e televisão e radialista",
    "cargos": [
     "Deputado federal (2023–2027)"
    ],
@@ -2221,16 +2155,14 @@
    "nascimento": "28/01/1978",
    "idade_posse": 49,
    "naturalidade": "Duque de Caxias (RJ)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Vereador de Duque de Caxias (eleito em 2012)",
     "Vereador de Duque de Caxias (eleito em 2016)",
     "Vereador de Duque de Caxias (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
-    "PSDC",
     "DC",
     "AVANTE",
     "PDT"
@@ -2309,7 +2241,7 @@
    "nascimento": "24/09/1998",
    "idade_posse": 28,
    "naturalidade": "Niterói (RJ)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vice-prefeito de Maricá (eleito em 2020)"
    ],
@@ -2477,7 +2409,7 @@
    "nascimento": "28/03/1970",
    "idade_posse": 56,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Vendedora/vendedor de comércio varejista e atacadista",
+   "profissao": "Vendedor de comércio varejista e atacadista",
    "cargos": [
     "Prefeito de Mesquita (eleito em 2016)",
     "Prefeito de Mesquita (eleito em 2020)"
@@ -2526,15 +2458,12 @@
    "nascimento": "23/10/1976",
    "idade_posse": 50,
    "naturalidade": "Nova Iguaçu (RJ)",
-   "profissao": "Estudante, bolsista, estagiária/estagiário e assemelhados",
+   "profissao": "Estagiário e assemelhados",
    "cargos": [
     "Vereador de Nova Iguaçu (eleito em 2012)",
     "Vereador de Nova Iguaçu (eleito em 2016)",
-    "Deputado federal (eleito em 2018)",
-    "Vice-prefeito de Nova Iguaçu (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)",
+    "Vice-prefeito de Nova Iguaçu (eleito em 2020)"
    ],
    "partidos": [
     "PR",
@@ -2621,10 +2550,9 @@
    "nascimento": "03/11/1984",
    "idade_posse": 42,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
     "Vereador de Rio de Janeiro (eleito em 2012)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -2715,12 +2643,9 @@
    "naturalidade": "Muriaé (MG)",
    "profissao": "",
    "cargos": [
-    "Vereador de São João de Meriti (eleito em 2004)",
-    "Vereador de São João de Meriti (eleito em 2008)",
     "Vereador de São João de Meriti (eleito em 2012)",
     "Vereador de São João de Meriti (eleito em 2016)",
     "Vereador de São João de Meriti (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -2826,9 +2751,9 @@
    "nascimento": "25/03/1983",
    "idade_posse": 43,
    "naturalidade": "Rio de Janeiro (RJ)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Jornalista e redatora",
    "cargos": [
-    "Vereadora de Rio de Janeiro (eleitoa em 2024)"
+    "Vereadora de Rio de Janeiro (eleita em 2024)"
    ],
    "partidos": [
     "PSDB"
@@ -2870,8 +2795,7 @@
    "naturalidade": "Rio de Janeiro (RJ)",
    "profissao": "",
    "cargos": [
-    "1º suplente (eleito em 2018)",
-    "Senador (mandato atual)"
+    "1º suplente (eleito em 2018)"
    ],
    "partidos": [
     "PSD",
@@ -2923,10 +2847,7 @@
    "profissao": "",
    "cargos": [
     "Vereador de Niterói (eleito em 2016)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSC",

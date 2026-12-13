@@ -17,14 +17,11 @@
    "nascimento": "01/11/1979",
    "idade_posse": 47,
    "naturalidade": "São Luís (MA)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [
     "Vereador de São Luís (eleito em 2012)",
     "Vereador de São Luís (eleito em 2016)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PTB",
@@ -94,12 +91,12 @@
    "nascimento": "18/06/1968",
    "idade_posse": 58,
    "naturalidade": "São Luís (MA)",
-   "profissao": "Enfermeira/enfermeiro",
+   "profissao": "Enfermeira",
    "cargos": [
-    "Vereadora de Urbano Santos (eleitoa em 2004)",
-    "Prefeita de Urbano Santos (eleitoa em 2012)",
-    "Prefeita de Urbano Santos (eleitoa em 2016)",
-    "Deputada estadual (eleitoa em 2022)"
+    "Vereadora de Urbano Santos (eleita em 2004)",
+    "Prefeita de Urbano Santos (eleita em 2012)",
+    "Prefeita de Urbano Santos (eleita em 2016)",
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PTB",
@@ -169,7 +166,7 @@
    "nascimento": "24/11/1987",
    "idade_posse": 39,
    "naturalidade": "São Luís (MA)",
-   "profissao": "Contadora/contador",
+   "profissao": "Contador",
    "cargos": [],
    "partidos": [
     "MDB"
@@ -199,9 +196,9 @@
    "nascimento": "18/09/1986",
    "idade_posse": 40,
    "naturalidade": "Várzea Alegre (CE)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Deputada estadual (eleitoa em 2022)"
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PL"
@@ -253,7 +250,6 @@
     "Vereador de São Luís (eleito em 2024)"
    ],
    "partidos": [
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -304,9 +300,8 @@
    "nascimento": "25/12/1998",
    "idade_posse": 28,
    "naturalidade": "Caxias (MA)",
-   "profissao": "Estudante, bolsista, estagiária/estagiário e assemelhados",
+   "profissao": "Estudante, bolsista, estagiária",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -351,7 +346,7 @@
    "nascimento": "27/06/1982",
    "idade_posse": 44,
    "naturalidade": "Teresina (PI)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [],
    "partidos": [
     "MDB"
@@ -381,7 +376,7 @@
    "nascimento": "22/09/1974",
    "idade_posse": 52,
    "naturalidade": "Bodocó (PE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vice-prefeito de Igarapé Grande (eleito em 2012)",
     "Prefeito de Igarapé Grande (eleito em 2016)",
@@ -437,14 +432,9 @@
    "nascimento": "06/11/1984",
    "idade_posse": 42,
    "naturalidade": "São Luís (MA)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PRP",
@@ -506,7 +496,7 @@
    "nome": "Hildo Rocha",
    "nome_civil": "Hildo Augusto da Rocha Neto",
    "partido": "MDB",
-   "situacao": "Reeleito",
+   "situacao": "Era suplente; agora eleito",
    "votos": "115.172",
    "pct": "2,90%",
    "posicao": "10º mais votado do MA",
@@ -515,14 +505,9 @@
    "naturalidade": "São Luís (MA)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
-    "PMDB",
     "MDB"
    ],
    "eleicoes_tse": [
@@ -587,14 +572,14 @@
    "nome": "Mariana Carvalho",
    "nome_civil": "Tacilla Mariana Carvalho Silva",
    "partido": "PL",
-   "situacao": "Reeleita",
+   "situacao": "Era suplente; agora eleita",
    "votos": "113.228",
    "pct": "2,85%",
    "posicao": "11ª mais votada do MA",
    "nascimento": "02/07/1994",
    "idade_posse": 32,
    "naturalidade": "Imperatriz (MA)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
     "Deputada federal (2023–2027)"
    ],
@@ -664,18 +649,14 @@
    "nascimento": "18/10/1978",
    "idade_posse": 48,
    "naturalidade": "São Luís (MA)",
-   "profissao": "Contadora/contador",
+   "profissao": "Contador",
    "cargos": [
     "Prefeito de Miranda do Norte (eleito em 2008)",
     "Prefeito de Miranda do Norte (eleito em 2012)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PTB",
-    "PR",
     "PL",
     "MDB"
    ],
@@ -743,12 +724,9 @@
    "nascimento": "25/04/1992",
    "idade_posse": 34,
    "naturalidade": "Itapecuru Mirim (MA)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PATRIOTA",
@@ -814,16 +792,11 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PRTB",
-    "PC do B",
+    "PCdoB",
     "PT"
    ],
    "eleicoes_tse": [
@@ -909,11 +882,9 @@
    "nascimento": "29/11/1983",
    "idade_posse": 43,
    "naturalidade": "Jacundá (PA)",
-   "profissao": "Produtora/produtor agropecuário",
+   "profissao": "Produtor agropecuário",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PROS",
@@ -987,12 +958,7 @@
    "naturalidade": "Belo Horizonte (MG)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PSDC",
@@ -1062,14 +1028,14 @@
    "nascimento": "20/03/1978",
    "idade_posse": 48,
    "naturalidade": "São Luís (MA)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Prefeito de Senador Alexandre Costa (eleito em 2016)",
     "Prefeito de Senador Alexandre Costa (eleito em 2020)"
    ],
    "partidos": [
     "PPS",
-    "PC do B",
+    "PCdoB",
     "PL"
    ],
    "eleicoes_tse": [
@@ -1118,7 +1084,7 @@
    "slug": "marcio-jerry",
    "nome": "Márcio Jerry",
    "nome_civil": "Marcio Jerry Saraiva Barroso",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Reeleito",
    "votos": "54.953",
    "pct": "1,38%",
@@ -1128,15 +1094,11 @@
    "naturalidade": "Colinas (MA)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PT",
-    "PC do B",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -1191,14 +1153,14 @@
    "nome": "Fufuca",
    "nome_civil": "Andre Luiz Carvalho Ribeiro",
    "partido": "PP",
-   "situacao": "Estreia no Congresso",
+   "situacao": "Volta ao Congresso",
    "votos": "1.530.187",
    "pct": "21,43%",
    "posicao": "1º mais votado ao Senado no MA",
    "nascimento": "27/08/1989",
    "idade_posse": 37,
    "naturalidade": "Santa Inês (MA)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Deputado estadual (eleito em 2010)",
     "Deputado federal (eleito em 2014)",
@@ -1264,7 +1226,7 @@
    "nascimento": "30/07/1978",
    "idade_posse": 48,
    "naturalidade": "Marcos Parente (PI)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Prefeito de São Pedro dos Crentes (eleito em 2016)",
     "Prefeito de São Pedro dos Crentes (eleito em 2020)"

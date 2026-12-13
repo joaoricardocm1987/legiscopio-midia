@@ -17,17 +17,11 @@
    "nascimento": "23/07/1969",
    "idade_posse": 57,
    "naturalidade": "Rondonópolis (MT)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheiro",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
-    "PMDB",
     "MDB",
     "PL"
    ],
@@ -92,12 +86,9 @@
    "nascimento": "23/06/1959",
    "idade_posse": 67,
    "naturalidade": "Tefé (AM)",
-   "profissao": "Membra/membro das forças armadas",
+   "profissao": "Membro das forças armadas",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMDB",
@@ -164,11 +155,9 @@
    "profissao": "Policial civil",
    "cargos": [
     "Prefeito de Ariquemes (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
-    "PMDB",
     "MDB",
     "UNIÃO"
    ],
@@ -225,7 +214,7 @@
    "nascimento": "21/12/1989",
    "idade_posse": 37,
    "naturalidade": "Cacoal (RO)",
-   "profissao": "Enfermeira/enfermeiro",
+   "profissao": "Enfermeira",
    "cargos": [],
    "partidos": [
     "PSD"
@@ -263,9 +252,9 @@
    "nascimento": "11/09/1990",
    "idade_posse": 36,
    "naturalidade": "Cacoal (RO)",
-   "profissao": "Dona/dono de casa",
+   "profissao": "Dona",
    "cargos": [
-    "Vereadora de Porto Velho (eleitoa em 2024)"
+    "Vereadora de Porto Velho (eleita em 2024)"
    ],
    "partidos": [
     "PL"
@@ -312,8 +301,7 @@
    "naturalidade": "Porto Velho (RO)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Porto Velho (eleitoa em 2016)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vereadora de Porto Velho (eleita em 2016)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -382,11 +370,10 @@
    "nascimento": "25/06/1988",
    "idade_posse": 38,
    "naturalidade": "Porto Velho (RO)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Vereador de Porto Velho (eleito em 2016)",
     "Vice-prefeito de Porto Velho (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -453,7 +440,7 @@
    "nascimento": "05/10/1979",
    "idade_posse": 47,
    "naturalidade": "São José dos Campos (SP)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Vereador de Porto Velho (eleito em 2008)"
    ],
@@ -503,9 +490,8 @@
    "nascimento": "04/10/1979",
    "idade_posse": 47,
    "naturalidade": "Ceres (GO)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -551,7 +537,7 @@
    "nascimento": "13/04/1983",
    "idade_posse": 43,
    "naturalidade": "Paragominas (PA)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [],
    "partidos": [
     "PL"

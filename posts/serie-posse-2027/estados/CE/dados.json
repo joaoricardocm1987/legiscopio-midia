@@ -20,7 +20,6 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -81,7 +80,7 @@
    "nascimento": "09/01/1996",
    "idade_posse": 31,
    "naturalidade": "Camocim (CE)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheira",
    "cargos": [],
    "partidos": [
     "PT",
@@ -120,9 +119,8 @@
    "nascimento": "31/05/1988",
    "idade_posse": 38,
    "naturalidade": "Juazeiro do Norte (CE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -168,10 +166,10 @@
    "nascimento": "14/10/1985",
    "idade_posse": 41,
    "naturalidade": "Fortaleza (CE)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Prefeita de Nova Russas (eleitoa em 2020)",
-    "Prefeita de Nova Russas (eleitoa em 2024)"
+    "Prefeita de Nova Russas (eleita em 2020)",
+    "Prefeita de Nova Russas (eleita em 2024)"
    ],
    "partidos": [
     "PL",
@@ -217,16 +215,9 @@
    "nascimento": "29/04/1988",
    "idade_posse": 38,
    "naturalidade": "Fortaleza (CE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PSB",
@@ -305,15 +296,12 @@
    "nascimento": "15/02/1970",
    "idade_posse": 56,
    "naturalidade": "Itarema (CE)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Prefeito de Itarema (eleito em 2004)",
     "Prefeito de Itarema (eleito em 2008)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMDB",
@@ -394,16 +382,10 @@
    "naturalidade": "Sobral (CE)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PPS",
-    "PMDB",
     "MDB",
     "UNIÃO"
    ],
@@ -539,12 +521,9 @@
    "nascimento": "23/09/1968",
    "idade_posse": 58,
    "naturalidade": "Crato (CE)",
-   "profissao": "Engenheira/engenheiro",
+   "profissao": "Engenheiro",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PDT",
@@ -600,7 +579,7 @@
    "nascimento": "03/03/1956",
    "idade_posse": 70,
    "naturalidade": "Aurora (CE)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Prefeito de Eusébio (eleito em 2004)",
     "Prefeito de Eusébio (eleito em 2008)",
@@ -667,9 +646,8 @@
    "nascimento": "10/09/1998",
    "idade_posse": 28,
    "naturalidade": "Castanhal (PA)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -714,12 +692,11 @@
    "nascimento": "08/06/1966",
    "idade_posse": 60,
    "naturalidade": "Fortaleza (CE)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administradora",
    "cargos": [
-    "Deputada estadual (eleitoa em 2010)",
-    "Deputada estadual (eleitoa em 2014)",
-    "Deputada estadual (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
+    "Deputada estadual (eleita em 2010)",
+    "Deputada estadual (eleita em 2014)",
+    "Deputada estadual (eleita em 2018)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -798,14 +775,11 @@
    "profissao": "",
    "cargos": [
     "Vereador de Fortaleza (eleito em 2016)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PV",
-    "SD",
+    "SOLIDARIEDADE",
     "PV",
     "PSD"
    ],
@@ -888,15 +862,9 @@
    "nascimento": "01/09/1958",
    "idade_posse": 68,
    "naturalidade": "Fortaleza (CE)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PMDB",
@@ -976,7 +944,7 @@
    "nascimento": "12/09/1966",
    "idade_posse": 60,
    "naturalidade": "Tamboril (CE)",
-   "profissao": "Agricultora/agricultor",
+   "profissao": "Agricultor",
    "cargos": [],
    "partidos": [
     "PT"
@@ -1021,9 +989,9 @@
    "nascimento": "30/05/1979",
    "idade_posse": 47,
    "naturalidade": "Fortaleza (CE)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administradora",
    "cargos": [
-    "Deputada estadual (eleitoa em 2018)"
+    "Deputada estadual (eleita em 2018)"
    ],
    "partidos": [
     "PSD",
@@ -1079,10 +1047,7 @@
    "profissao": "",
    "cargos": [
     "Prefeito de Massapê (eleito em 2012)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSB",
@@ -1153,7 +1118,7 @@
    "nascimento": "09/09/1971",
    "idade_posse": 55,
    "naturalidade": "Novo Oriente (CE)",
-   "profissao": "Produtora/produtor agropecuário",
+   "profissao": "Produtor agropecuário",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
     "Prefeito de Novo Oriente (eleito em 2020)"
@@ -1232,7 +1197,7 @@
    "nascimento": "09/03/1987",
    "idade_posse": 39,
    "naturalidade": "Sobral (CE)",
-   "profissao": "Psicóloga/psicólogo",
+   "profissao": "Psicóloga",
    "cargos": [],
    "partidos": [
     "PT"
@@ -1262,16 +1227,12 @@
    "nascimento": "03/05/1961",
    "idade_posse": 65,
    "naturalidade": "Camocim (CE)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMDB",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -1345,7 +1306,7 @@
    "nascimento": "11/08/1973",
    "idade_posse": 53,
    "naturalidade": "Itarema (CE)",
-   "profissao": "Administradora/administrador",
+   "profissao": "Administrador",
    "cargos": [
     "Vereador de Fortaleza (eleito em 2016)",
     "Vereador de Fortaleza (eleito em 2020)",
@@ -1460,8 +1421,7 @@
    "cargos": [
     "Governador (eleito em 2006)",
     "Governador (eleito em 2010)",
-    "Senador (eleito em 2018)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PSB",
@@ -1520,14 +1480,9 @@
    "naturalidade": "Fortaleza (CE)",
    "profissao": "",
    "cargos": [
-    "Prefeita de Fortaleza (eleitoa em 2004)",
-    "Prefeita de Fortaleza (eleitoa em 2008)",
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2015–2019)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Prefeita de Fortaleza (eleita em 2004)",
+    "Prefeita de Fortaleza (eleita em 2008)",
+    "Deputada federal (2015–2027)"
    ],
    "partidos": [
     "PT",

@@ -19,8 +19,7 @@
    "naturalidade": "Campo Grande (MS)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Campo Grande (eleitoa em 2020)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vereadora de Campo Grande (eleita em 2020)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -80,9 +79,8 @@
    "nascimento": "19/01/1981",
    "idade_posse": 46,
    "naturalidade": "Dourados (MS)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -127,12 +125,11 @@
    "nascimento": "20/02/1978",
    "idade_posse": 48,
    "naturalidade": "Fátima do Sul (MS)",
-   "profissao": "Professora/professor de ensino médio",
+   "profissao": "Professora",
    "cargos": [
-    "Vereadora de Campo Grande (eleitoa em 2008)",
-    "Vereadora de Campo Grande (eleitoa em 2012)",
-    "Vice-governadora (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
+    "Vereadora de Campo Grande (eleita em 2008)",
+    "Vereadora de Campo Grande (eleita em 2012)",
+    "Vice-governadora (eleita em 2014)",
     "Deputada federal (2019–2023)"
    ],
    "partidos": [
@@ -220,15 +217,15 @@
    "nascimento": "28/09/1964",
    "idade_posse": 62,
    "naturalidade": "Umuarama (PR)",
-   "profissao": "Odontóloga/odontólogo",
+   "profissao": "Odontóloga",
    "cargos": [
-    "Prefeita de Eldorado (eleitoa em 2004)",
-    "Deputada estadual (eleitoa em 2014)",
-    "Deputada estadual (eleitoa em 2022)"
+    "Prefeita de Eldorado (eleita em 2004)",
+    "Deputada estadual (eleita em 2014)",
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PDT",
-    "PT do B",
+    "AVANTE",
     "PSDB",
     "PL"
    ],
@@ -296,7 +293,6 @@
    "profissao": "Pecuarista",
    "cargos": [
     "1º suplente (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -354,10 +350,7 @@
     "Prefeito de Terenos (eleito em 2004)",
     "Prefeito de Terenos (eleito em 2008)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PMDB",
@@ -446,7 +439,7 @@
    "naturalidade": "Dourados (MS)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Dourados (eleitoa em 2024)"
+    "Vereadora de Dourados (eleita em 2024)"
    ],
    "partidos": [
     "PODE",
@@ -493,16 +486,9 @@
    "nascimento": "21/07/1955",
    "idade_posse": 71,
    "naturalidade": "São José do Rio Preto (SP)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogado",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2007–2011 e 2015–2027)"
    ],
    "partidos": [
     "PDT",
@@ -611,13 +597,12 @@
    "nascimento": "13/05/1963",
    "idade_posse": 63,
    "naturalidade": "Campo Grande (MS)",
-   "profissao": "Produtora/produtor agropecuário",
+   "profissao": "Produtor agropecuário",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
+    "Deputado federal (2011–2015)",
     "Governador (eleito em 2014)",
-    "Governador (eleito em 2018)",
-    "Deputado federal (2011–2015)"
+    "Governador (eleito em 2018)"
    ],
    "partidos": [
     "PSDB",
@@ -690,7 +675,7 @@
    "nascimento": "25/12/1983",
    "idade_posse": 43,
    "naturalidade": "Campinas (SP)",
-   "profissao": "Membra/membro das forças armadas",
+   "profissao": "Membro das forças armadas",
    "cargos": [
     "Deputado estadual (eleito em 2018)"
    ],

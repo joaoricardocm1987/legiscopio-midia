@@ -19,16 +19,13 @@
    "naturalidade": "Goiânia (GO)",
    "profissao": "",
    "cargos": [
-    "Vereador de Goiânia (eleito em 2004)",
-    "Vereador de Goiânia (eleito em 2008)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
     "Deputado estadual (eleito em 2022)"
    ],
    "partidos": [
-    "PT do B",
-    "PMDB",
+    "AVANTE",
     "MDB",
     "UNIÃO"
    ],
@@ -101,11 +98,10 @@
    "nascimento": "17/03/1973",
    "idade_posse": 53,
    "naturalidade": "Itapuranga (GO)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Deputada estadual (eleitoa em 2014)",
-    "Deputada estadual (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
+    "Deputada estadual (eleita em 2014)",
+    "Deputada estadual (eleita em 2018)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -238,17 +234,10 @@
    "nascimento": "26/04/1969",
    "idade_posse": 57,
    "naturalidade": "Belo Horizonte (MG)",
-   "profissao": "Professora/professor de ensino superior",
+   "profissao": "Professora",
    "cargos": [
-    "Deputada estadual (eleitoa em 2006)",
-    "Deputada federal (eleitoa em 2010)",
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2011–2015)",
-    "Deputada federal (2015–2019)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada estadual (eleita em 2006)",
+    "Deputada federal (2011–2027)"
    ],
    "partidos": [
     "PSDB",
@@ -341,21 +330,14 @@
    "nascimento": "26/10/1948",
    "idade_posse": 78,
    "naturalidade": "Limeira (SP)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresária",
    "cargos": [
-    "Prefeita de Caldas Novas (eleitoa em 2004)",
-    "Vereadora de Caldas Novas (eleitoa em 2008)",
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2011–2015)",
-    "Deputada federal (2015–2019)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Prefeita de Caldas Novas (eleita em 2004)",
+    "Vereadora de Caldas Novas (eleita em 2008)",
+    "Deputada federal (2011–2027)"
    ],
    "partidos": [
     "PTB",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -444,7 +426,7 @@
    "nascimento": "18/03/1989",
    "idade_posse": 37,
    "naturalidade": "Rio Verde (GO)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Deputado estadual (eleito em 2022)"
    ],
@@ -487,10 +469,7 @@
    "naturalidade": "Goiânia (GO)",
    "profissao": "Servidor público federal",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PP"
@@ -545,11 +524,10 @@
    "nascimento": "02/07/1968",
    "idade_posse": 58,
    "naturalidade": "Uberlândia (MG)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Prefeito de Bom Jesus de Goiás (eleito em 2012)",
     "Prefeito de Bom Jesus de Goiás (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -628,10 +606,7 @@
    "cargos": [
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PTB",
@@ -779,16 +754,11 @@
    "nascimento": "19/09/1959",
    "idade_posse": 67,
    "naturalidade": "Luziânia (GO)",
-   "profissao": "Médica/médico",
+   "profissao": "Médico",
    "cargos": [
     "Prefeito de Luziânia (eleito em 2004)",
     "Prefeito de Luziânia (eleito em 2008)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2027)"
    ],
    "partidos": [
     "PSDB",
@@ -871,9 +841,8 @@
    "naturalidade": "Salvador (BA)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Vereador de Goiânia (eleito em 2024)",
-    "Deputado federal (2019–2023)"
+    "Deputado federal (2019–2023)",
+    "Vereador de Goiânia (eleito em 2024)"
    ],
    "partidos": [
     "PSL",
@@ -935,17 +904,7 @@
    "naturalidade": "Goianésia (GO)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2003–2007)",
-    "Deputado federal (2007–2011)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2003–2027)"
    ],
    "partidos": [
     "PT"
@@ -1045,12 +1004,9 @@
    "nascimento": "22/12/1973",
    "idade_posse": 53,
    "naturalidade": "Goiânia (GO)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PSC",
@@ -1106,11 +1062,10 @@
    "nascimento": "25/06/1990",
    "idade_posse": 36,
    "naturalidade": "Rio Verde (GO)",
-   "profissao": "Agricultora/agricultor",
+   "profissao": "Agricultora",
    "cargos": [
-    "Vereadora de Rio Verde (eleitoa em 2016)",
-    "Vereadora de Rio Verde (eleitoa em 2020)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vereadora de Rio Verde (eleita em 2016)",
+    "Vereadora de Rio Verde (eleita em 2020)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -1171,9 +1126,8 @@
    "nascimento": "08/11/1980",
    "idade_posse": 46,
    "naturalidade": "Goiânia (GO)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Jornalista e redatora",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -1218,12 +1172,11 @@
    "nascimento": "11/09/1982",
    "idade_posse": 44,
    "naturalidade": "Goiânia (GO)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Redator",
    "cargos": [
     "Vereador de Goiânia (eleito em 2004)",
     "Deputado estadual (eleito em 2006)",
     "Deputado estadual (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
     "Deputado federal (2015–2019)"
    ],
    "partidos": [
@@ -1306,9 +1259,8 @@
    "nascimento": "13/04/1981",
    "idade_posse": 45,
    "naturalidade": "Goiânia (GO)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -1361,7 +1313,7 @@
    "nascimento": "30/04/1959",
    "idade_posse": 67,
    "naturalidade": "Feira de Santana (BA)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [],
    "partidos": [
     "UNIÃO"

@@ -17,9 +17,8 @@
    "nascimento": "20/03/1985",
    "idade_posse": 41,
    "naturalidade": "Criciúma (SC)",
-   "profissao": "Advogada/advogado",
+   "profissao": "Advogada",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -73,10 +72,9 @@
    "naturalidade": "Curitiba (PR)",
    "profissao": "",
    "cargos": [
-    "Deputada estadual (eleitoa em 2006)",
-    "Deputada estadual (eleitoa em 2010)",
-    "Deputada estadual (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2022)",
+    "Deputada estadual (eleita em 2006)",
+    "Deputada estadual (eleita em 2010)",
+    "Deputada estadual (eleita em 2014)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -171,17 +169,10 @@
    "nascimento": "10/03/1963",
    "idade_posse": 63,
    "naturalidade": "Descanso (SC)",
-   "profissao": "Professora/professor de ensino superior",
+   "profissao": "Professor de ensino superior",
    "cargos": [
     "Deputado estadual (eleito em 2006)",
-    "Deputado federal (eleito em 2010)",
-    "Deputado federal (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2011–2015)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2011–2027)"
    ],
    "partidos": [
     "PT"
@@ -384,9 +375,8 @@
    "nascimento": "06/06/1987",
    "idade_posse": 39,
    "naturalidade": "Petrolândia (SC)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Redator",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -433,10 +423,7 @@
    "naturalidade": "Rio do Sul (SC)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "NOVO"
@@ -484,7 +471,7 @@
    "slug": "giovana-mondardo",
    "nome": "Giovana Mondardo",
    "nome_civil": "Giovana Vito Mondardo",
-   "partido": "PCDOB",
+   "partido": "PCdoB",
    "situacao": "Novata na Câmara",
    "votos": "114.792",
    "pct": "2,69%",
@@ -492,14 +479,13 @@
    "nascimento": "01/02/1993",
    "idade_posse": 34,
    "naturalidade": "Criciúma (SC)",
-   "profissao": "Odontóloga/odontólogo",
+   "profissao": "Odontóloga",
    "cargos": [
-    "Vereadora de Criciúma (eleitoa em 2020)",
-    "Vereadora de Criciúma (eleitoa em 2024)"
+    "Vereadora de Criciúma (eleita em 2020)",
+    "Vereadora de Criciúma (eleita em 2024)"
    ],
    "partidos": [
-    "PC do B",
-    "PCDOB"
+    "PCdoB"
    ],
    "eleicoes_tse": [
     {
@@ -607,8 +593,7 @@
    "naturalidade": "Maravilha (SC)",
    "profissao": "",
    "cargos": [
-    "Vice-governadora (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
+    "Vice-governadora (eleita em 2018)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -662,9 +647,8 @@
    "nascimento": "13/09/1960",
    "idade_posse": 66,
    "naturalidade": "Sombrio (SC)",
-   "profissao": "Agrônoma/agrônomo",
+   "profissao": "Agrônomo",
    "cargos": [
-    "Prefeito de Sombrio (eleito em 2004)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
     "Deputado estadual (eleito em 2018)",
@@ -736,11 +720,10 @@
    "naturalidade": "Florianópolis (SC)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Bombinhas (eleitoa em 2004)",
-    "Prefeita de Bombinhas (eleitoa em 2012)",
-    "Prefeita de Bombinhas (eleitoa em 2016)",
-    "Deputada estadual (eleitoa em 2018)",
-    "Deputada estadual (eleitoa em 2022)"
+    "Prefeita de Bombinhas (eleita em 2012)",
+    "Prefeita de Bombinhas (eleita em 2016)",
+    "Deputada estadual (eleita em 2018)",
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PDT",
@@ -817,7 +800,6 @@
    "naturalidade": "São Paulo (SP)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -863,13 +845,10 @@
    "nascimento": "28/09/1977",
    "idade_posse": 49,
    "naturalidade": "Criciúma (SC)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PPS",
@@ -944,10 +923,7 @@
    "cargos": [
     "Vereador de Criciúma (eleito em 2012)",
     "Vereador de Criciúma (eleito em 2016)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PP",
@@ -1012,7 +988,7 @@
    "nome": "Geovania de Sá",
    "nome_civil": "Geovania de Sá",
    "partido": "REPUBLICANOS",
-   "situacao": "Reeleita",
+   "situacao": "Era suplente; agora eleita",
    "votos": "74.603",
    "pct": "1,75%",
    "posicao": "16ª mais votada do SC",
@@ -1021,12 +997,8 @@
    "naturalidade": "Criciúma (SC)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Criciúma (eleitoa em 2012)",
-    "Deputada federal (eleitoa em 2014)",
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (2015–2019)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Vereadora de Criciúma (eleita em 2012)",
+    "Deputada federal (2015–2027)"
    ],
    "partidos": [
     "PSDB",
@@ -1105,10 +1077,7 @@
    "naturalidade": "Chapecó (SC)",
    "profissao": "",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
-    "Deputada federal (eleitoa em 2022)",
-    "Deputada federal (2019–2023)",
-    "Deputada federal (2023–2027)"
+    "Deputada federal (2019–2027)"
    ],
    "partidos": [
     "PP",
@@ -1175,8 +1144,6 @@
    "naturalidade": "Resende (RJ)",
    "profissao": "Outros",
    "cargos": [
-    "Vereador de Rio de Janeiro (eleito em 2004)",
-    "Vereador de Rio de Janeiro (eleito em 2008)",
     "Vereador de Rio de Janeiro (eleito em 2012)",
     "Vereador de Rio de Janeiro (eleito em 2016)",
     "Vereador de Rio de Janeiro (eleito em 2020)",

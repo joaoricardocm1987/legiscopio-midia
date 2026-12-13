@@ -79,10 +79,7 @@
     "Prefeito de Maués (eleito em 2004)",
     "Deputado estadual (eleito em 2010)",
     "Deputado estadual (eleito em 2014)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PPS",
@@ -173,7 +170,6 @@
    "profissao": "",
    "cargos": [
     "Prefeito de Coari (eleito em 2016)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -238,7 +234,6 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -295,7 +290,6 @@
    "profissao": "",
    "cargos": [
     "Vereador de Manaus (eleito em 2020)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -360,7 +354,6 @@
    "profissao": "",
    "cargos": [
     "Deputado estadual (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -417,9 +410,9 @@
    "naturalidade": "Manaus (AM)",
    "profissao": "",
    "cargos": [
-    "Vereadora de Manaus (eleitoa em 2016)",
-    "Deputada estadual (eleitoa em 2018)",
-    "Deputada estadual (eleitoa em 2022)"
+    "Vereadora de Manaus (eleita em 2016)",
+    "Deputada estadual (eleita em 2018)",
+    "Deputada estadual (eleita em 2022)"
    ],
    "partidos": [
     "PR",
@@ -473,15 +466,12 @@
    "nascimento": "05/05/1952",
    "idade_posse": 74,
    "naturalidade": "Martins (RN)",
-   "profissao": "Aposentada/aposentado (exceto servidor público/servidora pública)",
+   "profissao": "Servidora pública)",
    "cargos": [
     "Senador (eleito em 2006)",
-    "Deputado federal (eleito em 2014)",
     "Deputado federal (2015–2019)"
    ],
    "partidos": [
-    "PL",
-    "PR",
     "PL"
    ],
    "eleicoes_tse": [
@@ -564,11 +554,9 @@
    "cargos": [
     "Governador (eleito em 2006)",
     "Senador (eleito em 2010)",
-    "Senador (eleito em 2018)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
-    "PMDB",
     "MDB"
    ],
    "eleicoes_tse": [
@@ -642,13 +630,12 @@
    "nascimento": "31/01/1955",
    "idade_posse": 72,
    "naturalidade": "Eirunepé (AM)",
-   "profissao": "Jornalista e redatora/redator",
+   "profissao": "Redator",
    "cargos": [
+    "Deputado federal (2011–2015)",
     "Vereador de Manaus (eleito em 2012)",
     "Vereador de Manaus (eleito em 2016)",
-    "Senador (eleito em 2018)",
-    "Deputado federal (2011–2015)",
-    "Senador (mandato atual)"
+    "Senador (eleito em 2018)"
    ],
    "partidos": [
     "PV",

@@ -19,7 +19,6 @@
    "naturalidade": "Cuiabá (MT)",
    "profissao": "Policial militar",
    "cargos": [
-    "Deputada federal (eleitoa em 2022)",
     "Deputada federal (2023–2027)"
    ],
    "partidos": [
@@ -72,9 +71,8 @@
    "nascimento": "08/08/1963",
    "idade_posse": 63,
    "naturalidade": "Amargosa (BA)",
-   "profissao": "Professora/professor de ensino superior",
+   "profissao": "Professora",
    "cargos": [
-    "Deputada federal (eleitoa em 2018)",
     "Deputada federal (2019–2023)"
    ],
    "partidos": [
@@ -128,11 +126,8 @@
    "naturalidade": "Brasília (DF)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2014)",
-    "1º suplente (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2015–2019)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2015–2019 e 2023–2027)",
+    "1º suplente (eleito em 2018)"
    ],
    "partidos": [
     "PSB",
@@ -199,7 +194,6 @@
    "naturalidade": "Cuiabá (MT)",
    "profissao": "",
    "cargos": [
-    "Deputado federal (eleito em 2022)",
     "Deputado federal (2023–2027)"
    ],
    "partidos": [
@@ -246,7 +240,7 @@
    "nascimento": "31/05/1971",
    "idade_posse": 55,
    "naturalidade": "Cuiabá (MT)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresária",
    "cargos": [],
    "partidos": [
     "UNIÃO"
@@ -278,17 +272,12 @@
    "naturalidade": "Londrina (PR)",
    "profissao": "",
    "cargos": [
-    "Vereador de Sinop (eleito em 2004)",
     "Deputado estadual (eleito em 2006)",
     "Prefeito de Sinop (eleito em 2008)",
     "Prefeito de Sinop (eleito em 2012)",
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
-    "PMDB",
     "MDB",
     "REPUBLICANOS"
    ],
@@ -441,7 +430,7 @@
    "nascimento": "12/04/1964",
    "idade_posse": 62,
    "naturalidade": "Anápolis (GO)",
-   "profissao": "Empresária/empresário",
+   "profissao": "Empresário",
    "cargos": [
     "Governador (eleito em 2018)",
     "Governador (eleito em 2022)"
@@ -513,12 +502,9 @@
    "nascimento": "19/03/1970",
    "idade_posse": 56,
    "naturalidade": "Caicó (RN)",
-   "profissao": "Servidora pública civil aposentada/servidor público civil aposentado",
+   "profissao": "Servidor público civil aposentado",
    "cargos": [
-    "Deputado federal (eleito em 2018)",
-    "Deputado federal (eleito em 2022)",
-    "Deputado federal (2019–2023)",
-    "Deputado federal (2023–2027)"
+    "Deputado federal (2019–2027)"
    ],
    "partidos": [
     "PPS",
