@@ -93,3 +93,9 @@ MG FALHOU: HTTP Error 404: Not Found
   AM dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "333", "sqcand": "40002550806", "nm": "MILTON ROGÉRIO MOREIRA PINTO", "nmu": "XUXA DO AMAZONAS", "dt": "26/08/1964", "dvt": "Válido", "seq": "6", "e": "n", "st": "Não eleito", "vap": "46757", "pvap": "1,22", "pvapn": "1,217045456"}
   AM sen: 2 eleitos
+== AP
+  exemplo de candidato no arquivo: {"n": "2277", "sqcand": "30002538081", "nm": "GESIEL DE SOUZA OLIVEIRA", "nmu": "GESIEL OLIVEIRA", "dt": "03/02/1978", "dvt": "Válido", "seq": "32", "e": "n", "st": "", "vap": "4268", "pvap": "0,93", "pvapn": "0,926424367"}
+  AP dep: sem votos do arquivo de resultados; usando a totalização do DivulgaCand
+  AP dep: 8 eleitos
+  exemplo de candidato no arquivo: {"n": "130", "sqcand": "30002549909", "nm": "RANDOLPH FREDERICH RODRIGUES ALVES", "nmu": "RANDOLFE", "dt": "06/11/1972", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "163857", "pvap": "18,55", "pvapn": "18,552124317"}
+  AP sen: 2 eleitos
