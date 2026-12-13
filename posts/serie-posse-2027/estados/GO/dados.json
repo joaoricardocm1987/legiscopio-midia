@@ -1,0 +1,1395 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "GO",
+ "estado": "Goiás",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "bruno-peixoto",
+   "nome": "Bruno Peixoto",
+   "nome_civil": "Brunno Regiany Peixoto Pimenta",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "207.899",
+   "pct": "5,76%",
+   "posicao": "1º mais votado do GO",
+   "nascimento": "16/05/1974",
+   "idade_posse": 52,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Goiânia (eleito em 2004)",
+    "Vereador de Goiânia (eleito em 2008)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PT do B",
+    "PMDB",
+    "MDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PT do B",
+     "situacao": "Eleito",
+     "local": "Goiânia"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Goiânia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543237/GO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "delegada-adriana-accorsi",
+   "nome": "Delegada Adriana Accorsi",
+   "nome_civil": "Adriana Sauthier Accorsi",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "177.103",
+   "pct": "4,91%",
+   "posicao": "2ª mais votada do GO",
+   "nascimento": "17/03/1973",
+   "idade_posse": 53,
+   "naturalidade": "Itapuranga (GO)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputada estadual (eleitoa em 2014)",
+    "Deputada estadual (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Goiânia"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Goiânia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Goiânia"
+    }
+   ],
+   "camara_id": 220565,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220565
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "fred-rodrigues",
+   "nome": "Fred Rodrigues",
+   "nome_civil": "Frederico Gustavo Rodrigues Cunha",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "152.380",
+   "pct": "4,22%",
+   "posicao": "3º mais votado do GO",
+   "nascimento": "25/11/1984",
+   "idade_posse": 42,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Outros",
+   "cargos": [],
+   "partidos": [
+    "DC",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "DC",
+     "situacao": "Suplente",
+     "local": "Goiânia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "DC",
+     "situacao": "Não eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "2º turno",
+     "local": "Goiânia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002542618/GO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "flavia-morais",
+   "nome": "Flávia Morais",
+   "nome_civil": "Flávia Carreiro Albuquerque Morais",
+   "partido": "MDB",
+   "situacao": "Reeleita",
+   "votos": "143.497",
+   "pct": "3,98%",
+   "posicao": "4ª mais votada do GO",
+   "nascimento": "26/04/1969",
+   "idade_posse": 57,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Professora/professor de ensino superior",
+   "cargos": [
+    "Deputada estadual (eleitoa em 2006)",
+    "Deputada federal (eleitoa em 2010)",
+    "Deputada federal (eleitoa em 2014)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2011–2015)",
+    "Deputada federal (2015–2019)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PDT",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Trindade"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 160598,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160598
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "magda-mofatto",
+   "nome": "Magda Mofatto",
+   "nome_civil": "Magda Mofatto Hon",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "131.983",
+   "pct": "3,66%",
+   "posicao": "5ª mais votada do GO",
+   "nascimento": "26/10/1948",
+   "idade_posse": 78,
+   "naturalidade": "Limeira (SP)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Prefeita de Caldas Novas (eleitoa em 2004)",
+    "Vereadora de Caldas Novas (eleitoa em 2008)",
+    "Deputada federal (eleitoa em 2014)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2011–2015)",
+    "Deputada federal (2015–2019)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PR",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Caldas Novas"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Caldas Novas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Suplente",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 166402,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 166402
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "lucas-vale",
+   "nome": "Lucas do Vale",
+   "nome_civil": "Lucas Martins do Vale",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "126.679",
+   "pct": "3,51%",
+   "posicao": "6º mais votado do GO",
+   "nascimento": "18/03/1989",
+   "idade_posse": 37,
+   "naturalidade": "Rio Verde (GO)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "MDB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543470/GO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "adriano-baldy",
+   "nome": "Adriano do Baldy",
+   "nome_civil": "Adriano Antonio Avelar",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "123.011",
+   "pct": "3,41%",
+   "posicao": "7º mais votado do GO",
+   "nascimento": "06/09/1969",
+   "idade_posse": 57,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Servidor público federal",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 121948,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 121948
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "daniel-agrobom",
+   "nome": "Daniel Agrobom",
+   "nome_civil": "Daniel Vieira Ramos",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "116.842",
+   "pct": "3,24%",
+   "posicao": "8º mais votado do GO",
+   "nascimento": "02/07/1968",
+   "idade_posse": 58,
+   "naturalidade": "Uberlândia (MG)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Prefeito de Bom Jesus de Goiás (eleito em 2012)",
+    "Prefeito de Bom Jesus de Goiás (eleito em 2016)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PL",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vice-Prefeito",
+     "partido": "PTB",
+     "situacao": "Concorrendo",
+     "local": "Bom Jesus de Goiás"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Bom Jesus de Goiás"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Bom Jesus de Goiás"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Bom Jesus de Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 220571,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220571
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "jose-nelto",
+   "nome": "Jose Nelto",
+   "nome_civil": "José Nelto Lagares das Mercêz",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "115.504",
+   "pct": "3,20%",
+   "posicao": "9º mais votado do GO",
+   "nascimento": "19/09/1960",
+   "idade_posse": 66,
+   "naturalidade": "Tiros (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PMDB",
+    "PODE",
+    "PP",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Senador Canedo"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Indeferido com Recurso",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 204391,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204391
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "lucas-calil",
+   "nome": "Lucas Calil",
+   "nome_civil": "Lucas Pinheiro Brandão Calil",
+   "partido": "PRD",
+   "situacao": "Novato na Câmara",
+   "votos": "109.025",
+   "pct": "3,02%",
+   "posicao": "10º mais votado do GO",
+   "nascimento": "28/03/1988",
+   "idade_posse": 38,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSL",
+    "PSD",
+    "MDB",
+    "PRD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543566/GO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "celio-silveira",
+   "nome": "Célio Silveira",
+   "nome_civil": "Célio Antônio da Silveira",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "105.256",
+   "pct": "2,92%",
+   "posicao": "11º mais votado do GO",
+   "nascimento": "19/09/1959",
+   "idade_posse": 67,
+   "naturalidade": "Luziânia (GO)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Prefeito de Luziânia (eleito em 2004)",
+    "Prefeito de Luziânia (eleito em 2008)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Luziânia"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Luziânia"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 178876,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178876
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "major-vitor-hugo",
+   "nome": "Major Vitor Hugo",
+   "nome_civil": "Vítor Hugo de Araujo Almeida",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "104.378",
+   "pct": "2,89%",
+   "posicao": "12º mais votado do GO",
+   "nascimento": "31/05/1977",
+   "idade_posse": 49,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Vereador de Goiânia (eleito em 2024)",
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Goiânia"
+    }
+   ],
+   "camara_id": 179587,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 179587
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rubens-otoni",
+   "nome": "Rubens Otoni",
+   "nome_civil": "Rubens Otoni Gomide",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "101.902",
+   "pct": "2,82%",
+   "posicao": "13º mais votado do GO",
+   "nascimento": "06/02/1956",
+   "idade_posse": 70,
+   "naturalidade": "Goianésia (GO)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Anápolis"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 74371,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74371
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "glaustin-fokus",
+   "nome": "Glaustin da Fokus",
+   "nome_civil": "Glauskston Batista Rios",
+   "partido": "PODE",
+   "situacao": "Reeleito",
+   "votos": "98.652",
+   "pct": "2,73%",
+   "posicao": "14º mais votado do GO",
+   "nascimento": "22/12/1973",
+   "idade_posse": 53,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSC",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 204419,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204419
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marussa-boldrin",
+   "nome": "Marussa Boldrin",
+   "nome_civil": "Marussa Cássia Favaro Boldrin",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleita",
+   "votos": "88.888",
+   "pct": "2,46%",
+   "posicao": "15ª mais votada do GO",
+   "nascimento": "25/06/1990",
+   "idade_posse": 36,
+   "naturalidade": "Rio Verde (GO)",
+   "profissao": "Agricultora/agricultor",
+   "cargos": [
+    "Vereadora de Rio Verde (eleitoa em 2016)",
+    "Vereadora de Rio Verde (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTN",
+    "MDB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PTN",
+     "situacao": "Eleito por média",
+     "local": "Rio Verde"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Verde"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 220572,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220572
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "silvye-alves",
+   "nome": "Silvye Alves",
+   "nome_civil": "Silvye Alves da Silva",
+   "partido": "UNIÃO",
+   "situacao": "Reeleita",
+   "votos": "78.332",
+   "pct": "2,17%",
+   "posicao": "16ª mais votada do GO",
+   "nascimento": "08/11/1980",
+   "idade_posse": 46,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Jornalista e redatora/redator",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 220569,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220569
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "fabio-sousa",
+   "nome": "Fábio Sousa",
+   "nome_civil": "Fábio Fernandes de Sousa",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "43.643",
+   "pct": "1,21%",
+   "posicao": "17º mais votado do GO",
+   "nascimento": "11/09/1982",
+   "idade_posse": 44,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Jornalista e redatora/redator",
+   "cargos": [
+    "Vereador de Goiânia (eleito em 2004)",
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (2015–2019)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Goiânia"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Goiás"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Suplente",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 178877,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 178877
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "gustavo-gayer",
+   "nome": "Gustavo Gayer",
+   "nome_civil": "Gustavo Gayer Machado de Araújo",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "1.639.247",
+   "pct": "24,53%",
+   "posicao": "1º mais votado ao Senado no GO",
+   "nascimento": "13/04/1981",
+   "idade_posse": 45,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "DC",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "DC",
+     "situacao": "Não eleito",
+     "local": "Goiânia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Goiás"
+    }
+   ],
+   "camara_id": 220568,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002543556/GO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "gracinha-caiado",
+   "nome": "Gracinha Caiado",
+   "nome_civil": "Maria das Graças Landim de Carvalho Caiado",
+   "partido": "UNIÃO",
+   "situacao": "Estreia no Congresso",
+   "votos": "1.458.522",
+   "pct": "21,83%",
+   "posicao": "2ª mais votada ao Senado no GO",
+   "nascimento": "30/04/1959",
+   "idade_posse": 67,
+   "naturalidade": "Feira de Santana (BA)",
+   "profissao": "Advogada/advogado",
+   "cargos": [],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/90002540997/GO"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/go/go-c0006-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 17
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/go/go-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}

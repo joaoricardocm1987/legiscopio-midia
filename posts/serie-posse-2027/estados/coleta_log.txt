@@ -119,3 +119,8 @@ MG FALHOU: HTTP Error 404: Not Found
   ES dep: 10 eleitos
   exemplo de candidato no arquivo: {"n": "400", "sqcand": "80002551370", "nm": "JOSÉ RENATO CASAGRANDE", "nmu": "RENATO CASAGRANDE", "dt": "03/12/1960", "dvt": "Válido", "seq": "1", "e": "s", "st": "Eleito", "vap": "995361", "pvap": "24,70", "pvapn": "24,699231525"}
   ES sen: 2 eleitos
+== GO
+  exemplo de candidato no arquivo: {"n": "1536", "sqcand": "90002543221", "nm": "BRAULIO CANCADO FLORES", "nmu": "CORONEL BRAULIO", "dt": "16/02/1982", "dvt": "Válido", "seq": "66", "e": "n", "st": "Suplente", "vap": "3781", "pvap": "0,10", "pvapn": "0,104768795"}
+  GO dep: 17 eleitos
+  exemplo de candidato no arquivo: {"n": "251", "sqcand": "90002540998", "nm": "GUSTAVO MENDANHA MELO", "nmu": "GUSTAVO MENDANHA", "dt": "07/10/1982", "dvt": "Válido", "seq": "6", "e": "n", "st": "Não eleito", "vap": "578418", "pvap": "8,66", "pvapn": "8,656368144"}
+  GO sen: 2 eleitos
