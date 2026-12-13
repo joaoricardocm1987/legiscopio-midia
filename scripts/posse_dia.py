@@ -84,10 +84,28 @@ def dados_do_dia(item):
     return d
 
 
-def baixar_foto(p, pasta):
+_ID_2026 = None
+
+
+def foto_tse(p, uf, cargo):
+    """Foto da candidatura de 2026 no TSE (usada quando a foto oficial da Câmara é de um mandato antigo)."""
+    global _ID_2026
+    if _ID_2026 is None:
+        _ID_2026 = G.tse_eleicao_2026()
+    c, det = G.tse_candidato(_ID_2026, cargo, p["nome"], uf)
+    return det.get("fotoUrl") or f"https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/{_ID_2026}/{c['id']}/{uf}"
+
+
+def baixar_foto(p, pasta, uf=None, cargo=6):
     destino = pasta / "fotos" / f"{p['slug']}.jpg"
     destino.parent.mkdir(exist_ok=True)
-    f = p.get("foto") or {}
+    f = dict(p.get("foto") or {})
+    antigo = f.get("camara") and max(p.get("anos_camara") or [0]) < 2023
+    if antigo and uf:
+        try:
+            f = {"url": foto_tse(p, uf, cargo)}
+        except Exception as ex:  # noqa: BLE001
+            G.log("foto TSE falhou; fica a da Câmara", p["slug"], ex)
     if f.get("camara"):
         url, cred = f"https://www.camara.leg.br/internet/deputado/bandep/{f['camara']}.jpg", "Foto: Câmara dos Deputados"
     elif f.get("senado"):
@@ -121,7 +139,8 @@ def apurar(dados, pasta):
         velho = antigo.get(p["slug"], {})
         r = {"tse": {"eleicoes": p.get("eleicoes_tse", [])}}
         try:
-            r["foto"] = velho.get("foto") if velho.get("foto") and (pasta / velho["foto"]["arquivo"]).exists() else baixar_foto(p, pasta)
+            cargo = 5 if p in dados["senadores"] else 6
+            r["foto"] = velho.get("foto") if velho.get("foto") and (pasta / velho["foto"]["arquivo"]).exists() else baixar_foto(p, pasta, dados["uf"], cargo)
         except Exception as ex:  # noqa: BLE001
             G.log("foto falhou", p["slug"], ex)
         anos = ultimo_mandato(p.get("anos_camara", []))

@@ -43,6 +43,8 @@ def partidos(seq):
 
 def eleito(st):
     st = (st or "").lower()
+    if st in ("média", "media", "qp"):  # TSE antigo: "eleito por média" / "por QP"
+        return True
     return "eleito" in st and "não" not in st and "nao" not in st
 
 
@@ -99,7 +101,11 @@ def refinar_pessoa(p, cargo_atual):
         c = c[:1].upper() + c[1:].lower()
         local = f" de {h['local']}" if any(x in h["cargo"].lower() for x in ("prefeito", "vereador")) else ""
         cargos.append((h["ano"], f"{c}{local} (eleit{'a' if fem else 'o'} em {h['ano']})"))
-    fx = faixas(p.get("anos_camara", []))
+    anos = set(p.get("anos_camara", []))
+    for h in hist:  # mandatos ganhos na eleição (o ano seguinte até 4 anos depois), caso a Câmara não liste a legislatura
+        if h["cargo"].lower() == "deputado federal" and eleito(h["situacao"]) and h["ano"] < 2026:
+            anos.update(range(h["ano"] + 1, h["ano"] + 5))
+    fx = faixas(sorted(anos))
     if fx:
         ini = int(fx[0][:4])
         cargos.append((ini, f"Deputad{'a' if fem else 'o'} federal ({juntar(fx)})"))
