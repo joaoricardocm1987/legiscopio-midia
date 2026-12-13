@@ -27,11 +27,6 @@
      }
     ]
    },
-   "foto": {
-    "arquivo": "fotos/socorro-neri.jpg",
-    "credito": "Foto: Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/internet/deputado/bandep/104552.jpg"
-   },
    "camara": {
     "PL": 36,
     "PLP": 3,
@@ -57,11 +52,6 @@
       "local": "Acre"
      }
     ]
-   },
-   "foto": {
-    "arquivo": "fotos/fabio-rueda.jpg",
-    "credito": "Foto: Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/internet/deputado/bandep/227401.jpg"
    },
    "camara": {
     "PL": 3,
@@ -95,11 +85,6 @@
       "local": "Acre"
      }
     ]
-   },
-   "foto": {
-    "arquivo": "fotos/coronel-ulysses.jpg",
-    "credito": "Foto: Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/internet/deputado/bandep/220590.jpg"
    },
    "camara": {
     "PL": 24,
@@ -140,11 +125,6 @@
       "local": "Acre"
      }
     ]
-   },
-   "foto": {
-    "arquivo": "fotos/pedro-longo.jpg",
-    "credito": "Foto: TSE (DivulgaCandContas)",
-    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002532422/AC"
    }
   },
   "roberto-duarte": {
@@ -187,11 +167,6 @@
      }
     ]
    },
-   "foto": {
-    "arquivo": "fotos/roberto-duarte.jpg",
-    "credito": "Foto: Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/internet/deputado/bandep/220588.jpg"
-   },
    "camara": {
     "PL": 54,
     "PLP": 6,
@@ -224,11 +199,6 @@
       "local": "Acre"
      }
     ]
-   },
-   "foto": {
-    "arquivo": "fotos/ze-adriano.jpg",
-    "credito": "Foto: Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/internet/deputado/bandep/230768.jpg"
    },
    "camara": {
     "PL": 8,
@@ -284,11 +254,6 @@
      }
     ]
    },
-   "foto": {
-    "arquivo": "fotos/perpetua-almeida.jpg",
-    "credito": "Foto: Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/internet/deputado/bandep/73943.jpg"
-   },
    "camara": {
     "PL": 21,
     "PLP": 3,
@@ -321,11 +286,6 @@
       "local": "Acre"
      }
     ]
-   },
-   "foto": {
-    "arquivo": "fotos/junior-betao.jpg",
-    "credito": "Foto: Câmara dos Deputados",
-    "url": "https://www.camara.leg.br/internet/deputado/bandep/73942.jpg"
    },
    "camara": {
     "PL": 4,
@@ -388,11 +348,6 @@
      }
     ]
    },
-   "foto": {
-    "arquivo": "fotos/marcio-bittar.jpg",
-    "credito": "Foto: Senado Federal",
-    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador285.jpg"
-   },
    "camara": {
     "PL": 13,
     "PLP": 0,
@@ -432,11 +387,6 @@
       "local": "Acre"
      }
     ]
-   },
-   "foto": {
-    "arquivo": "fotos/mara-rocha.jpg",
-    "credito": "Foto: TSE (DivulgaCandContas)",
-    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/10002533895/AC"
    },
    "camara": {
     "PL": 38,
