@@ -1,0 +1,1354 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "PA",
+ "estado": "Pará",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "delegado-caveira",
+   "nome": "Delegado Caveira",
+   "nome_civil": "Lenildo Mendes dos Santos Sertao",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "414.927",
+   "pct": "8,58%",
+   "posicao": "1º mais votado do PA",
+   "nascimento": "27/04/1979",
+   "idade_posse": 47,
+   "naturalidade": "Rio Verde (GO)",
+   "profissao": "Policial civil",
+   "cargos": [
+    "Vereador de São Félix do Xingu (eleito em 2016)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSC",
+    "PP",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "São Félix do Xingu"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 220673,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220673
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "jader-filho",
+   "nome": "Jader Filho",
+   "nome_civil": "Jader Fontenelle Barbalho Filho",
+   "partido": "MDB",
+   "situacao": "Novato na Câmara",
+   "votos": "326.617",
+   "pct": "6,76%",
+   "posicao": "2º mais votado do PA",
+   "nascimento": "24/06/1976",
+   "idade_posse": 50,
+   "naturalidade": "Belém (PA)",
+   "profissao": "Administradora/administrador",
+   "cargos": [],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002540456/PA"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "alessandra-haber",
+   "nome": "Dra. Alessandra Haber",
+   "nome_civil": "Alessandra Haber Carvalho Santos",
+   "partido": "PODE",
+   "situacao": "Reeleita",
+   "votos": "272.856",
+   "pct": "5,65%",
+   "posicao": "3ª mais votada do PA",
+   "nascimento": "15/09/1988",
+   "idade_posse": 38,
+   "naturalidade": "Belém (PA)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 220674,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220674
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "junior-ferrari",
+   "nome": "Júnior Ferrari",
+   "nome_civil": "Joao Ferrari Junior",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "213.645",
+   "pct": "4,42%",
+   "posicao": "4º mais votado do PA",
+   "nascimento": "13/07/1967",
+   "idade_posse": 59,
+   "naturalidade": "Oriximiná (PA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Oriximiná"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 204497,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204497
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "renilce-nicodemos",
+   "nome": "Renilce Nicodemos",
+   "nome_civil": "Renilce Conceicao Nicodemos de Albuquerque",
+   "partido": "MDB",
+   "situacao": "Reeleita",
+   "votos": "201.601",
+   "pct": "4,17%",
+   "posicao": "5ª mais votada do PA",
+   "nascimento": "08/12/1976",
+   "idade_posse": 50,
+   "naturalidade": "Belém (PA)",
+   "profissao": "",
+   "cargos": [
+    "Deputada estadual (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "SOLIDARIEDADE",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 153423,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 153423
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "dilvanda-faro",
+   "nome": "Dilvanda Faro",
+   "nome_civil": "Dilvanda Furtado Faro",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "192.372",
+   "pct": "3,98%",
+   "posicao": "6ª mais votada do PA",
+   "nascimento": "08/05/1969",
+   "idade_posse": 57,
+   "naturalidade": "Bujaru (PA)",
+   "profissao": "",
+   "cargos": [
+    "Deputada estadual (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Acará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Pará"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Acará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 220671,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220671
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "priante",
+   "nome": "Priante",
+   "nome_civil": "Jose Benito Priante Junior",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "170.557",
+   "pct": "3,53%",
+   "posicao": "7º mais votado do PA",
+   "nascimento": "02/12/1963",
+   "idade_posse": 63,
+   "naturalidade": "Belém (PA)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (1999–2003)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Governador",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "2º turno",
+     "local": "Belém"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Belém"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "MDB",
+     "situacao": "Não eleito",
+     "local": "Belém"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 74079,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74079
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "andreia-siqueira",
+   "nome": "Andréia Siqueira",
+   "nome_civil": "Andreia Brito Goncalves Siqueira",
+   "partido": "PSB",
+   "situacao": "Reeleita",
+   "votos": "155.473",
+   "pct": "3,22%",
+   "posicao": "8ª mais votada do PA",
+   "nascimento": "19/08/1992",
+   "idade_posse": 34,
+   "naturalidade": "Tucuruí (PA)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 220676,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220676
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "joaquim-passarinho",
+   "nome": "Joaquim Passarinho",
+   "nome_civil": "Joaquim Passarinho Pinto de Souza Porto",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "146.307",
+   "pct": "3,03%",
+   "posicao": "9º mais votado do PA",
+   "nascimento": "02/12/1961",
+   "idade_posse": 65,
+   "naturalidade": "Belém (PA)",
+   "profissao": "Arquiteta/arquiteto",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSD",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Suplente",
+     "local": "Pará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 178910,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178910
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "lu-ogawa",
+   "nome": "Lu Ogawa",
+   "nome_civil": "Jose Lucio Ogawa Rodrigues",
+   "partido": "PP",
+   "situacao": "Novato na Câmara",
+   "votos": "136.774",
+   "pct": "2,83%",
+   "posicao": "10º mais votado do PA",
+   "nascimento": "15/10/1980",
+   "idade_posse": 46,
+   "naturalidade": "Barcarena (PA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002540476/PA"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "adriano-coelho",
+   "nome": "Adriano Coelho",
+   "nome_civil": "Marco Adriano Albuquerque Coelho",
+   "partido": "MDB",
+   "situacao": "Novato na Câmara",
+   "votos": "114.699",
+   "pct": "2,37%",
+   "posicao": "11º mais votado do PA",
+   "nascimento": "04/01/1989",
+   "idade_posse": 38,
+   "naturalidade": "Belém (PA)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Belém (eleito em 2016)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PDT",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Belém"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Suplente",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002540455/PA"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "antonio-doido",
+   "nome": "Antonio Doido",
+   "nome_civil": "Antonio Leocadio dos Santos",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "109.670",
+   "pct": "2,27%",
+   "posicao": "12º mais votado do PA",
+   "nascimento": "26/08/1976",
+   "idade_posse": 50,
+   "naturalidade": "Dom Macedo Costa (BA)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de São Miguel do Guamá (eleito em 2016)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São Miguel do Guamá"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "São Miguel do Guamá"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "MDB",
+     "situacao": "Não eleito",
+     "local": "Ananindeua"
+    }
+   ],
+   "camara_id": 220675,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220675
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "cassio-andrade",
+   "nome": "Cassio Andrade",
+   "nome_civil": "Cassio Coelho Andrade",
+   "partido": "MDB",
+   "situacao": "Volta à Câmara",
+   "votos": "107.124",
+   "pct": "2,22%",
+   "posicao": "13º mais votado do PA",
+   "nascimento": "12/09/1981",
+   "idade_posse": 45,
+   "naturalidade": "Salvador (BA)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Vereador de Belém (eleito em 2004)",
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Vice-prefeito de Belém (eleito em 2024)",
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PSB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Belém"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Belém"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vice-prefeito",
+     "partido": "MDB",
+     "situacao": "Eleito",
+     "local": "Belém"
+    }
+   ],
+   "camara_id": 204499,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 204499
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "airton-faleiro",
+   "nome": "Airton Faleiro",
+   "nome_civil": "Airton Luiz Faleiro",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "90.181",
+   "pct": "1,87%",
+   "posicao": "14º mais votado do PA",
+   "nascimento": "16/03/1959",
+   "idade_posse": 67,
+   "naturalidade": "Tenente Portela (RS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Média",
+     "local": "Pará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 204495,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204495
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rogerio-barra",
+   "nome": "Rogerio Barra",
+   "nome_civil": "Hugo Rogerio Sarmanho Barra",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "89.973",
+   "pct": "1,86%",
+   "posicao": "15º mais votado do PA",
+   "nascimento": "10/01/1984",
+   "idade_posse": 43,
+   "naturalidade": "Belém (PA)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002546711/PA"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "raimundo-santos",
+   "nome": "Raimundo Santos",
+   "nome_civil": "Raimundo Jose Pereira dos Santos",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "65.059",
+   "pct": "1,35%",
+   "posicao": "16º mais votado do PA",
+   "nascimento": "10/10/1955",
+   "idade_posse": 71,
+   "naturalidade": "Santarém (PA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (1999–2003)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "PR",
+    "PATRIOTA",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Média",
+     "local": "Pará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Média",
+     "local": "Pará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": 74084,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74084
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "bob-fllay",
+   "nome": "Bob Fllay",
+   "nome_civil": "Flavio Higor Pantoja",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "63.285",
+   "pct": "1,31%",
+   "posicao": "17º mais votado do PA",
+   "nascimento": "05/09/1985",
+   "idade_posse": 41,
+   "naturalidade": "Belém (PA)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Ananindeua (eleito em 2020)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PDT",
+    "PTB",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Ananindeua"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002547302/PA"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "helder",
+   "nome": "Helder",
+   "nome_civil": "Helder Zahluth Barbalho",
+   "partido": "MDB",
+   "situacao": "Estreia no Congresso",
+   "votos": "2.342.070",
+   "pct": "26,10%",
+   "posicao": "1º mais votado ao Senado no PA",
+   "nascimento": "18/05/1979",
+   "idade_posse": 47,
+   "naturalidade": "Belém (PA)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Prefeito de Ananindeua (eleito em 2004)",
+    "Prefeito de Ananindeua (eleito em 2008)",
+    "Governador (eleito em 2022)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Ananindeua"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Ananindeua"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PMDB",
+     "situacao": "2º turno",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Governador",
+     "partido": "MDB",
+     "situacao": "2º turno",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "MDB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002550779/PA"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "chicao",
+   "nome": "Chicão",
+   "nome_civil": "Francisco das Chagas Silva Melo Filho",
+   "partido": "UNIÃO",
+   "situacao": "Estreia no Congresso",
+   "votos": "2.014.409",
+   "pct": "22,45%",
+   "posicao": "2º mais votado ao Senado no PA",
+   "nascimento": "19/04/1961",
+   "idade_posse": 65,
+   "naturalidade": "Cruzeiro do Sul (AC)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vice-Prefeito",
+     "partido": "PMDB",
+     "situacao": "Concorrendo",
+     "local": "Ananindeua"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Pará"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Ananindeua"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002550780/PA"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pa/pa-c0006-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 17
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pa/pa-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}

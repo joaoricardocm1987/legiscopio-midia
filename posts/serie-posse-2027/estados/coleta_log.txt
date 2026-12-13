@@ -144,3 +144,8 @@ MG FALHOU: HTTP Error 404: Not Found
   MT dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "150", "sqcand": "110002552698", "nm": "JANAINA GREYCE RIVA FAGUNDES", "nmu": "JANAINA RIVA", "dt": "27/01/1989", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "519434", "pvap": "14,53", "pvapn": "14,528549500"}
   MT sen: 2 eleitos
+== PA
+  exemplo de candidato no arquivo: {"n": "4080", "sqcand": "140002540615", "nm": "FLAVIO MARQUES NOBRE", "nmu": "DR. FLAVIO NOBRE", "dt": "20/06/1985", "dvt": "Válido", "seq": "68", "e": "n", "st": "Suplente", "vap": "4229", "pvap": "0,09", "pvapn": "0,087494440"}
+  PA dep: 17 eleitos
+  exemplo de candidato no arquivo: {"n": "222", "sqcand": "140002544855", "nm": "EDER MAURO CARDOSO BARRA", "nmu": "DELEGADO ÉDER MAURO", "dt": "14/12/1960", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "1997768", "pvap": "22,26", "pvapn": "22,263284439"}
+  PA sen: 2 eleitos
