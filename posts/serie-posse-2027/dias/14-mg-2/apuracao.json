@@ -1,0 +1,1342 @@
+{
+ "gerado_em": "2026-12-13 21:12 UTC",
+ "pessoas": {
+  "luis-tibe": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Governador",
+      "partido": "PT do B",
+      "situacao": "Não eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PT do B",
+      "situacao": "Eleito",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT do B",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT do B",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PT do B",
+      "situacao": "Não eleito",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/luis-tibe.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160510.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 16,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rafael-simoes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Pouso Alegre"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Pouso Alegre"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Pouso Alegre"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rafael-simoes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220626.jpg"
+   },
+   "camara": {
+    "PL": 6,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 41,
+    "viraram_lei": 2,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "samuel-viana": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/samuel-viana.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220631.jpg"
+   },
+   "camara": {
+    "PL": 22,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 34,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "eros-biondini": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PHS",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vice-Prefeito",
+      "partido": "PHS",
+      "situacao": "Concorrendo",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PROS",
+      "situacao": "Não eleito",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PROS",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/eros-biondini.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160640.jpg"
+   },
+   "camara": {
+    "PL": 29,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 68,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "vinicius-diniz": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/vinicius-diniz.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542021/MG"
+   }
+  },
+  "leonardo-monteiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Renúncia/falecimento/cassação antes da eleição",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Média",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Governador Valadares"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Governador Valadares"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/leonardo-monteiro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74156.jpg"
+   },
+   "camara": {
+    "PL": 5,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 68,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "andre-janones": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSC",
+      "situacao": "Não eleito",
+      "local": "Ituiutaba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/andre-janones.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204515.jpg"
+   },
+   "camara": {
+    "PL": 10,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 22,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "nely-aquino": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PMN",
+      "situacao": "Eleito por QP",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PRTB",
+      "situacao": "Suplente",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por média",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/nely-aquino.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220622.jpg"
+   },
+   "camara": {
+    "PL": 33,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 63,
+    "viraram_lei": 2,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "igor-santos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Paracatu"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "UNIÃO",
+      "situacao": "Eleito",
+      "local": "Paracatu"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/igor-santos.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542000/MG"
+   }
+  },
+  "paulo-abi-ackel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/paulo-abi-ackel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/141516.jpg"
+   },
+   "camara": {
+    "PL": 7,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 24,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcos-vinicius": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Coronel Fabriciano"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Coronel Fabriciano"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Coronel Fabriciano"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcos-vinicius.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542044/MG"
+   }
+  },
+  "greyce-elias": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Patrocínio"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Suplente",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PRB",
+      "situacao": "Não eleito",
+      "local": "Patrocínio"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/greyce-elias.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/198197.jpg"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 56,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "lafayette-andrada": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Não eleito",
+      "local": "Juiz de Fora"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "REPUBLICANOS",
+      "situacao": "Não eleito",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lafayette-andrada.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/98057.jpg"
+   },
+   "camara": {
+    "PL": 14,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 62,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "frederico": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por média",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por média",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/frederico.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204518.jpg"
+   },
+   "camara": {
+    "PL": 12,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 57,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "caporezzo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PATRIOTA",
+      "situacao": "Suplente",
+      "local": "Uberlândia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/caporezzo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542043/MG"
+   }
+  },
+  "rosangela-reis": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Ipatinga"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PV",
+      "situacao": "Não eleito",
+      "local": "Ipatinga"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PV",
+      "situacao": "Não eleito",
+      "local": "Ipatinga"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PROS",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rosangela-reis.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220620.jpg"
+   },
+   "camara": {
+    "PL": 37,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 64,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcelo-alvaro-antonio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PRP",
+      "situacao": "Eleito por QP",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PRP",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "Não eleito",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcelo-alvaro-antonio.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/179000.jpg"
+   },
+   "camara": {
+    "PL": 29,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 61,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "duarte-junior": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vice-Prefeito",
+      "partido": "PRTB",
+      "situacao": "Concorrendo",
+      "local": "Mariana"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "Mariana"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PPS",
+      "situacao": "Eleito",
+      "local": "Mariana"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Eleito",
+      "local": "Mariana"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Suplente",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "REPUBLICANOS",
+      "situacao": "Não eleito",
+      "local": "Ouro Preto"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/duarte-junior.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002543714/MG"
+   }
+  },
+  "fabinho-ramalho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Suplente",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabinho-ramalho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542011/MG"
+   },
+   "camara": {
+    "PL": 5,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 14,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "thiago-ganem": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/thiago-ganem.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542034/MG"
+   }
+  },
+  "delegada-ione": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "REPUBLICANOS",
+      "situacao": "Não eleito",
+      "local": "Juiz de Fora"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por média",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "AVANTE",
+      "situacao": "Não eleito",
+      "local": "Juiz de Fora"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegada-ione.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220625.jpg"
+   },
+   "camara": {
+    "PL": 30,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 71,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rodrigo-tavares": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/rodrigo-tavares.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542039/MG"
+   }
+  },
+  "lincoln-portela": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lincoln-portela.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74585.jpg"
+   },
+   "camara": {
+    "PL": 33,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 76,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "subtenete-gonzaga": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Suplente",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PV",
+      "situacao": "Suplente",
+      "local": "Belo Horizonte"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Suplente",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/subtenete-gonzaga.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542022/MG"
+   }
+  },
+  "junio-amaral": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Contagem"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/junio-amaral.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204520.jpg"
+   },
+   "camara": {
+    "PL": 22,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 75,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "sargento-mello-casal": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito por média",
+      "local": "Juiz de Fora"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito por média",
+      "local": "Juiz de Fora"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Juiz de Fora"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sargento-mello-casal.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002541998/MG"
+   }
+  },
+  "domingos-savio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/domingos-savio.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002551786/MG"
+   },
+   "camara": {
+    "PL": 15,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 56,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marilia-campos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Contagem"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "2º turno",
+      "local": "Contagem"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Minas Gerais"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Contagem"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Contagem"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marilia-campos.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002550560/MG"
+   }
+  }
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Minas Gerais",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Minas Gerais, parte 2 de 2: os deputados federais do 28º ao 53º mais votados, e os dois senadores eleitos.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_01.png"
+   }
+  },
+  {
+   "fala": "Luis Tibé, do Avante, foi reeleito com 86.740 votos. Na trajetória: Vereador de Belo Horizonte (eleito em 2008); Deputado federal (2011–2027). No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_02.png"
+   }
+  },
+  {
+   "fala": "Rafael Simões, do União Brasil, foi reeleito com 86.131 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Prefeito de Pouso Alegre (eleito em 2016); Prefeito de Pouso Alegre (eleito em 2020). Antes do União Brasil, passou por PTB, PSDB e DEM. No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_03.png"
+   }
+  },
+  {
+   "fala": "Samuel Viana, do União Brasil, foi reeleito com 84.879 votos. Profissão declarada à Justiça Eleitoral: advogado. Antes do União Brasil, passou por PL. No último mandato, apresentou 23 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_04.png"
+   }
+  },
+  {
+   "fala": "Eros Biondini, do PL, foi reeleito com 81.650 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). Antes do PL, passou por PHS, PTB e PROS. No último mandato, apresentou 31 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_05.png"
+   }
+  },
+  {
+   "fala": "Vinicius Diniz, do PL, teve 80.567 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_06.png"
+   }
+  },
+  {
+   "fala": "Leonardo Monteiro, do PT, foi reeleito com 78.841 votos. Na trajetória: Deputado federal (2003–2027). No último mandato, apresentou 6 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_07.png"
+   }
+  },
+  {
+   "fala": "André Janones, do Rede, foi reeleito com 78.780 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2019–2027). Antes do Rede, passou por PSC e Avante. No último mandato, apresentou 12 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_08.png"
+   }
+  },
+  {
+   "fala": "Nely Aquino, do Podemos, foi reeleita com 70.921 votos. Na trajetória: Vereadora de Belo Horizonte (eleita em 2016); Vereadora de Belo Horizonte (eleita em 2020). Antes do Podemos, passou por PMN e PRTB. No último mandato, apresentou 34 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_09.png"
+   }
+  },
+  {
+   "fala": "Igor Santos, do PL, teve 70.572 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: relações-públicas. Na trajetória: Prefeito de Paracatu (eleito em 2020); Prefeito de Paracatu (eleito em 2024). Antes do PL, passou por DEM e União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_10.png"
+   }
+  },
+  {
+   "fala": "Paulo Abi-ackel, do PSDB, foi reeleito com 68.795 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2007–2027). No último mandato, apresentou 7 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_11.png"
+   }
+  },
+  {
+   "fala": "Dr. Marcos Vinicius, do PL, teve 67.371 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Prefeito de Coronel Fabriciano (eleito em 2016); Prefeito de Coronel Fabriciano (eleito em 2020). Antes do PL, passou por PSDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_12.png"
+   }
+  },
+  {
+   "fala": "Greyce Elias, do PL, foi reeleita com 66.395 votos. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Vereadora de Patrocínio (eleita em 2012); Deputada federal (2019–2027). Antes do PL, passou por PRB e Avante. No último mandato, apresentou 24 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_13.png"
+   }
+  },
+  {
+   "fala": "Lafayette Andrada, do PL, foi reeleito com 61.773 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PL, passou por PSDB, PSD e Republicanos. No último mandato, apresentou 14 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_14.png"
+   }
+  },
+  {
+   "fala": "Dr. Frederico, do PL, foi reeleito com 60.625 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por Patriota. No último mandato, apresentou 12 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_15.png"
+   }
+  },
+  {
+   "fala": "Caporezzo, do PL, teve 57.878 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: policial militar. Na trajetória: Deputado estadual (eleito em 2022). Antes do PL, passou por Patriota. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_16.png"
+   }
+  },
+  {
+   "fala": "Rosangela Reis, do PL, foi reeleita com 57.063 votos. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Deputada estadual (eleita em 2010); Deputada estadual (eleita em 2014); Deputada estadual (eleita em 2018). Antes do PL, passou por PV, PROS e Podemos. No último mandato, apresentou 39 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_17.png"
+   }
+  },
+  {
+   "fala": "Marcelo Álvaro Antônio, do PL, foi reeleito com 56.958 votos. Profissão declarada à Justiça Eleitoral: comerciante. Na trajetória: Vereador de Belo Horizonte (eleito em 2012); Deputado federal (2015–2027). Antes do PL, passou por PRP, PR e PSL. No último mandato, apresentou 29 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_18.png"
+   }
+  },
+  {
+   "fala": "Duarte Júnior, do PSB, teve 46.479 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Vice-prefeito de Mariana (eleito em 2012); Prefeito de Mariana (eleito em 2016). Antes do PSB, passou por PPS, PSC e Republicanos. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_19.png"
+   }
+  },
+  {
+   "fala": "Fabinho Ramalho, do PL, volta à Câmara com 43.908 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2007–2023). Antes do PL, passou por PV e MDB. No último mandato, apresentou 5 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_20.png"
+   }
+  },
+  {
+   "fala": "Thiago Ganem, do PL, teve 42.718 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_21.png"
+   }
+  },
+  {
+   "fala": "Delegada Ione, do PL, foi reeleita com 39.275 votos. Profissão declarada à Justiça Eleitoral: outros. Antes do PL, passou por Republicanos e Avante. No último mandato, apresentou 30 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_22.png"
+   }
+  },
+  {
+   "fala": "Rodrigo Tavares, do PL, teve 37.534 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_23.png"
+   }
+  },
+  {
+   "fala": "Lincoln Portela, do PL, foi reeleito com 37.162 votos. Profissão declarada à Justiça Eleitoral: membro de ordem ou seita religiosa. Na trajetória: Deputado federal (1999–2027). No último mandato, apresentou 36 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_24.png"
+   }
+  },
+  {
+   "fala": "Subtenete Gonzaga, do PL, teve 35.958 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: policial militar. Na trajetória: Deputado federal (2015–2023). Antes do PL, passou por PV, PDT e PSD. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_25.png"
+   }
+  },
+  {
+   "fala": "Junio Amaral, do PL, foi reeleito com 33.762 votos. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PSL. No último mandato, apresentou 26 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_26.png"
+   }
+  },
+  {
+   "fala": "Sargento Mello-casal, do PL, teve 25.090 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: policial militar. Na trajetória: Vereador de Juiz de Fora (eleito em 2016); Vereador de Juiz de Fora (eleito em 2020); Vereador de Juiz de Fora (eleito em 2024). Antes do PL, passou por PTB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_27.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Domingos Sávio, do PL, deixa a Câmara: foi eleito senador com 4.968.829 votos. Profissão declarada à Justiça Eleitoral: veterinário. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). Antes do PL, passou por PSDB. No último mandato, apresentou 17 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_28.png"
+   }
+  },
+  {
+   "fala": "Marília Campos, do PT, foi eleita senadora com 3.990.864 votos. Profissão declarada à Justiça Eleitoral: aposentada. Na trajetória: Deputada estadual (eleita em 2014); Deputada estadual (eleita em 2018); Prefeita de Contagem (eleita em 2020); Prefeita de Contagem (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/14-mg-2/yt_29.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Minas Gerais que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
