@@ -202,16 +202,21 @@ def ajustar_capa(sub):
 
 
 def _grade_capa(slides, n):
-    """Ajusta a grade de fotos da capa do carrossel ao número de pessoas."""
+    """Ajusta a grade de fotos da capa do carrossel ao número de pessoas, com linhas equilibradas e centralizadas
+    (ex.: 13 pessoas = 5 + 5 + 3, em vez de 6 + 6 + 1)."""
     if n <= 4:
         return slides
-    cols, w = (4, 222) if n <= 8 else (4, 190) if n <= 12 else (6, 150)
+    maxcols = 4 if n <= 12 else 6
+    linhas = -(-n // maxcols)
+    cols = -(-n // linhas)
+    w = {3: 222, 4: 190, 5: 165, 6: 150}.get(cols, 150)
     cls, ww, hh, corpo = slides[0]
-    corpo = corpo.replace("repeat(4,222px)", f"repeat({cols},{w}px)")
+    corpo = corpo.replace("display:grid;grid-template-columns:repeat(4,222px);gap:22px;justify-content:center",
+                          f"display:flex;flex-wrap:wrap;gap:22px;justify-content:center;max-width:{cols * w + (cols - 1) * 22}px;margin:0 auto")
     corpo = corpo.replace("width:222px;height:277px", f"width:{w}px;height:{int(w * 1.25)}px")
     corpo = corpo.replace('style="text-align:center;width:222px"', f'style="text-align:center;width:{w}px"')
-    if n > 12:
-        corpo = corpo.replace("font-size:22px;font-weight:800;margin-top:8px", "font-size:16px;font-weight:800;margin-top:4px")
+    if w < 190:
+        corpo = corpo.replace("font-size:22px;font-weight:800;margin-top:8px", "font-size:17px;font-weight:800;margin-top:4px")
     slides[0] = (cls, ww, hh, corpo)
     return slides
 
@@ -315,7 +320,14 @@ def gerar_dia(item, com_video=True):
         antigo.unlink()  # se a divisão dos carrosséis mudou, não sobra slide velho
     for prefixo, slides, n in carrosseis(dados, ap):
         G.renderizar(_grade_capa(slides, n), prefixo)
+    import hashlib
+
+    def _hash_telas():
+        return hashlib.sha256(b"".join(f.read_bytes() for f in sorted(pasta.glob("yt_*.png")))).hexdigest()
+
+    telas_antes = _hash_telas()
     G.renderizar(G.telas_youtube(dados, ap), "yt")
+    telas_mudaram = _hash_telas() != telas_antes
     frames = G.renderizar(G.frames_short(dados, ap), "short")
     try:
         G.montar_short(frames)
@@ -327,8 +339,9 @@ def gerar_dia(item, com_video=True):
     video_json(dados, ap, pasta)
     if com_video:
         import video_longo
-        # as telas (yt_NN.png) podem ter mudado mesmo com o mesmo roteiro: força renderizar de novo
-        (pasta / "lupa" / ".video_render").unlink(missing_ok=True)
+        # as telas (yt_NN.png) podem ter mudado mesmo com o mesmo roteiro: aí força renderizar de novo
+        if telas_mudaram:
+            (pasta / "lupa" / ".video_render").unlink(missing_ok=True)
         video_longo.gerar(pasta / "lupa" / "video.json")
     (pasta / "log.txt").write_text("\n".join(G.LOG), encoding="utf-8")
     (pasta / "pronto.txt").write_text(time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()) + "\n", encoding="utf-8")
