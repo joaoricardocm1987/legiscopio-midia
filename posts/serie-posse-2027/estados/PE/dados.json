@@ -1,0 +1,1755 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "PE",
+ "estado": "Pernambuco",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "pedro-campos",
+   "nome": "Pedro Campos",
+   "nome_civil": "Pedro Henrique de Andrade Lima Carneiro Campos",
+   "partido": "PSB",
+   "situacao": "Reeleito",
+   "votos": "261.555",
+   "pct": "4,97%",
+   "posicao": "1º mais votado do PE",
+   "nascimento": "28/10/1995",
+   "idade_posse": 31,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Engenheira/engenheiro",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 220667,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220667
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "jones-manoel",
+   "nome": "Jones Manoel",
+   "nome_civil": "Jones Manoel da Silva",
+   "partido": "PSOL",
+   "situacao": "Novato na Câmara",
+   "votos": "249.077",
+   "pct": "4,73%",
+   "posicao": "2º mais votado do PE",
+   "nascimento": "09/01/1990",
+   "idade_posse": 37,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Escritora/escritor e crítica/crítico",
+   "cargos": [],
+   "partidos": [
+    "PCB",
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PCB",
+     "situacao": "Não eleito",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002550641/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "anderson-ferreira",
+   "nome": "Anderson Ferreira",
+   "nome_civil": "Anderson Ferreira Rodrigues",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "185.429",
+   "pct": "3,52%",
+   "posicao": "3º mais votado do PE",
+   "nascimento": "10/12/1972",
+   "idade_posse": 54,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Prefeito de Jaboatão dos Guararapes (eleito em 2020)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)"
+   ],
+   "partidos": [
+    "PR",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Média",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "2º turno",
+     "local": "Jaboatão dos Guararapes"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Jaboatão dos Guararapes"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 160551,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 160551
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcelo-gouveia",
+   "nome": "Marcelo Gouveia",
+   "nome_civil": "Marcello Fuchs Campos Gouveia",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "183.124",
+   "pct": "3,48%",
+   "posicao": "4º mais votado do PE",
+   "nascimento": "28/10/1985",
+   "idade_posse": 41,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Engenheira/engenheiro",
+   "cargos": [
+    "Prefeito de Paudalho (eleito em 2016)",
+    "Prefeito de Paudalho (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSD",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Paudalho"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Paudalho"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002534909/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "rafa-nova-alianca",
+   "nome": "Rafa da Nova Aliança",
+   "nome_civil": "Rafael Cardoso da Silva",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "183.089",
+   "pct": "3,48%",
+   "posicao": "5º mais votado do PE",
+   "nascimento": "27/04/1985",
+   "idade_posse": 41,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [],
+   "partidos": [
+    "PL",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Suplente",
+     "local": "Jaboatão dos Guararapes"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "UNIÃO",
+     "situacao": "Concorrendo",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002544904/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "silvio-costa-filho",
+   "nome": "Silvio Costa Filho",
+   "nome_civil": "Silvio Serafim Costa Filho",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "170.859",
+   "pct": "3,25%",
+   "posicao": "6º mais votado do PE",
+   "nascimento": "05/03/1982",
+   "idade_posse": 44,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Vereador de Recife (eleito em 2004)",
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMN",
+    "PTB",
+    "PRB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PMN",
+     "situacao": "Eleito",
+     "local": "Recife"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMN",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vice-prefeito",
+     "partido": "PRB",
+     "situacao": "Não eleito",
+     "local": "Recife"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 204425,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204425
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "gilson-machado",
+   "nome": "Gilson Machado",
+   "nome_civil": "Gilson Machado Guimarães Neto",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "156.754",
+   "pct": "2,98%",
+   "posicao": "7º mais votado do PE",
+   "nascimento": "12/05/1968",
+   "idade_posse": 58,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Produtora/produtor agropecuário",
+   "cargos": [],
+   "partidos": [
+    "PL",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Senador",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Recife"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002534911/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "felipe-carreras",
+   "nome": "Felipe Carreras",
+   "nome_civil": "Felipe Augusto Lyra Carreras",
+   "partido": "PSB",
+   "situacao": "Reeleito",
+   "votos": "148.971",
+   "pct": "2,83%",
+   "posicao": "8º mais votado do PE",
+   "nascimento": "16/04/1975",
+   "idade_posse": 51,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por média",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 72442,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 72442
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "lula-fonte",
+   "nome": "Lula da Fonte",
+   "nome_civil": "Luiz Eduardo de Queiroz Campos da Fonte Albuquerque",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "147.913",
+   "pct": "2,81%",
+   "posicao": "9º mais votado do PE",
+   "nascimento": "08/12/2000",
+   "idade_posse": 26,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 220669,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220669
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rosa-amorim",
+   "nome": "Rosa Amorim",
+   "nome_civil": "Rosa Karina Souza de Amorim",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "144.101",
+   "pct": "2,74%",
+   "posicao": "10ª mais votada do PE",
+   "nascimento": "01/12/1996",
+   "idade_posse": 30,
+   "naturalidade": "Caruaru (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputada estadual (eleitoa em 2022)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002533313/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "carlos-veras",
+   "nome": "Carlos Veras",
+   "nome_civil": "José Carlos Veras dos Santos",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "133.118",
+   "pct": "2,53%",
+   "posicao": "11º mais votado do PE",
+   "nascimento": "10/08/1981",
+   "idade_posse": 45,
+   "naturalidade": "Solidão (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Tabira"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 204426,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204426
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "fernando-filho",
+   "nome": "Fernando Filho",
+   "nome_civil": "Fernando Bezerra de Souza Coelho Filho",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "124.147",
+   "pct": "2,36%",
+   "posicao": "12º mais votado do PE",
+   "nascimento": "28/02/1984",
+   "idade_posse": 42,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Petrolina"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 141431,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 141431
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "gabriel-porto",
+   "nome": "Gabriel Porto",
+   "nome_civil": "Gabriel Lopes Porto de Barros",
+   "partido": "PSB",
+   "situacao": "Novato na Câmara",
+   "votos": "114.860",
+   "pct": "2,18%",
+   "posicao": "13º mais votado do PE",
+   "nascimento": "19/05/1993",
+   "idade_posse": 33,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Médica/médico",
+   "cargos": [],
+   "partidos": [
+    "PSB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002540295/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "fernando-monteiro",
+   "nome": "Fernando Monteiro",
+   "nome_civil": "Fernando Monteiro de Albuquerque",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "113.844",
+   "pct": "2,16%",
+   "posicao": "14º mais votado do PE",
+   "nascimento": "17/09/1976",
+   "idade_posse": 50,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 92699,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 92699
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "eduardo-moura",
+   "nome": "Eduardo Moura",
+   "nome_civil": "Eduardo Ramos de Moura",
+   "partido": "NOVO",
+   "situacao": "Novato na Câmara",
+   "votos": "113.482",
+   "pct": "2,16%",
+   "posicao": "15º mais votado do PE",
+   "nascimento": "30/03/1980",
+   "idade_posse": 46,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Recife (eleito em 2024)"
+   ],
+   "partidos": [
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "NOVO",
+     "situacao": "Eleito por média",
+     "local": "Recife"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002530336/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "clarissa-tercio",
+   "nome": "Clarissa Tércio",
+   "nome_civil": "Erica Clarissa Borba Cordeiro de Moura",
+   "partido": "PP",
+   "situacao": "Reeleita",
+   "votos": "110.608",
+   "pct": "2,10%",
+   "posicao": "16ª mais votada do PE",
+   "nascimento": "26/12/1984",
+   "idade_posse": 42,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputada estadual (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSC",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Jaboatão dos Guararapes"
+    }
+   ],
+   "camara_id": 220665,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220665
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "iza-arruda",
+   "nome": "Iza Arruda",
+   "nome_civil": "Iza Paula de Deus e Mello Albuquerque Arruda",
+   "partido": "MDB",
+   "situacao": "Reeleita",
+   "votos": "103.758",
+   "pct": "1,97%",
+   "posicao": "17ª mais votada do PE",
+   "nascimento": "06/09/1987",
+   "idade_posse": 39,
+   "naturalidade": "Vitória de Santo Antão (PE)",
+   "profissao": "Fisioterapeuta e terapeuta ocupacional",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 220670,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220670
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "eliane-soares",
+   "nome": "Eliane Soares",
+   "nome_civil": "Eliane Maria da Silva Soares",
+   "partido": "PSB",
+   "situacao": "Novata na Câmara",
+   "votos": "102.396",
+   "pct": "1,94%",
+   "posicao": "18ª mais votada do PE",
+   "nascimento": "16/01/1975",
+   "idade_posse": 52,
+   "naturalidade": "Ouricuri (PE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Prefeita de Santa Cruz (eleitoa em 2004)",
+    "Prefeita de Santa Cruz (eleitoa em 2008)",
+    "Prefeita de Santa Cruz (eleitoa em 2016)",
+    "Prefeita de Santa Cruz (eleitoa em 2020)"
+   ],
+   "partidos": [
+    "PFL",
+    "PR",
+    "AVANTE",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PFL",
+     "situacao": "Eleito",
+     "local": "Santa Cruz"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Santa Cruz"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Santa Cruz"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "AVANTE",
+     "situacao": "Eleito",
+     "local": "Santa Cruz"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002540306/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "guilherme-uchoa-junior",
+   "nome": "Guilherme Uchoa Junior",
+   "nome_civil": "Guilherme Aristoteles Uchoa Cavalcanti Pessoa de Melo Junior",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "98.569",
+   "pct": "1,87%",
+   "posicao": "19º mais votado do PE",
+   "nascimento": "27/04/1971",
+   "idade_posse": 55,
+   "naturalidade": "Paulista (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)"
+   ],
+   "partidos": [
+    "PDT",
+    "PSB",
+    "PSC",
+    "PSB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vice-Prefeito",
+     "partido": "PDT",
+     "situacao": "Concorrendo",
+     "local": "Igarassu"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Suplente",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por média",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002540312/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "waldemar-oliveira",
+   "nome": "Waldemar Oliveira",
+   "nome_civil": "Waldemar de Andrada Ignácio de Oliveira",
+   "partido": "AVANTE",
+   "situacao": "Reeleito",
+   "votos": "97.152",
+   "pct": "1,85%",
+   "posicao": "20º mais votado do PE",
+   "nascimento": "29/11/1972",
+   "idade_posse": 54,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "1º suplente (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PR",
+    "AVANTE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "1º Suplente",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 91228,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 91228
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "augusto-coutinho",
+   "nome": "Augusto Coutinho",
+   "nome_civil": "Augusto Rodrigues Coutinho de Melo",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "94.737",
+   "pct": "1,80%",
+   "posicao": "21º mais votado do PE",
+   "nascimento": "22/10/1962",
+   "idade_posse": 64,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "DEM",
+    "SD",
+    "SOLIDARIEDADE",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PFL",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Média",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "SD",
+     "situacao": "Suplente",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Eleito por média",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 160665,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160665
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "clodoaldo-magalhaes",
+   "nome": "Clodoaldo Magalhães",
+   "nome_civil": "Clodoaldo Magalhaes Oliveira Lyra",
+   "partido": "PV",
+   "situacao": "Reeleito",
+   "votos": "92.229",
+   "pct": "1,75%",
+   "posicao": "22º mais votado do PE",
+   "nascimento": "13/11/1975",
+   "idade_posse": 51,
+   "naturalidade": "Palmares (PE)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSC",
+    "PTB",
+    "PSB",
+    "PV"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 88256,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 88256
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "thiago-medina",
+   "nome": "Thiago Medina",
+   "nome_civil": "Thiago Medina Duarte",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "88.354",
+   "pct": "1,68%",
+   "posicao": "23º mais votado do PE",
+   "nascimento": "16/04/2003",
+   "idade_posse": 23,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Recife (eleito em 2024)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Recife"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002539162/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "liana-cirne",
+   "nome": "Liana Cirne",
+   "nome_civil": "Liana Cristina da Costa Cirne Lins",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "85.039",
+   "pct": "1,62%",
+   "posicao": "24ª mais votada do PE",
+   "nascimento": "10/07/1971",
+   "idade_posse": 55,
+   "naturalidade": "Porto Alegre (RS)",
+   "profissao": "Professora/professor de ensino superior",
+   "cargos": [
+    "Vereadora de Recife (eleitoa em 2020)",
+    "Vereadora de Recife (eleitoa em 2024)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Recife"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Recife"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002533327/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "ricardo-teobaldo",
+   "nome": "Ricardo Teobaldo",
+   "nome_civil": "Ricardo Teobaldo Cavalcanti",
+   "partido": "PODE",
+   "situacao": "Volta à Câmara",
+   "votos": "59.951",
+   "pct": "1,14%",
+   "posicao": "25º mais votado do PE",
+   "nascimento": "18/10/1965",
+   "idade_posse": 61,
+   "naturalidade": "Limoeiro (PE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Prefeito de Limoeiro (eleito em 2008)",
+    "Prefeito de Limoeiro (eleito em 2012)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PSDB",
+    "PTB",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Limoeiro"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Limoeiro"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Limoeiro"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Não eleito",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 178920,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 178920
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "humberto-costa",
+   "nome": "Humberto Costa",
+   "nome_civil": "Humberto Sergio Costa Lima",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "2.531.389",
+   "pct": "27,24%",
+   "posicao": "1º mais votado ao Senado no PE",
+   "nascimento": "07/07/1957",
+   "idade_posse": 69,
+   "naturalidade": "Campinas (SP)",
+   "profissao": "",
+   "cargos": [
+    "Senador (eleito em 2010)",
+    "Senador (eleito em 2018)",
+    "Senador (mandato atual)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Recife"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "senado": 5008
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Senado Federal (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 5008
+  },
+  {
+   "slug": "marilia-arraes",
+   "nome": "Marília Arraes",
+   "nome_civil": "Marília Valença Rocha Arraes de Alencar",
+   "partido": "PDT",
+   "situacao": "Volta ao Congresso",
+   "votos": "2.325.127",
+   "pct": "25,02%",
+   "posicao": "2ª mais votada ao Senado no PE",
+   "nascimento": "12/04/1984",
+   "idade_posse": 42,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Vereadora de Recife (eleitoa em 2008)",
+    "Vereadora de Recife (eleitoa em 2012)",
+    "Vereadora de Recife (eleitoa em 2016)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (2019–2023)"
+   ],
+   "partidos": [
+    "PSB",
+    "PT",
+    "SOLIDARIEDADE",
+    "PDT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Recife"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Recife"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Recife"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Pernambuco"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "2º turno",
+     "local": "Recife"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "2º turno",
+     "local": "Pernambuco"
+    }
+   ],
+   "camara_id": 204428,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002547771/PE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pe/pe-c0006-e006259-u.json",
+   "dt": "24/10/2026",
+   "eleitos": 25
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/pe/pe-c0005-e006259-u.json",
+   "dt": "24/10/2026",
+   "eleitos": 2
+  }
+ }
+}
