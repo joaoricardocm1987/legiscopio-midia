@@ -1,0 +1,3002 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "RJ",
+ "estado": "Rio de Janeiro",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "luizinho",
+   "nome": "Dr. Luizinho",
+   "nome_civil": "Luiz Antonio de Souza Teixeira Junior",
+   "partido": "PP",
+   "situacao": "Novato na Câmara",
+   "votos": "213.904",
+   "pct": "2,41%",
+   "posicao": "1º mais votado do RJ",
+   "nascimento": "15/12/1973",
+   "idade_posse": 53,
+   "naturalidade": "Nova Iguaçu (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002541060/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rick-azevedo",
+   "nome": "Rick Azevedo",
+   "nome_civil": "Ricardo Cardoso Azevedo",
+   "partido": "PSOL",
+   "situacao": "Novato na Câmara",
+   "votos": "191.371",
+   "pct": "2,16%",
+   "posicao": "2º mais votado do RJ",
+   "nascimento": "15/11/1993",
+   "idade_posse": 33,
+   "naturalidade": "Dianópolis (TO)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Rio de Janeiro (eleito em 2024)"
+   ],
+   "partidos": [
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002536159/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "lindbergh",
+   "nome": "Lindbergh",
+   "nome_civil": "Luiz Lindbergh Farias Filho",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "181.768",
+   "pct": "2,05%",
+   "posicao": "3º mais votado do RJ",
+   "nascimento": "08/12/1969",
+   "idade_posse": 57,
+   "naturalidade": "João Pessoa (PB)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Nova Iguaçu (eleito em 2004)",
+    "Prefeito de Nova Iguaçu (eleito em 2008)",
+    "Senador (eleito em 2010)",
+    "Vereador de Rio de Janeiro (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Nova Iguaçu"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Nova Iguaçu"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 74858,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74858
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "luciano-vieira",
+   "nome": "Luciano Vieira",
+   "nome_civil": "Luciano Vieira Mendes",
+   "partido": "PSDB",
+   "situacao": "Reeleito",
+   "votos": "177.887",
+   "pct": "2,01%",
+   "posicao": "4º mais votado do RJ",
+   "nascimento": "26/04/1988",
+   "idade_posse": 38,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Rio de Janeiro (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "AVANTE",
+    "PL",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 220616,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220616
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "altineu-cortes",
+   "nome": "Altineu Cortes",
+   "nome_civil": "Altineu Cortes Freitas Coutinho",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "175.161",
+   "pct": "1,98%",
+   "posicao": "5º mais votado do RJ",
+   "nascimento": "13/09/1968",
+   "idade_posse": 58,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PT",
+    "PR",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "São Gonçalo"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Não eleito",
+     "local": "Itaboraí"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 178937,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178937
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "freixo",
+   "nome": "Freixo",
+   "nome_civil": "Marcelo Ribeiro Freixo",
+   "partido": "PT",
+   "situacao": "Volta à Câmara",
+   "votos": "172.969",
+   "pct": "1,95%",
+   "posicao": "6º mais votado do RJ",
+   "nascimento": "12/04/1967",
+   "idade_posse": 59,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "Historiadora/historiador",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PSOL",
+    "PSB",
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSOL",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSOL",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSOL",
+     "situacao": "2º turno",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 76874,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 76874
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "sostenes-cavalcante",
+   "nome": "Sóstenes Cavalcante",
+   "nome_civil": "Sóstenes Silva Cavalcante",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "170.290",
+   "pct": "1,92%",
+   "posicao": "7º mais votado do RJ",
+   "nascimento": "16/01/1975",
+   "idade_posse": 52,
+   "naturalidade": "Maceió (AL)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSD",
+    "DEM",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 178947,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178947
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rueda",
+   "nome": "Rueda",
+   "nome_civil": "Antonio Eduardo Gonçalves de Rueda",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "155.836",
+   "pct": "1,76%",
+   "posicao": "8º mais votado do RJ",
+   "nascimento": "05/08/1975",
+   "idade_posse": 51,
+   "naturalidade": "Recife (PE)",
+   "profissao": "Advogada/advogado",
+   "cargos": [],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002541091/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "anielle-franco",
+   "nome": "Anielle Franco",
+   "nome_civil": "Anielle Francisco da Silva",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "149.726",
+   "pct": "1,69%",
+   "posicao": "9ª mais votada do RJ",
+   "nascimento": "03/05/1984",
+   "idade_posse": 42,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Ministra/ministro de estado",
+   "cargos": [],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002543080/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "general-pazuello",
+   "nome": "General Pazuello",
+   "nome_civil": "Eduardo Pazuello",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "146.148",
+   "pct": "1,65%",
+   "posicao": "10º mais votado do RJ",
+   "nascimento": "19/07/1963",
+   "idade_posse": 63,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 220611,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220611
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "gutemberg-reis",
+   "nome": "Gutemberg Reis",
+   "nome_civil": "Gutemberg Reis de Oliveira",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "145.876",
+   "pct": "1,65%",
+   "posicao": "11º mais votado do RJ",
+   "nascimento": "09/09/1979",
+   "idade_posse": 47,
+   "naturalidade": "Duque de Caxias (RJ)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 204456,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204456
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "soraya-santos",
+   "nome": "Soraya Santos",
+   "nome_civil": "Soraya Alencar dos Santos",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "141.443",
+   "pct": "1,60%",
+   "posicao": "12ª mais votada do RJ",
+   "nascimento": "04/12/1958",
+   "idade_posse": 68,
+   "naturalidade": "Macaé (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (eleitoa em 2014)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PR",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 178946,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178946
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "aureo-ribeiro",
+   "nome": "Aureo Ribeiro",
+   "nome_civil": "Aureo Lidio Moreira Ribeiro",
+   "partido": "SOLIDARIEDADE",
+   "situacao": "Reeleito",
+   "votos": "134.557",
+   "pct": "1,52%",
+   "posicao": "13º mais votado do RJ",
+   "nascimento": "17/02/1979",
+   "idade_posse": 47,
+   "naturalidade": "Duque de Caxias (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PRTB",
+    "SD",
+    "SOLIDARIEDADE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PRTB",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "SD",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "SD",
+     "situacao": "Não eleito",
+     "local": "Duque de Caxias"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 160512,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160512
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "delegado-felipe-curi",
+   "nome": "Delegado Felipe Curi",
+   "nome_civil": "Felipe Lobato Curi",
+   "partido": "PP",
+   "situacao": "Novato na Câmara",
+   "votos": "133.626",
+   "pct": "1,51%",
+   "posicao": "14º mais votado do RJ",
+   "nascimento": "08/08/1976",
+   "idade_posse": 50,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Servidor público estadual",
+   "cargos": [],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002541068/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "taliria-petrone",
+   "nome": "Talíria Petrone",
+   "nome_civil": "Talíria Petrone Soares",
+   "partido": "PSOL",
+   "situacao": "Reeleita",
+   "votos": "122.500",
+   "pct": "1,38%",
+   "posicao": "15ª mais votada do RJ",
+   "nascimento": "09/04/1985",
+   "idade_posse": 41,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Niterói (eleitoa em 2016)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Suplente",
+     "local": "Niterói"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Niterói"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Niterói"
+    }
+   ],
+   "camara_id": 204464,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204464
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "manoela-peres",
+   "nome": "Manoela Peres",
+   "nome_civil": "Manoela Ramos de Souza Gomes Alves",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "117.648",
+   "pct": "1,33%",
+   "posicao": "16ª mais votada do RJ",
+   "nascimento": "23/08/1980",
+   "idade_posse": 46,
+   "naturalidade": "Araruama (RJ)",
+   "profissao": "Odontóloga/odontólogo",
+   "cargos": [
+    "Prefeita de Saquarema (eleitoa em 2016)",
+    "Prefeita de Saquarema (eleitoa em 2020)"
+   ],
+   "partidos": [
+    "PTN",
+    "DEM",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PTN",
+     "situacao": "Eleito",
+     "local": "Saquarema"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Saquarema"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532804/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "dani-cunha",
+   "nome": "Dani Cunha",
+   "nome_civil": "Danielle Dytz da Cunha",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "116.984",
+   "pct": "1,32%",
+   "posicao": "17ª mais votada do RJ",
+   "nascimento": "19/05/1987",
+   "idade_posse": 39,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB",
+    "UNIÃO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 220603,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220603
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "daniel-soranz",
+   "nome": "Daniel Soranz",
+   "nome_civil": "Daniel Ricardo Soranz Pinto",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "107.849",
+   "pct": "1,22%",
+   "posicao": "18º mais votado do RJ",
+   "nascimento": "16/02/1979",
+   "idade_posse": 47,
+   "naturalidade": "Vassouras (RJ)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 220614,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220614
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "julia-castro",
+   "nome": "Julia de Castro",
+   "nome_civil": "Julia de Castro Placido",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "103.880",
+   "pct": "1,17%",
+   "posicao": "19ª mais votada do RJ",
+   "nascimento": "28/02/2002",
+   "idade_posse": 24,
+   "naturalidade": "São João de Meriti (RJ)",
+   "profissao": "Historiadora/historiador",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532835/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "elias-jabbour",
+   "nome": "Elias Jabbour",
+   "nome_civil": "Elias Marco Khalil Jabbour",
+   "partido": "PCDOB",
+   "situacao": "Novato na Câmara",
+   "votos": "103.219",
+   "pct": "1,17%",
+   "posicao": "20º mais votado do RJ",
+   "nascimento": "12/12/1975",
+   "idade_posse": 51,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Servidor público estadual",
+   "cargos": [],
+   "partidos": [
+    "PCDOB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002543097/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "diogo-balieiro-diniz",
+   "nome": "Diogo Balieiro Diniz",
+   "nome_civil": "Diogo Gonçalves Balieiro Diniz",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "102.026",
+   "pct": "1,15%",
+   "posicao": "21º mais votado do RJ",
+   "nascimento": "16/12/1977",
+   "idade_posse": 49,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Prefeito de Resende (eleito em 2016)",
+    "Prefeito de Resende (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSD",
+    "DEM",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Resende"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Resende"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532816/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "renan-ferreirinha",
+   "nome": "Renan Ferreirinha",
+   "nome_civil": "Renan Ferreirinha Carneiro",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "93.504",
+   "pct": "1,06%",
+   "posicao": "22º mais votado do RJ",
+   "nascimento": "23/10/1993",
+   "idade_posse": 33,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "Economista",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 225386,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 225386
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "rafael-satie",
+   "nome": "Rafael Satiê",
+   "nome_civil": "Rafael Silva Ferreira de Lima",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "91.074",
+   "pct": "1,03%",
+   "posicao": "23º mais votado do RJ",
+   "nascimento": "13/03/1987",
+   "idade_posse": 39,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Rio de Janeiro (eleito em 2024)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532820/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "glauber-braga",
+   "nome": "Glauber Braga",
+   "nome_civil": "Glauber de Medeiros Braga",
+   "partido": "PSOL",
+   "situacao": "Reeleito",
+   "votos": "86.314",
+   "pct": "0,97%",
+   "posicao": "24º mais votado do RJ",
+   "nascimento": "26/06/1982",
+   "idade_posse": 44,
+   "naturalidade": "Nova Friburgo (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Nova Friburgo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 152605,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 152605
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "renato-cozzolino",
+   "nome": "Renato Cozzolino",
+   "nome_civil": "Renato Cozzolino Harb",
+   "partido": "PP",
+   "situacao": "Volta à Câmara",
+   "votos": "84.516",
+   "pct": "0,95%",
+   "posicao": "25º mais votado do RJ",
+   "nascimento": "21/02/1991",
+   "idade_posse": 35,
+   "naturalidade": "Magé (RJ)",
+   "profissao": "Administradora/administrador",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Prefeito de Magé (eleito em 2020)",
+    "Prefeito de Magé (eleito em 2024)",
+    "Deputado federal (2007–2011)"
+   ],
+   "partidos": [
+    "PR",
+    "PRP",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Não eleito",
+     "local": "Magé"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PRP",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Magé"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Magé"
+    }
+   ],
+   "camara_id": 74257,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010
+   ],
+   "foto": {
+    "camara": 74257
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "fabiano-horta",
+   "nome": "Fabiano Horta",
+   "nome_civil": "Fabiano Taques Horta",
+   "partido": "PT",
+   "situacao": "Volta à Câmara",
+   "votos": "82.902",
+   "pct": "0,94%",
+   "posicao": "26º mais votado do RJ",
+   "nascimento": "25/08/1974",
+   "idade_posse": 52,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "Veterinária/veterinário",
+   "cargos": [
+    "Vereador de Maricá (eleito em 2008)",
+    "Vereador de Maricá (eleito em 2012)",
+    "Deputado federal (eleito em 2014)",
+    "Prefeito de Maricá (eleito em 2016)",
+    "Prefeito de Maricá (eleito em 2020)",
+    "Deputado federal (2015–2019)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Maricá"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Maricá"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Maricá"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Maricá"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Maricá"
+    }
+   ],
+   "camara_id": 146829,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 146829
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "chris-tonietto",
+   "nome": "Chris Tonietto",
+   "nome_civil": "Christine Nogueira dos Reis Tonietto",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "81.966",
+   "pct": "0,93%",
+   "posicao": "27ª mais votada do RJ",
+   "nascimento": "14/05/1991",
+   "idade_posse": 35,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 204462,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204462
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "poubel",
+   "nome": "Poubel",
+   "nome_civil": "Filippe Medeiros Poubel",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "81.960",
+   "pct": "0,93%",
+   "posicao": "28º mais votado do RJ",
+   "nascimento": "26/04/1981",
+   "idade_posse": 45,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Maricá (eleito em 2016)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSD",
+    "DEM",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Maricá"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "DEM",
+     "situacao": "Eleito por média",
+     "local": "Maricá"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532809/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "wladimir-garotinho",
+   "nome": "Wladimir Garotinho",
+   "nome_civil": "Wladimir Barros Assed Matheus de Oliveira",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "81.797",
+   "pct": "0,92%",
+   "posicao": "29º mais votado do RJ",
+   "nascimento": "13/01/1985",
+   "idade_posse": 42,
+   "naturalidade": "Campos dos Goytacazes (RJ)",
+   "profissao": "Publicitária/publicitário",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Prefeito de Campos dos Goytacazes (eleito em 2024)"
+   ],
+   "partidos": [
+    "PRP",
+    "PSD",
+    "PP",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRP",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "2º turno",
+     "local": "Campos dos Goytacazes"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Campos dos Goytacazes"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532805/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "douglas-gomes",
+   "nome": "Douglas Gomes",
+   "nome_civil": "Douglas de Souza Gomes",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "80.310",
+   "pct": "0,91%",
+   "posicao": "30º mais votado do RJ",
+   "nascimento": "02/05/1990",
+   "idade_posse": 36,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Niterói (eleito em 2020)",
+    "Vereador de Niterói (eleito em 2024)"
+   ],
+   "partidos": [
+    "PTC",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PTC",
+     "situacao": "Eleito por média",
+     "local": "Niterói"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Niterói"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532817/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "luiz-lima",
+   "nome": "Luiz Lima",
+   "nome_civil": "Luiz Eduardo Carneiro da Silva de Souza Lima",
+   "partido": "NOVO",
+   "situacao": "Reeleito",
+   "votos": "79.249",
+   "pct": "0,89%",
+   "posicao": "31º mais votado do RJ",
+   "nascimento": "10/12/1977",
+   "idade_posse": 49,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL",
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSL",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 204455,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204455
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "pastor-henrique-vieira",
+   "nome": "Pastor Henrique Vieira",
+   "nome_civil": "Henrique dos Santos Vieira Lima",
+   "partido": "PSOL",
+   "situacao": "Reeleito",
+   "votos": "77.584",
+   "pct": "0,88%",
+   "posicao": "32º mais votado do RJ",
+   "nascimento": "15/04/1987",
+   "idade_posse": 39,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Niterói (eleito em 2012)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito por média",
+     "local": "Niterói"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Suplente",
+     "local": "Niterói"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 220615,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220615
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "marcio-rezende",
+   "nome": "Márcio Rezende",
+   "nome_civil": "Marcio Porto de Rezende",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "75.148",
+   "pct": "0,85%",
+   "posicao": "33º mais votado do RJ",
+   "nascimento": "27/08/1972",
+   "idade_posse": 54,
+   "naturalidade": "São Gonçalo (RJ)",
+   "profissao": "Empresária/empresário",
+   "cargos": [],
+   "partidos": [
+    "PSD"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002540190/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "jandira-feghali",
+   "nome": "Jandira Feghali",
+   "nome_civil": "Jandira Feghali",
+   "partido": "PCDOB",
+   "situacao": "Reeleita",
+   "votos": "74.409",
+   "pct": "0,84%",
+   "posicao": "34ª mais votada do RJ",
+   "nascimento": "17/05/1957",
+   "idade_posse": 69,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputada federal (eleitoa em 2010)",
+    "Deputada federal (eleitoa em 2014)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (1999–2003)",
+    "Deputada federal (2003–2007)",
+    "Deputada federal (2011–2015)",
+    "Deputada federal (2015–2019)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PC do B",
+    "PCDOB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Senador",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 74848,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74848
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "leniel-borel",
+   "nome": "Leniel Borel",
+   "nome_civil": "Leniel Borel de Almeida Junior",
+   "partido": "PP",
+   "situacao": "Novato na Câmara",
+   "votos": "72.658",
+   "pct": "0,82%",
+   "posicao": "35º mais votado do RJ",
+   "nascimento": "02/02/1984",
+   "idade_posse": 42,
+   "naturalidade": "Duque de Caxias (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Rio de Janeiro (eleito em 2024)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002541078/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "luis-carlos-gomes",
+   "nome": "Luis Carlos Gomes",
+   "nome_civil": "Luis Carlos Gomes da Silva",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "70.331",
+   "pct": "0,79%",
+   "posicao": "36º mais votado do RJ",
+   "nascimento": "05/05/1966",
+   "idade_posse": 60,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Locutora/locutor e comentarista de rádio e televisão e radialista",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 222429,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 222429
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcos-tavares",
+   "nome": "Marcos Tavares",
+   "nome_civil": "Marcos Paulo Barbosa Tavares",
+   "partido": "PDT",
+   "situacao": "Reeleito",
+   "votos": "69.438",
+   "pct": "0,78%",
+   "posicao": "37º mais votado do RJ",
+   "nascimento": "28/01/1978",
+   "idade_posse": 49,
+   "naturalidade": "Duque de Caxias (RJ)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Vereador de Duque de Caxias (eleito em 2012)",
+    "Vereador de Duque de Caxias (eleito em 2016)",
+    "Vereador de Duque de Caxias (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDC",
+    "DC",
+    "AVANTE",
+    "PDT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSDC",
+     "situacao": "Suplente",
+     "local": "Duque de Caxias"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSDC",
+     "situacao": "Eleito por QP",
+     "local": "Duque de Caxias"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSDC",
+     "situacao": "Eleito por média",
+     "local": "Duque de Caxias"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DC",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Duque de Caxias"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 220604,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220604
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "diego-quaqua",
+   "nome": "Diego Quaqua",
+   "nome_civil": "Diego Zeidan Cardoso Siqueira",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "68.798",
+   "pct": "0,78%",
+   "posicao": "38º mais votado do RJ",
+   "nascimento": "24/09/1998",
+   "idade_posse": 28,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Vice-prefeito de Maricá (eleito em 2020)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Maricá"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002543072/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcio-ribeiro",
+   "nome": "Marcio Ribeiro",
+   "nome_civil": "Marcio Cesar Gomes Ribeiro Junior",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "67.989",
+   "pct": "0,77%",
+   "posicao": "39º mais votado do RJ",
+   "nascimento": "25/06/1983",
+   "idade_posse": 43,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Rio de Janeiro (eleito em 2020)",
+    "Vereador de Rio de Janeiro (eleito em 2024)"
+   ],
+   "partidos": [
+    "AVANTE",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "AVANTE",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002540185/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "thiago-gagliasso",
+   "nome": "Thiago Gagliasso",
+   "nome_civil": "Thiago Gagliasso Onofre Ferreira",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "67.700",
+   "pct": "0,76%",
+   "posicao": "40º mais votado do RJ",
+   "nascimento": "09/06/1989",
+   "idade_posse": 37,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002535140/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "nisia-trindade",
+   "nome": "Nísia Trindade",
+   "nome_civil": "Nisia Veronica Trindade Lima",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "67.350",
+   "pct": "0,76%",
+   "posicao": "41ª mais votada do RJ",
+   "nascimento": "17/01/1958",
+   "idade_posse": 69,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Outros",
+   "cargos": [],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002543091/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "jorge-miranda",
+   "nome": "Jorge Miranda",
+   "nome_civil": "Jorge Lucio Ferreira Miranda",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "67.298",
+   "pct": "0,76%",
+   "posicao": "42º mais votado do RJ",
+   "nascimento": "28/03/1970",
+   "idade_posse": 56,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Vendedora/vendedor de comércio varejista e atacadista",
+   "cargos": [
+    "Prefeito de Mesquita (eleito em 2016)",
+    "Prefeito de Mesquita (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Mesquita"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Mesquita"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532823/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "juninho-pneu",
+   "nome": "Juninho do Pneu",
+   "nome_civil": "Rogerio Teixeira Junior",
+   "partido": "PSDB",
+   "situacao": "Reeleito",
+   "votos": "64.440",
+   "pct": "0,73%",
+   "posicao": "43º mais votado do RJ",
+   "nascimento": "23/10/1976",
+   "idade_posse": 50,
+   "naturalidade": "Nova Iguaçu (RJ)",
+   "profissao": "Estudante, bolsista, estagiária/estagiário e assemelhados",
+   "cargos": [
+    "Vereador de Nova Iguaçu (eleito em 2012)",
+    "Vereador de Nova Iguaçu (eleito em 2016)",
+    "Deputado federal (eleito em 2018)",
+    "Vice-prefeito de Nova Iguaçu (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PR",
+    "PMDB",
+    "DEM",
+    "UNIÃO",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "Nova Iguaçu"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Concorrendo",
+     "local": "Nova Iguaçu"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Nova Iguaçu"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Nova Iguaçu"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 204457,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204457
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcelo-queiroz",
+   "nome": "Marcelo Queiroz",
+   "nome_civil": "Marcelo Andre Cid Heraclito do Porto Queiroz",
+   "partido": "PSDB",
+   "situacao": "Reeleito",
+   "votos": "58.739",
+   "pct": "0,66%",
+   "posicao": "44º mais votado do RJ",
+   "nascimento": "03/11/1984",
+   "idade_posse": 42,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Vereador de Rio de Janeiro (eleito em 2012)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "DEM",
+    "PP",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "DEM",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": 160161,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160161
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "bebeto",
+   "nome": "Bebeto",
+   "nome_civil": "Carlos Roberto Rodrigues",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "52.761",
+   "pct": "0,60%",
+   "posicao": "45º mais votado do RJ",
+   "nascimento": "31/07/1963",
+   "idade_posse": 63,
+   "naturalidade": "Muriaé (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de São João de Meriti (eleito em 2004)",
+    "Vereador de São João de Meriti (eleito em 2008)",
+    "Vereador de São João de Meriti (eleito em 2012)",
+    "Vereador de São João de Meriti (eleito em 2016)",
+    "Vereador de São João de Meriti (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PHS",
+    "PTB",
+    "PL",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "São João de Meriti"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PHS",
+     "situacao": "Média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PHS",
+     "situacao": "Eleito",
+     "local": "São João de Meriti"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PHS",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PHS",
+     "situacao": "Eleito por QP",
+     "local": "São João de Meriti"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PHS",
+     "situacao": "Eleito por média",
+     "local": "São João de Meriti"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "São João de Meriti"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vice-prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "São João de Meriti"
+    }
+   ],
+   "camara_id": 220612,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220612
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "talita-galhardo",
+   "nome": "Talita Galhardo",
+   "nome_civil": "Talita Galhardo Martins Borges Sousa",
+   "partido": "PSDB",
+   "situacao": "Novata na Câmara",
+   "votos": "46.780",
+   "pct": "0,53%",
+   "posicao": "46ª mais votada do RJ",
+   "nascimento": "25/03/1983",
+   "idade_posse": 43,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Jornalista e redatora/redator",
+   "cargos": [
+    "Vereadora de Rio de Janeiro (eleitoa em 2024)"
+   ],
+   "partidos": [
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002550500/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "carlos-portinho",
+   "nome": "Carlos Portinho",
+   "nome_civil": "Carlos Francisco Portinho",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "4.264.932",
+   "pct": "26,77%",
+   "posicao": "1º mais votado ao Senado no RJ",
+   "nascimento": "02/07/1973",
+   "idade_posse": 53,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "1º suplente (eleito em 2018)",
+    "Senador (mandato atual)"
+   ],
+   "partidos": [
+    "PSD",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSD",
+     "situacao": "Suplente",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2018,
+     "cargo": "1º Suplente",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "senado": 5936
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Senado Federal (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 5936
+  },
+  {
+   "slug": "carlos-jordy",
+   "nome": "Carlos Jordy",
+   "nome_civil": "Carlos Roberto Coelho de Mattos Júnior",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "3.912.405",
+   "pct": "24,56%",
+   "posicao": "2º mais votado ao Senado no RJ",
+   "nascimento": "08/02/1982",
+   "idade_posse": 44,
+   "naturalidade": "Niterói (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Niterói (eleito em 2016)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSC",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSC",
+     "situacao": "Eleito por média",
+     "local": "Niterói"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Niterói"
+    }
+   ],
+   "camara_id": 204460,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002542888/RJ"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/rj/rj-c0006-e006259-u.json",
+   "dt": "12/11/2026",
+   "eleitos": 46
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/rj/rj-c0005-e006259-u.json",
+   "dt": "12/11/2026",
+   "eleitos": 2
+  }
+ }
+}

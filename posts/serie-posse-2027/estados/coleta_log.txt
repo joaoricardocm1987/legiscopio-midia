@@ -169,3 +169,8 @@ MG FALHOU: HTTP Error 404: Not Found
   PR dep: 30 eleitos
   exemplo de candidato no arquivo: {"n": "290", "sqcand": "160002552563", "nm": "MARCELO GONCALVES MARCELINO", "nmu": "MARCELO MARCELINO", "dt": "13/03/1968", "dvt": "Anulado sub judice", "seq": "9", "e": "n", "st": "Não eleito", "vap": "9194", "pvap": "0,08", "pvapn": "0,079582212"}
   PR sen: 2 eleitos
+== RJ
+  exemplo de candidato no arquivo: {"n": "1170", "sqcand": "190002541079", "nm": "LUIZ HENRIQUE RODRIGUES GALVÃO", "nmu": "DR. GALVÃO O MÉDICO FEDERAL", "dt": "23/05/1973", "dvt": "Válido", "seq": "272", "e": "n", "st": "Suplente", "vap": "1094", "pvap": "0,01", "pvapn": "0,012351115"}
+  RJ dep: 46 eleitos
+  exemplo de candidato no arquivo: {"n": "144", "sqcand": "190002543961", "nm": "HELIO KINAST CRUZ SECCO", "nmu": "HELIO SECCO", "dt": "15/06/1989", "dvt": "Válido", "seq": "8", "e": "n", "st": "Não eleito", "vap": "131065", "pvap": "0,82", "pvapn": "0,822782561"}
+  RJ sen: 2 eleitos
