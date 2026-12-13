@@ -50,3 +50,12 @@
 2026-12-13 21:46:36 dia 15 (PA): começando
 2026-12-13 22:14:25 dia 15: pronto em 28 min
 2026-12-13 22:14:31 parei por tempo; altere a linha 'rodada' para continuar
+2026-12-13 23:29:31 01-ac: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 02-al: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 03-ap: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 04-am: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 05-ba: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 06-ce: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 07-df: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 08-es: marcado para regerar (capa do carrossel)
+2026-12-13 23:29:31 09-go: marcado para regerar (capa do carrossel)
