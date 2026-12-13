@@ -68,3 +68,8 @@ ES FALHOU: HTTP Error 404: Not Found
   nova tentativa https://resultados.tse.jus.br/oficial/ele2026/6259/dados-simplificados/go/go-c0006-e006259-r.json HTTP Error 404: Not Found
   nova tentativa https://resultados.tse.jus.br/oficial/ele2026/6259/dados-simplificados/go/go-c0006-e006259-r.json HTTP Error 404: Not Found
 GO FALHOU: HTTP Error 404: Not Found
+== MA
+  nova tentativa https://resultados.tse.jus.br/oficial/ele2026/6259/dados-simplificados/ma/ma-c0006-e006259-r.json HTTP Error 404: Not Found
+  nova tentativa https://resultados.tse.jus.br/oficial/ele2026/6259/dados-simplificados/ma/ma-c0006-e006259-r.json HTTP Error 404: Not Found
+  nova tentativa https://resultados.tse.jus.br/oficial/ele2026/6259/dados-simplificados/ma/ma-c0006-e006259-r.json HTTP Error 404: Not Found
+MA FALHOU: HTTP Error 404: Not Found
