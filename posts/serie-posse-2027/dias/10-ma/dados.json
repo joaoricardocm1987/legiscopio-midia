@@ -1,0 +1,1320 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "MA",
+ "estado": "Maranhão",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Maranhão",
+ "estado_art": "do Maranhão",
+ "deputados": [
+  {
+   "slug": "pedro-lucas-fernandes",
+   "nome": "Pedro Lucas Fernandes",
+   "nome_civil": "Pedro Lucas Andrade Fernandes Ribeiro",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "188.853",
+   "pct": "4,75%",
+   "posicao": "1º mais votado do Maranhão",
+   "nascimento": "01/11/1979",
+   "idade_posse": 47,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "Administrador",
+   "cargos": [
+    "Vereador de São Luís (eleito em 2012)",
+    "Vereador de São Luís (eleito em 2016)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "São Luís"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "São Luís"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 122974,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 122974
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "iracema-vale",
+   "nome": "Iracema Vale",
+   "nome_civil": "Iracema Cristina Vale Lima",
+   "partido": "MDB",
+   "situacao": "Novata na Câmara",
+   "votos": "179.351",
+   "pct": "4,52%",
+   "posicao": "2ª mais votada do Maranhão",
+   "nascimento": "18/06/1968",
+   "idade_posse": 58,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "Enfermeira",
+   "cargos": [
+    "Vereadora de Urbano Santos (eleita em 2004)",
+    "Prefeita de Urbano Santos (eleita em 2012)",
+    "Prefeita de Urbano Santos (eleita em 2016)",
+    "Deputada estadual (eleita em 2022)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSB",
+    "PT",
+    "PSB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Urbano Santos"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Urbano Santos"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Urbano Santos"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Urbano Santos"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002536093/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "vinicius-ferro",
+   "nome": "Vinicius Ferro",
+   "nome_civil": "Vinicius Cesar Ferro Castro",
+   "partido": "MDB",
+   "situacao": "Novato na Câmara",
+   "votos": "166.880",
+   "pct": "4,20%",
+   "posicao": "3º mais votado do Maranhão",
+   "nascimento": "24/11/1987",
+   "idade_posse": 39,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "Contador",
+   "cargos": [],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002536101/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "fabiana-vilar",
+   "nome": "Fabiana Vilar",
+   "nome_civil": "Fabiana Vilar Rodrigues",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "160.361",
+   "pct": "4,04%",
+   "posicao": "4ª mais votada do Maranhão",
+   "nascimento": "18/09/1986",
+   "idade_posse": 40,
+   "naturalidade": "Várzea Alegre (CE)",
+   "profissao": "Advogada",
+   "cargos": [
+    "Deputada estadual (eleita em 2022)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "São Luís"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002537272/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "aldir-junior",
+   "nome": "Aldir Junior",
+   "nome_civil": "Aldir Cunha Rodrigues Junior",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "141.764",
+   "pct": "3,57%",
+   "posicao": "5º mais votado do Maranhão",
+   "nascimento": "16/01/1993",
+   "idade_posse": 34,
+   "naturalidade": "Parambu (CE)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de São Luís (eleito em 2016)",
+    "Vereador de São Luís (eleito em 2020)",
+    "Vereador de São Luís (eleito em 2024)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "São Luís"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Luís"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Luís"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002537271/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "amanda-gentil",
+   "nome": "Amanda Gentil",
+   "nome_civil": "Amanda Kelly Gentil Guimaraes Rosa",
+   "partido": "PP",
+   "situacao": "Reeleita",
+   "votos": "137.642",
+   "pct": "3,47%",
+   "posicao": "6ª mais votada do Maranhão",
+   "nascimento": "25/12/1998",
+   "idade_posse": 28,
+   "naturalidade": "Caxias (MA)",
+   "profissao": "Estudante, bolsista, estagiária",
+   "cargos": [
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 220707,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220707
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "larissa-dp",
+   "nome": "Larissa Dp",
+   "nome_civil": "Larissa da Silva Torres da Costa",
+   "partido": "MDB",
+   "situacao": "Novata na Câmara",
+   "votos": "137.136",
+   "pct": "3,45%",
+   "posicao": "7ª mais votada do Maranhão",
+   "nascimento": "27/06/1982",
+   "idade_posse": 44,
+   "naturalidade": "Teresina (PI)",
+   "profissao": "Advogada",
+   "cargos": [],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002536097/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "erlanio-xavier",
+   "nome": "Erlanio Xavier",
+   "nome_civil": "Erlanio Furtado Luna Xavier",
+   "partido": "PDT",
+   "situacao": "Novato na Câmara",
+   "votos": "127.715",
+   "pct": "3,22%",
+   "posicao": "8º mais votado do Maranhão",
+   "nascimento": "22/09/1974",
+   "idade_posse": 52,
+   "naturalidade": "Bodocó (PE)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Vice-prefeito de Igarapé Grande (eleito em 2012)",
+    "Prefeito de Igarapé Grande (eleito em 2016)",
+    "Prefeito de Igarapé Grande (eleito em 2020)"
+   ],
+   "partidos": [
+    "PDT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Igarapé Grande"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Igarapé Grande"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Igarapé Grande"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002535251/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "juscelino-filho",
+   "nome": "Juscelino Filho",
+   "nome_civil": "Jose Juscelino dos Santos Rezende Filho",
+   "partido": "PSDB",
+   "situacao": "Reeleito",
+   "votos": "124.794",
+   "pct": "3,14%",
+   "posicao": "9º mais votado do Maranhão",
+   "nascimento": "06/11/1984",
+   "idade_posse": 42,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "Médico",
+   "cargos": [
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PRP",
+    "DEM",
+    "UNIÃO",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PRP",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por média",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por média",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 178886,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178886
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "hildo-rocha",
+   "nome": "Hildo Rocha",
+   "nome_civil": "Hildo Augusto da Rocha Neto",
+   "partido": "MDB",
+   "situacao": "Era suplente; agora eleito",
+   "votos": "115.172",
+   "pct": "2,90%",
+   "posicao": "10º mais votado do Maranhão",
+   "nascimento": "22/04/1960",
+   "idade_posse": 66,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Cantanhede"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Suplente",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 178884,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178884
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "mariana-carvalho",
+   "nome": "Mariana Carvalho",
+   "nome_civil": "Tacilla Mariana Carvalho Silva",
+   "partido": "PL",
+   "situacao": "Era suplente; agora eleita",
+   "votos": "113.228",
+   "pct": "2,85%",
+   "posicao": "11ª mais votada do Maranhão",
+   "nascimento": "02/07/1994",
+   "idade_posse": 32,
+   "naturalidade": "Imperatriz (MA)",
+   "profissao": "Advogada",
+   "cargos": [
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PSC",
+    "REPUBLICANOS",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Suplente",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSC",
+     "situacao": "Não eleito",
+     "local": "Imperatriz"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Suplente",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "REPUBLICANOS",
+     "situacao": "Não eleito",
+     "local": "Imperatriz"
+    }
+   ],
+   "camara_id": 227275,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 227275
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "junior-lourenco",
+   "nome": "Junior Lourenço",
+   "nome_civil": "José Lourenço Bonfim Junior",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "107.410",
+   "pct": "2,70%",
+   "posicao": "12º mais votado do Maranhão",
+   "nascimento": "18/10/1978",
+   "idade_posse": 48,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "Contador",
+   "cargos": [
+    "Prefeito de Miranda do Norte (eleito em 2008)",
+    "Prefeito de Miranda do Norte (eleito em 2012)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PL",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Miranda do Norte"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Miranda do Norte"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 204574,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204574
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "marreca-filho",
+   "nome": "Marreca Filho",
+   "nome_civil": "Antonio da Cruz Filgueira Neto",
+   "partido": "PRD",
+   "situacao": "Reeleito",
+   "votos": "99.698",
+   "pct": "2,51%",
+   "posicao": "13º mais votado do Maranhão",
+   "nascimento": "25/04/1992",
+   "idade_posse": 34,
+   "naturalidade": "Itapecuru Mirim (MA)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PATRIOTA",
+    "PRD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PATRIOTA",
+     "situacao": "Não eleito",
+     "local": "Itapecuru Mirim"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 204566,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204566
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "rubens-pereira-jr",
+   "nome": "Rubens Pereira Jr",
+   "nome_civil": "Rubens Pereira e Silva Junior",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "92.916",
+   "pct": "2,34%",
+   "posicao": "14º mais votado do Maranhão",
+   "nascimento": "16/03/1984",
+   "idade_posse": 42,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PRTB",
+    "PCdoB",
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PRTB",
+     "situacao": "Eleito",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PC do B",
+     "situacao": "Média",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "São Luís"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 178887,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178887
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "josivaldo-jp",
+   "nome": "Josivaldo Jp",
+   "nome_civil": "Josivaldo dos Santos Melo",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "87.663",
+   "pct": "2,21%",
+   "posicao": "15º mais votado do Maranhão",
+   "nascimento": "29/11/1983",
+   "idade_posse": 43,
+   "naturalidade": "Jacundá (PA)",
+   "profissao": "Produtor agropecuário",
+   "cargos": [
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PROS",
+    "PHS",
+    "PSD",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PROS",
+     "situacao": "Suplente",
+     "local": "Imperatriz"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PHS",
+     "situacao": "Suplente",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Imperatriz"
+    }
+   ],
+   "camara_id": 215043,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 215043
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "aluisio-mendes",
+   "nome": "Aluisio Mendes",
+   "nome_civil": "Aluisio Guimaraes Mendes Filho",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "83.152",
+   "pct": "2,09%",
+   "posicao": "16º mais votado do Maranhão",
+   "nascimento": "11/11/1961",
+   "idade_posse": 65,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PSDC",
+    "PODE",
+    "PSC",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDC",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 178881,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178881
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "orlando",
+   "nome": "Dr. Orlando",
+   "nome_civil": "Orlando Mauro Sousa Arouche",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "82.827",
+   "pct": "2,09%",
+   "posicao": "17º mais votado do Maranhão",
+   "nascimento": "20/03/1978",
+   "idade_posse": 48,
+   "naturalidade": "São Luís (MA)",
+   "profissao": "Médico",
+   "cargos": [
+    "Prefeito de Senador Alexandre Costa (eleito em 2016)",
+    "Prefeito de Senador Alexandre Costa (eleito em 2020)"
+   ],
+   "partidos": [
+    "PPS",
+    "PCdoB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Não eleito",
+     "local": "Senador Alexandre Costa"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Não eleito",
+     "local": "Senador Alexandre Costa"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Senador Alexandre Costa"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Eleito",
+     "local": "Senador Alexandre Costa"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002537267/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "marcio-jerry",
+   "nome": "Márcio Jerry",
+   "nome_civil": "Marcio Jerry Saraiva Barroso",
+   "partido": "PCdoB",
+   "situacao": "Reeleito",
+   "votos": "54.953",
+   "pct": "1,38%",
+   "posicao": "18º mais votado do Maranhão",
+   "nascimento": "14/11/1966",
+   "idade_posse": 60,
+   "naturalidade": "Colinas (MA)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PT",
+    "PCdoB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Média",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": 81055,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 81055
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "fufuca",
+   "nome": "Fufuca",
+   "nome_civil": "Andre Luiz Carvalho Ribeiro",
+   "partido": "PP",
+   "situacao": "Volta ao Congresso",
+   "votos": "1.530.187",
+   "pct": "21,43%",
+   "posicao": "1º mais votado ao Senado no Maranhão",
+   "nascimento": "27/08/1989",
+   "idade_posse": 37,
+   "naturalidade": "Santa Inês (MA)",
+   "profissao": "Médico",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PATRIOTA",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002542867/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "lahesio-bonfim",
+   "nome": "Lahesio Bonfim",
+   "nome_civil": "Lahesio Rodrigues do Bonfim",
+   "partido": "NOVO",
+   "situacao": "Estreia no Congresso",
+   "votos": "1.471.859",
+   "pct": "20,61%",
+   "posicao": "2º mais votado ao Senado no Maranhão",
+   "nascimento": "30/07/1978",
+   "idade_posse": 48,
+   "naturalidade": "Marcos Parente (PI)",
+   "profissao": "Médico",
+   "cargos": [
+    "Prefeito de São Pedro dos Crentes (eleito em 2016)",
+    "Prefeito de São Pedro dos Crentes (eleito em 2020)"
+   ],
+   "partidos": [
+    "PDT",
+    "PSB",
+    "PSDB",
+    "PSL",
+    "PSC",
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Marcos Parente"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "São Pedro dos Crentes"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São Pedro dos Crentes"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSL",
+     "situacao": "Eleito",
+     "local": "São Pedro dos Crentes"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PSC",
+     "situacao": "Não eleito",
+     "local": "Maranhão"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002548011/MA"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 18,
+ "faixa": [
+  1,
+  18
+ ]
+}

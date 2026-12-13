@@ -1,0 +1,821 @@
+{
+ "gerado_em": "2026-12-13 19:24 UTC",
+ "pessoas": {
+  "pedro-lucas-fernandes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "São Luís"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "São Luís"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pedro-lucas-fernandes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/122974.jpg"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 38,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "iracema-vale": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Urbano Santos"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Urbano Santos"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Urbano Santos"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Urbano Santos"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/iracema-vale.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002536093/MA"
+   }
+  },
+  "vinicius-ferro": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/vinicius-ferro.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002536101/MA"
+   }
+  },
+  "fabiana-vilar": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "São Luís"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabiana-vilar.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002537272/MA"
+   }
+  },
+  "aldir-junior": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "São Luís"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Luís"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Luís"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/aldir-junior.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002537271/MA"
+   }
+  },
+  "amanda-gentil": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/amanda-gentil.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220707.jpg"
+   },
+   "camara": {
+    "PL": 14,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 31,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "larissa-dp": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/larissa-dp.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002536097/MA"
+   }
+  },
+  "erlanio-xavier": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Igarapé Grande"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Igarapé Grande"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Igarapé Grande"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/erlanio-xavier.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002535251/MA"
+   }
+  },
+  "juscelino-filho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PRP",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por média",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por média",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/juscelino-filho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178886.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 6,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "hildo-rocha": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Cantanhede"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Suplente",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/hildo-rocha.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178884.jpg"
+   },
+   "camara": {
+    "PL": 30,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 49,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "mariana-carvalho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Suplente",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSC",
+      "situacao": "Não eleito",
+      "local": "Imperatriz"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Suplente",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "REPUBLICANOS",
+      "situacao": "Não eleito",
+      "local": "Imperatriz"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mariana-carvalho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/227275.jpg"
+   },
+   "camara": {
+    "PL": 2,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 3,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "junior-lourenco": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Miranda do Norte"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Miranda do Norte"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/junior-lourenco.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204574.jpg"
+   },
+   "camara": {
+    "PL": 10,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 27,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marreca-filho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PATRIOTA",
+      "situacao": "Não eleito",
+      "local": "Itapecuru Mirim"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marreca-filho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204566.jpg"
+   },
+   "camara": {
+    "PL": 18,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 37,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rubens-pereira-jr": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PRTB",
+      "situacao": "Eleito",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PC do B",
+      "situacao": "Média",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "São Luís"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rubens-pereira-jr.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178887.jpg"
+   },
+   "camara": {
+    "PL": 228,
+    "PLP": 8,
+    "PEC": 0,
+    "total_autor_ou_coautor": 284,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "josivaldo-jp": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PROS",
+      "situacao": "Suplente",
+      "local": "Imperatriz"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PHS",
+      "situacao": "Suplente",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Não eleito",
+      "local": "Imperatriz"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/josivaldo-jp.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/215043.jpg"
+   },
+   "camara": {
+    "PL": 12,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 35,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "aluisio-mendes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDC",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/aluisio-mendes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178881.jpg"
+   },
+   "camara": {
+    "PL": 24,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 64,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "orlando": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "Senador Alexandre Costa"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "Senador Alexandre Costa"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Senador Alexandre Costa"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Senador Alexandre Costa"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/orlando.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002537267/MA"
+   }
+  },
+  "marcio-jerry": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Média",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcio-jerry.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/81055.jpg"
+   },
+   "camara": {
+    "PL": 11,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 48,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fufuca": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fufuca.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002542867/MA"
+   }
+  },
+  "lahesio-bonfim": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Marcos Parente"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "São Pedro dos Crentes"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São Pedro dos Crentes"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSL",
+      "situacao": "Eleito",
+      "local": "São Pedro dos Crentes"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PSC",
+      "situacao": "Não eleito",
+      "local": "Maranhão"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lahesio-bonfim.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/100002548011/MA"
+   }
+  }
+ }
+}

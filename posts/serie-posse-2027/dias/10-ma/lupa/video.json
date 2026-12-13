@@ -1,0 +1,196 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Maranhão",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Maranhão: 18 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_01.png"
+   }
+  },
+  {
+   "fala": "Pedro Lucas Fernandes, do União Brasil, foi reeleito com 188.853 votos. Profissão declarada à Justiça Eleitoral: administrador. Na trajetória: Vereador de São Luís (eleito em 2012); Vereador de São Luís (eleito em 2016); Deputado federal (2019–2027). Antes do União Brasil, passou por PTB. No último mandato, apresentou 16 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_02.png"
+   }
+  },
+  {
+   "fala": "Iracema Vale, do MDB, teve 179.351 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: enfermeira. Na trajetória: Vereadora de Urbano Santos (eleita em 2004); Prefeita de Urbano Santos (eleita em 2012); Prefeita de Urbano Santos (eleita em 2016); Deputada estadual (eleita em 2022). Antes do MDB, passou por PSB, PT e PSB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_03.png"
+   }
+  },
+  {
+   "fala": "Vinicius Ferro, do MDB, teve 166.880 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: contador. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_04.png"
+   }
+  },
+  {
+   "fala": "Fabiana Vilar, do PL, teve 160.361 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Deputada estadual (eleita em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_05.png"
+   }
+  },
+  {
+   "fala": "Aldir Junior, do PL, teve 141.764 votos e vai estrear na Câmara. Na trajetória: Vereador de São Luís (eleito em 2016); Vereador de São Luís (eleito em 2020); Vereador de São Luís (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_06.png"
+   }
+  },
+  {
+   "fala": "Amanda Gentil, do PP, foi reeleita com 137.642 votos. Profissão declarada à Justiça Eleitoral: estudante, bolsista, estagiária. No último mandato, apresentou 14 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_07.png"
+   }
+  },
+  {
+   "fala": "Larissa Dp, do MDB, teve 137.136 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogada. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_08.png"
+   }
+  },
+  {
+   "fala": "Erlanio Xavier, do PDT, teve 127.715 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vice-prefeito de Igarapé Grande (eleito em 2012); Prefeito de Igarapé Grande (eleito em 2016); Prefeito de Igarapé Grande (eleito em 2020). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_09.png"
+   }
+  },
+  {
+   "fala": "Juscelino Filho, do PSDB, foi reeleito com 124.794 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado federal (2015–2027). Antes do PSDB, passou por PRP, DEM e União Brasil. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_10.png"
+   }
+  },
+  {
+   "fala": "Hildo Rocha, do MDB, exerceu o mandato atual como suplente e agora foi eleito com 115.172 votos. Na trajetória: Deputado federal (2015–2027). No último mandato, apresentou 32 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_11.png"
+   }
+  },
+  {
+   "fala": "Mariana Carvalho, do PL, exerceu o mandato atual como suplente e agora foi eleita com 113.228 votos. Profissão declarada à Justiça Eleitoral: advogada. Antes do PL, passou por PSL, PSC e Republicanos. No último mandato, apresentou 2 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_12.png"
+   }
+  },
+  {
+   "fala": "Junior Lourenço, do MDB, foi reeleito com 107.410 votos. Profissão declarada à Justiça Eleitoral: contador. Na trajetória: Prefeito de Miranda do Norte (eleito em 2008); Prefeito de Miranda do Norte (eleito em 2012); Deputado federal (2019–2027). Antes do MDB, passou por PTB e PL. No último mandato, apresentou 10 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_13.png"
+   }
+  },
+  {
+   "fala": "Marreca Filho, do PRD, foi reeleito com 99.698 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2019–2027). Antes do PRD, passou por Patriota. No último mandato, apresentou 20 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_14.png"
+   }
+  },
+  {
+   "fala": "Rubens Pereira Jr, do PT, foi reeleito com 92.916 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do PT, passou por PRTB e PC do B. No último mandato, apresentou 236 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_15.png"
+   }
+  },
+  {
+   "fala": "Josivaldo Jp, do União Brasil, foi reeleito com 87.663 votos. Profissão declarada à Justiça Eleitoral: produtor agropecuário. Na trajetória: Deputado federal (2019–2027). Antes do União Brasil, passou por PROS, PHS e PSD. No último mandato, apresentou 14 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_16.png"
+   }
+  },
+  {
+   "fala": "Aluisio Mendes, do Republicanos, foi reeleito com 83.152 votos. Na trajetória: Deputado federal (2015–2027). Antes do Republicanos, passou por PSDC, Podemos e PSC. No último mandato, apresentou 25 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_17.png"
+   }
+  },
+  {
+   "fala": "Dr. Orlando, do PL, teve 82.827 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Prefeito de Senador Alexandre Costa (eleito em 2016); Prefeito de Senador Alexandre Costa (eleito em 2020). Antes do PL, passou por PPS e PC do B. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_18.png"
+   }
+  },
+  {
+   "fala": "Márcio Jerry, do PC do B, foi reeleito com 54.953 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2019–2027). Antes do PC do B, passou por PT. No último mandato, apresentou 12 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_19.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Fufuca, do PP, foi eleito senador com 1.530.187 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do PP, passou por PSDB e Patriota. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_20.png"
+   }
+  },
+  {
+   "fala": "Lahesio Bonfim, do Novo, foi eleito senador com 1.471.859 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Prefeito de São Pedro dos Crentes (eleito em 2016); Prefeito de São Pedro dos Crentes (eleito em 2020). Antes do Novo, passou por PSDB, PSL e PSC. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/10-ma/yt_21.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Maranhão que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
