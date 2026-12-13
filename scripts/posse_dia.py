@@ -327,6 +327,8 @@ def gerar_dia(item, com_video=True):
     video_json(dados, ap, pasta)
     if com_video:
         import video_longo
+        # as telas (yt_NN.png) podem ter mudado mesmo com o mesmo roteiro: força renderizar de novo
+        (pasta / "lupa" / ".video_render").unlink(missing_ok=True)
         video_longo.gerar(pasta / "lupa" / "video.json")
     (pasta / "log.txt").write_text("\n".join(G.LOG), encoding="utf-8")
     (pasta / "pronto.txt").write_text(time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()) + "\n", encoding="utf-8")
