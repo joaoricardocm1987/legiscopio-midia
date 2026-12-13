@@ -34,12 +34,23 @@ def falado(sigla):
     return FALADO.get(sigla, sigla)
 
 
+GENERO_ELEICAO = '''sit = ("eleita" if fem else "eleito") if sit.startswith("eleito") else sit
+    if fem:
+        sit = sit.replace("não eleito", "não eleita")
+    cargo = cargo.replace("o(a)", "a" if fem else "o").replace("(a)", "a" if fem else "")'''
+
+
 def base_gerador():
     """Carrega as funções do gerador do Acre sem executar o main dele."""
     src = (ROOT / "artes" / "src" / "serie_posse_teste_ac.py").read_text(encoding="utf-8")
     src = src[: src.index("\ntry:\n    main()")]
     src = src.replace('eleitos pelo {e(dados["estado"])}', 'eleitos {e(dados["estado_prep"])}')
     src = src.replace('Quem toma posse pelo {e(dados["estado"])}', 'Quem toma posse {e(dados["estado_prep"])}')
+    # concordância de gênero (p["fem"] é preenchido em dados_do_dia)
+    src = src.replace("def fmt_eleicao(h):", "def fmt_eleicao(h, fem=False):")
+    src = src.replace('sit = "eleito(a)" if sit.startswith("eleito") else sit', GENERO_ELEICAO)
+    src = src.replace("e(fmt_eleicao(h)) for h in hist[-4:]", "e(fmt_eleicao(h, p.get('fem'))) for h in hist[-4:]")
+    src = src.replace("PL, PLP e PEC só dele(a)", '{"PL, PLP e PEC só dela" if p.get("fem") else "PL, PLP e PEC só dele"}')
     g = types.ModuleType("posse_base")
     g.__file__ = str(ROOT / "artes" / "src" / "serie_posse_teste_ac.py")
     exec(compile(src, "posse_base", "exec"), g.__dict__)
@@ -50,12 +61,12 @@ G = base_gerador()
 _fmt_orig = G.fmt_eleicao
 
 
-def _fmt(h):
+def _fmt(h, fem=False):
     h = dict(h)
     st = (h.get("situacao") or "").lower()
     if st in ("média", "media", "qp") or st.startswith("eleito"):
         h["situacao"] = "Eleito"
-    return _fmt_orig(h)
+    return _fmt_orig(h, fem)
 
 
 G.fmt_eleicao = _fmt
@@ -73,7 +84,10 @@ def dados_do_dia(item):
     d["estado_art"] = f"{ART[prep]} {est['estado']}"
     d["deputados"] = est["deputados"][ini:fim]
     d["senadores"] = est["senadores"] if item.get("senadores") else []
+    em = {"do": "no", "da": "na", "de": "em"}[ART[prep]] + " " + est["estado"]
     for p in d["deputados"] + d["senadores"]:
+        p["fem"] = p.get("posicao", "").split(" ")[0].endswith("ª")
+        p["posicao"] = p.get("posicao", "").replace(f" ao Senado no {uf}", f" ao Senado {em}").replace(f" do {uf}", f" {d['estado_art']}")
         p["fontes"] = ["TSE"] + (["Câmara dos Deputados"] if p.get("camara_id") else []) + (["Senado Federal"] if p.get("senado_id") else [])
     for p in d["senadores"]:
         if any(a >= 2023 for a in p.get("anos_camara", [])) and not p.get("senado_id"):
