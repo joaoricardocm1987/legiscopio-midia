@@ -15,7 +15,7 @@
    "situacao": "Novato na Câmara",
    "votos": "172.628",
    "pct": "9,60%",
-   "posicao": "1º mais votado do AL",
+   "posicao": "1º mais votado de Alagoas",
    "nascimento": "17/03/2006",
    "idade_posse": 20,
    "naturalidade": "Maceió (AL)",
@@ -35,7 +35,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "delegado-fabio-costa",
@@ -45,7 +46,7 @@
    "situacao": "Reeleito",
    "votos": "165.649",
    "pct": "9,21%",
-   "posicao": "2º mais votado do AL",
+   "posicao": "2º mais votado de Alagoas",
    "nascimento": "15/10/1980",
    "idade_posse": 46,
    "naturalidade": "Recife (PE)",
@@ -90,7 +91,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "luciano-amaral",
@@ -100,7 +102,7 @@
    "situacao": "Reeleito",
    "votos": "155.915",
    "pct": "8,67%",
-   "posicao": "3º mais votado do AL",
+   "posicao": "3º mais votado de Alagoas",
    "nascimento": "27/06/1986",
    "idade_posse": 40,
    "naturalidade": "Maceió (AL)",
@@ -138,7 +140,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "rafael-brito",
@@ -148,7 +151,7 @@
    "situacao": "Reeleito",
    "votos": "117.115",
    "pct": "6,51%",
-   "posicao": "4º mais votado do AL",
+   "posicao": "4º mais votado de Alagoas",
    "nascimento": "25/08/1981",
    "idade_posse": 45,
    "naturalidade": "Maceió (AL)",
@@ -192,7 +195,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "isnaldo-bulhoes-jr",
@@ -202,7 +206,7 @@
    "situacao": "Reeleito",
    "votos": "112.261",
    "pct": "6,24%",
-   "posicao": "5º mais votado do AL",
+   "posicao": "5º mais votado de Alagoas",
    "nascimento": "30/10/1976",
    "idade_posse": 50,
    "naturalidade": "Maceió (AL)",
@@ -276,7 +280,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "daniel-barbosa",
@@ -286,7 +291,7 @@
    "situacao": "Reeleito",
    "votos": "101.172",
    "pct": "5,63%",
-   "posicao": "6º mais votado do AL",
+   "posicao": "6º mais votado de Alagoas",
    "nascimento": "27/10/1984",
    "idade_posse": 42,
    "naturalidade": "Maceió (AL)",
@@ -322,7 +327,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "marx-beltrao",
@@ -332,7 +338,7 @@
    "situacao": "Reeleito",
    "votos": "100.705",
    "pct": "5,60%",
-   "posicao": "7º mais votado do AL",
+   "posicao": "7º mais votado de Alagoas",
    "nascimento": "28/11/1979",
    "idade_posse": 47,
    "naturalidade": "Maceió (AL)",
@@ -409,7 +415,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "julia-nunes",
@@ -419,7 +426,7 @@
    "situacao": "Novata na Câmara",
    "votos": "71.825",
    "pct": "3,99%",
-   "posicao": "8ª mais votada do AL",
+   "posicao": "8ª mais votada de Alagoas",
    "nascimento": "16/11/1988",
    "idade_posse": 38,
    "naturalidade": "Maceió (AL)",
@@ -448,7 +455,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": true
   },
   {
    "slug": "gilvan-barros",
@@ -458,7 +466,7 @@
    "situacao": "Novato na Câmara",
    "votos": "63.061",
    "pct": "3,51%",
-   "posicao": "9º mais votado do AL",
+   "posicao": "9º mais votado de Alagoas",
    "nascimento": "17/10/1960",
    "idade_posse": 66,
    "naturalidade": "Campo Alegre (AL)",
@@ -513,7 +521,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   }
  ],
  "senadores": [
@@ -525,7 +534,7 @@
    "situacao": "Vai da Câmara para o Senado",
    "votos": "948.703",
    "pct": "28,87%",
-   "posicao": "1º mais votado ao Senado no AL",
+   "posicao": "1º mais votado ao Senado em Alagoas",
    "nascimento": "25/06/1969",
    "idade_posse": 57,
    "naturalidade": "Maceió (AL)",
@@ -603,7 +612,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "marina-jhc",
@@ -613,7 +623,7 @@
    "situacao": "Estreia no Congresso",
    "votos": "926.860",
    "pct": "28,20%",
-   "posicao": "2ª mais votada ao Senado no AL",
+   "posicao": "2ª mais votada ao Senado em Alagoas",
    "nascimento": "27/12/1990",
    "idade_posse": 36,
    "naturalidade": "Cuiabá (MT)",
@@ -633,7 +643,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": true
   }
  ],
  "parte": null,
