@@ -194,3 +194,8 @@ MG FALHOU: HTTP Error 404: Not Found
   RS dep: 31 eleitos
   exemplo de candidato no arquivo: {"n": "131", "sqcand": "210002533584", "nm": "PAULO ROBERTO SEVERO PIMENTA", "nmu": "PIMENTA", "dt": "19/03/1965", "dvt": "Válido", "seq": "4", "e": "n", "st": "Não eleito", "vap": "1870301", "pvap": "16,31", "pvapn": "16,308737321"}
   RS sen: 2 eleitos
+== SC
+  exemplo de candidato no arquivo: {"n": "2500", "sqcand": "240002551663", "nm": "FABIANO DA SILVA", "nmu": "FABIANO PATRIOTA", "dt": "13/12/1975", "dvt": "Anulado sub judice", "seq": "191", "e": "n", "st": "Não eleito", "vap": "316", "pvap": "0,01", "pvapn": "0,007417581"}
+  SC dep: 16 eleitos
+  exemplo de candidato no arquivo: {"n": "144", "sqcand": "240002544094", "nm": "TÚLIO DE AMORIM PFUETZENREITER", "nmu": "TÚLIO DE AMORIM PFUETZENREITER", "dt": "03/09/1988", "dvt": "Válido", "seq": "7", "e": "n", "st": "Não eleito", "vap": "59365", "pvap": "0,74", "pvapn": "0,737171826"}
+  SC sen: 2 eleitos
