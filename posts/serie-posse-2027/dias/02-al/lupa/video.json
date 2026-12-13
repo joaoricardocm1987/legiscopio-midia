@@ -1,0 +1,133 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Alagoas",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Alagoas: 9 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_01.png"
+   }
+  },
+  {
+   "fala": "Alvinho Lira, do PP, teve 172.628 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_02.png"
+   }
+  },
+  {
+   "fala": "Delegado Fabio Costa, do PP, foi reeleito com 165.649 votos. Profissão declarada à Justiça Eleitoral: servidor público federal. Na trajetória: Vereador de Maceió (eleito em 2020). Antes do PP, passou por PSB. No último mandato, apresentou 38 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_03.png"
+   }
+  },
+  {
+   "fala": "Luciano Amaral, do PSD, foi reeleito com 155.915 votos. Antes do PSD, passou por PV. No último mandato, apresentou 16 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_04.png"
+   }
+  },
+  {
+   "fala": "Rafael Brito, do MDB, foi reeleito com 117.115 votos. No último mandato, apresentou 56 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_05.png"
+   }
+  },
+  {
+   "fala": "Isnaldo Bulhões Jr, do MDB, foi reeleito com 112.261 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do MDB, passou por PMN e PDT. No último mandato, apresentou 10 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_06.png"
+   }
+  },
+  {
+   "fala": "Daniel Barbosa, do PP, foi reeleito com 101.172 votos. Profissão declarada à Justiça Eleitoral: empresário. No último mandato, apresentou 20 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_07.png"
+   }
+  },
+  {
+   "fala": "Marx Beltrão, do União Brasil, foi reeleito com 100.705 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Prefeito de Coruripe (eleito em 2004); Prefeito de Coruripe (eleito em 2008); Deputado federal (2015–2027). Antes do União Brasil, passou por PMDB, PSD e PP. No último mandato, apresentou 114 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_08.png"
+   }
+  },
+  {
+   "fala": "Julia Nunes, do PSD, teve 71.825 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogada. Antes do PSD, passou por União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_09.png"
+   }
+  },
+  {
+   "fala": "Gilvan Barros, do PSDB, teve 63.061 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: produtor agropecuário. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010). Antes do PSDB, passou por PMN, PSDB e PP. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_10.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Arthur Lira, do PP, deixa a Câmara: foi eleito senador com 948.703 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). Antes do PP, passou por PMN. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_11.png"
+   }
+  },
+  {
+   "fala": "Marina Jhc, do PSDB, foi eleita senadora com 926.860 votos. Profissão declarada à Justiça Eleitoral: empresária. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/02-al/yt_12.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Alagoas que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "gerado_em": "2026-12-13 07:55 UTC",
+ "pessoas": {
+  "alvinho-lira": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/alvinho-lira.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002547843/AL"
+   }
+  },
+  "delegado-fabio-costa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Maceió"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Alagoas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegado-fabio-costa.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220583.jpg"
+   },
+   "camara": {
+    "PL": 38,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 84,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "luciano-amaral": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/luciano-amaral.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220581.jpg"
+   },
+   "camara": {
+    "PL": 15,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 36,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rafael-brito": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Maceió"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rafael-brito.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220586.jpg"
+   },
+   "camara": {
+    "PL": 55,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 85,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "isnaldo-bulhoes-jr": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMN",
+      "situacao": "Eleito",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/isnaldo-bulhoes-jr.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204436.jpg"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 35,
+    "viraram_lei": 2,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "daniel-barbosa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Alagoas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/daniel-barbosa.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220582.jpg"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 33,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marx-beltrao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Coruripe"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Coruripe"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marx-beltrao.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178843.jpg"
+   },
+   "camara": {
+    "PL": 113,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 155,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "julia-nunes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "UNIÃO",
+      "situacao": "Suplente",
+      "local": "Maceió"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/julia-nunes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002540489/AL"
+   }
+  },
+  "gilvan-barros": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMN",
+      "situacao": "Eleito",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Vice-governador",
+      "partido": "PSDB",
+      "situacao": "Concorrendo",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Alagoas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gilvan-barros.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002553681/AL"
+   }
+  },
+  "arthur-lira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMN",
+      "situacao": "Eleito",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Alagoas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/arthur-lira.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002553272/AL"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 3,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marina-jhc": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/marina-jhc.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/20002553711/AL"
+   }
+  }
+ }
+}
