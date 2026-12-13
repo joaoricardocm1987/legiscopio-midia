@@ -1,0 +1,4071 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "MG",
+ "estado": "Minas Gerais",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "nikolas-ferreira",
+   "nome": "Nikolas Ferreira",
+   "nome_civil": "Nikolas Ferreira de Oliveira",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "3.119.318",
+   "pct": "27,19%",
+   "posicao": "1º mais votado do MG",
+   "nascimento": "30/05/1996",
+   "idade_posse": 30,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PRTB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PRTB",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 209787,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 209787
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "ana-elisa",
+   "nome": "Ana Elisa",
+   "nome_civil": "Ana Elisa Santos Silva",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "524.219",
+   "pct": "4,57%",
+   "posicao": "2ª mais votada do MG",
+   "nascimento": "31/08/2005",
+   "idade_posse": 21,
+   "naturalidade": "Divinópolis (MG)",
+   "profissao": "Estudante, bolsista, estagiária/estagiário e assemelhados",
+   "cargos": [],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002535301/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "duda-salabert",
+   "nome": "Duda Salabert",
+   "nome_civil": "Duda Salabert",
+   "partido": "PSOL",
+   "situacao": "Reeleita",
+   "votos": "229.535",
+   "pct": "2,00%",
+   "posicao": "3ª mais votada do MG",
+   "nascimento": "02/05/1981",
+   "idade_posse": 45,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Belo Horizonte (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSOL",
+    "PDT",
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    }
+   ],
+   "camara_id": 220623,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220623
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "reginaldo-lopes",
+   "nome": "Reginaldo Lopes",
+   "nome_civil": "Reginaldo Lazaro de Oliveira Lopes",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "215.192",
+   "pct": "1,88%",
+   "posicao": "4º mais votado do MG",
+   "nascimento": "02/04/1973",
+   "idade_posse": 53,
+   "naturalidade": "Bom Sucesso (MG)",
+   "profissao": "Economista",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 74161,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74161
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "rogerio-correia",
+   "nome": "Rogério Correia",
+   "nome_civil": "Rogerio Correia de Moura Baptista",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "185.912",
+   "pct": "1,62%",
+   "posicao": "5º mais votado do MG",
+   "nascimento": "11/01/1958",
+   "idade_posse": 69,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    }
+   ],
+   "camara_id": 204480,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204480
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "pinheirinho",
+   "nome": "Pinheirinho",
+   "nome_civil": "Antônio Pinheiro Neto",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "151.981",
+   "pct": "1,33%",
+   "posicao": "6º mais votado do MG",
+   "nascimento": "30/05/1991",
+   "idade_posse": 35,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Ibirité (eleito em 2012)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Ibirité"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Ibirité"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 204524,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204524
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "ze-vitor",
+   "nome": "Zé Vitor",
+   "nome_civil": "Jose Vitor de Resende Aguiar",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "145.006",
+   "pct": "1,26%",
+   "posicao": "7º mais votado do MG",
+   "nascimento": "01/11/1984",
+   "idade_posse": 42,
+   "naturalidade": "Araguari (MG)",
+   "profissao": "Engenheira/engenheiro",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PSC",
+    "PMN",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Araguari"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Concorrendo",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PMN",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 204517,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204517
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "ana-pimentel",
+   "nome": "Ana Pimentel",
+   "nome_civil": "Ana Cristina de Lima Pimentel",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "144.496",
+   "pct": "1,26%",
+   "posicao": "8ª mais votada do MG",
+   "nascimento": "15/05/1982",
+   "idade_posse": 44,
+   "naturalidade": "Congonhas (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 220632,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220632
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "gleide-andrade",
+   "nome": "Gleide Andrade",
+   "nome_civil": "Gleide Andrade de Oliveira",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "130.253",
+   "pct": "1,14%",
+   "posicao": "9ª mais votada do MG",
+   "nascimento": "25/05/1971",
+   "idade_posse": 55,
+   "naturalidade": "Divinópolis (MG)",
+   "profissao": "Outros",
+   "cargos": [],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002535282/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "weliton-prado",
+   "nome": "Weliton Prado",
+   "nome_civil": "Weliton Fernandes Prado",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "129.366",
+   "pct": "1,13%",
+   "posicao": "10º mais votado do MG",
+   "nascimento": "24/08/1975",
+   "idade_posse": 51,
+   "naturalidade": "Uberlândia (MG)",
+   "profissao": "Fotógrafa/fotógrafo e assemelhados",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT",
+    "PROS",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Uberlândia"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PROS",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PROS",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 160518,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160518
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "paulo-guedes",
+   "nome": "Paulo Guedes",
+   "nome_civil": "Paulo Jose Carlos Guedes",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "126.974",
+   "pct": "1,11%",
+   "posicao": "11º mais votado do MG",
+   "nascimento": "01/10/1970",
+   "idade_posse": 56,
+   "naturalidade": "Manga (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "2º turno",
+     "local": "Montes Claros"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Montes Claros"
+    }
+   ],
+   "camara_id": 204492,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204492
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "gleidson-azevedo",
+   "nome": "Gleidson Azevedo",
+   "nome_civil": "Gleidson Gontijo Azevedo",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "126.248",
+   "pct": "1,10%",
+   "posicao": "12º mais votado do MG",
+   "nascimento": "15/04/1982",
+   "idade_posse": 44,
+   "naturalidade": "Divinópolis (MG)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Prefeito de Divinópolis (eleito em 2020)",
+    "Prefeito de Divinópolis (eleito em 2024)"
+   ],
+   "partidos": [
+    "PSC",
+    "NOVO",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSC",
+     "situacao": "Eleito",
+     "local": "Divinópolis"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "NOVO",
+     "situacao": "Eleito",
+     "local": "Divinópolis"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002537199/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "pedro-rousseff",
+   "nome": "Pedro Rousseff",
+   "nome_civil": "Pedro Farah Rousseff",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "118.567",
+   "pct": "1,03%",
+   "posicao": "13º mais votado do MG",
+   "nascimento": "05/11/1999",
+   "idade_posse": 27,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Belo Horizonte (eleito em 2024)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Belo Horizonte"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002535285/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "bruno-farias",
+   "nome": "Bruno Farias",
+   "nome_civil": "Bruno Souza Farias",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "113.379",
+   "pct": "0,99%",
+   "posicao": "14º mais votado do MG",
+   "nascimento": "07/10/1982",
+   "idade_posse": 44,
+   "naturalidade": "Teófilo Otoni (MG)",
+   "profissao": "Enfermeira/enfermeiro",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "AVANTE",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 210989,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 210989
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "miguel-angelo",
+   "nome": "Miguel Ângelo",
+   "nome_civil": "Miguel Angelo Monteiro Andrade",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "110.124",
+   "pct": "0,96%",
+   "posicao": "15º mais votado do MG",
+   "nascimento": "11/10/1991",
+   "idade_posse": 35,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 171786,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 171786
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "diego-andrade",
+   "nome": "Diego Andrade",
+   "nome_civil": "Diego Leonardo de Andrade Carvalho",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "109.445",
+   "pct": "0,95%",
+   "posicao": "16º mais votado do MG",
+   "nascimento": "08/08/1977",
+   "idade_posse": 49,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PR",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 160588,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160588
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "dandara",
+   "nome": "Dandara",
+   "nome_civil": "Dandara Tonantzin Silva Castro",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "108.193",
+   "pct": "0,94%",
+   "posicao": "17ª mais votada do MG",
+   "nascimento": "23/01/1994",
+   "idade_posse": 33,
+   "naturalidade": "Gurinhatã (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Uberlândia (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Uberlândia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Uberlândia"
+    }
+   ],
+   "camara_id": 220629,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220629
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "lohanna",
+   "nome": "Lohanna",
+   "nome_civil": "Lohanna Souza França Moreira de Oliveira",
+   "partido": "PV",
+   "situacao": "Novata na Câmara",
+   "votos": "108.182",
+   "pct": "0,94%",
+   "posicao": "18ª mais votada do MG",
+   "nascimento": "31/01/1995",
+   "idade_posse": 32,
+   "naturalidade": "Vila Velha (ES)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Divinópolis (eleitoa em 2020)",
+    "Deputada estadual (eleitoa em 2022)"
+   ],
+   "partidos": [
+    "CIDADANIA",
+    "PV"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "CIDADANIA",
+     "situacao": "Eleito por QP",
+     "local": "Divinópolis"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002535319/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rodrigo-castro",
+   "nome": "Rodrigo de Castro",
+   "nome_civil": "Rodrigo Batista de Castro",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "105.371",
+   "pct": "0,92%",
+   "posicao": "19º mais votado do MG",
+   "nascimento": "15/07/1971",
+   "idade_posse": 55,
+   "naturalidade": "Viçosa (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 141531,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 141531
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "delegado-marcelo-freitas",
+   "nome": "Delegado Marcelo Freitas",
+   "nome_civil": "Marcelo Eduardo Freitas",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "104.010",
+   "pct": "0,91%",
+   "posicao": "20º mais votado do MG",
+   "nascimento": "04/03/1976",
+   "idade_posse": 50,
+   "naturalidade": "Montes Claros (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 204512,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204512
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "fred-costa",
+   "nome": "Fred Costa",
+   "nome_civil": "Frederico Borges da Costa",
+   "partido": "PRD",
+   "situacao": "Reeleito",
+   "votos": "100.082",
+   "pct": "0,87%",
+   "posicao": "21º mais votado do MG",
+   "nascimento": "12/07/1977",
+   "idade_posse": 49,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Belo Horizonte (eleito em 2008)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PHS",
+    "PATRIOTA",
+    "PRD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PHS",
+     "situacao": "Média",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PHS",
+     "situacao": "Eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PHS",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 204494,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204494
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "bella-goncalves",
+   "nome": "Bella Gonçalves",
+   "nome_civil": "Isabella Gonçalves Miranda",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "98.750",
+   "pct": "0,86%",
+   "posicao": "22ª mais votada do MG",
+   "nascimento": "20/11/1988",
+   "idade_posse": 38,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Belo Horizonte (eleitoa em 2020)",
+    "Deputada estadual (eleitoa em 2022)"
+   ],
+   "partidos": [
+    "PSOL",
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Suplente",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito por média",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vice-prefeito",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002535315/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "gilberto-abramo",
+   "nome": "Gilberto Abramo",
+   "nome_civil": "Gilberto Aparecido Abramo",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "96.046",
+   "pct": "0,84%",
+   "posicao": "23º mais votado do MG",
+   "nascimento": "06/08/1966",
+   "idade_posse": 60,
+   "naturalidade": "Porto Ferreira (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PRB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PRB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 204491,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204491
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "emidinho-madeira",
+   "nome": "Emidinho Madeira",
+   "nome_civil": "Emidio Alves Madeira Junior",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "94.812",
+   "pct": "0,83%",
+   "posicao": "24º mais votado do MG",
+   "nascimento": "10/03/1967",
+   "idade_posse": 59,
+   "naturalidade": "Nova Resende (MG)",
+   "profissao": "Agricultora/agricultor",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT do B",
+    "PSB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT do B",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT do B",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Concorrendo",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 161550,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 161550
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "newton-cardoso-jr",
+   "nome": "Newton Cardoso Jr",
+   "nome_civil": "Newton Cardoso Junior",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "93.759",
+   "pct": "0,82%",
+   "posicao": "25º mais votado do MG",
+   "nascimento": "11/11/1979",
+   "idade_posse": 47,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 178896,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178896
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "dimas-fabiano",
+   "nome": "Dimas Fabiano",
+   "nome_civil": "Dimas Fabiano Toledo Junior",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "90.827",
+   "pct": "0,79%",
+   "posicao": "26º mais votado do MG",
+   "nascimento": "23/05/1973",
+   "idade_posse": 53,
+   "naturalidade": "Macaé (RJ)",
+   "profissao": "Outros",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 160599,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160599
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "padre-joao",
+   "nome": "Padre João",
+   "nome_civil": "Joao Carlos Siqueira",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "86.923",
+   "pct": "0,76%",
+   "posicao": "27º mais votado do MG",
+   "nascimento": "28/02/1967",
+   "idade_posse": 59,
+   "naturalidade": "Urucânia (MG)",
+   "profissao": "Sacerdote/sacerdotisa ou membra/membro de ordem ou seita religiosa",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 160556,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160556
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "luis-tibe",
+   "nome": "Luis Tibé",
+   "nome_civil": "Luis Henrique de Oliveira Resende",
+   "partido": "AVANTE",
+   "situacao": "Reeleito",
+   "votos": "86.740",
+   "pct": "0,76%",
+   "posicao": "28º mais votado do MG",
+   "nascimento": "23/07/1971",
+   "idade_posse": 55,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Belo Horizonte (eleito em 2008)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT do B",
+    "AVANTE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Governador",
+     "partido": "PT do B",
+     "situacao": "Não eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PT do B",
+     "situacao": "Eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT do B",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT do B",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT do B",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 160510,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160510
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "rafael-simoes",
+   "nome": "Rafael Simões",
+   "nome_civil": "Rafael Tadeu Simões",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "86.131",
+   "pct": "0,75%",
+   "posicao": "29º mais votado do MG",
+   "nascimento": "29/11/1964",
+   "idade_posse": 62,
+   "naturalidade": "Pouso Alegre (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Prefeito de Pouso Alegre (eleito em 2016)",
+    "Prefeito de Pouso Alegre (eleito em 2020)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSDB",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Pouso Alegre"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Pouso Alegre"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Pouso Alegre"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 220626,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220626
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "samuel-viana",
+   "nome": "Samuel Viana",
+   "nome_civil": "Samuel José Rodrigues de Viana",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "84.879",
+   "pct": "0,74%",
+   "posicao": "30º mais votado do MG",
+   "nascimento": "05/03/1992",
+   "idade_posse": 34,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 220631,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220631
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "eros-biondini",
+   "nome": "Eros Biondini",
+   "nome_civil": "Eros Ferreira Biondini",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "81.650",
+   "pct": "0,71%",
+   "posicao": "31º mais votado do MG",
+   "nascimento": "20/05/1971",
+   "idade_posse": 55,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PHS",
+    "PTB",
+    "PROS",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PHS",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vice-Prefeito",
+     "partido": "PHS",
+     "situacao": "Concorrendo",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PROS",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PROS",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 160640,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160640
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "vinicius-diniz",
+   "nome": "Vinicius Diniz",
+   "nome_civil": "Vinicius Abreu Diniz",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "80.567",
+   "pct": "0,70%",
+   "posicao": "32º mais votado do MG",
+   "nascimento": "27/02/1986",
+   "idade_posse": 40,
+   "naturalidade": "Governador Valadares (MG)",
+   "profissao": "Empresária/empresário",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542021/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "leonardo-monteiro",
+   "nome": "Leonardo Monteiro",
+   "nome_civil": "Jose Leonardo Costa Monteiro",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "78.841",
+   "pct": "0,69%",
+   "posicao": "33º mais votado do MG",
+   "nascimento": "09/10/1951",
+   "idade_posse": 75,
+   "naturalidade": "Governador Valadares (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Renúncia/falecimento/cassação antes da eleição",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Governador Valadares"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Governador Valadares"
+    }
+   ],
+   "camara_id": 74156,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74156
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "andre-janones",
+   "nome": "André Janones",
+   "nome_civil": "Andre Luis Gaspar Janones",
+   "partido": "REDE",
+   "situacao": "Reeleito",
+   "votos": "78.780",
+   "pct": "0,69%",
+   "posicao": "34º mais votado do MG",
+   "nascimento": "05/05/1984",
+   "idade_posse": 42,
+   "naturalidade": "Ituiutaba (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSC",
+    "AVANTE",
+    "REDE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSC",
+     "situacao": "Não eleito",
+     "local": "Ituiutaba"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 204515,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204515
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "nely-aquino",
+   "nome": "Nely Aquino",
+   "nome_civil": "Neli Pereira de Aquino",
+   "partido": "PODE",
+   "situacao": "Reeleita",
+   "votos": "70.921",
+   "pct": "0,62%",
+   "posicao": "35ª mais votada do MG",
+   "nascimento": "17/11/1972",
+   "idade_posse": 54,
+   "naturalidade": "São Sebastião do Maranhão (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Belo Horizonte (eleitoa em 2016)",
+    "Vereadora de Belo Horizonte (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMN",
+    "PRTB",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PMN",
+     "situacao": "Eleito por QP",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PRTB",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 220622,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220622
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "igor-santos",
+   "nome": "Igor Santos",
+   "nome_civil": "Igor Pereira dos Santos",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "70.572",
+   "pct": "0,62%",
+   "posicao": "36º mais votado do MG",
+   "nascimento": "09/02/1997",
+   "idade_posse": 29,
+   "naturalidade": "Paracatu (MG)",
+   "profissao": "Relações-públicas",
+   "cargos": [
+    "Prefeito de Paracatu (eleito em 2020)",
+    "Prefeito de Paracatu (eleito em 2024)"
+   ],
+   "partidos": [
+    "DEM",
+    "UNIÃO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Paracatu"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "UNIÃO",
+     "situacao": "Eleito",
+     "local": "Paracatu"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542000/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "paulo-abi-ackel",
+   "nome": "Paulo Abi-ackel",
+   "nome_civil": "Paulo Abi-ackel",
+   "partido": "PSDB",
+   "situacao": "Reeleito",
+   "votos": "68.795",
+   "pct": "0,60%",
+   "posicao": "37º mais votado do MG",
+   "nascimento": "21/06/1963",
+   "idade_posse": 63,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 141516,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 141516
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcos-vinicius",
+   "nome": "Dr. Marcos Vinicius",
+   "nome_civil": "Marcos Vinicius da Silva Bizarro",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "67.371",
+   "pct": "0,59%",
+   "posicao": "38º mais votado do MG",
+   "nascimento": "03/12/1974",
+   "idade_posse": 52,
+   "naturalidade": "Taquari (RS)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Prefeito de Coronel Fabriciano (eleito em 2016)",
+    "Prefeito de Coronel Fabriciano (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Coronel Fabriciano"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Coronel Fabriciano"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Coronel Fabriciano"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542044/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "greyce-elias",
+   "nome": "Greyce Elias",
+   "nome_civil": "Greyce de Queiroz Elias",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "66.395",
+   "pct": "0,58%",
+   "posicao": "39ª mais votada do MG",
+   "nascimento": "15/12/1981",
+   "idade_posse": 45,
+   "naturalidade": "Patrocínio (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Vereadora de Patrocínio (eleitoa em 2012)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2019–2023)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PRB",
+    "AVANTE",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Patrocínio"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PRB",
+     "situacao": "Não eleito",
+     "local": "Patrocínio"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 198197,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 198197
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "lafayette-andrada",
+   "nome": "Lafayette Andrada",
+   "nome_civil": "Lafayette Luiz Doorgal de Andrada",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "61.773",
+   "pct": "0,54%",
+   "posicao": "40º mais votado do MG",
+   "nascimento": "17/10/1966",
+   "idade_posse": 60,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PSD",
+    "PRB",
+    "REPUBLICANOS",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Juiz de Fora"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "REPUBLICANOS",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 98057,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 98057
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "frederico",
+   "nome": "Dr. Frederico",
+   "nome_civil": "Frederico de Castro Escaleira",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "60.625",
+   "pct": "0,53%",
+   "posicao": "41º mais votado do MG",
+   "nascimento": "24/03/1977",
+   "idade_posse": 49,
+   "naturalidade": "Teresópolis (RJ)",
+   "profissao": "Médica/médico",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PATRIOTA",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 204518,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204518
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "caporezzo",
+   "nome": "Caporezzo",
+   "nome_civil": "Cristiano Caporezzo Araujo Pires Ferreira",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "57.878",
+   "pct": "0,50%",
+   "posicao": "42º mais votado do MG",
+   "nascimento": "24/06/1988",
+   "idade_posse": 38,
+   "naturalidade": "Currais Novos (RN)",
+   "profissao": "Policial militar",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PATRIOTA",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PATRIOTA",
+     "situacao": "Suplente",
+     "local": "Uberlândia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542043/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "rosangela-reis",
+   "nome": "Rosangela Reis",
+   "nome_civil": "Rosangela de Oliveira Campos Reis",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "57.063",
+   "pct": "0,50%",
+   "posicao": "43ª mais votada do MG",
+   "nascimento": "18/04/1963",
+   "idade_posse": 63,
+   "naturalidade": "Mesquita (MG)",
+   "profissao": "Professora/professor de ensino superior",
+   "cargos": [
+    "Vereadora de Ipatinga (eleitoa em 2004)",
+    "Deputada estadual (eleitoa em 2006)",
+    "Deputada estadual (eleitoa em 2010)",
+    "Deputada estadual (eleitoa em 2014)",
+    "Deputada estadual (eleitoa em 2018)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PV",
+    "PROS",
+    "PODE",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Ipatinga"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Não eleito",
+     "local": "Ipatinga"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Não eleito",
+     "local": "Ipatinga"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PROS",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 220620,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220620
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marcelo-alvaro-antonio",
+   "nome": "Marcelo Álvaro Antônio",
+   "nome_civil": "Marcelo Henrique Teixeira Dias",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "56.958",
+   "pct": "0,50%",
+   "posicao": "44º mais votado do MG",
+   "nascimento": "16/02/1974",
+   "idade_posse": 52,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Comerciante",
+   "cargos": [
+    "Vereador de Belo Horizonte (eleito em 2012)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PRP",
+    "PR",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PRP",
+     "situacao": "Eleito por QP",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PRP",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PR",
+     "situacao": "Não eleito",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 179000,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 179000
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "duarte-junior",
+   "nome": "Duarte Júnior",
+   "nome_civil": "Duarte Eustaquio Goncalves Junior",
+   "partido": "PSB",
+   "situacao": "Novato na Câmara",
+   "votos": "46.479",
+   "pct": "0,41%",
+   "posicao": "45º mais votado do MG",
+   "nascimento": "11/09/1980",
+   "idade_posse": 46,
+   "naturalidade": "Ponte Nova (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Vice-prefeito de Mariana (eleito em 2012)",
+    "Prefeito de Mariana (eleito em 2016)"
+   ],
+   "partidos": [
+    "PRTB",
+    "PPS",
+    "PSC",
+    "REPUBLICANOS",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vice-Prefeito",
+     "partido": "PRTB",
+     "situacao": "Concorrendo",
+     "local": "Mariana"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Não eleito",
+     "local": "Mariana"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PPS",
+     "situacao": "Eleito",
+     "local": "Mariana"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Eleito",
+     "local": "Mariana"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSC",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "REPUBLICANOS",
+     "situacao": "Não eleito",
+     "local": "Ouro Preto"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002543714/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "fabinho-ramalho",
+   "nome": "Fabinho Ramalho",
+   "nome_civil": "Fabio Augusto Ramalho dos Santos",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "43.908",
+   "pct": "0,38%",
+   "posicao": "46º mais votado do MG",
+   "nascimento": "22/12/1961",
+   "idade_posse": 65,
+   "naturalidade": "Malacacheta (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PV",
+    "MDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 141427,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 141427
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "thiago-ganem",
+   "nome": "Thiago Ganem",
+   "nome_civil": "Thiago Martins Milhim",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "42.718",
+   "pct": "0,37%",
+   "posicao": "47º mais votado do MG",
+   "nascimento": "12/07/1990",
+   "idade_posse": 36,
+   "naturalidade": "São José do Rio Preto (SP)",
+   "profissao": "Advogada/advogado",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542034/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "delegada-ione",
+   "nome": "Delegada Ione",
+   "nome_civil": "Ione Maria Moreira Dias Barbosa",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "39.275",
+   "pct": "0,34%",
+   "posicao": "48ª mais votada do MG",
+   "nascimento": "20/03/1974",
+   "idade_posse": 52,
+   "naturalidade": "Barbacena (MG)",
+   "profissao": "Outros",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "REPUBLICANOS",
+    "AVANTE",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "REPUBLICANOS",
+     "situacao": "Não eleito",
+     "local": "Juiz de Fora"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "AVANTE",
+     "situacao": "Eleito por média",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "AVANTE",
+     "situacao": "Não eleito",
+     "local": "Juiz de Fora"
+    }
+   ],
+   "camara_id": 220625,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220625
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "rodrigo-tavares",
+   "nome": "Rodrigo Tavares",
+   "nome_civil": "Rodrigo Rodrigues Tavares",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "37.534",
+   "pct": "0,33%",
+   "posicao": "49º mais votado do MG",
+   "nascimento": "10/12/1985",
+   "idade_posse": 41,
+   "naturalidade": "Teófilo Otoni (MG)",
+   "profissao": "Advogada/advogado",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542039/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "lincoln-portela",
+   "nome": "Lincoln Portela",
+   "nome_civil": "Lincoln Diniz Portela",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "37.162",
+   "pct": "0,32%",
+   "posicao": "50º mais votado do MG",
+   "nascimento": "03/11/1953",
+   "idade_posse": 73,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "Sacerdote/sacerdotisa ou membra/membro de ordem ou seita religiosa",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (1999–2003)",
+    "Deputado federal (2003–2007)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "PR",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 74585,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74585
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "subtenete-gonzaga",
+   "nome": "Subtenete Gonzaga",
+   "nome_civil": "Luiz Gonzaga Ribeiro",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "35.958",
+   "pct": "0,31%",
+   "posicao": "51º mais votado do MG",
+   "nascimento": "31/05/1962",
+   "idade_posse": 64,
+   "naturalidade": "Manhuaçu (MG)",
+   "profissao": "Policial militar",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)"
+   ],
+   "partidos": [
+    "PV",
+    "PDT",
+    "PSD",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PV",
+     "situacao": "Suplente",
+     "local": "Belo Horizonte"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Suplente",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002542022/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "junio-amaral",
+   "nome": "Junio Amaral",
+   "nome_civil": "Geraldo Junio do Amaral",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "33.762",
+   "pct": "0,29%",
+   "posicao": "52º mais votado do MG",
+   "nascimento": "30/06/1987",
+   "idade_posse": 39,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Contagem"
+    }
+   ],
+   "camara_id": 204520,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204520
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "sargento-mello-casal",
+   "nome": "Sargento Mello-casal",
+   "nome_civil": "Carlos Alberto de Mello",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "25.090",
+   "pct": "0,22%",
+   "posicao": "53º mais votado do MG",
+   "nascimento": "19/01/1973",
+   "idade_posse": 54,
+   "naturalidade": "Juiz de Fora (MG)",
+   "profissao": "Policial militar",
+   "cargos": [
+    "Vereador de Juiz de Fora (eleito em 2016)",
+    "Vereador de Juiz de Fora (eleito em 2020)",
+    "Vereador de Juiz de Fora (eleito em 2024)"
+   ],
+   "partidos": [
+    "PTB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito por média",
+     "local": "Juiz de Fora"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito por média",
+     "local": "Juiz de Fora"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Juiz de Fora"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002541998/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "domingos-savio",
+   "nome": "Domingos Sávio",
+   "nome_civil": "Domingos Savio Campos Resende",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "4.968.829",
+   "pct": "24,21%",
+   "posicao": "1º mais votado ao Senado no MG",
+   "nascimento": "25/03/1957",
+   "idade_posse": 69,
+   "naturalidade": "São Tiago (MG)",
+   "profissao": "Veterinária/veterinário",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    }
+   ],
+   "camara_id": 160758,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002551786/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "marilia-campos",
+   "nome": "Marília Campos",
+   "nome_civil": "Marilia Aparecida Campos",
+   "partido": "PT",
+   "situacao": "Estreia no Congresso",
+   "votos": "3.990.864",
+   "pct": "19,44%",
+   "posicao": "2ª mais votada ao Senado no MG",
+   "nascimento": "14/09/1961",
+   "idade_posse": 65,
+   "naturalidade": "Ouro Branco (MG)",
+   "profissao": "Aposentada/aposentado (exceto servidor público/servidora pública)",
+   "cargos": [
+    "Prefeita de Contagem (eleitoa em 2004)",
+    "Deputada estadual (eleitoa em 2014)",
+    "Deputada estadual (eleitoa em 2018)",
+    "Prefeita de Contagem (eleitoa em 2020)",
+    "Prefeita de Contagem (eleitoa em 2024)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Contagem"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "2º turno",
+     "local": "Contagem"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Minas Gerais"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Contagem"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Contagem"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/130002550560/MG"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/mg/mg-c0006-e006259-u.json",
+   "dt": "15/10/2026",
+   "eleitos": 53
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/mg/mg-c0005-e006259-u.json",
+   "dt": "15/10/2026",
+   "eleitos": 2
+  }
+ }
+}
