@@ -109,3 +109,8 @@ MG FALHOU: HTTP Error 404: Not Found
   CE dep: 22 eleitos
   exemplo de candidato no arquivo: {"n": "290", "sqcand": "60002551397", "nm": "LINO ALVES DE ALMEIDA", "nmu": "LINO ALVES", "dt": "28/06/1956", "dvt": "Anulado sub judice", "seq": "8", "e": "n", "st": "Não eleito", "vap": "2677", "pvap": "0,03", "pvapn": "0,027547719"}
   CE sen: 2 eleitos
+== DF
+  exemplo de candidato no arquivo: {"n": "1599", "sqcand": "70002538934", "nm": "WASHINGTON STECANELA CERQUEIRA", "nmu": "WASHINGTON CORAÇÃO VALENTE", "dt": "01/04/1975", "dvt": "Válido", "seq": "27", "e": "n", "st": "Suplente", "vap": "7503", "pvap": "0,45", "pvapn": "0,448759855"}
+  DF dep: 8 eleitos
+  exemplo de candidato no arquivo: {"n": "360", "sqcand": "70002551323", "nm": "TIAGO TÁRSIS ADALDO", "nmu": "TIAGO", "dt": "22/09/1986", "dvt": "Anulado sub judice", "seq": "9", "e": "n", "st": "Não eleito", "vap": "4238", "pvap": "0,13", "pvapn": "0,131184808"}
+  DF sen: 2 eleitos
