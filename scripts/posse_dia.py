@@ -183,14 +183,17 @@ def apurar(dados, pasta):
 # ---------------------------------------------------------------- artes
 
 def carrosseis(dados, ap):
-    """Deputados em blocos de até 18 pessoas (capa + 18 + final = 20 slides, limite do Instagram)."""
+    """Deputados em blocos iguais de até 18 pessoas (capa + 18 + final = 20 slides, limite do Instagram).
+    Ex.: 39 deputados -> 13 + 13 + 13, em vez de 18 + 18 + 3."""
     blocos = []
     deps = dados["deputados"]
-    for k in range(0, len(deps), 18):
-        sub = dict(dados, deputados=deps[k:k + 18])
-        blocos.append((f"dep{len(blocos) + 1}", G.slides_carrossel(ajustar_capa(sub), ap, "deputados")))
+    qtd = max(1, -(-len(deps) // 18))
+    tam = -(-len(deps) // qtd) if deps else 0
+    for k in range(0, len(deps), tam or 1):
+        sub = dict(dados, deputados=deps[k:k + tam])
+        blocos.append((f"dep{len(blocos) + 1}", G.slides_carrossel(ajustar_capa(sub), ap, "deputados"), len(sub["deputados"])))
     if dados["senadores"]:
-        blocos.append(("sen", G.slides_carrossel(dados, ap, "senadores")))
+        blocos.append(("sen", G.slides_carrossel(dados, ap, "senadores"), len(dados["senadores"])))
     return blocos
 
 
@@ -308,11 +311,9 @@ def gerar_dia(item, com_video=True):
     (pasta / "apuracao.json").write_text(json.dumps(ap, ensure_ascii=False, indent=1), encoding="utf-8")
     if dados.get("parte"):
         dados["serie"] = f"QUEM TOMA POSSE EM 2027 · PARTE {dados['parte'][0]}/{dados['parte'][1]}"
-    for prefixo, slides in carrosseis(dados, ap):
-        n = len([p for p in (dados["deputados"] if prefixo.startswith("dep") else dados["senadores"])])
-        if prefixo.startswith("dep"):
-            k = int(prefixo[3:]) - 1
-            n = len(dados["deputados"][k * 18:(k + 1) * 18])
+    for antigo in list(pasta.glob("dep*_*.png")) + list(pasta.glob("sen_*.png")):
+        antigo.unlink()  # se a divisão dos carrosséis mudou, não sobra slide velho
+    for prefixo, slides, n in carrosseis(dados, ap):
         G.renderizar(_grade_capa(slides, n), prefixo)
     G.renderizar(G.telas_youtube(dados, ap), "yt")
     frames = G.renderizar(G.frames_short(dados, ap), "short")
