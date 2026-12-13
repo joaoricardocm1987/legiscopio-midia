@@ -1,0 +1,743 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "MS",
+ "estado": "Mato Grosso do Sul",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "camila-jara",
+   "nome": "Camila Jara",
+   "nome_civil": "Camila Bazachi Jara Marzochi",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "154.157",
+   "pct": "10,85%",
+   "posicao": "1ª mais votada do MS",
+   "nascimento": "10/02/1995",
+   "idade_posse": 31,
+   "naturalidade": "Campo Grande (MS)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Campo Grande (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Campo Grande"
+    }
+   ],
+   "camara_id": 220548,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220548
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "marcos-pollon",
+   "nome": "Marcos Pollon",
+   "nome_civil": "Marcos Sborowski Pollon",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "140.129",
+   "pct": "9,86%",
+   "posicao": "2º mais votado do MS",
+   "nascimento": "19/01/1981",
+   "idade_posse": 46,
+   "naturalidade": "Dourados (MS)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    }
+   ],
+   "camara_id": 220547,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220547
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "rose-modesto",
+   "nome": "Rose Modesto",
+   "nome_civil": "Rosiane Modesto de Oliveira",
+   "partido": "UNIÃO",
+   "situacao": "Volta à Câmara",
+   "votos": "124.409",
+   "pct": "8,76%",
+   "posicao": "3ª mais votada do MS",
+   "nascimento": "20/02/1978",
+   "idade_posse": 48,
+   "naturalidade": "Fátima do Sul (MS)",
+   "profissao": "Professora/professor de ensino médio",
+   "cargos": [
+    "Vereadora de Campo Grande (eleitoa em 2008)",
+    "Vereadora de Campo Grande (eleitoa em 2012)",
+    "Vice-governadora (eleitoa em 2014)",
+    "Deputada federal (eleitoa em 2018)",
+    "Deputada federal (2019–2023)"
+   ],
+   "partidos": [
+    "PSDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Vice-governador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "UNIÃO",
+     "situacao": "Não eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "UNIÃO",
+     "situacao": "2º turno",
+     "local": "Campo Grande"
+    }
+   ],
+   "camara_id": 204357,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 204357
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "mara-caseiro",
+   "nome": "Mara Caseiro",
+   "nome_civil": "Mara Elisa Navacchi Caseiro",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "120.199",
+   "pct": "8,46%",
+   "posicao": "4ª mais votada do MS",
+   "nascimento": "28/09/1964",
+   "idade_posse": 62,
+   "naturalidade": "Umuarama (PR)",
+   "profissao": "Odontóloga/odontólogo",
+   "cargos": [
+    "Prefeita de Eldorado (eleitoa em 2004)",
+    "Deputada estadual (eleitoa em 2014)",
+    "Deputada estadual (eleitoa em 2022)"
+   ],
+   "partidos": [
+    "PDT",
+    "PT do B",
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Eldorado"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT do B",
+     "situacao": "Média",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT do B",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002536286/MS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "rodolfo-nogueira",
+   "nome": "Rodolfo Nogueira",
+   "nome_civil": "Rodolfo Oliveira Nogueira",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "103.303",
+   "pct": "7,27%",
+   "posicao": "5º mais votado do MS",
+   "nascimento": "24/11/1973",
+   "idade_posse": 53,
+   "naturalidade": "Dourados (MS)",
+   "profissao": "Pecuarista",
+   "cargos": [
+    "1º suplente (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "1º Suplente",
+     "partido": "PSL",
+     "situacao": "Eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso do Sul"
+    }
+   ],
+   "camara_id": 220546,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220546
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "beto-pereira",
+   "nome": "Beto Pereira",
+   "nome_civil": "Humberto Rezende Pereira",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "77.485",
+   "pct": "5,45%",
+   "posicao": "6º mais votado do MS",
+   "nascimento": "14/11/1977",
+   "idade_posse": 49,
+   "naturalidade": "Campo Grande (MS)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Terenos (eleito em 2004)",
+    "Prefeito de Terenos (eleito em 2008)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PDT",
+    "PSDB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Terenos"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Terenos"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Campo Grande"
+    }
+   ],
+   "camara_id": 204358,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204358
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "isa-marcondes",
+   "nome": "Isa Marcondes",
+   "nome_civil": "Isa Jane Marcondes Nantes",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novata na Câmara",
+   "votos": "76.956",
+   "pct": "5,42%",
+   "posicao": "7ª mais votada do MS",
+   "nascimento": "05/07/1978",
+   "idade_posse": 48,
+   "naturalidade": "Dourados (MS)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Dourados (eleitoa em 2024)"
+   ],
+   "partidos": [
+    "PODE",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PODE",
+     "situacao": "Suplente",
+     "local": "Dourados"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Dourados"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002537356/MS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "dagoberto-nogueira",
+   "nome": "Dagoberto Nogueira",
+   "nome_civil": "Dagoberto Nogueira Filho",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "56.217",
+   "pct": "3,96%",
+   "posicao": "8º mais votado do MS",
+   "nascimento": "21/07/1955",
+   "idade_posse": 71,
+   "naturalidade": "São José do Rio Preto (SP)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputado federal (eleito em 2006)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2007–2011)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PSDB",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Senador",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PDT",
+     "situacao": "2º turno",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "Mato Grosso do Sul"
+    }
+   ],
+   "camara_id": 141411,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 141411
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "reinaldo-azambuja",
+   "nome": "Reinaldo Azambuja",
+   "nome_civil": "Reinaldo Azambuja Silva",
+   "partido": "PL",
+   "situacao": "Volta ao Congresso",
+   "votos": "903.554",
+   "pct": "34,64%",
+   "posicao": "1º mais votado ao Senado no MS",
+   "nascimento": "13/05/1963",
+   "idade_posse": 63,
+   "naturalidade": "Campo Grande (MS)",
+   "profissao": "Produtora/produtor agropecuário",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Governador (eleito em 2014)",
+    "Governador (eleito em 2018)",
+    "Deputado federal (2011–2015)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Campo Grande"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Governador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Mato Grosso do Sul"
+    }
+   ],
+   "camara_id": 160615,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002535764/MS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "capitao-contar",
+   "nome": "Capitão Contar",
+   "nome_civil": "Renan Barbosa Contar",
+   "partido": "PL",
+   "situacao": "Estreia no Congresso",
+   "votos": "856.045",
+   "pct": "32,82%",
+   "posicao": "2º mais votado ao Senado no MS",
+   "nascimento": "25/12/1983",
+   "idade_posse": 43,
+   "naturalidade": "Campinas (SP)",
+   "profissao": "Membra/membro das forças armadas",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)"
+   ],
+   "partidos": [
+    "PSL",
+    "PRTB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Mato Grosso do Sul"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PRTB",
+     "situacao": "2º turno",
+     "local": "Mato Grosso do Sul"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002535769/MS"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/ms/ms-c0006-e006259-u.json",
+   "dt": "10/12/2026",
+   "eleitos": 8
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/ms/ms-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}
