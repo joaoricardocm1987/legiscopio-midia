@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Mato Grosso",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Mato Grosso: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_01.png"
+   }
+  },
+  {
+   "fala": "Coronel Fernanda, do PL, foi reeleita com 205.064 votos. Profissão declarada à Justiça Eleitoral: policial militar. Antes do PL, passou por Patriota. No último mandato, apresentou 30 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_02.png"
+   }
+  },
+  {
+   "fala": "Professora Rosa Neide, do PT, volta à Câmara com 140.351 votos. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Deputada federal (2019–2023). No último mandato, apresentou 21 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_03.png"
+   }
+  },
+  {
+   "fala": "Fábio Garcia, do União Brasil, foi reeleito com 139.777 votos. Na trajetória: Deputado federal (2015–2019 e 2023–2027); 1º suplente (eleito em 2018). Antes do União Brasil, passou por PSB e DEM. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_04.png"
+   }
+  },
+  {
+   "fala": "Coronel Assis, do PL, foi reeleito com 128.697 votos. Antes do PL, passou por União Brasil. No último mandato, apresentou 43 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_05.png"
+   }
+  },
+  {
+   "fala": "Virginia Mendes, do União Brasil, teve 102.120 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresária. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_06.png"
+   }
+  },
+  {
+   "fala": "Juarez Costa, do Republicanos, foi reeleito com 83.728 votos. Na trajetória: Deputado estadual (eleito em 2006); Prefeito de Sinop (eleito em 2008); Prefeito de Sinop (eleito em 2012); Deputado federal (2019–2027). Antes do Republicanos, passou por MDB. No último mandato, apresentou 13 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_07.png"
+   }
+  },
+  {
+   "fala": "Thiago Boava Hey Roy, do PL, teve 72.375 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: pecuarista. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_08.png"
+   }
+  },
+  {
+   "fala": "Coronel Roveri, do Podemos, teve 47.195 votos e vai estrear na Câmara. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Mauro Mendes, do União Brasil, foi eleito senador com 1.187.352 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Governador (eleito em 2018); Governador (eleito em 2022). Antes do União Brasil, passou por PR, PSB e DEM. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_10.png"
+   }
+  },
+  {
+   "fala": "Zé Medeiros, do PL, deixa a Câmara: foi eleito senador com 977.777 votos. Profissão declarada à Justiça Eleitoral: servidor público civil aposentado. Na trajetória: Deputado federal (2007–2011 e 2019–2027). Antes do PL, passou por PPS e Podemos. No último mandato, apresentou 266 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/11-mt/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Mato Grosso que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

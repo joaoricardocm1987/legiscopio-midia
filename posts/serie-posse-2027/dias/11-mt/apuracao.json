@@ -1,0 +1,372 @@
+{
+ "gerado_em": "2026-12-13 19:47 UTC",
+ "pessoas": {
+  "coronel-fernanda": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PATRIOTA",
+      "situacao": "Não eleito",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-fernanda.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220595.jpg"
+   },
+   "camara": {
+    "PL": 30,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 86,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "professora-rosa-neide": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Mato Grosso"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/professora-rosa-neide.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002542607/MT"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 244,
+    "viraram_lei": 2,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "fabio-garcia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2018,
+      "cargo": "1º Suplente",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabio-garcia.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178905.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 8,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "coronel-assis": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-assis.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220594.jpg"
+   },
+   "camara": {
+    "PL": 42,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 95,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "virginia-mendes": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/virginia-mendes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002550866/MT"
+   }
+  },
+  "juarez-costa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Sinop"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Sinop"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Sinop"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Sinop"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/juarez-costa.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204474.jpg"
+   },
+   "camara": {
+    "PL": 12,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 33,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "thiago-boava-hey-roy": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/thiago-boava-hey-roy.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002538413/MT"
+   }
+  },
+  "coronel-roveri": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-roveri.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002540128/MT"
+   }
+  },
+  "mauro-mendes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "2º turno",
+      "local": "Cuiabá"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "2º turno",
+      "local": "Cuiabá"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "UNIÃO",
+      "situacao": "Eleito",
+      "local": "Mato Grosso"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mauro-mendes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002551966/MT"
+   }
+  },
+  "ze-medeiros": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PPS",
+      "situacao": "Média",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PPS",
+      "situacao": "Concorrendo",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2010,
+      "cargo": "1º Suplente Senador",
+      "partido": "PPS",
+      "situacao": "Concorrendo",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PODE",
+      "situacao": "Não eleito",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ze-medeiros.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/110002552693/MT"
+   },
+   "camara": {
+    "PL": 248,
+    "PLP": 18,
+    "PEC": 0,
+    "total_autor_ou_coautor": 349,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  }
+ }
+}
