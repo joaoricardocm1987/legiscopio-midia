@@ -1,0 +1,224 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Ceará",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Ceará: 22 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_01.png"
+   }
+  },
+  {
+   "fala": "André Fernandes, do PL, foi reeleito com 684.372 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do PL, passou por PSL. No último mandato, apresentou 91 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_02.png"
+   }
+  },
+  {
+   "fala": "Tainah Marinho, do PSB, teve 265.585 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: engenheira. Antes do PSB, passou por PT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_03.png"
+   }
+  },
+  {
+   "fala": "Yury do Paredão, do MDB, foi reeleito com 261.291 votos. Profissão declarada à Justiça Eleitoral: empresário. Antes do MDB, passou por PL. No último mandato, apresentou 51 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_04.png"
+   }
+  },
+  {
+   "fala": "Giordanna Mano, do PRD, teve 235.848 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Prefeita de Nova Russas (eleita em 2020); Prefeita de Nova Russas (eleita em 2024). Antes do PRD, passou por PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_05.png"
+   }
+  },
+  {
+   "fala": "Domingos Neto, do PSD, foi reeleito com 180.434 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2011–2027). Antes do PSD, passou por PSB e PROS. No último mandato, apresentou 52 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_06.png"
+   }
+  },
+  {
+   "fala": "Robério Monteiro, do PSB, foi reeleito com 165.876 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Prefeito de Itarema (eleito em 2004); Prefeito de Itarema (eleito em 2008); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PSB, passou por PMDB, PROS e PDT. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_07.png"
+   }
+  },
+  {
+   "fala": "Moses Rodrigues, do União Brasil, foi reeleito com 141.205 votos. Na trajetória: Deputado federal (2015–2027). Antes do União Brasil, passou por PPS e MDB. No último mandato, apresentou 7 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_08.png"
+   }
+  },
+  {
+   "fala": "Fernando Santana, do PT, teve 129.248 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_09.png"
+   }
+  },
+  {
+   "fala": "Idilvan, do PSB, foi reeleito com 127.140 votos. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Deputado federal (2019–2027). Antes do PSB, passou por PDT. No último mandato, apresentou 15 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_10.png"
+   }
+  },
+  {
+   "fala": "Dr. Acilon, do PSB, teve 125.161 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Prefeito de Eusébio (eleito em 2004); Prefeito de Eusébio (eleito em 2008); Prefeito de Eusébio (eleito em 2016); Prefeito de Eusébio (eleito em 2020). Antes do PSB, passou por PSB, Patriota e PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_11.png"
+   }
+  },
+  {
+   "fala": "Matheus Noronha, do PL, foi reeleito com 123.990 votos. Profissão declarada à Justiça Eleitoral: empresário. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_12.png"
+   }
+  },
+  {
+   "fala": "Fernanda Pessoa, do PSD, foi reeleita com 122.963 votos. Profissão declarada à Justiça Eleitoral: administradora. Na trajetória: Deputada estadual (eleita em 2010); Deputada estadual (eleita em 2014); Deputada estadual (eleita em 2018). Antes do PSD, passou por PR, PSDB e União Brasil. No último mandato, apresentou 70 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_13.png"
+   }
+  },
+  {
+   "fala": "Célio Studart, do PSD, foi reeleito com 122.415 votos. Na trajetória: Vereador de Fortaleza (eleito em 2016); Deputado federal (2019–2027). Antes do PSD, passou por PV, Solidariedade e PV. No último mandato, apresentou 114 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_14.png"
+   }
+  },
+  {
+   "fala": "Danilo Forte, do PP, foi reeleito com 119.862 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2011–2027). Antes do PP, passou por PMDB, PSDB e União Brasil. No último mandato, apresentou 11 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_15.png"
+   }
+  },
+  {
+   "fala": "Raimundo Martins, do PT, teve 115.424 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: agricultor. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_16.png"
+   }
+  },
+  {
+   "fala": "Erika Amorim, do Republicanos, teve 109.025 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: administradora. Na trajetória: Deputada estadual (eleita em 2018). Antes do Republicanos, passou por PSD. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_17.png"
+   }
+  },
+  {
+   "fala": "Aj Albuquerque, do PP, foi reeleito com 105.259 votos. Na trajetória: Prefeito de Massapê (eleito em 2012); Deputado federal (2019–2027). Antes do PP, passou por PSB. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_18.png"
+   }
+  },
+  {
+   "fala": "Nenen Coelho, do MDB, teve 98.831 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: produtor agropecuário. Na trajetória: Deputado estadual (eleito em 2006); Prefeito de Novo Oriente (eleito em 2020). Antes do MDB, passou por PSDB, PSD e Solidariedade. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_19.png"
+   }
+  },
+  {
+   "fala": "Luisa Cela, do PT, teve 93.321 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: psicóloga. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_20.png"
+   }
+  },
+  {
+   "fala": "Dr Jaziel, do PL, foi reeleito com 64.870 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2019–2027). Antes do PL, passou por PMDB. No último mandato, apresentou 22 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_21.png"
+   }
+  },
+  {
+   "fala": "Emanuel Acrizio, do Solidariedade, teve 57.192 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: administrador. Na trajetória: Vereador de Fortaleza (eleito em 2016); Vereador de Fortaleza (eleito em 2020); Vereador de Fortaleza (eleito em 2024). Antes do Solidariedade, passou por PRP, PP e Avante. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_22.png"
+   }
+  },
+  {
+   "fala": "Carmelo Neto, do PL, teve 56.068 votos e vai estrear na Câmara. Na trajetória: Vereador de Fortaleza (eleito em 2020); Deputado estadual (eleito em 2022). Antes do PL, passou por Republicanos. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_23.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Cid Gomes, do PSB, foi reeleito senador com 3.033.562 votos. Na trajetória: Governador (eleito em 2006); Governador (eleito em 2010); Senador (eleito em 2018). Antes do PSB, passou por PSB e PDT. No último mandato, apresentou 24 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_24.png"
+   }
+  },
+  {
+   "fala": "Luizianne, do Rede, deixa a Câmara: foi eleita senadora com 2.822.806 votos. Na trajetória: Prefeita de Fortaleza (eleita em 2004); Prefeita de Fortaleza (eleita em 2008); Deputada federal (2015–2027). Antes do Rede, passou por PT. No último mandato, apresentou 22 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/06-ce/yt_25.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Ceará que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

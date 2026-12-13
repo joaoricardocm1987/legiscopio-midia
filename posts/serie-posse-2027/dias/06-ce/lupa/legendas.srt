@@ -1,0 +1,927 @@
+1
+00:00:00,102 --> 00:00:03,852
+No dia primeiro de fevereiro de 2027, começa um
+
+2
+00:00:03,852 --> 00:00:06,197
+novo ciclo no Congresso Nacional.
+
+3
+00:00:06,197 --> 00:00:09,157
+Durante este mês, o Legiscópio apresenta, estado
+
+4
+00:00:09,157 --> 00:00:12,065
+por estado, quem são os deputados federais e os
+
+5
+00:00:12,065 --> 00:00:14,447
+senadores eleitos que tomam posse.
+
+6
+00:00:14,447 --> 00:00:15,947
+Hoje é a vez do Ceará:
+
+7
+00:00:15,947 --> 00:00:19,728
+22 deputados federais e 2 senadores.
+
+8
+00:00:20,280 --> 00:00:21,504
+Antes de começar:
+
+9
+00:00:21,504 --> 00:00:24,333
+se esse assunto te interessa, deixa o seu like,
+
+10
+00:00:24,333 --> 00:00:27,412
+se inscreve no canal e ativa o sininho pra não perder
+
+11
+00:00:27,412 --> 00:00:28,559
+os próximos.
+
+12
+00:00:28,559 --> 00:00:30,594
+Agora, vamos lá!
+
+13
+00:00:31,146 --> 00:00:33,359
+Eu sou a Lupa, do Legiscópio.
+
+14
+00:00:33,359 --> 00:00:36,583
+Para cada um, você vai ver a trajetória, os partidos
+
+15
+00:00:36,583 --> 00:00:39,846
+por onde passou e quantas propostas próprias apresentou
+
+16
+00:00:39,846 --> 00:00:41,899
+no último mandato no Congresso.
+
+17
+00:00:41,899 --> 00:00:43,451
+Vamos lá.
+
+18
+00:00:44,004 --> 00:00:50,757
+André Fernandes, do PL, foi reeleito com 684.372
+
+19
+00:00:50,757 --> 00:00:50,757
+votos.
+
+20
+00:00:50,757 --> 00:00:51,823
+Na trajetória:
+
+21
+00:00:51,823 --> 00:00:55,204
+Deputado estadual (eleito em 2018).
+
+22
+00:00:55,204 --> 00:00:57,888
+Antes do PL, passou por PSL.
+
+23
+00:00:57,888 --> 00:01:01,375
+No último mandato, apresentou 91 propostas como
+
+24
+00:01:01,375 --> 00:01:03,006
+único autor.
+
+25
+00:01:03,558 --> 00:01:09,703
+Tainah Marinho, do PSB, teve 265.585 votos e vai
+
+26
+00:01:09,703 --> 00:01:11,127
+estrear na Câmara.
+
+27
+00:01:11,127 --> 00:01:13,587
+Profissão declarada à Justiça Eleitoral:
+
+28
+00:01:13,587 --> 00:01:14,521
+engenheira.
+
+29
+00:01:14,521 --> 00:01:17,087
+Antes do PSB, passou por PT.
+
+30
+00:01:17,087 --> 00:01:19,811
+Como ainda não teve mandato no Congresso, não tem
+
+31
+00:01:19,811 --> 00:01:21,840
+propostas por lá.
+
+32
+00:01:22,391 --> 00:01:28,934
+Yury do Paredão, do MDB, foi reeleito com 261.291
+
+33
+00:01:28,934 --> 00:01:28,934
+votos.
+
+34
+00:01:28,934 --> 00:01:31,382
+Profissão declarada à Justiça Eleitoral:
+
+35
+00:01:31,382 --> 00:01:32,368
+empresário.
+
+36
+00:01:32,368 --> 00:01:34,908
+Antes do MDB, passou por PL.
+
+37
+00:01:34,908 --> 00:01:38,461
+No último mandato, apresentou 51 propostas como
+
+38
+00:01:38,461 --> 00:01:40,098
+único autor.
+
+39
+00:01:40,650 --> 00:01:46,821
+Giordanna Mano, do PRD, teve 235.848 votos e vai
+
+40
+00:01:46,821 --> 00:01:48,232
+estrear na Câmara.
+
+41
+00:01:48,232 --> 00:01:50,679
+Profissão declarada à Justiça Eleitoral:
+
+42
+00:01:50,679 --> 00:01:51,784
+advogada.
+
+43
+00:01:51,784 --> 00:01:52,929
+Na trajetória:
+
+44
+00:01:52,929 --> 00:01:56,626
+Prefeita de Nova Russas (eleita em 2020); Prefeita
+
+45
+00:01:56,626 --> 00:01:59,903
+de Nova Russas (eleita em 2024).
+
+46
+00:01:59,903 --> 00:02:02,416
+Antes do PRD, passou por PL.
+
+47
+00:02:02,416 --> 00:02:05,140
+Como ainda não teve mandato no Congresso, não tem
+
+48
+00:02:05,140 --> 00:02:07,188
+propostas por lá.
+
+49
+00:02:07,740 --> 00:02:14,216
+Domingos Neto, do PSD, foi reeleito com 180.434
+
+50
+00:02:14,216 --> 00:02:14,216
+votos.
+
+51
+00:02:14,216 --> 00:02:16,664
+Profissão declarada à Justiça Eleitoral:
+
+52
+00:02:16,664 --> 00:02:17,651
+empresário.
+
+53
+00:02:17,651 --> 00:02:18,638
+Na trajetória:
+
+54
+00:02:18,638 --> 00:02:22,638
+Deputado federal (2011–2027).
+
+55
+00:02:22,638 --> 00:02:26,006
+Antes do PSD, passou por PSB e PROS.
+
+56
+00:02:26,006 --> 00:02:29,638
+No último mandato, apresentou 52 propostas como
+
+57
+00:02:29,638 --> 00:02:31,278
+único autor.
+
+58
+00:02:31,830 --> 00:02:38,662
+Robério Monteiro, do PSB, foi reeleito com 165.876
+
+59
+00:02:38,662 --> 00:02:38,662
+votos.
+
+60
+00:02:38,662 --> 00:02:41,109
+Profissão declarada à Justiça Eleitoral:
+
+61
+00:02:41,109 --> 00:02:42,096
+empresário.
+
+62
+00:02:42,096 --> 00:02:43,175
+Na trajetória:
+
+63
+00:02:43,175 --> 00:02:46,714
+Prefeito de Itarema (eleito em 2004); Prefeito de
+
+64
+00:02:46,714 --> 00:02:50,833
+Itarema (eleito em 2008); Deputado estadual (eleito
+
+65
+00:02:50,833 --> 00:02:56,359
+em 2014); Deputado federal (2019–2027).
+
+66
+00:02:56,359 --> 00:03:00,280
+Antes do PSB, passou por PMDB, PROS e PDT.
+
+67
+00:03:00,280 --> 00:03:03,649
+No último mandato, apresentou 0 propostas como único
+
+68
+00:03:03,649 --> 00:03:04,968
+autor.
+
+69
+00:03:05,520 --> 00:03:08,704
+Moses Rodrigues, do União Brasil, foi reeleito com
+
+70
+00:03:08,704 --> 00:03:11,694
+141.205 votos.
+
+71
+00:03:11,694 --> 00:03:12,720
+Na trajetória:
+
+72
+00:03:12,720 --> 00:03:16,746
+Deputado federal (2015–2027).
+
+73
+00:03:16,746 --> 00:03:20,352
+Antes do União Brasil, passou por PPS e MDB.
+
+74
+00:03:20,352 --> 00:03:23,812
+No último mandato, apresentou 7 propostas como único
+
+75
+00:03:23,812 --> 00:03:25,146
+autor.
+
+76
+00:03:25,698 --> 00:03:31,330
+Fernando Santana, do PT, teve 129.248 votos e vai
+
+77
+00:03:31,330 --> 00:03:32,740
+estrear na Câmara.
+
+78
+00:03:32,740 --> 00:03:33,898
+Na trajetória:
+
+79
+00:03:33,898 --> 00:03:38,517
+Deputado estadual (eleito em 2018); Deputado estadual
+
+80
+00:03:38,517 --> 00:03:40,530
+(eleito em 2022).
+
+81
+00:03:40,530 --> 00:03:43,253
+Como ainda não teve mandato no Congresso, não tem
+
+82
+00:03:43,253 --> 00:03:45,276
+propostas por lá.
+
+83
+00:03:45,828 --> 00:03:51,778
+Idilvan, do PSB, foi reeleito com 127.140 votos.
+
+84
+00:03:51,778 --> 00:03:54,265
+Profissão declarada à Justiça Eleitoral:
+
+85
+00:03:54,265 --> 00:03:55,173
+engenheiro.
+
+86
+00:03:55,173 --> 00:03:56,160
+Na trajetória:
+
+87
+00:03:56,160 --> 00:04:00,357
+Deputado federal (2019–2027).
+
+88
+00:04:00,357 --> 00:04:03,041
+Antes do PSB, passou por PDT.
+
+89
+00:04:03,041 --> 00:04:06,212
+No último mandato, apresentou 15 propostas como
+
+90
+00:04:06,212 --> 00:04:07,853
+único autor.
+
+91
+00:04:08,406 --> 00:04:08,840
+Dr.
+
+92
+00:04:08,840 --> 00:04:14,327
+Acilon, do PSB, teve 125.161 votos e vai estrear
+
+93
+00:04:14,327 --> 00:04:15,277
+na Câmara.
+
+94
+00:04:15,277 --> 00:04:17,685
+Profissão declarada à Justiça Eleitoral:
+
+95
+00:04:17,685 --> 00:04:18,540
+médico.
+
+96
+00:04:18,540 --> 00:04:19,672
+Na trajetória:
+
+97
+00:04:19,672 --> 00:04:23,238
+Prefeito de Eusébio (eleito em 2004); Prefeito de
+
+98
+00:04:23,238 --> 00:04:27,225
+Eusébio (eleito em 2008); Prefeito de Eusébio (eleito
+
+99
+00:04:27,225 --> 00:04:31,725
+em 2016); Prefeito de Eusébio (eleito em 2020).
+
+100
+00:04:31,725 --> 00:04:35,764
+Antes do PSB, passou por PSB, Patriota e PL.
+
+101
+00:04:35,764 --> 00:04:38,488
+Como ainda não teve mandato no Congresso, não tem
+
+102
+00:04:38,488 --> 00:04:40,536
+propostas por lá.
+
+103
+00:04:41,088 --> 00:04:46,985
+Matheus Noronha, do PL, foi reeleito com 123.990
+
+104
+00:04:46,985 --> 00:04:46,985
+votos.
+
+105
+00:04:46,985 --> 00:04:49,433
+Profissão declarada à Justiça Eleitoral:
+
+106
+00:04:49,433 --> 00:04:50,420
+empresário.
+
+107
+00:04:50,420 --> 00:04:53,525
+No último mandato, apresentou 1 proposta como único
+
+108
+00:04:53,525 --> 00:04:54,834
+autor.
+
+109
+00:04:55,386 --> 00:05:02,165
+Fernanda Pessoa, do PSD, foi reeleita com 122.963
+
+110
+00:05:02,165 --> 00:05:02,165
+votos.
+
+111
+00:05:02,165 --> 00:05:04,599
+Profissão declarada à Justiça Eleitoral:
+
+112
+00:05:04,599 --> 00:05:05,902
+administradora.
+
+113
+00:05:05,902 --> 00:05:07,020
+Na trajetória:
+
+114
+00:05:07,020 --> 00:05:11,455
+Deputada estadual (eleita em 2010); Deputada estadual
+
+115
+00:05:11,455 --> 00:05:16,586
+(eleita em 2014); Deputada estadual (eleita em 2018).
+
+116
+00:05:16,586 --> 00:05:21,165
+Antes do PSD, passou por PR, PSDB e União Brasil.
+
+117
+00:05:21,165 --> 00:05:24,455
+No último mandato, apresentou 70 propostas como
+
+118
+00:05:24,455 --> 00:05:26,195
+única autora.
+
+119
+00:05:26,748 --> 00:05:33,053
+Célio Studart, do PSD, foi reeleito com 122.415
+
+120
+00:05:33,053 --> 00:05:33,053
+votos.
+
+121
+00:05:33,053 --> 00:05:34,080
+Na trajetória:
+
+122
+00:05:34,080 --> 00:05:37,909
+Vereador de Fortaleza (eleito em 2016); Deputado
+
+123
+00:05:37,909 --> 00:05:41,553
+federal (2019–2027).
+
+124
+00:05:41,553 --> 00:05:45,619
+Antes do PSD, passou por PV, Solidariedade e PV.
+
+125
+00:05:45,619 --> 00:05:49,409
+No último mandato, apresentou 114 propostas como
+
+126
+00:05:49,409 --> 00:05:51,054
+único autor.
+
+127
+00:05:51,606 --> 00:05:57,925
+Danilo Forte, do PP, foi reeleito com 119.862 votos.
+
+128
+00:05:57,925 --> 00:06:00,319
+Profissão declarada à Justiça Eleitoral:
+
+129
+00:06:00,319 --> 00:06:01,411
+advogado.
+
+130
+00:06:01,411 --> 00:06:02,398
+Na trajetória:
+
+131
+00:06:02,398 --> 00:06:06,398
+Deputado federal (2011–2027).
+
+132
+00:06:06,398 --> 00:06:11,161
+Antes do PP, passou por PMDB, PSDB e União Brasil.
+
+133
+00:06:11,161 --> 00:06:14,254
+No último mandato, apresentou 11 propostas como
+
+134
+00:06:14,254 --> 00:06:15,912
+único autor.
+
+135
+00:06:16,463 --> 00:06:22,108
+Raimundo Martins, do PT, teve 115.424 votos e vai
+
+136
+00:06:22,108 --> 00:06:23,506
+estrear na Câmara.
+
+137
+00:06:23,506 --> 00:06:26,059
+Profissão declarada à Justiça Eleitoral:
+
+138
+00:06:26,059 --> 00:06:27,046
+agricultor.
+
+139
+00:06:27,046 --> 00:06:29,769
+Como ainda não teve mandato no Congresso, não tem
+
+140
+00:06:29,769 --> 00:06:31,794
+propostas por lá.
+
+141
+00:06:32,346 --> 00:06:36,728
+Erika Amorim, do Republicanos, teve 109.025 votos
+
+142
+00:06:36,728 --> 00:06:38,454
+e vai estrear na Câmara.
+
+143
+00:06:38,454 --> 00:06:40,888
+Profissão declarada à Justiça Eleitoral:
+
+144
+00:06:40,888 --> 00:06:42,191
+administradora.
+
+145
+00:06:42,191 --> 00:06:43,257
+Na trajetória:
+
+146
+00:06:43,257 --> 00:06:46,678
+Deputada estadual (eleita em 2018).
+
+147
+00:06:46,678 --> 00:06:49,704
+Antes do Republicanos, passou por PSD.
+
+148
+00:06:49,704 --> 00:06:52,428
+Como ainda não teve mandato no Congresso, não tem
+
+149
+00:06:52,428 --> 00:06:54,492
+propostas por lá.
+
+150
+00:06:55,044 --> 00:07:01,086
+Aj Albuquerque, do PP, foi reeleito com 105.259
+
+151
+00:07:01,086 --> 00:07:01,086
+votos.
+
+152
+00:07:01,086 --> 00:07:02,205
+Na trajetória:
+
+153
+00:07:02,205 --> 00:07:06,363
+Prefeito de Massapê (eleito em 2012); Deputado federal
+
+154
+00:07:06,363 --> 00:07:09,218
+(2019–2027).
+
+155
+00:07:09,218 --> 00:07:11,994
+Antes do PP, passou por PSB.
+
+156
+00:07:11,994 --> 00:07:15,363
+No último mandato, apresentou 0 propostas como único
+
+157
+00:07:15,363 --> 00:07:16,686
+autor.
+
+158
+00:07:17,238 --> 00:07:22,738
+Nenen Coelho, do MDB, teve 98.831 votos e vai estrear
+
+159
+00:07:22,738 --> 00:07:23,688
+na Câmara.
+
+160
+00:07:23,688 --> 00:07:26,162
+Profissão declarada à Justiça Eleitoral:
+
+161
+00:07:26,162 --> 00:07:27,833
+produtor agropecuário.
+
+162
+00:07:27,833 --> 00:07:28,964
+Na trajetória:
+
+163
+00:07:28,964 --> 00:07:32,596
+Deputado estadual (eleito em 2006); Prefeito de
+
+164
+00:07:32,596 --> 00:07:35,359
+Novo Oriente (eleito em 2020).
+
+165
+00:07:35,359 --> 00:07:40,280
+Antes do MDB, passou por PSDB, PSD e Solidariedade.
+
+166
+00:07:40,280 --> 00:07:43,004
+Como ainda não teve mandato no Congresso, não tem
+
+167
+00:07:43,004 --> 00:07:45,048
+propostas por lá.
+
+168
+00:07:45,600 --> 00:07:50,942
+Luisa Cela, do PT, teve 93.321 votos e vai estrear
+
+169
+00:07:50,942 --> 00:07:51,919
+na Câmara.
+
+170
+00:07:51,919 --> 00:07:54,392
+Profissão declarada à Justiça Eleitoral:
+
+171
+00:07:54,392 --> 00:07:55,392
+psicóloga.
+
+172
+00:07:55,392 --> 00:07:58,116
+Como ainda não teve mandato no Congresso, não tem
+
+173
+00:07:58,116 --> 00:08:00,138
+propostas por lá.
+
+174
+00:08:00,690 --> 00:08:06,666
+Dr Jaziel, do PL, foi reeleito com 64.870 votos.
+
+175
+00:08:06,666 --> 00:08:09,074
+Profissão declarada à Justiça Eleitoral:
+
+176
+00:08:09,074 --> 00:08:09,930
+médico.
+
+177
+00:08:09,930 --> 00:08:11,035
+Na trajetória:
+
+178
+00:08:11,035 --> 00:08:15,324
+Deputado estadual (eleito em 2006); Deputado federal
+
+179
+00:08:15,324 --> 00:08:18,259
+(2019–2027).
+
+180
+00:08:18,259 --> 00:08:20,903
+Antes do PL, passou por PMDB.
+
+181
+00:08:20,903 --> 00:08:24,390
+No último mandato, apresentou 22 propostas como
+
+182
+00:08:24,390 --> 00:08:26,076
+único autor.
+
+183
+00:08:26,628 --> 00:08:32,023
+Emanuel Acrizio, do Solidariedade, teve 57.192 votos
+
+184
+00:08:32,023 --> 00:08:33,736
+e vai estrear na Câmara.
+
+185
+00:08:33,736 --> 00:08:36,302
+Profissão declarada à Justiça Eleitoral:
+
+186
+00:08:36,302 --> 00:08:37,526
+administrador.
+
+187
+00:08:37,526 --> 00:08:38,604
+Na trajetória:
+
+188
+00:08:38,604 --> 00:08:42,315
+Vereador de Fortaleza (eleito em 2016); Vereador
+
+189
+00:08:42,315 --> 00:08:46,328
+de Fortaleza (eleito em 2020); Vereador de Fortaleza
+
+190
+00:08:46,328 --> 00:08:48,433
+(eleito em 2024).
+
+191
+00:08:48,433 --> 00:08:52,815
+Antes do Solidariedade, passou por PRP, PP e Avante.
+
+192
+00:08:52,815 --> 00:08:55,539
+Como ainda não teve mandato no Congresso, não tem
+
+193
+00:08:55,539 --> 00:08:57,557
+propostas por lá.
+
+194
+00:08:58,110 --> 00:09:03,360
+Carmelo Neto, do PL, teve 56.068 votos e vai estrear
+
+195
+00:09:03,360 --> 00:09:04,297
+na Câmara.
+
+196
+00:09:04,297 --> 00:09:05,429
+Na trajetória:
+
+197
+00:09:05,429 --> 00:09:08,981
+Vereador de Fortaleza (eleito em 2020); Deputado
+
+198
+00:09:08,981 --> 00:09:11,929
+estadual (eleito em 2022).
+
+199
+00:09:11,929 --> 00:09:14,731
+Antes do PL, passou por Republicanos.
+
+200
+00:09:14,731 --> 00:09:17,455
+Como ainda não teve mandato no Congresso, não tem
+
+201
+00:09:17,455 --> 00:09:19,488
+propostas por lá.
+
+202
+00:09:20,040 --> 00:09:21,477
+Agora, o Senado.
+
+203
+00:09:21,477 --> 00:09:28,885
+Cid Gomes, do PSB, foi reeleito senador com 3.033.562
+
+204
+00:09:28,885 --> 00:09:28,885
+votos.
+
+205
+00:09:28,885 --> 00:09:29,911
+Na trajetória:
+
+206
+00:09:29,911 --> 00:09:33,569
+Governador (eleito em 2006); Governador (eleito
+
+207
+00:09:33,569 --> 00:09:37,385
+em 2010); Senador (eleito em 2018).
+
+208
+00:09:37,385 --> 00:09:40,872
+Antes do PSB, passou por PSB e PDT.
+
+209
+00:09:40,872 --> 00:09:44,477
+No último mandato, apresentou 24 propostas como
+
+210
+00:09:44,477 --> 00:09:46,169
+único autor.
+
+211
+00:09:46,722 --> 00:09:48,959
+Luizianne, do Rede, deixa a Câmara:
+
+212
+00:09:48,959 --> 00:09:54,409
+foi eleita senadora com 2.822.806 votos.
+
+213
+00:09:54,409 --> 00:09:55,462
+Na trajetória:
+
+214
+00:09:55,462 --> 00:09:59,106
+Prefeita de Fortaleza (eleita em 2004); Prefeita
+
+215
+00:09:59,106 --> 00:10:02,896
+de Fortaleza (eleita em 2008); Deputada federal
+
+216
+00:10:02,896 --> 00:10:05,738
+(2015–2027).
+
+217
+00:10:05,738 --> 00:10:07,962
+Antes do Rede, passou por PT.
+
+218
+00:10:07,962 --> 00:10:11,475
+No último mandato, apresentou 22 propostas como
+
+219
+00:10:11,475 --> 00:10:13,211
+única autora.
+
+220
+00:10:13,764 --> 00:10:16,501
+Esses são os eleitos do Ceará que tomam posse em
+
+221
+00:10:16,501 --> 00:10:17,925
+primeiro de fevereiro.
+
+222
+00:10:17,925 --> 00:10:21,214
+A partir daí, você acompanha os votos, as propostas
+
+223
+00:10:21,214 --> 00:10:24,543
+e a presença de cada um no aplicativo do Legiscópio,
+
+224
+00:10:24,543 --> 00:10:26,938
+de graça, para Android e iPhone:
+
+225
+00:10:26,938 --> 00:10:31,758
+é só acessar www.legiscopio.com.br/baixar.
+
+226
+00:10:32,310 --> 00:10:33,694
+Amanhã tem mais.
+
+227
+00:10:33,694 --> 00:10:36,721
+Se você gostou, se inscreve no canal e compartilha
+
+228
+00:10:36,721 --> 00:10:39,286
+com quem também quer saber quem representa o seu
+
+229
+00:10:39,286 --> 00:10:40,115
+estado.
+
+230
+00:10:40,115 --> 00:10:43,431
+O Legiscópio é independente e gratuito, e você pode
+
+231
+00:10:43,431 --> 00:10:46,444
+apoiar em apoia.se/legiscopio.
+
+232
+00:10:46,444 --> 00:10:48,312
+Até a próxima!

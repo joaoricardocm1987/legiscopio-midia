@@ -1,0 +1,1603 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "CE",
+ "estado": "Ceará",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Ceará",
+ "estado_art": "do Ceará",
+ "deputados": [
+  {
+   "slug": "andre-fernandes",
+   "nome": "André Fernandes",
+   "nome_civil": "Andre Fernandes de Moura",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "684.372",
+   "pct": "12,39%",
+   "posicao": "1º mais votado do Ceará",
+   "nascimento": "10/12/1997",
+   "idade_posse": 29,
+   "naturalidade": "Iguatu (CE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "2º turno",
+     "local": "Fortaleza"
+    }
+   ],
+   "camara_id": 220657,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220657
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "tainah-marinho",
+   "nome": "Tainah Marinho",
+   "nome_civil": "Tainah Gomes Marinho Aldigueri Arruda",
+   "partido": "PSB",
+   "situacao": "Novata na Câmara",
+   "votos": "265.585",
+   "pct": "4,81%",
+   "posicao": "2ª mais votada do Ceará",
+   "nascimento": "09/01/1996",
+   "idade_posse": 31,
+   "naturalidade": "Camocim (CE)",
+   "profissao": "Engenheira",
+   "cargos": [],
+   "partidos": [
+    "PT",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Barroquinha"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002545223/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "yury-paredao",
+   "nome": "Yury do Paredão",
+   "nome_civil": "Yury Bruno Alencar Araujo",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "261.291",
+   "pct": "4,73%",
+   "posicao": "3º mais votado do Ceará",
+   "nascimento": "31/05/1988",
+   "idade_posse": 38,
+   "naturalidade": "Juazeiro do Norte (CE)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 220660,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220660
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "giordanna-mano",
+   "nome": "Giordanna Mano",
+   "nome_civil": "Giordanna Silva Braga Mano",
+   "partido": "PRD",
+   "situacao": "Novata na Câmara",
+   "votos": "235.848",
+   "pct": "4,27%",
+   "posicao": "4ª mais votada do Ceará",
+   "nascimento": "14/10/1985",
+   "idade_posse": 41,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "Advogada",
+   "cargos": [
+    "Prefeita de Nova Russas (eleita em 2020)",
+    "Prefeita de Nova Russas (eleita em 2024)"
+   ],
+   "partidos": [
+    "PL",
+    "PRD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Nova Russas"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PRD",
+     "situacao": "Eleito",
+     "local": "Nova Russas"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002532981/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "domingos-neto",
+   "nome": "Domingos Neto",
+   "nome_civil": "Domingos Gomes de Aguiar Neto",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "180.434",
+   "pct": "3,27%",
+   "posicao": "5º mais votado do Ceará",
+   "nascimento": "29/04/1988",
+   "idade_posse": 38,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "PROS",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PROS",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 143632,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 143632
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "roberio-monteiro",
+   "nome": "Robério Monteiro",
+   "nome_civil": "Marcos Roberio Ribeiro Monteiro",
+   "partido": "PSB",
+   "situacao": "Reeleito",
+   "votos": "165.876",
+   "pct": "3,00%",
+   "posicao": "6º mais votado do Ceará",
+   "nascimento": "15/02/1970",
+   "idade_posse": 56,
+   "naturalidade": "Itarema (CE)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Prefeito de Itarema (eleito em 2004)",
+    "Prefeito de Itarema (eleito em 2008)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PROS",
+    "PDT",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Itarema"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Itarema"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PROS",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 204489,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204489
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "moses-rodrigues",
+   "nome": "Moses Rodrigues",
+   "nome_civil": "Moses Haendel Melo Spíndola Rodrigues",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "141.205",
+   "pct": "2,56%",
+   "posicao": "7º mais votado do Ceará",
+   "nascimento": "06/06/1978",
+   "idade_posse": 48,
+   "naturalidade": "Sobral (CE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "MDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PPS",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Sobral"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 178997,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178997
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "fernando-santana",
+   "nome": "Fernando Santana",
+   "nome_civil": "Fernando Matos Santana",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "129.248",
+   "pct": "2,34%",
+   "posicao": "8º mais votado do Ceará",
+   "nascimento": "05/01/1981",
+   "idade_posse": 46,
+   "naturalidade": "Juazeiro do Norte (CE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Barbalha"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Juazeiro do Norte"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002540744/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "idilvan",
+   "nome": "Idilvan",
+   "nome_civil": "Antonio Idilvan de Lima Alencar",
+   "partido": "PSB",
+   "situacao": "Reeleito",
+   "votos": "127.140",
+   "pct": "2,30%",
+   "posicao": "9º mais votado do Ceará",
+   "nascimento": "23/09/1968",
+   "idade_posse": 58,
+   "naturalidade": "Crato (CE)",
+   "profissao": "Engenheiro",
+   "cargos": [
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 204533,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204533
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "acilon",
+   "nome": "Dr. Acilon",
+   "nome_civil": "Acilon Goncalves Pinto Junior",
+   "partido": "PSB",
+   "situacao": "Novato na Câmara",
+   "votos": "125.161",
+   "pct": "2,27%",
+   "posicao": "10º mais votado do Ceará",
+   "nascimento": "03/03/1956",
+   "idade_posse": 70,
+   "naturalidade": "Aurora (CE)",
+   "profissao": "Médico",
+   "cargos": [
+    "Prefeito de Eusébio (eleito em 2004)",
+    "Prefeito de Eusébio (eleito em 2008)",
+    "Prefeito de Eusébio (eleito em 2016)",
+    "Prefeito de Eusébio (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSB",
+    "PATRIOTA",
+    "PL",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Eusébio"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Eusébio"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito",
+     "local": "Eusébio"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Eusébio"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002536698/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "matheus-noronha",
+   "nome": "Matheus Noronha",
+   "nome_civil": "Matheus Soares Noronha",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "123.990",
+   "pct": "2,25%",
+   "posicao": "11º mais votado do Ceará",
+   "nascimento": "10/09/1998",
+   "idade_posse": 28,
+   "naturalidade": "Castanhal (PA)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 220661,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220661
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "fernanda-pessoa",
+   "nome": "Fernanda Pessoa",
+   "nome_civil": "Fernanda Eneida Pessoa Caracas de Souza",
+   "partido": "PSD",
+   "situacao": "Reeleita",
+   "votos": "122.963",
+   "pct": "2,23%",
+   "posicao": "12ª mais votada do Ceará",
+   "nascimento": "08/06/1966",
+   "idade_posse": 60,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "Administradora",
+   "cargos": [
+    "Deputada estadual (eleita em 2010)",
+    "Deputada estadual (eleita em 2014)",
+    "Deputada estadual (eleita em 2018)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PR",
+    "PSDB",
+    "UNIÃO",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "1º Suplente Senador",
+     "partido": "PR",
+     "situacao": "Concorrendo",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 220656,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220656
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "celio-studart",
+   "nome": "Célio Studart",
+   "nome_civil": "Celio Studart Barbosa",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "122.415",
+   "pct": "2,22%",
+   "posicao": "13º mais votado do Ceará",
+   "nascimento": "19/06/1987",
+   "idade_posse": 39,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Fortaleza (eleito em 2016)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PV",
+    "SOLIDARIEDADE",
+    "PV",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PV",
+     "situacao": "Suplente",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Não eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "SD",
+     "situacao": "Eleito por QP",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Não eleito",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 204488,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204488
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "danilo-forte",
+   "nome": "Danilo Forte",
+   "nome_civil": "Francisco Danilo Bastos Forte",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "119.862",
+   "pct": "2,17%",
+   "posicao": "14º mais votado do Ceará",
+   "nascimento": "01/09/1958",
+   "idade_posse": 68,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "Advogado",
+   "cargos": [
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PSDB",
+    "UNIÃO",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por média",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 62881,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 62881
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "raimundo-martins",
+   "nome": "Raimundo Martins",
+   "nome_civil": "Raimundo Martins Pereira",
+   "partido": "PT",
+   "situacao": "Novato na Câmara",
+   "votos": "115.424",
+   "pct": "2,09%",
+   "posicao": "15º mais votado do Ceará",
+   "nascimento": "12/09/1966",
+   "idade_posse": 60,
+   "naturalidade": "Tamboril (CE)",
+   "profissao": "Agricultor",
+   "cargos": [],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vice-Prefeito",
+     "partido": "PT",
+     "situacao": "Concorrendo",
+     "local": "Tamboril"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vice-Prefeito",
+     "partido": "PT",
+     "situacao": "Concorrendo",
+     "local": "Tamboril"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002540746/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "erika-amorim",
+   "nome": "Erika Amorim",
+   "nome_civil": "Erika Goncalves Amorim",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novata na Câmara",
+   "votos": "109.025",
+   "pct": "1,97%",
+   "posicao": "16ª mais votada do Ceará",
+   "nascimento": "30/05/1979",
+   "idade_posse": 47,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "Administradora",
+   "cargos": [
+    "Deputada estadual (eleita em 2018)"
+   ],
+   "partidos": [
+    "PSD",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Senador",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Concorrendo",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002544112/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "aj-albuquerque",
+   "nome": "Aj Albuquerque",
+   "nome_civil": "Antonio Jose Aguiar Albuquerque",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "105.259",
+   "pct": "1,91%",
+   "posicao": "17º mais votado do Ceará",
+   "nascimento": "26/09/1983",
+   "idade_posse": 43,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Massapê (eleito em 2012)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PSB",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Massapê"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Não eleito",
+     "local": "Massapê"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 204549,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204549
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "nenen-coelho",
+   "nome": "Nenen Coelho",
+   "nome_civil": "Jesuino Rodrigues de Sampaio Neto",
+   "partido": "MDB",
+   "situacao": "Novato na Câmara",
+   "votos": "98.831",
+   "pct": "1,79%",
+   "posicao": "18º mais votado do Ceará",
+   "nascimento": "09/09/1971",
+   "idade_posse": 55,
+   "naturalidade": "Novo Oriente (CE)",
+   "profissao": "Produtor agropecuário",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Prefeito de Novo Oriente (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PSD",
+    "SOLIDARIEDADE",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Crateús"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Concorrendo",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Novo Oriente"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Eleito",
+     "local": "Novo Oriente"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002542447/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "luisa-cela",
+   "nome": "Luisa Cela",
+   "nome_civil": "Luisa Cela de Arruda Coelho",
+   "partido": "PT",
+   "situacao": "Novata na Câmara",
+   "votos": "93.321",
+   "pct": "1,69%",
+   "posicao": "19ª mais votada do Ceará",
+   "nascimento": "09/03/1987",
+   "idade_posse": 39,
+   "naturalidade": "Sobral (CE)",
+   "profissao": "Psicóloga",
+   "cargos": [],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002540740/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "jaziel",
+   "nome": "Dr Jaziel",
+   "nome_civil": "Jaziel Pereira de Sousa",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "64.870",
+   "pct": "1,17%",
+   "posicao": "20º mais votado do Ceará",
+   "nascimento": "03/05/1961",
+   "idade_posse": 65,
+   "naturalidade": "Camocim (CE)",
+   "profissao": "Médico",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Média",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Concorrendo",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 204481,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204481
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "emanuel-acrizio",
+   "nome": "Emanuel Acrizio",
+   "nome_civil": "Emanuel Acrizio de Freitas",
+   "partido": "SOLIDARIEDADE",
+   "situacao": "Novato na Câmara",
+   "votos": "57.192",
+   "pct": "1,04%",
+   "posicao": "21º mais votado do Ceará",
+   "nascimento": "11/08/1973",
+   "idade_posse": 53,
+   "naturalidade": "Itarema (CE)",
+   "profissao": "Administrador",
+   "cargos": [
+    "Vereador de Fortaleza (eleito em 2016)",
+    "Vereador de Fortaleza (eleito em 2020)",
+    "Vereador de Fortaleza (eleito em 2024)"
+   ],
+   "partidos": [
+    "PRP",
+    "PP",
+    "AVANTE",
+    "SOLIDARIEDADE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PRP",
+     "situacao": "Eleito por QP",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Fortaleza"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002532983/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "carmelo-neto",
+   "nome": "Carmelo Neto",
+   "nome_civil": "Carmelo Silveira Carneiro Leão Neto",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "56.068",
+   "pct": "1,02%",
+   "posicao": "22º mais votado do Ceará",
+   "nascimento": "15/09/2001",
+   "idade_posse": 25,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Fortaleza (eleito em 2020)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "REPUBLICANOS",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002536977/CE"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "cid-gomes",
+   "nome": "Cid Gomes",
+   "nome_civil": "Cid Ferreira Gomes",
+   "partido": "PSB",
+   "situacao": "Reeleito",
+   "votos": "3.033.562",
+   "pct": "31,22%",
+   "posicao": "1º mais votado ao Senado no Ceará",
+   "nascimento": "27/04/1963",
+   "idade_posse": 63,
+   "naturalidade": "Sobral (CE)",
+   "profissao": "",
+   "cargos": [
+    "Governador (eleito em 2006)",
+    "Governador (eleito em 2010)",
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "PSB",
+    "PDT",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "senado": 5973
+   },
+   "fontes": [
+    "TSE",
+    "Senado Federal"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 5973,
+   "fem": false
+  },
+  {
+   "slug": "luizianne",
+   "nome": "Luizianne",
+   "nome_civil": "Luizianne de Oliveira Lins",
+   "partido": "REDE",
+   "situacao": "Vai da Câmara para o Senado",
+   "votos": "2.822.806",
+   "pct": "29,05%",
+   "posicao": "2ª mais votada ao Senado no Ceará",
+   "nascimento": "18/11/1968",
+   "idade_posse": 58,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "",
+   "cargos": [
+    "Prefeita de Fortaleza (eleita em 2004)",
+    "Prefeita de Fortaleza (eleita em 2008)",
+    "Deputada federal (2015–2027)"
+   ],
+   "partidos": [
+    "PT",
+    "REDE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Fortaleza"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Ceará"
+    }
+   ],
+   "camara_id": 178866,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/60002542476/CE"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 22,
+ "faixa": [
+  1,
+  22
+ ]
+}
