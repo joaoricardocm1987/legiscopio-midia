@@ -114,3 +114,8 @@ MG FALHOU: HTTP Error 404: Not Found
   DF dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "360", "sqcand": "70002551323", "nm": "TIAGO TÁRSIS ADALDO", "nmu": "TIAGO", "dt": "22/09/1986", "dvt": "Anulado sub judice", "seq": "9", "e": "n", "st": "Não eleito", "vap": "4238", "pvap": "0,13", "pvapn": "0,131184808"}
   DF sen: 2 eleitos
+== ES
+  exemplo de candidato no arquivo: {"n": "4004", "sqcand": "80002541007", "nm": "VITOR AMORIM DE ANGELO", "nmu": "VITOR DE ANGELO", "dt": "28/05/1982", "dvt": "Válido", "seq": "22", "e": "n", "st": "Suplente", "vap": "19000", "pvap": "0,89", "pvapn": "0,889935995"}
+  ES dep: 10 eleitos
+  exemplo de candidato no arquivo: {"n": "400", "sqcand": "80002551370", "nm": "JOSÉ RENATO CASAGRANDE", "nmu": "RENATO CASAGRANDE", "dt": "03/12/1960", "dvt": "Válido", "seq": "1", "e": "s", "st": "Eleito", "vap": "995361", "pvap": "24,70", "pvapn": "24,699231525"}
+  ES sen: 2 eleitos
