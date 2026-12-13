@@ -1,3 +1,1 @@
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2402861/autores IncompleteRead(52855 bytes read)
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419252/autores HTTP Error 504: Gateway Timeout
 ffmpeg short: 0 
