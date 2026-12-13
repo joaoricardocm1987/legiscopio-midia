@@ -99,3 +99,8 @@ MG FALHOU: HTTP Error 404: Not Found
   AP dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "130", "sqcand": "30002549909", "nm": "RANDOLPH FREDERICH RODRIGUES ALVES", "nmu": "RANDOLFE", "dt": "06/11/1972", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "163857", "pvap": "18,55", "pvapn": "18,552124317"}
   AP sen: 2 eleitos
+== BA
+  exemplo de candidato no arquivo: {"n": "1434", "sqcand": "50002538878", "nm": "MARCELO AUGUSTO SAÚDE SOUZA", "nmu": "MARCELO SAÚDE", "dt": "14/02/1992", "dvt": "Válido", "seq": "466", "e": "n", "st": "Não eleito", "vap": "137", "pvap": "0,01", "pvapn": "0,001654212"}
+  BA dep: 39 eleitos
+  exemplo de candidato no arquivo: {"n": "133", "sqcand": "50002536321", "nm": "RUI COSTA DOS SANTOS", "nmu": "RUI COSTA", "dt": "18/01/1963", "dvt": "Válido", "seq": "1", "e": "s", "st": "Eleito", "vap": "4335196", "pvap": "30,07", "pvapn": "30,067089926"}
+  BA sen: 2 eleitos
