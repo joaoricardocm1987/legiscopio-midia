@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Amapá",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Amapá: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_01.png"
+   }
+  },
+  {
+   "fala": "Felipe Show, do União Brasil, teve 34.587 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_02.png"
+   }
+  },
+  {
+   "fala": "Josenildo, do PDT, foi reeleito com 26.453 votos. No último mandato, apresentou 35 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_03.png"
+   }
+  },
+  {
+   "fala": "Aline Gurgel, do União Brasil, foi reeleita com 25.501 votos. Profissão declarada à Justiça Eleitoral: empresária. Na trajetória: Vereadora de Macapá (eleita em 2012); Deputada federal (2019–2027). Antes do União Brasil, passou por PR e Republicanos. No último mandato, apresentou 11 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_04.png"
+   }
+  },
+  {
+   "fala": "Marcio Serrão, do União Brasil, teve 20.796 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Prefeito de Laranjal do Jari (eleito em 2016); Prefeito de Laranjal do Jari (eleito em 2020). Antes do União Brasil, passou por PRB e DEM. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_05.png"
+   }
+  },
+  {
+   "fala": "Vinicius Gurgel, do PL, foi reeleito com 19.625 votos. Na trajetória: Deputado federal (2011–2027). Antes do PL, passou por PRTB. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_06.png"
+   }
+  },
+  {
+   "fala": "Dorinaldo Malafaia, do PDT, foi reeleito com 19.382 votos. Profissão declarada à Justiça Eleitoral: enfermeiro. Antes do PDT, passou por PT e PSOL. No último mandato, apresentou 27 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_07.png"
+   }
+  },
+  {
+   "fala": "Professora Marcivânia, do PC do B, foi reeleita com 17.913 votos. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Deputada federal (2011–2027). Antes do PC do B, passou por PT. No último mandato, apresentou 10 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_08.png"
+   }
+  },
+  {
+   "fala": "Dra. Erica, do Podemos, teve 15.358 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médica. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Rayssa Furlan, do Podemos, foi eleita senadora com 264.799 votos. Profissão declarada à Justiça Eleitoral: médica. Antes do Podemos, passou por MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_10.png"
+   }
+  },
+  {
+   "fala": "Lucas Barreto, do PSD, foi reeleito senador com 213.948 votos. Na trajetória: Vereador de Macapá (eleito em 2012); Senador (eleito em 2018). Antes do PSD, passou por PSD, DEM e PTB. No último mandato, apresentou 27 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/03-ap/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Amapá que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

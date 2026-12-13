@@ -1,0 +1,451 @@
+{
+ "gerado_em": "2026-12-13 08:24 UTC",
+ "pessoas": {
+  "felipe-show": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/felipe-show.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002536306/AP"
+   }
+  },
+  "josenildo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Amapá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/josenildo.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220578.jpg"
+   },
+   "camara": {
+    "PL": 34,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 58,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "aline-gurgel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Vice-governador",
+      "partido": "PR",
+      "situacao": "Não eleito",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PRB",
+      "situacao": "Não eleito",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "REPUBLICANOS",
+      "situacao": "Não eleito",
+      "local": "Macapá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/aline-gurgel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204353.jpg"
+   },
+   "camara": {
+    "PL": 11,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 11,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcio-serrao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PRB",
+      "situacao": "Suplente",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PRB",
+      "situacao": "Eleito",
+      "local": "Laranjal do Jari"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Laranjal do Jari"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcio-serrao.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002536305/AP"
+   }
+  },
+  "vinicius-gurgel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PRTB",
+      "situacao": "Concorrendo",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PRTB",
+      "situacao": "Eleito",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Amapá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/vinicius-gurgel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160591.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 12,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "dorinaldo-malafaia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSOL",
+      "situacao": "Não eleito",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PSOL",
+      "situacao": "Suplente",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSOL",
+      "situacao": "Suplente",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSOL",
+      "situacao": "Suplente",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Amapá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/dorinaldo-malafaia.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220573.jpg"
+   },
+   "camara": {
+    "PL": 26,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 68,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "professora-marcivania": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Santana"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Santana"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Santana"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por média",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Santana"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por média",
+      "local": "Amapá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/professora-marcivania.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160641.jpg"
+   },
+   "camara": {
+    "PL": 9,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 23,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "erica": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/erica.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002530514/AP"
+   }
+  },
+  "rayssa-furlan": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Senador",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Amapá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rayssa-furlan.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002530071/AP"
+   }
+  },
+  "lucas-barreto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Vice-Governador",
+      "partido": "PTB",
+      "situacao": "Concorrendo",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PTB",
+      "situacao": "2º turno",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PTB",
+      "situacao": "Concorrendo",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PSD",
+      "situacao": "Não eleito",
+      "local": "Amapá"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "DEM",
+      "situacao": "Suplente",
+      "local": "Macapá"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Amapá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucas-barreto.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5926.jpg"
+   },
+   "senado": {
+    "PL": 24,
+    "PLP": 1,
+    "PEC": 2,
+    "total_autor_ou_coautor": 220,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  }
+ }
+}

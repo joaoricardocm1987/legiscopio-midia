@@ -1,0 +1,694 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "AP",
+ "estado": "Amapá",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Amapá",
+ "estado_art": "do Amapá",
+ "deputados": [
+  {
+   "slug": "felipe-show",
+   "nome": "Felipe Show",
+   "nome_civil": "Felipe Edson Pinto",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "34.587",
+   "pct": "7,51%",
+   "posicao": "1º mais votado do AP",
+   "nascimento": "18/09/1973",
+   "idade_posse": 53,
+   "naturalidade": "Ubajara (CE)",
+   "profissao": "Empresário",
+   "cargos": [],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002536306/AP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  },
+  {
+   "slug": "josenildo",
+   "nome": "Josenildo",
+   "nome_civil": "Josenildo Santos Abrantes",
+   "partido": "PDT",
+   "situacao": "Reeleito",
+   "votos": "26.453",
+   "pct": "5,74%",
+   "posicao": "2º mais votado do AP",
+   "nascimento": "29/03/1973",
+   "idade_posse": 53,
+   "naturalidade": "Macapá (AP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PDT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Amapá"
+    }
+   ],
+   "camara_id": 220578,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220578
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  },
+  {
+   "slug": "aline-gurgel",
+   "nome": "Aline Gurgel",
+   "nome_civil": "Aline Paranhos Varonil Gurgel",
+   "partido": "UNIÃO",
+   "situacao": "Reeleita",
+   "votos": "25.501",
+   "pct": "5,54%",
+   "posicao": "3ª mais votada do AP",
+   "nascimento": "25/11/1980",
+   "idade_posse": 46,
+   "naturalidade": "Macapá (AP)",
+   "profissao": "Empresária",
+   "cargos": [
+    "Vereadora de Macapá (eleita em 2012)",
+    "Deputada federal (2019–2027)"
+   ],
+   "partidos": [
+    "PR",
+    "REPUBLICANOS",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Vice-governador",
+     "partido": "PR",
+     "situacao": "Não eleito",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PRB",
+     "situacao": "Não eleito",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "REPUBLICANOS",
+     "situacao": "Não eleito",
+     "local": "Macapá"
+    }
+   ],
+   "camara_id": 204353,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204353
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  },
+  {
+   "slug": "marcio-serrao",
+   "nome": "Marcio Serrão",
+   "nome_civil": "Marcio Clay da Costa Serrao",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "20.796",
+   "pct": "4,51%",
+   "posicao": "4º mais votado do AP",
+   "nascimento": "20/04/1978",
+   "idade_posse": 48,
+   "naturalidade": "Macapá (AP)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Prefeito de Laranjal do Jari (eleito em 2016)",
+    "Prefeito de Laranjal do Jari (eleito em 2020)"
+   ],
+   "partidos": [
+    "PRB",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PRB",
+     "situacao": "Suplente",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PRB",
+     "situacao": "Eleito",
+     "local": "Laranjal do Jari"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Laranjal do Jari"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002536305/AP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  },
+  {
+   "slug": "vinicius-gurgel",
+   "nome": "Vinicius Gurgel",
+   "nome_civil": "Vinicius de Azevedo Gurgel",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "19.625",
+   "pct": "4,26%",
+   "posicao": "5º mais votado do AP",
+   "nascimento": "31/07/1978",
+   "idade_posse": 48,
+   "naturalidade": "Macapá (AP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PRTB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PRTB",
+     "situacao": "Concorrendo",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PRTB",
+     "situacao": "Eleito",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Amapá"
+    }
+   ],
+   "camara_id": 160591,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160591
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  },
+  {
+   "slug": "dorinaldo-malafaia",
+   "nome": "Dorinaldo Malafaia",
+   "nome_civil": "Dorinaldo Barbosa Malafaia",
+   "partido": "PDT",
+   "situacao": "Reeleito",
+   "votos": "19.382",
+   "pct": "4,21%",
+   "posicao": "6º mais votado do AP",
+   "nascimento": "23/02/1976",
+   "idade_posse": 50,
+   "naturalidade": "Macapá (AP)",
+   "profissao": "Enfermeiro",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT",
+    "PSOL",
+    "PDT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Suplente",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Suplente",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSOL",
+     "situacao": "Suplente",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Amapá"
+    }
+   ],
+   "camara_id": 220573,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220573
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  },
+  {
+   "slug": "professora-marcivania",
+   "nome": "Professora Marcivânia",
+   "nome_civil": "Marcivania do Socorro da Rocha Flexa",
+   "partido": "PCdoB",
+   "situacao": "Reeleita",
+   "votos": "17.913",
+   "pct": "3,89%",
+   "posicao": "7ª mais votada do AP",
+   "nascimento": "21/06/1973",
+   "idade_posse": 53,
+   "naturalidade": "Macapá (AP)",
+   "profissao": "Professora",
+   "cargos": [
+    "Deputada federal (2011–2027)"
+   ],
+   "partidos": [
+    "PT",
+    "PCdoB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Santana"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Santana"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Santana"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por média",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Santana"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Eleito por média",
+     "local": "Amapá"
+    }
+   ],
+   "camara_id": 160641,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160641
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  },
+  {
+   "slug": "erica",
+   "nome": "Dra. Erica",
+   "nome_civil": "Erica Aranha de Sousa Aymoré",
+   "partido": "PODE",
+   "situacao": "Novata na Câmara",
+   "votos": "15.358",
+   "pct": "3,33%",
+   "posicao": "8ª mais votada do AP",
+   "nascimento": "10/07/1979",
+   "idade_posse": 47,
+   "naturalidade": "Altamira (PA)",
+   "profissao": "Médica",
+   "cargos": [],
+   "partidos": [
+    "PODE"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002530514/AP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "Amapá: situação de totalização vazia no arquivo do TSE; conferir se o resultado é definitivo"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "rayssa-furlan",
+   "nome": "Rayssa Furlan",
+   "nome_civil": "Rayssa Cadena Furlan",
+   "partido": "PODE",
+   "situacao": "Estreia no Congresso",
+   "votos": "264.799",
+   "pct": "29,98%",
+   "posicao": "1ª mais votada ao Senado no AP",
+   "nascimento": "08/02/1987",
+   "idade_posse": 39,
+   "naturalidade": "Brasília (DF)",
+   "profissao": "Médica",
+   "cargos": [],
+   "partidos": [
+    "MDB",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Senador",
+     "partido": "MDB",
+     "situacao": "Não eleito",
+     "local": "Amapá"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/30002530071/AP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "lucas-barreto",
+   "nome": "Lucas Barreto",
+   "nome_civil": "Luiz Cantuaria Barreto",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "213.948",
+   "pct": "24,22%",
+   "posicao": "2º mais votado ao Senado no AP",
+   "nascimento": "10/11/1964",
+   "idade_posse": 62,
+   "naturalidade": "Macapá (AP)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Macapá (eleito em 2012)",
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSD",
+    "DEM",
+    "PTB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Vice-Governador",
+     "partido": "PTB",
+     "situacao": "Concorrendo",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PTB",
+     "situacao": "2º turno",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PTB",
+     "situacao": "Concorrendo",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito por QP",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Amapá"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "DEM",
+     "situacao": "Suplente",
+     "local": "Macapá"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Amapá"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "senado": 5926
+   },
+   "fontes": [
+    "TSE",
+    "Senado Federal"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 5926
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 8,
+ "faixa": [
+  1,
+  8
+ ]
+}
