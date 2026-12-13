@@ -81,13 +81,29 @@ def html(dados, pasta, w, h, lupa_espaco):
                 h1=s(150), h1m=s(26), ufm=s(26), uff=s(132), st=max(2, s(4)), uis=s(36), bl=s(6),
                 fb=s(118), fg=s(18), fw=fw, fbw=max(3, s(6)), sh=s(8), sh2=s(24), lb=s(58), lf=s(26), dw=s(22), cf=s(16),
                 bgpos="70% 40%")
+    if len(dados["estado"]) > 9:
+        vals["uff"] = max(s(64), round(s(132) * 9 / len(dados["estado"])))
     cores = ["#7b4fd6", "#2f6fd6", "#f08a24", "#1f9d55", "#e8b100"]
     fotos = []
+    MAX = 12
+    extra = max(0, len(pessoas) - MAX)
+    if extra:
+        pessoas = pessoas[:MAX - 1]
+        fw = s(104)
+        vals["fw"] = fw
     for p, tipo in pessoas:
         arq = pasta / "fotos" / f"{p['slug']}.jpg"
         if arq.exists():
             fotos.append(f'<div class="f {tipo}" style="background-image:url({b64(arq)})"></div>')
+    if extra:
+        fotos.append(f'<div class="f" style="display:flex;align-items:center;justify-content:center;background:#f5c518;'
+                     f'color:#0b2a17;font-weight:900;font-size:{s(38)}px">+{extra + 1}</div>')
     n_dep, n_sen = len(dados["deputados"]), len(dados["senadores"])
+    if dados.get("parte"):
+        a, b = dados.get("faixa", [1, n_dep])
+        info = f"Parte {dados['parte'][0]} de {dados['parte'][1]}<br>{a}º ao {b}º deputados" + (f" + {n_sen} senadores" if n_sen else "")
+    else:
+        info = f"{n_dep} deputados federais" + (f"<br>{n_sen} senadores" if n_sen else "")
     corpo = (
         f'<div class="bg" style="background-image:url({b64(bg)})"></div>' if bg else ""
     ) + '<div class="veu"></div>' + \
@@ -96,7 +112,7 @@ def html(dados, pasta, w, h, lupa_espaco):
         f'<div class="serie">Série especial · Congresso 2027</div></div>' + \
         '<div class="bloco"><span class="kicker">POSSE EM 1º DE FEVEREIRO</span>' \
         '<h1>Quem toma<br><span>posse</span> em 2027</h1>' + \
-        f'<div class="uf"><b>{dados["estado"]}</b><i>{n_dep} deputados federais<br>{n_sen} senadores</i></div></div>' + \
+        f'<div class="uf"><b>{dados["estado"]}</b><i>{info}</i></div></div>' + \
         '<div class="fotos">' + "".join(fotos) + "</div>" + \
         '<div class="leg"><em><span class="dot"></span>Câmara dos Deputados</em><em><span class="dot s"></span>Senado Federal</em></div>' + \
         (f'<div class="cred">{credito}</div>' if credito else "")
