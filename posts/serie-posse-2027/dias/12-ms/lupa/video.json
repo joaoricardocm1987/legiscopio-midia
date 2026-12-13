@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Mato Grosso do Sul",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Mato Grosso do Sul: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_01.png"
+   }
+  },
+  {
+   "fala": "Camila Jara, do PT, foi reeleita com 154.157 votos. Na trajetória: Vereadora de Campo Grande (eleita em 2020). No último mandato, apresentou 38 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_02.png"
+   }
+  },
+  {
+   "fala": "Marcos Pollon, do PL, foi reeleito com 140.129 votos. Profissão declarada à Justiça Eleitoral: advogado. No último mandato, apresentou 154 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_03.png"
+   }
+  },
+  {
+   "fala": "Rose Modesto, do União Brasil, volta à Câmara com 124.409 votos. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Vereadora de Campo Grande (eleita em 2008); Vereadora de Campo Grande (eleita em 2012); Vice-governadora (eleita em 2014); Deputada federal (2019–2023). Antes do União Brasil, passou por PSDB. No último mandato, apresentou 32 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_04.png"
+   }
+  },
+  {
+   "fala": "Mara Caseiro, do PL, teve 120.199 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: odontóloga. Na trajetória: Prefeita de Eldorado (eleita em 2004); Deputada estadual (eleita em 2010); Deputada estadual (eleita em 2014); Deputada estadual (eleita em 2022). Antes do PL, passou por PDT, Avante e PSDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_05.png"
+   }
+  },
+  {
+   "fala": "Rodolfo Nogueira, do PL, foi reeleito com 103.303 votos. Profissão declarada à Justiça Eleitoral: pecuarista. Na trajetória: 1º suplente (eleito em 2018). Antes do PL, passou por PSL. No último mandato, apresentou 44 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_06.png"
+   }
+  },
+  {
+   "fala": "Beto Pereira, do Republicanos, foi reeleito com 77.485 votos. Na trajetória: Prefeito de Terenos (eleito em 2004); Prefeito de Terenos (eleito em 2008); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do Republicanos, passou por PMDB, PDT e PSDB. No último mandato, apresentou 14 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_07.png"
+   }
+  },
+  {
+   "fala": "Isa Marcondes, do Republicanos, teve 76.956 votos e vai estrear na Câmara. Na trajetória: Vereadora de Dourados (eleita em 2024). Antes do Republicanos, passou por Podemos. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_08.png"
+   }
+  },
+  {
+   "fala": "Dagoberto Nogueira, do PP, foi reeleito com 56.217 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2007–2011 e 2015–2027). Antes do PP, passou por PDT e PSDB. No último mandato, apresentou 22 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Reinaldo Azambuja, do PL, foi eleito senador com 903.554 votos. Profissão declarada à Justiça Eleitoral: produtor agropecuário. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2015); Governador (eleito em 2014); Governador (eleito em 2018). Antes do PL, passou por PSDB. No último mandato, apresentou 23 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_10.png"
+   }
+  },
+  {
+   "fala": "Capitão Contar, do PL, foi eleito senador com 856.045 votos. Profissão declarada à Justiça Eleitoral: membro das forças armadas. Na trajetória: Deputado estadual (eleito em 2018). Antes do PL, passou por PSL e PRTB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/12-ms/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Mato Grosso do Sul que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "gerado_em": "2026-12-13 20:10 UTC",
+ "pessoas": {
+  "camila-jara": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Campo Grande"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/camila-jara.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg"
+   },
+   "camara": {
+    "PL": 38,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 141,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcos-pollon": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcos-pollon.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220547.jpg"
+   },
+   "camara": {
+    "PL": 152,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 215,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rose-modesto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Vice-governador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "UNIÃO",
+      "situacao": "Não eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "UNIÃO",
+      "situacao": "2º turno",
+      "local": "Campo Grande"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rose-modesto.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002538788/MS"
+   },
+   "camara": {
+    "PL": 31,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 70,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "mara-caseiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Eldorado"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PT do B",
+      "situacao": "Média",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT do B",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Suplente",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mara-caseiro.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002536286/MS"
+   }
+  },
+  "rodolfo-nogueira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "1º Suplente",
+      "partido": "PSL",
+      "situacao": "Eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso do Sul"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rodolfo-nogueira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220546.jpg"
+   },
+   "camara": {
+    "PL": 44,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 102,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "beto-pereira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Terenos"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Terenos"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Campo Grande"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/beto-pereira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204358.jpg"
+   },
+   "camara": {
+    "PL": 14,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 39,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "isa-marcondes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PODE",
+      "situacao": "Suplente",
+      "local": "Dourados"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Dourados"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/isa-marcondes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002537356/MS"
+   }
+  },
+  "dagoberto-nogueira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Senador",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PDT",
+      "situacao": "2º turno",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Mato Grosso do Sul"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/dagoberto-nogueira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/141411.jpg"
+   },
+   "camara": {
+    "PL": 22,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 48,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "reinaldo-azambuja": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Campo Grande"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Mato Grosso do Sul"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/reinaldo-azambuja.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002535764/MS"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 0,
+    "PEC": 3,
+    "total_autor_ou_coautor": 25,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   }
+  },
+  "capitao-contar": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Mato Grosso do Sul"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PRTB",
+      "situacao": "2º turno",
+      "local": "Mato Grosso do Sul"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/capitao-contar.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/120002535769/MS"
+   }
+  }
+ }
+}
