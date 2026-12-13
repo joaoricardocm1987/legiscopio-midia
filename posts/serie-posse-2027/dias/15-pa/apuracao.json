@@ -1,0 +1,860 @@
+{
+ "gerado_em": "2026-12-13 21:46 UTC",
+ "pessoas": {
+  "delegado-caveira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "São Félix do Xingu"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegado-caveira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220673.jpg"
+   },
+   "camara": {
+    "PL": 73,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 147,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "jader-filho": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/jader-filho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002540456/PA"
+   }
+  },
+  "alessandra-haber": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/alessandra-haber.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220674.jpg"
+   },
+   "camara": {
+    "PL": 36,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 55,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "junior-ferrari": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Oriximiná"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/junior-ferrari.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204497.jpg"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 42,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "renilce-nicodemos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/renilce-nicodemos.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/153423.jpg"
+   },
+   "camara": {
+    "PL": 33,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 61,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "dilvanda-faro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Acará"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Pará"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Acará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/dilvanda-faro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220671.jpg"
+   },
+   "camara": {
+    "PL": 7,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 45,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "priante": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Governador",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "2º turno",
+      "local": "Belém"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Belém"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Belém"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/priante.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74079.jpg"
+   },
+   "camara": {
+    "PL": 13,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 28,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "andreia-siqueira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/andreia-siqueira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220676.jpg"
+   },
+   "camara": {
+    "PL": 26,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 45,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "joaquim-passarinho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Suplente",
+      "local": "Pará"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joaquim-passarinho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178910.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 48,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "lu-ogawa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lu-ogawa.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002540476/PA"
+   }
+  },
+  "adriano-coelho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Belém"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Suplente",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/adriano-coelho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002540455/PA"
+   }
+  },
+  "antonio-doido": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São Miguel do Guamá"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "São Miguel do Guamá"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Ananindeua"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/antonio-doido.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220675.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 7,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "cassio-andrade": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Belém"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Belém"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vice-prefeito",
+      "partido": "MDB",
+      "situacao": "Eleito",
+      "local": "Belém"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/cassio-andrade.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002540461/PA"
+   },
+   "camara": {
+    "PL": 50,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 82,
+    "viraram_lei": 1,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "airton-faleiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Média",
+      "local": "Pará"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/airton-faleiro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204495.jpg"
+   }
+  },
+  "rogerio-barra": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rogerio-barra.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002546711/PA"
+   }
+  },
+  "raimundo-santos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Média",
+      "local": "Pará"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Média",
+      "local": "Pará"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/raimundo-santos.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74084.jpg"
+   },
+   "camara": {
+    "PL": 128,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 186,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "bob-fllay": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Ananindeua"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/bob-fllay.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002547302/PA"
+   }
+  },
+  "helder": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Ananindeua"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Ananindeua"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PMDB",
+      "situacao": "2º turno",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "MDB",
+      "situacao": "2º turno",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "MDB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/helder.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002550779/PA"
+   }
+  },
+  "chicao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vice-Prefeito",
+      "partido": "PMDB",
+      "situacao": "Concorrendo",
+      "local": "Ananindeua"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Pará"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Ananindeua"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pará"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/chicao.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/140002550780/PA"
+   }
+  }
+ }
+}

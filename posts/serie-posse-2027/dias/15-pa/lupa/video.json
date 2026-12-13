@@ -1,0 +1,189 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Pará",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Pará: 17 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_01.png"
+   }
+  },
+  {
+   "fala": "Delegado Caveira, do PL, foi reeleito com 414.927 votos. Profissão declarada à Justiça Eleitoral: policial civil. Na trajetória: Vereador de São Félix do Xingu (eleito em 2016); Deputado estadual (eleito em 2018). Antes do PL, passou por PSC e PP. No último mandato, apresentou 77 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_02.png"
+   }
+  },
+  {
+   "fala": "Jader Filho, do MDB, teve 326.617 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: administrador. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_03.png"
+   }
+  },
+  {
+   "fala": "Dra. Alessandra Haber, do Podemos, foi reeleita com 272.856 votos. Profissão declarada à Justiça Eleitoral: médica. Antes do Podemos, passou por MDB. No último mandato, apresentou 36 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_04.png"
+   }
+  },
+  {
+   "fala": "Júnior Ferrari, do PSD, foi reeleito com 213.645 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PSD, passou por PTB. No último mandato, apresentou 20 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_05.png"
+   }
+  },
+  {
+   "fala": "Renilce Nicodemos, do MDB, foi reeleita com 201.601 votos. Na trajetória: Deputada estadual (eleita em 2018). Antes do MDB, passou por Solidariedade. No último mandato, apresentou 34 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_06.png"
+   }
+  },
+  {
+   "fala": "Dilvanda Faro, do PT, foi reeleita com 192.372 votos. Na trajetória: Deputada estadual (eleita em 2018). No último mandato, apresentou 7 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_07.png"
+   }
+  },
+  {
+   "fala": "Priante, do MDB, foi reeleito com 170.557 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (1999–2007 e 2011–2027). No último mandato, apresentou 13 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_08.png"
+   }
+  },
+  {
+   "fala": "Andréia Siqueira, do PSB, foi reeleita com 155.473 votos. Profissão declarada à Justiça Eleitoral: empresária. Antes do PSB, passou por MDB. No último mandato, apresentou 28 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_09.png"
+   }
+  },
+  {
+   "fala": "Joaquim Passarinho, do PL, foi reeleito com 146.307 votos. Profissão declarada à Justiça Eleitoral: arquiteto. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2015–2027). Antes do PL, passou por PTB e PSD. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_10.png"
+   }
+  },
+  {
+   "fala": "Lu Ogawa, do PP, teve 136.774 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_11.png"
+   }
+  },
+  {
+   "fala": "Adriano Coelho, do MDB, teve 114.699 votos e vai estrear na Câmara. Na trajetória: Vereador de Belém (eleito em 2016); Deputado estadual (eleito em 2022). Antes do MDB, passou por PDT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_12.png"
+   }
+  },
+  {
+   "fala": "Antonio Doido, do MDB, foi reeleito com 109.670 votos. Na trajetória: Prefeito de São Miguel do Guamá (eleito em 2016). Antes do MDB, passou por PSDB e PL. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_13.png"
+   }
+  },
+  {
+   "fala": "Cassio Andrade, do MDB, volta à Câmara com 107.124 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2023); Vice-prefeito de Belém (eleito em 2024). Antes do MDB, passou por PSB. No último mandato, apresentou 51 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_14.png"
+   }
+  },
+  {
+   "fala": "Airton Faleiro, do PT, foi reeleito com 90.181 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027).",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_15.png"
+   }
+  },
+  {
+   "fala": "Rogerio Barra, do PL, teve 89.973 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_16.png"
+   }
+  },
+  {
+   "fala": "Raimundo Santos, do PSD, foi reeleito com 65.059 votos. Na trajetória: Deputado federal (1999–2011 e 2023–2027); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do PSD, passou por PL e Patriota. No último mandato, apresentou 129 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_17.png"
+   }
+  },
+  {
+   "fala": "Bob Fllay, do Podemos, teve 63.285 votos e vai estrear na Câmara. Na trajetória: Vereador de Ananindeua (eleito em 2020); Deputado estadual (eleito em 2022). Antes do Podemos, passou por PDT e PTB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_18.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Helder, do MDB, foi eleito senador com 2.342.070 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Prefeito de Ananindeua (eleito em 2004); Prefeito de Ananindeua (eleito em 2008); Governador (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_19.png"
+   }
+  },
+  {
+   "fala": "Chicão, do União Brasil, foi eleito senador com 2.014.409 votos. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do União Brasil, passou por MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/15-pa/yt_20.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Pará que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
