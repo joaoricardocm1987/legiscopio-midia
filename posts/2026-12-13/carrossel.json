@@ -1,0 +1,13 @@
+{
+ "slides": [
+  {"tipo": "capa", "imagem": {"busca": "battery energy storage system containers"}, "rotulo": "Pauta da Câmara", "titulo": "Quem paga as baterias: a usina ou você?", "destaque": "PL 3.716/2026", "subtitulo": "Em urgência no Plenário da Câmara. Se aprovado, vai ao Senado."},
+  {"tipo": "numero", "imagem": {"busca": "high voltage power lines transmission towers"}, "valor": "R$ 6,26 bi", "rotulo": "por ano: impacto máximo na conta de luz estimado pela Frente Nacional dos Consumidores de Energia. As geradoras contestam o cálculo.", "fonte": "Fonte: FNCE e ABEEólica"},
+  {"tipo": "texto", "imagem": {"busca": "wind farm solar panels Brazil"}, "titulo": "Como é hoje", "itens": ["Baterias guardam energia e devolvem quando o consumo sobe.", "Pela Lei 15.269/2025, só as geradoras pagam a contratação delas.", "O PL divide o custo entre todos os usuários do sistema, inclusive você.", "Na pauta desde 2/12, ficou 7 sessões sem votação e foi adiado em 11/12."], "nota": "Fonte: Câmara dos Deputados, Canal Solar e eixos"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se a Câmara aprovar", "sim": ["Custo das baterias dividido entre todos os usuários", "Consumidores pagam parte, via conta de luz", "O texto segue para o Senado"], "nao_rotulo": "Se não aprovar", "nao": ["Vale a lei de 2025: só as geradoras pagam", "Os pontos extras do parecer não valem", "Leilões de dezembro seguem a regra atual"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "ABEEólica", "cargo": "Associação Brasileira de Energia Eólica", "texto": "Quer o custo dividido entre todos: cobrar só das geradoras \"cria custos adicionais para a cadeia de energia\". Contesta a conta de R$ 6,26 bi.", "onde": "Cenário Energia, 27/11/2026"},
+   {"lado": "Quem critica", "quem": "Paulo Pedrosa", "cargo": "Presidente da ABRACE Energia", "texto": "A ABRACE estima R$ 24 bi aos consumidores até 2030 e mais R$ 23 bi com os pontos extras do parecer. Vê risco à competitividade.", "onde": "ClimaInfo, 07/12/2026"}
+  ]},
+  {"tipo": "final", "pergunta": "Isso pesa no seu bolso? Comenta SIM ou NÃO.", "fonte": "Fontes: Câmara dos Deputados, eixos, Agência iNFRA, Canal Solar, Cenário Energia, ClimaInfo e FNCE"}
+ ]
+}

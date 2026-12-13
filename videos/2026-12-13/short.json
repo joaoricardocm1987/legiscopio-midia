@@ -1,0 +1,18 @@
+{
+ "selo": "PL DAS BATERIAS",
+ "cenas": [
+  {"fala": "Sabe aquela conta de luz que não para de subir? Um projeto na Câmara decide quem paga as baterias gigantes do sistema elétrico: as usinas ou você.", "visual": {"tipo": "capa", "titulo": "Quem paga as baterias?", "subtitulo": "PL 3.716/2026, na Câmara"}},
+  {"fala": "Primeiro, como funciona. Essas baterias guardam energia quando ela sobra e devolvem quando o consumo sobe. O governo contratou baterias em leilões neste mês.", "visual": {"tipo": "etapas", "titulo": "Como funciona", "itens": ["Sobra energia", "A bateria guarda", "Devolve no pico"], "atual": 1}},
+  {"fala": "Hoje, pela lei de dois mil e vinte e cinco, só as empresas geradoras pagam essa contratação. O projeto divide o custo entre todos os usuários do sistema elétrico, incluindo você, consumidor.", "visual": {"tipo": "comparacao", "titulo": "Quem paga", "antes": {"valor": "Geradoras", "rotulo": "Regra de hoje (lei de 2025)"}, "depois": {"valor": "Todos", "rotulo": "Se o projeto passar"}}},
+  {"fala": "O que está em jogo: se a Câmara aprovar, o custo das baterias pode entrar na conta de luz de todos, e o texto vai ao Senado. Se não aprovar, continua a regra de hoje, e só as geradoras pagam.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se aprovar: custo vai para a conta de luz", "Se não aprovar: só as geradoras pagam"]}},
+  {"fala": "A Frente Nacional dos Consumidores de Energia estima até seis vírgula vinte e seis bilhões de reais por ano. As eólicas contestam: dizem que esse custo existe de qualquer jeito.", "visual": {"tipo": "numero", "titulo": "Quanto custa", "valor": "R$ 6,26 bi", "rotulo": "por ano, pela estimativa da FNCE. Geradoras contestam."}},
+  {"fala": "Mas o relator incluiu outros temas, como indenização para usinas desligadas. Então o governo quer tirar esses pontos, e o texto já passou sete sessões na pauta sem votação.", "visual": {"tipo": "numero", "titulo": "Os pontos extras", "valor": "7 sessões", "rotulo": "na pauta do Plenário sem votação"}},
+  {"fala": "Associações de energia eólica e solar defendem: as baterias servem a todo o sistema. Associações de consumidores criticam: a mudança pressiona tarifas e inflação.", "visual": {"tipo": "comparacao", "titulo": "Os dois lados", "antes": {"valor": "A favor", "rotulo": "Geradoras: bateria serve a todos"}, "depois": {"valor": "Contra", "rotulo": "Consumidores: tarifa mais alta"}}},
+  {"fala": "Sua conta de luz subiu este ano? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "SIM ou NÃO? Acompanhe: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "PL das baterias: a sua conta de luz vai pagar? Entenda #Shorts",
+  "descricao": "Quem deve pagar as baterias do sistema elétrico: as usinas ou você?\nO PL 3.716/2026, em urgência na Câmara, divide entre todos os usuários, incluindo consumidores, o custo de contratar baterias que hoje é pago só pelas geradoras. Foi adiado de novo em 11/12.\nComenta aqui embaixo: sua conta de luz subiu este ano? SIM ou NÃO\nO que está em jogo: se a Câmara aprovar, o custo das baterias pode ir para a conta de luz de todos e o texto segue ao Senado; se não, continua a regra de hoje e só as geradoras pagam.\nMais explicações no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #Energia",
+  "tags": ["shorts", "PL das baterias", "conta de luz", "PL 3716/2026", "armazenamento de energia", "Câmara dos Deputados"]
+ }
+}
