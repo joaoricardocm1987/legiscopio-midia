@@ -1,0 +1,689 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "SE",
+ "estado": "Sergipe",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "deputados": [
+  {
+   "slug": "yandra-moura",
+   "nome": "Yandra Moura",
+   "nome_civil": "Yandra Barreto Ferreira",
+   "partido": "UNIÃO",
+   "situacao": "Reeleita",
+   "votos": "115.903",
+   "pct": "8,94%",
+   "posicao": "1ª mais votada do SE",
+   "nascimento": "25/04/1994",
+   "idade_posse": 32,
+   "naturalidade": "Aracaju (SE)",
+   "profissao": "Advogada/advogado",
+   "cargos": [
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "UNIÃO",
+     "situacao": "Não eleito",
+     "local": "Aracaju"
+    }
+   ],
+   "camara_id": 220564,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220564
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "claudio-mitidieri",
+   "nome": "Claudio Mitidieri",
+   "nome_civil": "Claudio Mitidieri Simões",
+   "partido": "PSB",
+   "situacao": "Novato na Câmara",
+   "votos": "105.865",
+   "pct": "8,16%",
+   "posicao": "2º mais votado do SE",
+   "nascimento": "26/02/1976",
+   "idade_posse": 50,
+   "naturalidade": "Aracaju (SE)",
+   "profissao": "Médica/médico",
+   "cargos": [],
+   "partidos": [
+    "PSB"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/260002541260/SE"
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "joao-daniel",
+   "nome": "Joao Daniel",
+   "nome_civil": "Joao Somariva Daniel",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "88.900",
+   "pct": "6,86%",
+   "posicao": "3º mais votado do SE",
+   "nascimento": "22/08/1967",
+   "idade_posse": 59,
+   "naturalidade": "São Lourenço do Oeste (SC)",
+   "profissao": "Agricultora/agricultor",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": 178970,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178970
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "fabio-reis",
+   "nome": "Fábio Reis",
+   "nome_civil": "Fabio de Almeida Reis",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "81.533",
+   "pct": "6,29%",
+   "posicao": "4º mais votado do SE",
+   "nascimento": "15/04/1977",
+   "idade_posse": 49,
+   "naturalidade": "Lagarto (SE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2011–2015)",
+    "Deputado federal (2015–2019)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "MDB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "MDB",
+     "situacao": "Não eleito",
+     "local": "Lagarto"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": 171623,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 171623
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "delegada-katarina",
+   "nome": "Delegada Katarina",
+   "nome_civil": "Katarina Feitoza Lima Santana",
+   "partido": "PSD",
+   "situacao": "Reeleita",
+   "votos": "71.592",
+   "pct": "5,52%",
+   "posicao": "5ª mais votada do SE",
+   "nascimento": "05/10/1973",
+   "idade_posse": 53,
+   "naturalidade": "Aracaju (SE)",
+   "profissao": "",
+   "cargos": [
+    "Vice-prefeita de Aracaju (eleitoa em 2020)",
+    "Deputada federal (eleitoa em 2022)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Aracaju"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": 220561,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220561
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ]
+  },
+  {
+   "slug": "icaro-valmir",
+   "nome": "Icaro de Valmir",
+   "nome_civil": "Icaro Barbosa Costa",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "66.696",
+   "pct": "5,14%",
+   "posicao": "6º mais votado do SE",
+   "nascimento": "10/04/2001",
+   "idade_posse": 25,
+   "naturalidade": "Itabaiana (SE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": 220563,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220563
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "capitao-samuel",
+   "nome": "Capitão Samuel",
+   "nome_civil": "Samuel Alves Barreto",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "66.342",
+   "pct": "5,12%",
+   "posicao": "7º mais votado do SE",
+   "nascimento": "03/02/1970",
+   "idade_posse": 56,
+   "naturalidade": "Malhador (SE)",
+   "profissao": "Policial militar",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PSL",
+    "PSC",
+    "PP",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito por média",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": 229069,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 229069
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  },
+  {
+   "slug": "gustinho-ribeiro",
+   "nome": "Gustinho Ribeiro",
+   "nome_civil": "Luiz Augusto Carvalho Ribeiro Filho",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "58.289",
+   "pct": "4,50%",
+   "posicao": "8º mais votado do SE",
+   "nascimento": "16/02/1982",
+   "idade_posse": 44,
+   "naturalidade": "Lagarto (SE)",
+   "profissao": "Empresária/empresário",
+   "cargos": [
+    "Vereador de Lagarto (eleito em 2008)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (eleito em 2018)",
+    "Deputado federal (eleito em 2022)",
+    "Deputado federal (2019–2023)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PV",
+    "PSD",
+    "SOLIDARIEDADE",
+    "REPUBLICANOS",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Lagarto"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Média",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": 204408,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204408
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ]
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "rogerio-carvalho",
+   "nome": "Rogerio Carvalho",
+   "nome_civil": "Rogerio Carvalho Santos",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "511.142",
+   "pct": "21,91%",
+   "posicao": "1º mais votado ao Senado no SE",
+   "nascimento": "02/08/1968",
+   "idade_posse": 58,
+   "naturalidade": "Aracaju (SE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (eleito em 2010)",
+    "Senador (eleito em 2018)",
+    "Deputado federal (2011–2015)",
+    "Senador (mandato atual)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "2º turno",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": 160568,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "foto": {
+    "senado": 5352
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Câmara dos Deputados (dados abertos)",
+    "Senado Federal (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 5352
+  },
+  {
+   "slug": "delegado-alessandro",
+   "nome": "Delegado Alessandro",
+   "nome_civil": "Alessandro Vieira",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "399.775",
+   "pct": "17,13%",
+   "posicao": "2º mais votado ao Senado no SE",
+   "nascimento": "03/04/1975",
+   "idade_posse": 51,
+   "naturalidade": "Passo Fundo (RS)",
+   "profissao": "",
+   "cargos": [
+    "Senador (eleito em 2018)",
+    "Senador (mandato atual)"
+   ],
+   "partidos": [
+    "REDE",
+    "PSDB",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "REDE",
+     "situacao": "Eleito",
+     "local": "Sergipe"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Sergipe"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "senado": 5982
+   },
+   "fontes": [
+    "TSE (resultados oficiais e DivulgaCandContas)",
+    "Senado Federal (dados abertos)"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 5982
+  }
+ ],
+ "totais": {
+  "dep": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/se/se-c0006-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 8
+  },
+  "sen": {
+   "url": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/se/se-c0005-e006259-u.json",
+   "dt": "04/10/2026",
+   "eleitos": 2
+  }
+ }
+}
