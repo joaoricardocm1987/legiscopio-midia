@@ -174,3 +174,8 @@ MG FALHOU: HTTP Error 404: Not Found
   RJ dep: 46 eleitos
   exemplo de candidato no arquivo: {"n": "144", "sqcand": "190002543961", "nm": "HELIO KINAST CRUZ SECCO", "nmu": "HELIO SECCO", "dt": "15/06/1989", "dvt": "Válido", "seq": "8", "e": "n", "st": "Não eleito", "vap": "131065", "pvap": "0,82", "pvapn": "0,822782561"}
   RJ sen: 2 eleitos
+== RN
+  exemplo de candidato no arquivo: {"n": "1400", "sqcand": "200002547278", "nm": "ABIMAEL SILVA DA COSTA", "nmu": "ABIMAEL COSTA", "dt": "30/03/2001", "dvt": "Válido", "seq": "39", "e": "n", "st": "Não eleito", "vap": "1309", "pvap": "0,07", "pvapn": "0,066524369"}
+  RN dep: 8 eleitos
+  exemplo de candidato no arquivo: {"n": "166", "sqcand": "200002542483", "nm": "ROSALIA MARIA FERNANDES", "nmu": "ROSÁLIA FERNANDES", "dt": "16/08/1967", "dvt": "Válido", "seq": "10", "e": "n", "st": "Não eleito", "vap": "3795", "pvap": "0,11", "pvapn": "0,105217747"}
+  RN sen: 2 eleitos
