@@ -1,0 +1,565 @@
+{
+ "gerado_em": "2026-12-13 18:21 UTC",
+ "pessoas": {
+  "lucas-polese": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucas-polese.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002549698/ES"
+   }
+  },
+  "jack-rocha": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Vitória"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jack-rocha.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220527.jpg"
+   },
+   "camara": {
+    "PL": 7,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 59,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "bruno-resende": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/bruno-resende.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002542410/ES"
+   }
+  },
+  "gilson-daniel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PT do B",
+      "situacao": "Suplente",
+      "local": "Viana"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Viana"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Concorrendo",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Viana"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Viana"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por média",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gilson-daniel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220529.jpg"
+   },
+   "camara": {
+    "PL": 59,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 96,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "vitoria": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Colatina"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Colatina"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PPS",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/vitoria.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204355.jpg"
+   },
+   "camara": {
+    "PL": 27,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 64,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcelo-santos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Cariacica"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "2º turno",
+      "local": "Cariacica"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "2º turno",
+      "local": "Cariacica"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcelo-santos.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002542404/ES"
+   }
+  },
+  "joao-coser": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Vitória"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Vitória"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Vitória"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Vitória"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joao-coser.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002549477/ES"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 1,
+    "PEC": 1,
+    "total_autor_ou_coautor": 18,
+    "viraram_lei": 0,
+    "anos": [
+     1999,
+     2000,
+     2001,
+     2002
+    ]
+   }
+  },
+  "manu": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Alto Rio Novo"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PDT",
+      "situacao": "Concorrendo",
+      "local": "Alto Rio Novo"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Alto Rio Novo"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Alto Rio Novo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/manu.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002541002/ES"
+   }
+  },
+  "coronel-ramalho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Suplente",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Vila Velha"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-ramalho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002542390/ES"
+   }
+  },
+  "lucas-o-federal-direita": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "Viana"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Viana"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucas-o-federal-direita.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002554483/ES"
+   }
+  },
+  "renato-casagrande": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Senador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/renato-casagrande.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002551370/ES"
+   },
+   "camara": {
+    "PL": 24,
+    "PLP": 0,
+    "PEC": 1,
+    "total_autor_ou_coautor": 326,
+    "viraram_lei": 0,
+    "anos": [
+     2003,
+     2004,
+     2005,
+     2006
+    ]
+   }
+  },
+  "evair-melo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Venda Nova do Imigrante"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Espírito Santo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Espírito Santo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/evair-melo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002553265/ES"
+   },
+   "camara": {
+    "PL": 140,
+    "PLP": 7,
+    "PEC": 0,
+    "total_autor_ou_coautor": 256,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  }
+ }
+}

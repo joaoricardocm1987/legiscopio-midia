@@ -1,0 +1,860 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "ES",
+ "estado": "Espírito Santo",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Espírito Santo",
+ "estado_art": "do Espírito Santo",
+ "deputados": [
+  {
+   "slug": "lucas-polese",
+   "nome": "Lucas Polese",
+   "nome_civil": "Lucas da Re Polese",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "419.735",
+   "pct": "19,66%",
+   "posicao": "1º mais votado do Espírito Santo",
+   "nascimento": "24/10/1996",
+   "idade_posse": 30,
+   "naturalidade": "Vitória (ES)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002549698/ES"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "jack-rocha",
+   "nome": "Jack Rocha",
+   "nome_civil": "Jackeline Oliveira Rocha",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "142.187",
+   "pct": "6,66%",
+   "posicao": "2ª mais votada do Espírito Santo",
+   "nascimento": "26/08/1983",
+   "idade_posse": 43,
+   "naturalidade": "Colatina (ES)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Vitória"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": 220527,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220527
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "bruno-resende",
+   "nome": "Dr. Bruno Resende",
+   "nome_civil": "Bruno da Costa Resende",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "110.675",
+   "pct": "5,18%",
+   "posicao": "3º mais votado do Espírito Santo",
+   "nascimento": "07/12/1986",
+   "idade_posse": 40,
+   "naturalidade": "Cachoeiro de Itapemirim (ES)",
+   "profissao": "Médico",
+   "cargos": [
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002542410/ES"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "gilson-daniel",
+   "nome": "Gilson Daniel",
+   "nome_civil": "Gilson Daniel Batista",
+   "partido": "PODE",
+   "situacao": "Reeleito",
+   "votos": "107.660",
+   "pct": "5,04%",
+   "posicao": "4º mais votado do Espírito Santo",
+   "nascimento": "17/07/1978",
+   "idade_posse": 48,
+   "naturalidade": "Duque de Caxias (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Viana (eleito em 2008)",
+    "Prefeito de Viana (eleito em 2012)",
+    "Prefeito de Viana (eleito em 2016)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "AVANTE",
+    "PV",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PT do B",
+     "situacao": "Suplente",
+     "local": "Viana"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Viana"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Concorrendo",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Viana"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Viana"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Eleito por média",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": 220529,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220529
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "vitoria",
+   "nome": "Da Vitória",
+   "nome_civil": "Josias Mario da Vitoria",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "107.466",
+   "pct": "5,03%",
+   "posicao": "5º mais votado do Espírito Santo",
+   "nascimento": "02/06/1971",
+   "idade_posse": 55,
+   "naturalidade": "Colatina (ES)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PPS",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Colatina"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Colatina"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PPS",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": 204355,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204355
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "marcelo-santos",
+   "nome": "Marcelo Santos",
+   "nome_civil": "Alexandre Marcelo Coutinho Santos",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "82.365",
+   "pct": "3,86%",
+   "posicao": "6º mais votado do Espírito Santo",
+   "nascimento": "20/07/1970",
+   "idade_posse": 56,
+   "naturalidade": "Vitória (ES)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PTB",
+    "PMDB",
+    "PDT",
+    "PODE",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Cariacica"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "2º turno",
+     "local": "Cariacica"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "2º turno",
+     "local": "Cariacica"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002542404/ES"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "joao-coser",
+   "nome": "João Coser",
+   "nome_civil": "Joao Carlos Coser",
+   "partido": "PT",
+   "situacao": "Volta à Câmara",
+   "votos": "77.242",
+   "pct": "3,62%",
+   "posicao": "7º mais votado do Espírito Santo",
+   "nascimento": "13/03/1956",
+   "idade_posse": 70,
+   "naturalidade": "Santa Teresa (ES)",
+   "profissao": "Servidora pública)",
+   "cargos": [
+    "Deputado federal (1999–2003)",
+    "Prefeito de Vitória (eleito em 2004)",
+    "Prefeito de Vitória (eleito em 2008)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Vitória"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Vitória"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Senador",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Vitória"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Vitória"
+    }
+   ],
+   "camara_id": 74772,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002
+   ],
+   "foto": {
+    "camara": 74772
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "manu",
+   "nome": "Manu",
+   "nome_civil": "Maria Emanuela Alves Pedroso",
+   "partido": "PSB",
+   "situacao": "Novata na Câmara",
+   "votos": "69.398",
+   "pct": "3,25%",
+   "posicao": "8ª mais votada do Espírito Santo",
+   "nascimento": "24/10/1983",
+   "idade_posse": 43,
+   "naturalidade": "Alto Rio Novo (ES)",
+   "profissao": "Advogada",
+   "cargos": [
+    "Vereadora de Alto Rio Novo (eleita em 2008)",
+    "Prefeita de Alto Rio Novo (eleita em 2012)"
+   ],
+   "partidos": [
+    "PDT",
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Alto Rio Novo"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PDT",
+     "situacao": "Concorrendo",
+     "local": "Alto Rio Novo"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Alto Rio Novo"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Alto Rio Novo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002541002/ES"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "coronel-ramalho",
+   "nome": "Coronel Ramalho",
+   "nome_civil": "Alexandre Ofranti Ramalho",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "60.085",
+   "pct": "2,81%",
+   "posicao": "9º mais votado do Espírito Santo",
+   "nascimento": "01/08/1969",
+   "idade_posse": 57,
+   "naturalidade": "Vitória (ES)",
+   "profissao": "Reformado",
+   "cargos": [],
+   "partidos": [
+    "PODE",
+    "PL",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PODE",
+     "situacao": "Suplente",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Vila Velha"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002542390/ES"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "lucas-o-federal-direita",
+   "nome": "Lucas O Federal da Direita",
+   "nome_civil": "Lucas Stein Casagrande",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "43.973",
+   "pct": "2,06%",
+   "posicao": "10º mais votado do Espírito Santo",
+   "nascimento": "16/02/1987",
+   "idade_posse": 39,
+   "naturalidade": "Vila Velha (ES)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Viana (eleito em 2024)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PSL",
+     "situacao": "Não eleito",
+     "local": "Viana"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Viana"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002554483/ES"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "renato-casagrande",
+   "nome": "Renato Casagrande",
+   "nome_civil": "José Renato Casagrande",
+   "partido": "PSB",
+   "situacao": "Volta ao Congresso",
+   "votos": "995.361",
+   "pct": "24,70%",
+   "posicao": "1º mais votado ao Senado no Espírito Santo",
+   "nascimento": "03/12/1960",
+   "idade_posse": 66,
+   "naturalidade": "Castelo (ES)",
+   "profissao": "Engenheiro",
+   "cargos": [
+    "Senador (eleito em 2006)",
+    "Governador (eleito em 2010)",
+    "Governador (eleito em 2018)",
+    "Governador (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Senador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": 74166,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002551370/ES"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "evair-melo",
+   "nome": "Evair de Melo",
+   "nome_civil": "Evair Vieira de Melo",
+   "partido": "REPUBLICANOS",
+   "situacao": "Vai da Câmara para o Senado",
+   "votos": "982.978",
+   "pct": "24,39%",
+   "posicao": "2º mais votado ao Senado no Espírito Santo",
+   "nascimento": "02/04/1972",
+   "idade_posse": 54,
+   "naturalidade": "Conceição do Castelo (ES)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PV",
+    "PP",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Venda Nova do Imigrante"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por média",
+     "local": "Espírito Santo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Espírito Santo"
+    }
+   ],
+   "camara_id": 178871,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/80002553265/ES"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 10,
+ "faixa": [
+  1,
+  10
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Espírito Santo",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Espírito Santo: 10 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_01.png"
+   }
+  },
+  {
+   "fala": "Lucas Polese, do PL, teve 419.735 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_02.png"
+   }
+  },
+  {
+   "fala": "Jack Rocha, do PT, foi reeleita com 142.187 votos. No último mandato, apresentou 8 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_03.png"
+   }
+  },
+  {
+   "fala": "Dr. Bruno Resende, do União Brasil, teve 110.675 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_04.png"
+   }
+  },
+  {
+   "fala": "Gilson Daniel, do Podemos, foi reeleito com 107.660 votos. Na trajetória: Vereador de Viana (eleito em 2008); Prefeito de Viana (eleito em 2012); Prefeito de Viana (eleito em 2016). Antes do Podemos, passou por Avante e PV. No último mandato, apresentou 62 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_05.png"
+   }
+  },
+  {
+   "fala": "Da Vitória, do PP, foi reeleito com 107.466 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PP, passou por PDT e PPS. No último mandato, apresentou 28 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_06.png"
+   }
+  },
+  {
+   "fala": "Marcelo Santos, do União Brasil, teve 82.365 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do União Brasil, passou por PMDB, PDT e Podemos. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_07.png"
+   }
+  },
+  {
+   "fala": "João Coser, do PT, volta à Câmara com 77.242 votos. Profissão declarada à Justiça Eleitoral: servidora pública). Na trajetória: Deputado federal (1999–2003); Prefeito de Vitória (eleito em 2004); Prefeito de Vitória (eleito em 2008); Deputado estadual (eleito em 2022). No último mandato, apresentou 18 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_08.png"
+   }
+  },
+  {
+   "fala": "Manu, do PSB, teve 69.398 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Vereadora de Alto Rio Novo (eleita em 2008); Prefeita de Alto Rio Novo (eleita em 2012). Antes do PSB, passou por PDT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_09.png"
+   }
+  },
+  {
+   "fala": "Coronel Ramalho, do Republicanos, teve 60.085 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: reformado. Antes do Republicanos, passou por Podemos e PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_10.png"
+   }
+  },
+  {
+   "fala": "Lucas O Federal da Direita, do PL, teve 43.973 votos e vai estrear na Câmara. Na trajetória: Vereador de Viana (eleito em 2024). Antes do PL, passou por PSL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_11.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Renato Casagrande, do PSB, foi eleito senador com 995.361 votos. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Senador (eleito em 2006); Governador (eleito em 2010); Governador (eleito em 2018); Governador (eleito em 2022). No último mandato, apresentou 25 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_12.png"
+   }
+  },
+  {
+   "fala": "Evair de Melo, do Republicanos, deixa a Câmara: foi eleito senador com 982.978 votos. Na trajetória: Deputado federal (2015–2027). Antes do Republicanos, passou por PSDB, PV e PP. No último mandato, apresentou 147 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/08-es/yt_13.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Espírito Santo que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
