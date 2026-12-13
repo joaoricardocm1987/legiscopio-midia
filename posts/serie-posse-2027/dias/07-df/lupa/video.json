@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Distrito Federal",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Distrito Federal: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_01.png"
+   }
+  },
+  {
+   "fala": "Fábio Felix, do PSOL, teve 224.224 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público estadual. Na trajetória: Deputado distrital (eleito em 2018); Deputado distrital (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_02.png"
+   }
+  },
+  {
+   "fala": "Rafael Prudente, do MDB, foi reeleito com 119.427 votos. Na trajetória: Deputado distrital (eleito em 2014); Deputado distrital (eleito em 2018). No último mandato, apresentou 41 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_03.png"
+   }
+  },
+  {
+   "fala": "Alberto Fraga, do PL, foi reeleito com 118.579 votos. Na trajetória: Deputado federal (1999–2011, 2015–2019 e 2023–2027). Antes do PL, passou por PFL e DEM. No último mandato, apresentou 167 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_04.png"
+   }
+  },
+  {
+   "fala": "Thiago Manzoni, do PL, teve 90.418 votos e vai estrear na Câmara. Na trajetória: Deputado distrital (eleito em 2022). Antes do PL, passou por Novo. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_05.png"
+   }
+  },
+  {
+   "fala": "Julio Cesar, do Republicanos, foi reeleito com 90.092 votos. Na trajetória: Deputado distrital (eleito em 2014); Deputado federal (2019–2027). No último mandato, apresentou 61 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_06.png"
+   }
+  },
+  {
+   "fala": "Izalci Lucas, do PL, volta à Câmara com 88.056 votos. Na trajetória: Deputado federal (2007–2019); Senador (eleito em 2018). Antes do PL, passou por PFL, PR e PSDB. No último mandato, apresentou 13 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_07.png"
+   }
+  },
+  {
+   "fala": "Agnelo Queiroz, do PT, volta à Câmara com 43.542 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado federal (1999–2007). Antes do PT, passou por PC do B. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_08.png"
+   }
+  },
+  {
+   "fala": "Prof. Reginaldo Veras, do PV, foi reeleito com 43.179 votos. Na trajetória: Deputado distrital (eleito em 2014); Deputado distrital (eleito em 2018). Antes do PV, passou por PDT. No último mandato, apresentou 53 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Michelle Bolsonaro, do PL, foi eleita senadora com 938.496 votos. Profissão declarada à Justiça Eleitoral: empresária. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_10.png"
+   }
+  },
+  {
+   "fala": "Bia Kicis, do PL, deixa a Câmara: foi eleita senadora com 886.616 votos. Na trajetória: Deputada federal (2019–2027). Antes do PL, passou por PRP. No último mandato, apresentou 26 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/07-df/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Distrito Federal que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

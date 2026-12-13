@@ -1,0 +1,422 @@
+{
+ "gerado_em": "2026-12-13 11:18 UTC",
+ "pessoas": {
+  "fabio-felix": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Distrital",
+      "partido": "PSOL",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Distrital",
+      "partido": "PSOL",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Distrital",
+      "partido": "PSOL",
+      "situacao": "Eleito por média",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Distrital",
+      "partido": "PSOL",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabio-felix.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002533381/DF"
+   }
+  },
+  "rafael-prudente": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Distrital",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Distrital",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rafael-prudente.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220532.jpg"
+   },
+   "camara": {
+    "PL": 41,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 66,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "alberto-fraga": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PFL",
+      "situacao": "Eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Senador",
+      "partido": "DEM",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "DEM",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/alberto-fraga.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/73579.jpg"
+   },
+   "camara": {
+    "PL": 160,
+    "PLP": 7,
+    "PEC": 0,
+    "total_autor_ou_coautor": 248,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "thiago-manzoni": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "NOVO",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Distrital",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/thiago-manzoni.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002550319/DF"
+   }
+  },
+  "julio-cesar": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Distrital",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/julio-cesar.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204372.jpg"
+   },
+   "camara": {
+    "PL": 57,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 84,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "izalci-lucas": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PFL",
+      "situacao": "Média",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/izalci-lucas.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002550316/DF"
+   },
+   "camara": {
+    "PL": 12,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 22,
+    "viraram_lei": 0,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  "agnelo-queiroz": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Senador",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "2º turno",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/agnelo-queiroz.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002539540/DF"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 5,
+    "viraram_lei": 0,
+    "anos": [
+     2003,
+     2004,
+     2005,
+     2006
+    ]
+   }
+  },
+  "prof-reginaldo-veras": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Distrital",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Distrital",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por média",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/prof-reginaldo-veras.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220533.jpg"
+   },
+   "camara": {
+    "PL": 50,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 71,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "michelle-bolsonaro": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/michelle-bolsonaro.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002552936/DF"
+   }
+  },
+  "bia-kicis": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRP",
+      "situacao": "Eleito por média",
+      "local": "Distrito Federal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Distrito Federal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/bia-kicis.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002552934/DF"
+   },
+   "camara": {
+    "PL": 24,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 93,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  }
+ }
+}

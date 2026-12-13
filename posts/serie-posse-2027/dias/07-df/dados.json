@@ -1,0 +1,674 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "DF",
+ "estado": "Distrito Federal",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Distrito Federal",
+ "estado_art": "do Distrito Federal",
+ "deputados": [
+  {
+   "slug": "fabio-felix",
+   "nome": "Fábio Felix",
+   "nome_civil": "Fábio Felix Silveira",
+   "partido": "PSOL",
+   "situacao": "Novato na Câmara",
+   "votos": "224.224",
+   "pct": "13,41%",
+   "posicao": "1º mais votado do Distrito Federal",
+   "nascimento": "20/12/1985",
+   "idade_posse": 41,
+   "naturalidade": "Brasília (DF)",
+   "profissao": "Servidor público estadual",
+   "cargos": [
+    "Deputado distrital (eleito em 2018)",
+    "Deputado distrital (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Distrital",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Distrital",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Distrital",
+     "partido": "PSOL",
+     "situacao": "Eleito por média",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Distrital",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002533381/DF"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "rafael-prudente",
+   "nome": "Rafael Prudente",
+   "nome_civil": "Rafael Cavalcanti Prudente",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "119.427",
+   "pct": "7,14%",
+   "posicao": "2º mais votado do Distrito Federal",
+   "nascimento": "05/11/1983",
+   "idade_posse": 43,
+   "naturalidade": "Brasília (DF)",
+   "profissao": "",
+   "cargos": [
+    "Deputado distrital (eleito em 2014)",
+    "Deputado distrital (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Distrital",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Distrital",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": 220532,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220532
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "alberto-fraga",
+   "nome": "Alberto Fraga",
+   "nome_civil": "Joao Alberto Fraga Silva",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "118.579",
+   "pct": "7,09%",
+   "posicao": "3º mais votado do Distrito Federal",
+   "nascimento": "02/06/1956",
+   "idade_posse": 70,
+   "naturalidade": "Estância (SE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (1999–2011, 2015–2019 e 2023–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "DEM",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PFL",
+     "situacao": "Eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Senador",
+     "partido": "DEM",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Governador",
+     "partido": "DEM",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": 73579,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2015,
+    2016,
+    2017,
+    2018,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 73579
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "thiago-manzoni",
+   "nome": "Thiago Manzoni",
+   "nome_civil": "Thiago de Araujo Macieira Manzoni",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "90.418",
+   "pct": "5,41%",
+   "posicao": "4º mais votado do Distrito Federal",
+   "nascimento": "25/01/1984",
+   "idade_posse": 43,
+   "naturalidade": "Campo Grande (MS)",
+   "profissao": "",
+   "cargos": [
+    "Deputado distrital (eleito em 2022)"
+   ],
+   "partidos": [
+    "NOVO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Distrital",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002550319/DF"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "julio-cesar",
+   "nome": "Julio Cesar",
+   "nome_civil": "Julio Cesar Ribeiro",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "90.092",
+   "pct": "5,39%",
+   "posicao": "5º mais votado do Distrito Federal",
+   "nascimento": "24/02/1975",
+   "idade_posse": 51,
+   "naturalidade": "São Bernardo do Campo (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado distrital (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Distrital",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": 204372,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204372
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "izalci-lucas",
+   "nome": "Izalci Lucas",
+   "nome_civil": "Izalci Lucas Ferreira",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "88.056",
+   "pct": "5,27%",
+   "posicao": "6º mais votado do Distrito Federal",
+   "nascimento": "07/04/1956",
+   "idade_posse": 70,
+   "naturalidade": "Araújos (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2007–2019)",
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "PFL",
+    "PR",
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PFL",
+     "situacao": "Média",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": 4931,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 4931
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "agnelo-queiroz",
+   "nome": "Agnelo Queiroz",
+   "nome_civil": "Agnelo Santos Queiroz Filho",
+   "partido": "PT",
+   "situacao": "Volta à Câmara",
+   "votos": "43.542",
+   "pct": "2,60%",
+   "posicao": "7º mais votado do Distrito Federal",
+   "nascimento": "09/11/1958",
+   "idade_posse": 68,
+   "naturalidade": "Itapetinga (BA)",
+   "profissao": "Médico",
+   "cargos": [
+    "Deputado federal (1999–2007)"
+   ],
+   "partidos": [
+    "PCdoB",
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Senador",
+     "partido": "PC do B",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "2º turno",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": 73654,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006
+   ],
+   "foto": {
+    "camara": 73654
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "prof-reginaldo-veras",
+   "nome": "Prof. Reginaldo Veras",
+   "nome_civil": "Reginaldo Veras Coelho",
+   "partido": "PV",
+   "situacao": "Reeleito",
+   "votos": "43.179",
+   "pct": "2,58%",
+   "posicao": "8º mais votado do Distrito Federal",
+   "nascimento": "02/01/1973",
+   "idade_posse": 54,
+   "naturalidade": "Crateús (CE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado distrital (eleito em 2014)",
+    "Deputado distrital (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PDT",
+    "PV"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Distrital",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Distrital",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por média",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": 220533,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220533
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "michelle-bolsonaro",
+   "nome": "Michelle Bolsonaro",
+   "nome_civil": "Michelle de Paula Firmo Reinaldo Bolsonaro",
+   "partido": "PL",
+   "situacao": "Estreia no Congresso",
+   "votos": "938.496",
+   "pct": "29,05%",
+   "posicao": "1ª mais votada ao Senado no Distrito Federal",
+   "nascimento": "22/03/1982",
+   "idade_posse": 44,
+   "naturalidade": "Brasília (DF)",
+   "profissao": "Empresária",
+   "cargos": [],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002552936/DF"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "bia-kicis",
+   "nome": "Bia Kicis",
+   "nome_civil": "Beatriz Kicis Torrents de Sordi",
+   "partido": "PL",
+   "situacao": "Vai da Câmara para o Senado",
+   "votos": "886.616",
+   "pct": "27,44%",
+   "posicao": "2ª mais votada ao Senado no Distrito Federal",
+   "nascimento": "19/09/1961",
+   "idade_posse": 65,
+   "naturalidade": "Resende (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (2019–2027)"
+   ],
+   "partidos": [
+    "PRP",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRP",
+     "situacao": "Eleito por média",
+     "local": "Distrito Federal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Distrito Federal"
+    }
+   ],
+   "camara_id": 204374,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/70002552934/DF"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 8,
+ "faixa": [
+  1,
+  8
+ ]
+}
