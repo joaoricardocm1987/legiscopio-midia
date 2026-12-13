@@ -184,3 +184,8 @@ MG FALHOU: HTTP Error 404: Not Found
   RO dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "221", "sqcand": "220002539996", "nm": "FERNANDO RODRIGUES MÁXIMO", "nmu": "DR. FERNANDO MÁXIMO", "dt": "04/10/1979", "dvt": "Válido", "seq": "1", "e": "s", "st": "Eleito", "vap": "570799", "pvap": "31,97", "pvapn": "31,973701752"}
   RO sen: 2 eleitos
+== RR
+  exemplo de candidato no arquivo: {"n": "5057", "sqcand": "230002554110", "nm": "LARISSA CRISTINA DE SOUZA VIEIRA", "nmu": "LARISSA MULHERES DA SEGURANÇA", "dt": "08/03/1999", "dvt": "Válido", "seq": "94", "e": "n", "st": "Não eleito", "vap": "12", "pvap": "0,01", "pvapn": "0,003763867"}
+  RR dep: 8 eleitos
+  exemplo de candidato no arquivo: {"n": "155", "sqcand": "230002553006", "nm": "MARIA TERESA SAENZ SURITA GUIMARÃES", "nmu": "TERESA SURITA", "dt": "14/08/1956", "dvt": "Válido", "seq": "2", "e": "s", "st": "Eleito", "vap": "117270", "pvap": "19,24", "pvapn": "19,236794491"}
+  RR sen: 2 eleitos
