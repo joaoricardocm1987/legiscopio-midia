@@ -149,3 +149,8 @@ MG FALHOU: HTTP Error 404: Not Found
   PA dep: 17 eleitos
   exemplo de candidato no arquivo: {"n": "222", "sqcand": "140002544855", "nm": "EDER MAURO CARDOSO BARRA", "nmu": "DELEGADO ÉDER MAURO", "dt": "14/12/1960", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "1997768", "pvap": "22,26", "pvapn": "22,263284439"}
   PA sen: 2 eleitos
+== PB
+  exemplo de candidato no arquivo: {"n": "1088", "sqcand": "150002544211", "nm": "CAIO MARCIO ANGELO DE SOUSA", "nmu": "POLICIAL CAIO", "dt": "08/03/1971", "dvt": "Válido", "seq": "56", "e": "n", "st": "Suplente", "vap": "1767", "pvap": "0,07", "pvapn": "0,073497604"}
+  PB dep: 12 eleitos
+  exemplo de candidato no arquivo: {"n": "400", "sqcand": "150002549793", "nm": "JOÃO AZEVÊDO LINS FILHO", "nmu": "JOAO AZEVÊDO", "dt": "14/08/1953", "dvt": "Válido", "seq": "1", "e": "s", "st": "Eleito", "vap": "1391994", "pvap": "32,50", "pvapn": "32,502249716"}
+  PB sen: 2 eleitos
