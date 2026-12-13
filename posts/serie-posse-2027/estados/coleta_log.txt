@@ -209,3 +209,8 @@ MG FALHOU: HTTP Error 404: Not Found
   SP dep: 70 eleitos
   exemplo de candidato no arquivo: {"n": "222", "sqcand": "250002541308", "nm": "ANDRE LUIS DO PRADO", "nmu": "ANDRÉ DO PRADO", "dt": "07/06/1969", "dvt": "Válido", "seq": "2", "e": "s", "st": "Eleito", "vap": "12703089", "pvap": "29,28", "pvapn": "29,278806711"}
   SP sen: 2 eleitos
+== TO
+  exemplo de candidato no arquivo: {"n": "2090", "sqcand": "270002548438", "nm": "ZULMIRA BEZERRA", "nmu": "SAMIRA BEZERRA", "dt": "14/04/1980", "dvt": "Válido", "seq": "39", "e": "n", "st": "Suplente", "vap": "242", "pvap": "0,03", "pvapn": "0,026685810"}
+  TO dep: 8 eleitos
+  exemplo de candidato no arquivo: {"n": "133", "sqcand": "270002544629", "nm": "PAULO SARDINHA MOURAO", "nmu": "PAULO MOURÃO", "dt": "09/03/1956", "dvt": "Válido", "seq": "5", "e": "n", "st": "Não eleito", "vap": "129838", "pvap": "7,85", "pvapn": "7,851529784"}
+  TO sen: 2 eleitos
