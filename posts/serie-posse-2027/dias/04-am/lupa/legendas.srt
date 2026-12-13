@@ -195,221 +195,229 @@ Na trajetória:
 Vereador de Manaus (eleito em 2020).
 
 50
-00:02:24,131 --> 00:02:28,445
+00:02:24,131 --> 00:02:27,789
 Antes do Republicanos, passou por Podemos e Cidadania.
 
 51
-00:02:28,998 --> 00:02:34,988
-Saullo Vianna, do MDB, foi reeleito com 91.726 votos.
+00:02:27,789 --> 00:02:32,092
+No último mandato, apresentou 1194 propostas como
 
 52
-00:02:34,988 --> 00:02:36,053
-Na trajetória:
+00:02:32,092 --> 00:02:33,749
+único autor.
 
 53
-00:02:36,053 --> 00:02:39,435
-Deputado estadual (eleito em 2018).
+00:02:34,302 --> 00:02:40,292
+Saullo Vianna, do MDB, foi reeleito com 91.726 votos.
 
 54
-00:02:39,435 --> 00:02:43,119
-Antes do MDB, passou por PPS e União Brasil.
+00:02:40,292 --> 00:02:41,357
+Na trajetória:
 
 55
-00:02:43,119 --> 00:02:46,843
-No último mandato, apresentou 59 propostas como
+00:02:41,357 --> 00:02:44,739
+Deputado estadual (eleito em 2018).
 
 56
-00:02:46,843 --> 00:02:48,479
-único autor.
+00:02:44,739 --> 00:02:48,423
+Antes do MDB, passou por PPS e União Brasil.
 
 57
-00:02:49,032 --> 00:02:54,427
-Joana Darc, do União Brasil, teve 85.461 votos e
+00:02:48,423 --> 00:02:52,147
+No último mandato, apresentou 59 propostas como
 
 58
-00:02:54,427 --> 00:02:55,995
-vai estrear na Câmara.
+00:02:52,147 --> 00:02:53,783
+único autor.
 
 59
-00:02:55,995 --> 00:02:57,166
-Na trajetória:
+00:02:54,336 --> 00:02:59,731
+Joana Darc, do União Brasil, teve 85.461 votos e
 
 60
-00:02:57,166 --> 00:03:01,851
-Vereadora de Manaus (eleita em 2016); Deputada estadual
+00:02:59,731 --> 00:03:01,299
+vai estrear na Câmara.
 
 61
-00:03:01,851 --> 00:03:07,074
-(eleita em 2018); Deputada estadual (eleita em 2022).
+00:03:01,299 --> 00:03:02,470
+Na trajetória:
 
 62
-00:03:07,074 --> 00:03:09,785
-Antes do União Brasil, passou por PR.
+00:03:02,470 --> 00:03:07,155
+Vereadora de Manaus (eleita em 2016); Deputada estadual
 
 63
-00:03:09,785 --> 00:03:12,508
-Como ainda não teve mandato no Congresso, não tem
+00:03:07,155 --> 00:03:12,378
+(eleita em 2018); Deputada estadual (eleita em 2022).
 
 64
-00:03:12,508 --> 00:03:14,537
-propostas por lá.
+00:03:12,378 --> 00:03:15,089
+Antes do União Brasil, passou por PR.
 
 65
-00:03:15,090 --> 00:03:21,553
-Alfredo Nascimento, do PL, volta à Câmara com 59.271
+00:03:15,089 --> 00:03:17,812
+Como ainda não teve mandato no Congresso, não tem
 
 66
-00:03:21,553 --> 00:03:21,553
-votos.
+00:03:17,812 --> 00:03:19,841
+propostas por lá.
 
 67
-00:03:21,553 --> 00:03:24,093
-Profissão declarada à Justiça Eleitoral:
+00:03:20,394 --> 00:03:26,857
+Alfredo Nascimento, do PL, volta à Câmara com 59.271
 
 68
-00:03:24,093 --> 00:03:25,580
-servidora pública).
+00:03:26,857 --> 00:03:26,857
+votos.
 
 69
-00:03:25,580 --> 00:03:26,764
-Na trajetória:
-
-70
-00:03:26,764 --> 00:03:32,948
-Senador (eleito em 2006); Deputado federal (2015–2019).
-
-71
-00:03:32,948 --> 00:03:36,487
-No último mandato, apresentou 71 propostas como
-
-72
-00:03:36,487 --> 00:03:38,123
-único autor.
-
-73
-00:03:38,676 --> 00:03:40,113
-Agora, o Senado.
-
-74
-00:03:40,113 --> 00:03:43,468
-Eduardo Braga, do MDB, foi reeleito senador com
-
-75
-00:03:43,468 --> 00:03:47,547
-1.240.471 votos.
-
-76
-00:03:47,547 --> 00:03:48,600
-Na trajetória:
-
-77
-00:03:48,600 --> 00:03:53,337
-Governador (eleito em 2006); Senador (eleito em
-
-78
-00:03:53,337 --> 00:03:55,981
-2010); Senador (eleito em 2018).
-
-79
-00:03:55,981 --> 00:03:59,534
-No último mandato, apresentou 85 propostas como
-
-80
-00:03:59,534 --> 00:04:01,157
-único autor.
-
-81
-00:04:01,710 --> 00:04:05,197
-Plinio Valério, do PSDB, foi reeleito senador com
-
-82
-00:04:05,197 --> 00:04:09,305
-948.793 votos.
-
-83
-00:04:09,305 --> 00:04:11,765
+00:03:26,857 --> 00:03:29,397
 Profissão declarada à Justiça Eleitoral:
 
-84
-00:04:11,765 --> 00:04:12,621
-redator.
+70
+00:03:29,397 --> 00:03:30,884
+servidora pública).
 
-85
-00:04:12,621 --> 00:04:13,713
+71
+00:03:30,884 --> 00:03:32,068
 Na trajetória:
 
-86
-00:04:13,713 --> 00:04:18,515
-Deputado federal (2011–2015); Vereador de Manaus
+72
+00:03:32,068 --> 00:03:38,252
+Senador (eleito em 2006); Deputado federal (2015–2019).
 
-87
-00:04:18,515 --> 00:04:23,344
-(eleito em 2012); Vereador de Manaus (eleito em
+73
+00:03:38,252 --> 00:03:41,791
+No último mandato, apresentou 71 propostas como
 
-88
-00:04:23,344 --> 00:04:26,081
-2016); Senador (eleito em 2018).
-
-89
-00:04:26,081 --> 00:04:29,186
-Antes do PSDB, passou por PV e DEM.
-
-90
-00:04:29,186 --> 00:04:32,818
-No último mandato, apresentou 58 propostas como
-
-91
-00:04:32,818 --> 00:04:34,463
+74
+00:03:41,791 --> 00:03:43,427
 único autor.
 
+75
+00:03:43,980 --> 00:03:45,417
+Agora, o Senado.
+
+76
+00:03:45,417 --> 00:03:48,772
+Eduardo Braga, do MDB, foi reeleito senador com
+
+77
+00:03:48,772 --> 00:03:52,851
+1.240.471 votos.
+
+78
+00:03:52,851 --> 00:03:53,904
+Na trajetória:
+
+79
+00:03:53,904 --> 00:03:58,641
+Governador (eleito em 2006); Senador (eleito em
+
+80
+00:03:58,641 --> 00:04:01,285
+2010); Senador (eleito em 2018).
+
+81
+00:04:01,285 --> 00:04:04,838
+No último mandato, apresentou 85 propostas como
+
+82
+00:04:04,838 --> 00:04:06,461
+único autor.
+
+83
+00:04:07,014 --> 00:04:10,501
+Plinio Valério, do PSDB, foi reeleito senador com
+
+84
+00:04:10,501 --> 00:04:14,609
+948.793 votos.
+
+85
+00:04:14,609 --> 00:04:17,069
+Profissão declarada à Justiça Eleitoral:
+
+86
+00:04:17,069 --> 00:04:17,925
+redator.
+
+87
+00:04:17,925 --> 00:04:19,017
+Na trajetória:
+
+88
+00:04:19,017 --> 00:04:23,819
+Deputado federal (2011–2015); Vereador de Manaus
+
+89
+00:04:23,819 --> 00:04:28,648
+(eleito em 2012); Vereador de Manaus (eleito em
+
+90
+00:04:28,648 --> 00:04:31,385
+2016); Senador (eleito em 2018).
+
+91
+00:04:31,385 --> 00:04:34,490
+Antes do PSDB, passou por PV e DEM.
+
 92
-00:04:35,016 --> 00:04:37,871
-Esses são os eleitos do Amazonas que tomam posse
+00:04:34,490 --> 00:04:38,122
+No último mandato, apresentou 58 propostas como
 
 93
-00:04:37,871 --> 00:04:39,387
-em primeiro de fevereiro.
+00:04:38,122 --> 00:04:39,767
+único autor.
 
 94
-00:04:39,387 --> 00:04:42,677
-A partir daí, você acompanha os votos, as propostas
+00:04:40,320 --> 00:04:43,175
+Esses são os eleitos do Amazonas que tomam posse
 
 95
-00:04:42,677 --> 00:04:46,006
-e a presença de cada um no aplicativo do Legiscópio,
+00:04:43,175 --> 00:04:44,691
+em primeiro de fevereiro.
 
 96
-00:04:46,006 --> 00:04:48,400
-de graça, para Android e iPhone:
+00:04:44,691 --> 00:04:47,981
+A partir daí, você acompanha os votos, as propostas
 
 97
-00:04:48,400 --> 00:04:53,201
-é só acessar www.legiscopio.com.br/baixar.
+00:04:47,981 --> 00:04:51,310
+e a presença de cada um no aplicativo do Legiscópio,
 
 98
-00:04:53,754 --> 00:04:55,138
-Amanhã tem mais.
+00:04:51,310 --> 00:04:53,704
+de graça, para Android e iPhone:
 
 99
-00:04:55,138 --> 00:04:58,165
-Se você gostou, se inscreve no canal e compartilha
+00:04:53,704 --> 00:04:58,505
+é só acessar www.legiscopio.com.br/baixar.
 
 100
-00:04:58,165 --> 00:05:00,730
-com quem também quer saber quem representa o seu
+00:04:59,058 --> 00:05:00,442
+Amanhã tem mais.
 
 101
-00:05:00,730 --> 00:05:01,559
-estado.
+00:05:00,442 --> 00:05:03,469
+Se você gostou, se inscreve no canal e compartilha
 
 102
-00:05:01,559 --> 00:05:04,875
-O Legiscópio é independente e gratuito, e você pode
+00:05:03,469 --> 00:05:06,034
+com quem também quer saber quem representa o seu
 
 103
-00:05:04,875 --> 00:05:07,888
-apoiar em apoia.se/legiscopio.
+00:05:06,034 --> 00:05:06,863
+estado.
 
 104
-00:05:07,888 --> 00:05:09,755
+00:05:06,863 --> 00:05:10,179
+O Legiscópio é independente e gratuito, e você pode
+
+105
+00:05:10,179 --> 00:05:13,192
+apoiar em apoia.se/legiscopio.
+
+106
+00:05:13,192 --> 00:05:15,059
 Até a próxima!

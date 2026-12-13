@@ -1,15 +1,1 @@
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351506/autores HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2486602/autores HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2486603/autores HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2486603 HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2486603 HTTP Error 504: Gateway Timeout
-  status falhou 2486603 HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2486604/autores HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2486604/autores HTTP Error 504: Gateway Timeout
-câmara falhou amom-mandel HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2350452/autores HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2350453 HTTP Error 504: Gateway Timeout
-  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351506/autores HTTP Error 504: Gateway Timeout
-  senado exemplo de autoria: {"Materia": {"Codigo": "117582", "IdentificacaoProcesso": "592078", "DescricaoIdentificacao": "PLS 173/2014", "Sigla": "PLS", "Numero": "173", "Ano": "2014", "Ementa": "Altera a Lei nº 12.462, de 4 de agosto de 2011, que institui o Regime Diferenciado de Contratações Públicas - RDC; altera a Lei nº 10.683, de 28 de maio de 2003, que dispõe sobre a organização da Presidência da República e dos Ministérios, a legislação da Agência Nacional de Aviação Civil (Anac) e a legislação da Empresa Brasileira de Infraestrutura Aeroportuária (Infraero); cria a Secretaria de Aviação Civil, cargos de Ministr
-  senado exemplo de autoria: {"Materia": {"Codigo": "115294", "IdentificacaoProcesso": "3038932", "DescricaoIdentificacao": "PEC 63/2013", "Sigla": "PEC", "Numero": "63", "Ano": "2013", "Ementa": "Acrescenta os §§ 9º e 10 ao art. 39 da Constituição, para instituir a parcela indenizatória de valorização por tempo na Magistratura e Ministério Público, e dá outras providências.", "Data": "2013-11-13"}, "IndicadorAutorPrincipal": "Não"}
 ffmpeg short: 0 

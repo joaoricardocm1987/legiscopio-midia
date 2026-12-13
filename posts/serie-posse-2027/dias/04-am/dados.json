@@ -15,7 +15,7 @@
    "situacao": "Novato na Câmara",
    "votos": "212.948",
    "pct": "10,05%",
-   "posicao": "1º mais votado do AM",
+   "posicao": "1º mais votado do Amazonas",
    "nascimento": "21/05/1983",
    "idade_posse": 43,
    "naturalidade": "Manaus (AM)",
@@ -62,7 +62,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "sidney-leite",
@@ -72,7 +73,7 @@
    "situacao": "Reeleito",
    "votos": "138.498",
    "pct": "6,53%",
-   "posicao": "2º mais votado do AM",
+   "posicao": "2º mais votado do Amazonas",
    "nascimento": "08/04/1967",
    "idade_posse": 59,
    "naturalidade": "Manaus (AM)",
@@ -155,7 +156,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "adail-filho",
@@ -165,7 +167,7 @@
    "situacao": "Reeleito",
    "votos": "137.148",
    "pct": "6,47%",
-   "posicao": "3º mais votado do AM",
+   "posicao": "3º mais votado do Amazonas",
    "nascimento": "16/02/1992",
    "idade_posse": 34,
    "naturalidade": "Manaus (AM)",
@@ -219,7 +221,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "fausto-jr",
@@ -229,7 +232,7 @@
    "situacao": "Reeleito",
    "votos": "122.197",
    "pct": "5,77%",
-   "posicao": "4º mais votado do AM",
+   "posicao": "4º mais votado do Amazonas",
    "nascimento": "20/12/1992",
    "idade_posse": 34,
    "naturalidade": "Manaus (AM)",
@@ -275,7 +278,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "amom-mandel",
@@ -285,7 +289,7 @@
    "situacao": "Reeleito",
    "votos": "119.480",
    "pct": "5,64%",
-   "posicao": "5º mais votado do AM",
+   "posicao": "5º mais votado do Amazonas",
    "nascimento": "02/01/2001",
    "idade_posse": 26,
    "naturalidade": "Recife (PE)",
@@ -339,7 +343,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "saullo-vianna",
@@ -349,7 +354,7 @@
    "situacao": "Reeleito",
    "votos": "91.726",
    "pct": "4,33%",
-   "posicao": "6º mais votado do AM",
+   "posicao": "6º mais votado do Amazonas",
    "nascimento": "22/06/1984",
    "idade_posse": 42,
    "naturalidade": "Manaus (AM)",
@@ -396,7 +401,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": false
   },
   {
    "slug": "joana-darc",
@@ -406,7 +412,7 @@
    "situacao": "Novata na Câmara",
    "votos": "85.461",
    "pct": "4,03%",
-   "posicao": "7ª mais votada do AM",
+   "posicao": "7ª mais votada do Amazonas",
    "nascimento": "03/08/1989",
    "idade_posse": 37,
    "naturalidade": "Manaus (AM)",
@@ -454,7 +460,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
-   ]
+   ],
+   "fem": true
   },
   {
    "slug": "alfredo-nascimento",
@@ -464,7 +471,7 @@
    "situacao": "Volta à Câmara",
    "votos": "59.271",
    "pct": "2,80%",
-   "posicao": "8º mais votado do AM",
+   "posicao": "8º mais votado do Amazonas",
    "nascimento": "05/05/1952",
    "idade_posse": 74,
    "naturalidade": "Martins (RN)",
@@ -536,7 +543,8 @@
    ],
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
-   ]
+   ],
+   "fem": false
   }
  ],
  "senadores": [
@@ -548,7 +556,7 @@
    "situacao": "Reeleito",
    "votos": "1.240.471",
    "pct": "32,29%",
-   "posicao": "1º mais votado ao Senado no AM",
+   "posicao": "1º mais votado ao Senado no Amazonas",
    "nascimento": "06/12/1960",
    "idade_posse": 66,
    "naturalidade": "Belém (PA)",
@@ -618,7 +626,8 @@
     "trajetória montada automaticamente (TSE + mandatos)",
     "profissão"
    ],
-   "senado_id": 4994
+   "senado_id": 4994,
+   "fem": false
   },
   {
    "slug": "plinio-valerio",
@@ -628,7 +637,7 @@
    "situacao": "Reeleito",
    "votos": "948.793",
    "pct": "24,70%",
-   "posicao": "2º mais votado ao Senado no AM",
+   "posicao": "2º mais votado ao Senado no Amazonas",
    "nascimento": "31/01/1955",
    "idade_posse": 72,
    "naturalidade": "Eirunepé (AM)",
@@ -713,7 +722,8 @@
    "revisar": [
     "trajetória montada automaticamente (TSE + mandatos)"
    ],
-   "senado_id": 5502
+   "senado_id": 5502,
+   "fem": false
   }
  ],
  "parte": null,

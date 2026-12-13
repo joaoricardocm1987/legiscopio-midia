@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13 08:33 UTC",
+ "gerado_em": "2026-12-13 17:38 UTC",
  "pessoas": {
   "sargento-salazar": {
    "tse": {
@@ -212,6 +212,19 @@
     "arquivo": "fotos/amom-mandel.jpg",
     "credito": "Foto: Câmara dos Deputados",
     "url": "https://www.camara.leg.br/internet/deputado/bandep/220715.jpg"
+   },
+   "camara": {
+    "PL": 1179,
+    "PLP": 15,
+    "PEC": 0,
+    "total_autor_ou_coautor": 1311,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
    }
   },
   "saullo-vianna": {
