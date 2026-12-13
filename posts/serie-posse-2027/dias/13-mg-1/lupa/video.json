@@ -1,0 +1,245 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Minas Gerais",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Minas Gerais, parte 1 de 2: os deputados federais do 1º ao 27º mais votados.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_01.png"
+   }
+  },
+  {
+   "fala": "Nikolas Ferreira, do PL, foi reeleito com 3.119.318 votos. Antes do PL, passou por PRTB. No último mandato, apresentou 42 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_02.png"
+   }
+  },
+  {
+   "fala": "Ana Elisa, do PT, teve 524.219 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: estudante, bolsista, estagiária. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_03.png"
+   }
+  },
+  {
+   "fala": "Duda Salabert, do PSOL, foi reeleita com 229.535 votos. Na trajetória: Vereadora de Belo Horizonte (eleita em 2020). Antes do PSOL, passou por PSOL e PDT. No último mandato, apresentou 109 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_04.png"
+   }
+  },
+  {
+   "fala": "Reginaldo Lopes, do PT, foi reeleito com 215.192 votos. Profissão declarada à Justiça Eleitoral: economista. Na trajetória: Deputado federal (2003–2027). No último mandato, apresentou 18 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_05.png"
+   }
+  },
+  {
+   "fala": "Rogério Correia, do PT, foi reeleito com 185.912 votos. Na trajetória: Deputado federal (2007–2011 e 2019–2027); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014). No último mandato, apresentou 17 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_06.png"
+   }
+  },
+  {
+   "fala": "Pinheirinho, do PP, foi reeleito com 151.981 votos. Na trajetória: Prefeito de Ibirité (eleito em 2012); Deputado federal (2019–2027). No último mandato, apresentou 31 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_07.png"
+   }
+  },
+  {
+   "fala": "Zé Vitor, do PL, foi reeleito com 145.006 votos. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PMDB, PSC e PMN. No último mandato, apresentou 32 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_08.png"
+   }
+  },
+  {
+   "fala": "Ana Pimentel, do PT, foi reeleita com 144.496 votos. No último mandato, apresentou 28 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_09.png"
+   }
+  },
+  {
+   "fala": "Gleide Andrade, do PT, teve 130.253 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: outros. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_10.png"
+   }
+  },
+  {
+   "fala": "Weliton Prado, do PSD, foi reeleito com 129.366 votos. Profissão declarada à Justiça Eleitoral: fotógrafo e assemelhados. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). Antes do PSD, passou por PT e PROS. No último mandato, apresentou 17 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_11.png"
+   }
+  },
+  {
+   "fala": "Paulo Guedes, do PT, foi reeleito com 126.974 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). No último mandato, apresentou 5 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_12.png"
+   }
+  },
+  {
+   "fala": "Gleidson Azevedo, do Republicanos, teve 126.248 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Prefeito de Divinópolis (eleito em 2020); Prefeito de Divinópolis (eleito em 2024). Antes do Republicanos, passou por PSC e Novo. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_13.png"
+   }
+  },
+  {
+   "fala": "Pedro Rousseff, do PT, teve 118.567 votos e vai estrear na Câmara. Na trajetória: Vereador de Belo Horizonte (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_14.png"
+   }
+  },
+  {
+   "fala": "Bruno Farias, do Republicanos, foi reeleito com 113.379 votos. Profissão declarada à Justiça Eleitoral: enfermeiro. Antes do Republicanos, passou por Avante. No último mandato, apresentou 27 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_15.png"
+   }
+  },
+  {
+   "fala": "Miguel Ângelo, do PT, foi reeleito com 110.124 votos. Profissão declarada à Justiça Eleitoral: advogado. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_16.png"
+   }
+  },
+  {
+   "fala": "Diego Andrade, do PSD, foi reeleito com 109.445 votos. Na trajetória: Deputado federal (2011–2027). Antes do PSD, passou por PR. No último mandato, apresentou 15 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_17.png"
+   }
+  },
+  {
+   "fala": "Dandara, do PT, foi reeleita com 108.193 votos. Na trajetória: Vereadora de Uberlândia (eleita em 2020). No último mandato, apresentou 51 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_18.png"
+   }
+  },
+  {
+   "fala": "Lohanna, do PV, teve 108.182 votos e vai estrear na Câmara. Na trajetória: Vereadora de Divinópolis (eleita em 2020); Deputada estadual (eleita em 2022). Antes do PV, passou por Cidadania. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_19.png"
+   }
+  },
+  {
+   "fala": "Rodrigo de Castro, do União Brasil, foi reeleito com 105.371 votos. Na trajetória: Deputado federal (2007–2027). Antes do União Brasil, passou por PSDB. No último mandato, apresentou 2 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_20.png"
+   }
+  },
+  {
+   "fala": "Delegado Marcelo Freitas, do União Brasil, foi reeleito com 104.010 votos. Na trajetória: Deputado federal (2019–2027). Antes do União Brasil, passou por PSL. No último mandato, apresentou 42 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_21.png"
+   }
+  },
+  {
+   "fala": "Fred Costa, do PRD, foi reeleito com 100.082 votos. Na trajetória: Vereador de Belo Horizonte (eleito em 2008); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PRD, passou por PHS e Patriota. No último mandato, apresentou 30 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_22.png"
+   }
+  },
+  {
+   "fala": "Bella Gonçalves, do PT, teve 98.750 votos e vai estrear na Câmara. Na trajetória: Vereadora de Belo Horizonte (eleita em 2020); Deputada estadual (eleita em 2022). Antes do PT, passou por PSOL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_23.png"
+   }
+  },
+  {
+   "fala": "Gilberto Abramo, do Republicanos, foi reeleito com 96.046 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do Republicanos, passou por PMDB. No último mandato, apresentou 36 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_24.png"
+   }
+  },
+  {
+   "fala": "Emidinho Madeira, do PL, foi reeleito com 94.812 votos. Profissão declarada à Justiça Eleitoral: agricultor. Na trajetória: Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PL, passou por Avante e PSB. No último mandato, apresentou 6 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_25.png"
+   }
+  },
+  {
+   "fala": "Newton Cardoso Jr, do MDB, foi reeleito com 93.759 votos. Na trajetória: Deputado federal (2015–2027). No último mandato, apresentou 6 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_26.png"
+   }
+  },
+  {
+   "fala": "Dimas Fabiano, do PP, foi reeleito com 90.827 votos. Profissão declarada à Justiça Eleitoral: outros. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 14 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_27.png"
+   }
+  },
+  {
+   "fala": "Padre João, do PT, foi reeleito com 86.923 votos. Profissão declarada à Justiça Eleitoral: membro de ordem ou seita religiosa. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 14 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/13-mg-1/yt_28.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Minas Gerais que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
