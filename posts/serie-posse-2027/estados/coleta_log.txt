@@ -204,3 +204,8 @@ MG FALHOU: HTTP Error 404: Not Found
   SE dep: 8 eleitos
   exemplo de candidato no arquivo: {"n": "101", "sqcand": "260002549130", "nm": "ANDRÉ DAVID CALDAS ROSA RODRIGUES", "nmu": "DELEGADO ANDRÉ DAVID", "dt": "29/09/1973", "dvt": "Válido", "seq": "3", "e": "n", "st": "Não eleito", "vap": "378710", "pvap": "16,23", "pvapn": "16,231571738"}
   SE sen: 2 eleitos
+== SP
+  exemplo de candidato no arquivo: {"n": "1423", "sqcand": "250002546620", "nm": "ELIZABETE MERENDA GONÇALVES", "nmu": "ELIZABETE GONÇALVES", "dt": "24/05/1990", "dvt": "Válido", "seq": "646", "e": "n", "st": "Suplente", "vap": "473", "pvap": "0,01", "pvapn": "0,001995535"}
+  SP dep: 70 eleitos
+  exemplo de candidato no arquivo: {"n": "222", "sqcand": "250002541308", "nm": "ANDRE LUIS DO PRADO", "nmu": "ANDRÉ DO PRADO", "dt": "07/06/1969", "dvt": "Válido", "seq": "2", "e": "s", "st": "Eleito", "vap": "12703089", "pvap": "29,28", "pvapn": "29,278806711"}
+  SP sen: 2 eleitos
