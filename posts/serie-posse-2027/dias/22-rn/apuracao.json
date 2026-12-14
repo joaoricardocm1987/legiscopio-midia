@@ -1,0 +1,418 @@
+{
+ "gerado_em": "2026-12-14 02:40 UTC",
+ "pessoas": {
+  "natalia-bonavides": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Natal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "2º turno",
+      "local": "Natal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/natalia-bonavides.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204453.jpg"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 68,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "nina": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PATRIOTA",
+      "situacao": "Eleito por média",
+      "local": "Natal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Suplente",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Natal"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Natal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/nina.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533880/RN"
+   }
+  },
+  "benes-leocadio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Lajes"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Lajes"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PTC",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/benes-leocadio.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/109429.jpg"
+   },
+   "camara": {
+    "PL": 45,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 75,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "sargento-goncalves": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PATRIOTA",
+      "situacao": "Não eleito",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PRTB",
+      "situacao": "Não eleito",
+      "local": "Natal"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Rio Grande do Norte"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sargento-goncalves.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220621.jpg"
+   },
+   "camara": {
+    "PL": 39,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 102,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "general-girao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Rio Grande do Norte"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/general-girao.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204473.jpg"
+   },
+   "camara": {
+    "PL": 11,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 81,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "bernardo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Almino Afonso"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/bernardo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533867/RN"
+   }
+  },
+  "joao-maia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Vice-governador",
+      "partido": "PR",
+      "situacao": "Não eleito",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Rio Grande do Norte"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joao-maia.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/141459.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 20,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "thabatta-pimenta": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Carnaúba dos Dantas"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PROS",
+      "situacao": "Eleito por QP",
+      "local": "Carnaúba dos Dantas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PSOL",
+      "situacao": "Eleito por QP",
+      "local": "Natal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/thabatta-pimenta.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533868/RN"
+   }
+  },
+  "styvenson-valentim": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "REDE",
+      "situacao": "Eleito",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PODE",
+      "situacao": "Não eleito",
+      "local": "Rio Grande do Norte"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/styvenson-valentim.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5959.jpg"
+   },
+   "senado": {
+    "PL": 117,
+    "PLP": 4,
+    "PEC": 5,
+    "total_autor_ou_coautor": 347,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "samanda-lula": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Rio Grande do Norte"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Natal"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/samanda-lula.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533841/RN"
+   }
+  }
+ }
+}

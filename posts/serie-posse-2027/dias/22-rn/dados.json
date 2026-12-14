@@ -1,0 +1,678 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "RN",
+ "estado": "Rio Grande do Norte",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Rio Grande do Norte",
+ "estado_art": "do Rio Grande do Norte",
+ "deputados": [
+  {
+   "slug": "natalia-bonavides",
+   "nome": "Natália Bonavides",
+   "nome_civil": "Natalia Bastos Bonavides",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "215.509",
+   "pct": "10,95%",
+   "posicao": "1ª mais votada do Rio Grande do Norte",
+   "nascimento": "15/06/1988",
+   "idade_posse": 38,
+   "naturalidade": "Natal (RN)",
+   "profissao": "Advogada",
+   "cargos": [
+    "Vereadora de Natal (eleita em 2016)",
+    "Deputada federal (2019–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Natal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "2º turno",
+     "local": "Natal"
+    }
+   ],
+   "camara_id": 204453,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204453
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "nina",
+   "nome": "Nina",
+   "nome_civil": "Yraguacy Araujo Almeida de Souza",
+   "partido": "PL",
+   "situacao": "Novata na Câmara",
+   "votos": "185.248",
+   "pct": "9,41%",
+   "posicao": "2ª mais votada do Rio Grande do Norte",
+   "nascimento": "21/05/1974",
+   "idade_posse": 52,
+   "naturalidade": "Natal (RN)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Natal (eleita em 2016)",
+    "Vereadora de Natal (eleita em 2020)",
+    "Vereadora de Natal (eleita em 2024)"
+   ],
+   "partidos": [
+    "PATRIOTA",
+    "PDT",
+    "UNIÃO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PATRIOTA",
+     "situacao": "Eleito por média",
+     "local": "Natal"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Eleito por média",
+     "local": "Natal"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Natal"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533880/RN"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "benes-leocadio",
+   "nome": "Benes Leocádio",
+   "nome_civil": "Luiz Benes Leocadio de Araujo",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "171.396",
+   "pct": "8,71%",
+   "posicao": "3º mais votado do Rio Grande do Norte",
+   "nascimento": "22/04/1966",
+   "idade_posse": 60,
+   "naturalidade": "Santana do Matos (RN)",
+   "profissao": "Produtor agropecuário",
+   "cargos": [
+    "Prefeito de Lajes (eleito em 2008)",
+    "Prefeito de Lajes (eleito em 2012)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "PMDB",
+    "PTC",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Lajes"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Lajes"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PTC",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    }
+   ],
+   "camara_id": 109429,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 109429
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "sargento-goncalves",
+   "nome": "Sargento Gonçalves",
+   "nome_civil": "Evandro Goncalves da Silva Junior",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "154.073",
+   "pct": "7,83%",
+   "posicao": "4º mais votado do Rio Grande do Norte",
+   "nascimento": "27/02/1984",
+   "idade_posse": 42,
+   "naturalidade": "Campina Grande (PB)",
+   "profissao": "Policial militar",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PATRIOTA",
+    "PRTB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PATRIOTA",
+     "situacao": "Não eleito",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PRTB",
+     "situacao": "Não eleito",
+     "local": "Natal"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Norte"
+    }
+   ],
+   "camara_id": 220621,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220621
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "general-girao",
+   "nome": "General Girão",
+   "nome_civil": "Elieser Girao Monteiro Filho",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "133.258",
+   "pct": "6,77%",
+   "posicao": "5º mais votado do Rio Grande do Norte",
+   "nascimento": "08/05/1955",
+   "idade_posse": 71,
+   "naturalidade": "Fortaleza (CE)",
+   "profissao": "Membro das forças armadas",
+   "cargos": [
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Rio Grande do Norte"
+    }
+   ],
+   "camara_id": 204473,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204473
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "bernardo",
+   "nome": "Dr. Bernardo",
+   "nome_civil": "Bernardo Cesar Carlos Belarmino de Amorim",
+   "partido": "PV",
+   "situacao": "Novato na Câmara",
+   "votos": "130.835",
+   "pct": "6,65%",
+   "posicao": "6º mais votado do Rio Grande do Norte",
+   "nascimento": "24/08/1967",
+   "idade_posse": 59,
+   "naturalidade": "Almino Afonso (RN)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Almino Afonso (eleito em 2004)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PL",
+    "AVANTE",
+    "PSDB",
+    "PV"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Almino Afonso"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "AVANTE",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533867/RN"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "joao-maia",
+   "nome": "João Maia",
+   "nome_civil": "Joao da Silva Maia",
+   "partido": "PP",
+   "situacao": "Reeleito",
+   "votos": "123.040",
+   "pct": "6,25%",
+   "posicao": "7º mais votado do Rio Grande do Norte",
+   "nascimento": "20/09/1953",
+   "idade_posse": 73,
+   "naturalidade": "Brejo do Cruz (PB)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2007–2015 e 2019–2027)"
+   ],
+   "partidos": [
+    "PL",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Vice-governador",
+     "partido": "PR",
+     "situacao": "Não eleito",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio Grande do Norte"
+    }
+   ],
+   "camara_id": 141459,
+   "anos_camara": [
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 141459
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "thabatta-pimenta",
+   "nome": "Thabatta Pimenta",
+   "nome_civil": "Thabatta Pimenta de Medeiros Silva",
+   "partido": "PV",
+   "situacao": "Novata na Câmara",
+   "votos": "92.743",
+   "pct": "4,71%",
+   "posicao": "8ª mais votada do Rio Grande do Norte",
+   "nascimento": "15/01/1992",
+   "idade_posse": 35,
+   "naturalidade": "Carnaúba dos Dantas (RN)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Carnaúba dos Dantas (eleita em 2020)",
+    "Vereadora de Natal (eleita em 2024)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PROS",
+    "PSB",
+    "PSOL",
+    "PV"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Carnaúba dos Dantas"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PROS",
+     "situacao": "Eleito por QP",
+     "local": "Carnaúba dos Dantas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "Natal"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533868/RN"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "styvenson-valentim",
+   "nome": "Styvenson Valentim",
+   "nome_civil": "Eann Styvenson Valentim Mendes",
+   "partido": "PODE",
+   "situacao": "Reeleito",
+   "votos": "1.055.000",
+   "pct": "29,25%",
+   "posicao": "1º mais votado ao Senado no Rio Grande do Norte",
+   "nascimento": "07/02/1977",
+   "idade_posse": 49,
+   "naturalidade": "Rio Branco (AC)",
+   "profissao": "",
+   "cargos": [
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "REDE",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "REDE",
+     "situacao": "Eleito",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "PODE",
+     "situacao": "Não eleito",
+     "local": "Rio Grande do Norte"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "senado": 5959
+   },
+   "fontes": [
+    "TSE",
+    "Senado Federal"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 5959,
+   "fem": false
+  },
+  {
+   "slug": "samanda-lula",
+   "nome": "Samanda de Lula",
+   "nome_civil": "Samanda Alves de Freitas",
+   "partido": "PT",
+   "situacao": "Estreia no Congresso",
+   "votos": "635.924",
+   "pct": "17,63%",
+   "posicao": "2ª mais votada ao Senado no Rio Grande do Norte",
+   "nascimento": "20/09/1980",
+   "idade_posse": 46,
+   "naturalidade": "Mossoró (RN)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Natal (eleita em 2024)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Rio Grande do Norte"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PT",
+     "situacao": "Eleito por média",
+     "local": "Natal"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/200002533841/RN"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 8,
+ "faixa": [
+  1,
+  8
+ ]
+}

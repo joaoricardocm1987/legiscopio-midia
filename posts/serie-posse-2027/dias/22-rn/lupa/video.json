@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Rio Grande do Norte",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Rio Grande do Norte: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_01.png"
+   }
+  },
+  {
+   "fala": "Natália Bonavides, do PT, foi reeleita com 215.509 votos. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Vereadora de Natal (eleita em 2016); Deputada federal (2019–2027). No último mandato, apresentou 16 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_02.png"
+   }
+  },
+  {
+   "fala": "Nina, do PL, teve 185.248 votos e vai estrear na Câmara. Na trajetória: Vereadora de Natal (eleita em 2016); Vereadora de Natal (eleita em 2020); Vereadora de Natal (eleita em 2024). Antes do PL, passou por Patriota, PDT e União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_03.png"
+   }
+  },
+  {
+   "fala": "Benes Leocádio, do União Brasil, foi reeleito com 171.396 votos. Profissão declarada à Justiça Eleitoral: produtor agropecuário. Na trajetória: Prefeito de Lajes (eleito em 2008); Prefeito de Lajes (eleito em 2012); Deputado federal (2019–2027). Antes do União Brasil, passou por PP, PMDB e PTC. No último mandato, apresentou 46 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_04.png"
+   }
+  },
+  {
+   "fala": "Sargento Gonçalves, do PL, foi reeleito com 154.073 votos. Profissão declarada à Justiça Eleitoral: policial militar. Antes do PL, passou por Patriota e PRTB. No último mandato, apresentou 40 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_05.png"
+   }
+  },
+  {
+   "fala": "General Girão, do PL, foi reeleito com 133.258 votos. Profissão declarada à Justiça Eleitoral: membro das forças armadas. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PSL. No último mandato, apresentou 11 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_06.png"
+   }
+  },
+  {
+   "fala": "Dr. Bernardo, do PV, teve 130.835 votos e vai estrear na Câmara. Na trajetória: Prefeito de Almino Afonso (eleito em 2004); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PV, passou por PL, Avante e PSDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_07.png"
+   }
+  },
+  {
+   "fala": "João Maia, do PP, foi reeleito com 123.040 votos. Na trajetória: Deputado federal (2007–2015 e 2019–2027). Antes do PP, passou por PL. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_08.png"
+   }
+  },
+  {
+   "fala": "Thabatta Pimenta, do PV, teve 92.743 votos e vai estrear na Câmara. Na trajetória: Vereadora de Carnaúba dos Dantas (eleita em 2020); Vereadora de Natal (eleita em 2024). Antes do PV, passou por PROS, PSB e PSOL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Styvenson Valentim, do Podemos, foi reeleito senador com 1.055.000 votos. Na trajetória: Senador (eleito em 2018). Antes do Podemos, passou por Rede. No último mandato, apresentou 126 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_10.png"
+   }
+  },
+  {
+   "fala": "Samanda de Lula, do PT, foi eleita senadora com 635.924 votos. Na trajetória: Vereadora de Natal (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/22-rn/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Rio Grande do Norte que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

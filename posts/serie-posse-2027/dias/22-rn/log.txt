@@ -1,0 +1,2 @@
+  senado exemplo de autoria: {"Materia": {"Codigo": "135108", "IdentificacaoProcesso": "7711523", "DescricaoIdentificacao": "PL 553/2019", "Sigla": "PL", "Numero": "553", "Ano": "2019", "Ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para prever critérios objetivos para a aplicação da pena à pessoa jurídica condenada por crime ambiental.", "Data": "2019-02-06"}, "IndicadorAutorPrincipal": "Sim", "IndicadorOutrosAutores": "Não"}
+ffmpeg short: 0 
