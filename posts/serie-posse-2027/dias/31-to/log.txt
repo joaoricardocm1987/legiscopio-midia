@@ -1,0 +1,10 @@
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351506/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351506/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351680/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2402861/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2419252/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2504516/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2504516/autores HTTP Error 504: Gateway Timeout
+câmara falhou filipe-martins HTTP Error 504: Gateway Timeout
+  senado exemplo de autoria: {"Materia": {"Codigo": "135125", "IdentificacaoProcesso": "7953572", "DescricaoIdentificacao": "RQS 10/2019", "Sigla": "RQS", "Numero": "10", "Ano": "2019", "Ementa": "Desarquivamento do PLS 224/2016.", "Data": "2019-02-06"}, "IndicadorAutorPrincipal": "Não"}
+ffmpeg short: 0 

@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Tocantins",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Tocantins: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_01.png"
+   }
+  },
+  {
+   "fala": "Professora Janad Valcari, do PP, teve 99.026 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresária. Na trajetória: Vereadora de Palmas (eleita em 2020); Deputada estadual (eleita em 2022). Antes do PP, passou por PMB, Podemos e PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_02.png"
+   }
+  },
+  {
+   "fala": "Jair Farias, do União Brasil, teve 93.869 votos e vai estrear na Câmara. Na trajetória: Prefeito de Sítio Novo do Tocantins (eleito em 2012); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do União Brasil, passou por MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_03.png"
+   }
+  },
+  {
+   "fala": "Lucas Campelo, do Republicanos, teve 85.376 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vereador de Araguaína (eleito em 2024). Antes do Republicanos, passou por União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_04.png"
+   }
+  },
+  {
+   "fala": "Ricardo Ayres, do Republicanos, foi reeleito com 67.837 votos. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do Republicanos, passou por PMDB e PSB. No último mandato, apresentou 109 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_05.png"
+   }
+  },
+  {
+   "fala": "Fabio Vaz, do Republicanos, teve 64.601 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público estadual. Na trajetória: Vereador de Palmeirópolis (eleito em 2004); Vereador de Palmeirópolis (eleito em 2008); Prefeito de Palmeirópolis (eleito em 2012); Prefeito de Palmeirópolis (eleito em 2016). Antes do Republicanos, passou por PP, DEM e PSD. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_06.png"
+   }
+  },
+  {
+   "fala": "Filipe Martins, do PL, foi reeleito com 64.068 votos. Profissão declarada à Justiça Eleitoral: produtor agropecuário. Na trajetória: Vereador de Palmas (eleito em 2016); Vereador de Palmas (eleito em 2020). Antes do PL, passou por PSC e PSDB.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_07.png"
+   }
+  },
+  {
+   "fala": "Sandoval Cardoso, do Podemos, teve 61.747 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: pecuarista. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010). Antes do Podemos, passou por PMDB e Solidariedade. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_08.png"
+   }
+  },
+  {
+   "fala": "Iratã Abreu, do PSDB, teve 25.302 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vereador de Palmas (eleito em 2012). Antes do PSDB, passou por PSD. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Eduardo Gomes, do PL, foi reeleito senador com 450.191 votos. Na trajetória: Deputado federal (2003–2015); Senador (eleito em 2018). Antes do PL, passou por PSDB e Solidariedade. No último mandato, apresentou 45 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_10.png"
+   }
+  },
+  {
+   "fala": "Alexandre Guimarães, do MDB, deixa a Câmara: foi eleito senador com 316.786 votos. Na trajetória: Vice-prefeito de Novo Repartimento (eleito em 2016). Antes do MDB, passou por PR e Republicanos. No último mandato, apresentou 41 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/31-to/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Tocantins que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

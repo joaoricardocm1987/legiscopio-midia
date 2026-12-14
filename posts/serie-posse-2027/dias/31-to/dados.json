@@ -1,0 +1,667 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "TO",
+ "estado": "Tocantins",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "pelo Tocantins",
+ "estado_art": "do Tocantins",
+ "deputados": [
+  {
+   "slug": "professora-janad-valcari",
+   "nome": "Professora Janad Valcari",
+   "nome_civil": "Janad Marques de Freitas Valcari",
+   "partido": "PP",
+   "situacao": "Novata na Câmara",
+   "votos": "99.026",
+   "pct": "10,92%",
+   "posicao": "1ª mais votada do Tocantins",
+   "nascimento": "18/03/1984",
+   "idade_posse": 42,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Empresária",
+   "cargos": [
+    "Vereadora de Palmas (eleita em 2020)",
+    "Deputada estadual (eleita em 2022)"
+   ],
+   "partidos": [
+    "PMB",
+    "PODE",
+    "PL",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PMB",
+     "situacao": "Concorrendo",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Palmas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "2º turno",
+     "local": "Palmas"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548403/TO"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "jair-farias",
+   "nome": "Jair Farias",
+   "nome_civil": "Antonio Jair Abreu Farias",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "93.869",
+   "pct": "10,35%",
+   "posicao": "2º mais votado do Tocantins",
+   "nascimento": "21/07/1970",
+   "idade_posse": 56,
+   "naturalidade": "Monsenhor Tabosa (CE)",
+   "profissao": "",
+   "cargos": [
+    "Prefeito de Sítio Novo do Tocantins (eleito em 2012)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "MDB",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vice-Prefeito",
+     "partido": "PMDB",
+     "situacao": "Concorrendo",
+     "local": "Sítio Novo do Tocantins"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vice-Prefeito",
+     "partido": "PMDB",
+     "situacao": "Concorrendo",
+     "local": "Sítio Novo do Tocantins"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Sítio Novo do Tocantins"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "MDB",
+     "situacao": "Eleito por QP",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Tocantins"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548402/TO"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "lucas-campelo",
+   "nome": "Lucas Campelo",
+   "nome_civil": "Lucas Gomes Pinheiro Neto",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "85.376",
+   "pct": "9,41%",
+   "posicao": "3º mais votado do Tocantins",
+   "nascimento": "13/01/1992",
+   "idade_posse": 35,
+   "naturalidade": "Araguaína (TO)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Vereador de Araguaína (eleito em 2024)"
+   ],
+   "partidos": [
+    "UNIÃO",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Araguaína"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548525/TO"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "ricardo-ayres",
+   "nome": "Ricardo Ayres",
+   "nome_civil": "Ricardo Ayres de Carvalho",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleito",
+   "votos": "67.837",
+   "pct": "7,48%",
+   "posicao": "4º mais votado do Tocantins",
+   "nascimento": "17/01/1979",
+   "idade_posse": 48,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PSB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Suplente",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Tocantins"
+    }
+   ],
+   "camara_id": 220543,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220543
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "fabio-vaz",
+   "nome": "Fabio Vaz",
+   "nome_civil": "Fábio Pereira Vaz",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "64.601",
+   "pct": "7,12%",
+   "posicao": "5º mais votado do Tocantins",
+   "nascimento": "15/05/1978",
+   "idade_posse": 48,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Servidor público estadual",
+   "cargos": [
+    "Vereador de Palmeirópolis (eleito em 2004)",
+    "Vereador de Palmeirópolis (eleito em 2008)",
+    "Prefeito de Palmeirópolis (eleito em 2012)",
+    "Prefeito de Palmeirópolis (eleito em 2016)"
+   ],
+   "partidos": [
+    "PP",
+    "DEM",
+    "PSD",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Palmeirópolis"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "Palmeirópolis"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Palmeirópolis"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Palmeirópolis"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548521/TO"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "filipe-martins",
+   "nome": "Filipe Martins",
+   "nome_civil": "Filipe Martins dos Santos",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "64.068",
+   "pct": "7,06%",
+   "posicao": "6º mais votado do Tocantins",
+   "nascimento": "01/04/1984",
+   "idade_posse": 42,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Produtor agropecuário",
+   "cargos": [
+    "Vereador de Palmas (eleito em 2016)",
+    "Vereador de Palmas (eleito em 2020)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSC",
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Palmas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Suplente",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Palmas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Tocantins"
+    }
+   ],
+   "camara_id": 220545,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220545
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "sandoval-cardoso",
+   "nome": "Sandoval Cardoso",
+   "nome_civil": "Sandoval Lobo Cardoso",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "61.747",
+   "pct": "6,81%",
+   "posicao": "7º mais votado do Tocantins",
+   "nascimento": "19/03/1977",
+   "idade_posse": 49,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Pecuarista",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2010)"
+   ],
+   "partidos": [
+    "PMDB",
+    "SOLIDARIEDADE",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Governador",
+     "partido": "SD",
+     "situacao": "Não eleito",
+     "local": "Tocantins"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548433/TO"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "irata-abreu",
+   "nome": "Iratã Abreu",
+   "nome_civil": "Iratã Abreu Silvestre",
+   "partido": "PSDB",
+   "situacao": "Novato na Câmara",
+   "votos": "25.302",
+   "pct": "2,79%",
+   "posicao": "8º mais votado do Tocantins",
+   "nascimento": "19/03/1986",
+   "idade_posse": 40,
+   "naturalidade": "Goiânia (GO)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Vereador de Palmas (eleito em 2012)"
+   ],
+   "partidos": [
+    "PSD",
+    "PSDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Palmas"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002542116/TO"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "eduardo-gomes",
+   "nome": "Eduardo Gomes",
+   "nome_civil": "Carlos Eduardo Torres Gomes",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "450.191",
+   "pct": "27,22%",
+   "posicao": "1º mais votado ao Senado no Tocantins",
+   "nascimento": "28/04/1966",
+   "idade_posse": 60,
+   "naturalidade": "Estância (SE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2003–2015)",
+    "Senador (eleito em 2018)"
+   ],
+   "partidos": [
+    "PSDB",
+    "SOLIDARIEDADE",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Senador",
+     "partido": "SD",
+     "situacao": "Não eleito",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Senador",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Eleito",
+     "local": "Tocantins"
+    },
+    {
+     "ano": 2018,
+     "cargo": "1º Suplente",
+     "partido": "SOLIDARIEDADE",
+     "situacao": "Concorrendo",
+     "local": "Tocantins"
+    }
+   ],
+   "camara_id": 73945,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "foto": {
+    "senado": 3777
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados",
+    "Senado Federal"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "senado_id": 3777,
+   "fem": false
+  },
+  {
+   "slug": "alexandre-guimaraes",
+   "nome": "Alexandre Guimarães",
+   "nome_civil": "José Alexandre Domingues Guimarães",
+   "partido": "MDB",
+   "situacao": "Vai da Câmara para o Senado",
+   "votos": "316.786",
+   "pct": "19,16%",
+   "posicao": "2º mais votado ao Senado no Tocantins",
+   "nascimento": "19/02/1986",
+   "idade_posse": 40,
+   "naturalidade": "Araguaína (TO)",
+   "profissao": "",
+   "cargos": [
+    "Vice-prefeito de Novo Repartimento (eleito em 2016)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PR",
+    "REPUBLICANOS",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Suplente",
+     "local": "Pará"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vice-prefeito",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Novo Repartimento"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Tocantins"
+    }
+   ],
+   "camara_id": 220542,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548344/TO"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 8,
+ "faixa": [
+  1,
+  8
+ ]
+}

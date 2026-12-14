@@ -1,0 +1,399 @@
+{
+ "gerado_em": "2026-12-14 08:48 UTC",
+ "pessoas": {
+  "professora-janad-valcari": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PMB",
+      "situacao": "Concorrendo",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Palmas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "2º turno",
+      "local": "Palmas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/professora-janad-valcari.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548403/TO"
+   }
+  },
+  "jair-farias": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vice-Prefeito",
+      "partido": "PMDB",
+      "situacao": "Concorrendo",
+      "local": "Sítio Novo do Tocantins"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vice-Prefeito",
+      "partido": "PMDB",
+      "situacao": "Concorrendo",
+      "local": "Sítio Novo do Tocantins"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Sítio Novo do Tocantins"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Tocantins"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jair-farias.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548402/TO"
+   }
+  },
+  "lucas-campelo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Araguaína"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucas-campelo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548525/TO"
+   }
+  },
+  "ricardo-ayres": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Suplente",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Tocantins"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ricardo-ayres.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220543.jpg"
+   },
+   "camara": {
+    "PL": 106,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 155,
+    "viraram_lei": 3,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fabio-vaz": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Palmeirópolis"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Palmeirópolis"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Palmeirópolis"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Palmeirópolis"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabio-vaz.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548521/TO"
+   }
+  },
+  "filipe-martins": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Palmas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Suplente",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Palmas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Tocantins"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/filipe-martins.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220545.jpg"
+   }
+  },
+  "sandoval-cardoso": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "SD",
+      "situacao": "Não eleito",
+      "local": "Tocantins"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sandoval-cardoso.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548433/TO"
+   }
+  },
+  "irata-abreu": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Palmas"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/irata-abreu.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002542116/TO"
+   }
+  },
+  "eduardo-gomes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "SD",
+      "situacao": "Não eleito",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "Eleito",
+      "local": "Tocantins"
+     },
+     {
+      "ano": 2018,
+      "cargo": "1º Suplente",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "Concorrendo",
+      "local": "Tocantins"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/eduardo-gomes.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador3777.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 3,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   },
+   "senado": {
+    "PL": 32,
+    "PLP": 5,
+    "PEC": 5,
+    "total_autor_ou_coautor": 161,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "alexandre-guimaraes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Suplente",
+      "local": "Pará"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vice-prefeito",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Novo Repartimento"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Tocantins"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/alexandre-guimaraes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/270002548344/TO"
+   },
+   "camara": {
+    "PL": 39,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 84,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  }
+ }
+}
