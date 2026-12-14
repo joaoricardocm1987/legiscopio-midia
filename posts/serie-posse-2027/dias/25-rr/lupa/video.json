@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Roraima",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Roraima: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_01.png"
+   }
+  },
+  {
+   "fala": "Marcos Jorge, do Republicanos, teve 22.027 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2022). Antes do Republicanos, passou por PRONA e PTN. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_02.png"
+   }
+  },
+  {
+   "fala": "Ítalo Otávio, do Republicanos, teve 20.184 votos e vai estrear na Câmara. Na trajetória: Vereador de Boa Vista (eleito em 2016); Vereador de Boa Vista (eleito em 2020); Vereador de Boa Vista (eleito em 2024). Antes do Republicanos, passou por PR. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_03.png"
+   }
+  },
+  {
+   "fala": "Rodrigo Mesquita, do Podemos, teve 19.962 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_04.png"
+   }
+  },
+  {
+   "fala": "Daniel Trindade, do PL, teve 16.673 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público estadual. Antes do PL, passou por PSB, PPL e PTB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_05.png"
+   }
+  },
+  {
+   "fala": "Duda Ramos, do Podemos, foi reeleito com 16.111 votos. Antes do Podemos, passou por PR, PSDB e MDB. No último mandato, apresentou 1127 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_06.png"
+   }
+  },
+  {
+   "fala": "Zé Haroldo Cathedral, do União Brasil, foi reeleito com 15.796 votos. Antes do União Brasil, passou por PSD. No último mandato, apresentou 22 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_07.png"
+   }
+  },
+  {
+   "fala": "Joner Chagas, do Republicanos, teve 15.713 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vice-prefeito de Bonfim (eleito em 2012); Prefeito de Bonfim (eleito em 2016); Prefeito de Bonfim (eleito em 2020). Antes do Republicanos, passou por PSDC e PRTB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_08.png"
+   }
+  },
+  {
+   "fala": "Defensor Stélio Dener, do União Brasil, foi reeleito com 14.972 votos. Profissão declarada à Justiça Eleitoral: servidor público estadual. Antes do União Brasil, passou por Republicanos. No último mandato, apresentou 77 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Nicoletti, do PL, deixa a Câmara: foi eleito senador com 138.269 votos. Profissão declarada à Justiça Eleitoral: membro das forças armadas. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PSL e União Brasil. No último mandato, apresentou 49 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_10.png"
+   }
+  },
+  {
+   "fala": "Teresa Surita, do MDB, foi eleita senadora com 117.270 votos. Profissão declarada à Justiça Eleitoral: publicitária. Na trajetória: Prefeita de Boa Vista (eleita em 2004); Deputada federal (2011–2015); Prefeita de Boa Vista (eleita em 2012); Prefeita de Boa Vista (eleita em 2016). Antes do MDB, passou por PPS. No último mandato, apresentou 4 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/25-rr/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Roraima que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

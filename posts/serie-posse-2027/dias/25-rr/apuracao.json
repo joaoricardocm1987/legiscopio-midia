@@ -1,0 +1,389 @@
+{
+ "gerado_em": "2026-12-14 03:56 UTC",
+ "pessoas": {
+  "marcos-jorge": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PRONA",
+      "situacao": "Média",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PTN",
+      "situacao": "Não eleito",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Suplente",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Roraima"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcos-jorge.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002549300/RR"
+   }
+  },
+  "italo-otavio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Boa Vista"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/italo-otavio.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002549297/RR"
+   }
+  },
+  "rodrigo-mesquita": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/rodrigo-mesquita.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002538184/RR"
+   }
+  },
+  "daniel-trindade": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSB",
+      "situacao": "Suplente",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PPL",
+      "situacao": "Suplente",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Cantá"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Cantá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/daniel-trindade.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002534800/RR"
+   }
+  },
+  "duda-ramos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Suplente",
+      "local": "Amazonas"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Suplente",
+      "local": "Manaus"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Roraima"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/duda-ramos.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220540.jpg"
+   },
+   "camara": {
+    "PL": 1112,
+    "PLP": 15,
+    "PEC": 0,
+    "total_autor_ou_coautor": 1194,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ze-haroldo-cathedral": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PSD",
+      "situacao": "Não eleito",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Roraima"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ze-haroldo-cathedral.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220536.jpg"
+   },
+   "camara": {
+    "PL": 22,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 50,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "joner-chagas": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vice-prefeito",
+      "partido": "PSDC",
+      "situacao": "Eleito",
+      "local": "Bonfim"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PRTB",
+      "situacao": "Eleito",
+      "local": "Bonfim"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito",
+      "local": "Bonfim"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joner-chagas.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002549303/RR"
+   }
+  },
+  "defensor-stelio-dener": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Roraima"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/defensor-stelio-dener.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220539.jpg"
+   },
+   "camara": {
+    "PL": 72,
+    "PLP": 5,
+    "PEC": 0,
+    "total_autor_ou_coautor": 101,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "nicoletti": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por média",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "UNIÃO",
+      "situacao": "Concorrendo",
+      "local": "Boa Vista"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/nicoletti.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002534804/RR"
+   },
+   "camara": {
+    "PL": 42,
+    "PLP": 7,
+    "PEC": 0,
+    "total_autor_ou_coautor": 99,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "teresa-surita": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Eleito",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Senador",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Roraima"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Boa Vista"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Roraima"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/teresa-surita.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002553006/RR"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 7,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   }
+  }
+ }
+}

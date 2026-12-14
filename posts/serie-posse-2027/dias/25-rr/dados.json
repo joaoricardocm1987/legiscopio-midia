@@ -1,0 +1,626 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "RR",
+ "estado": "Roraima",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "por Roraima",
+ "estado_art": "de Roraima",
+ "deputados": [
+  {
+   "slug": "marcos-jorge",
+   "nome": "Marcos Jorge",
+   "nome_civil": "Marcos Jorge de Lima",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "22.027",
+   "pct": "6,91%",
+   "posicao": "1º mais votado de Roraima",
+   "nascimento": "31/03/1979",
+   "idade_posse": 47,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PRONA",
+    "PTN",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PRONA",
+     "situacao": "Média",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PTN",
+     "situacao": "Não eleito",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Suplente",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Roraima"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002549300/RR"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "italo-otavio",
+   "nome": "Ítalo Otávio",
+   "nome_civil": "Italo Otavio Teixeira Pinto",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "20.184",
+   "pct": "6,33%",
+   "posicao": "2º mais votado de Roraima",
+   "nascimento": "13/07/1986",
+   "idade_posse": 40,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Boa Vista (eleito em 2016)",
+    "Vereador de Boa Vista (eleito em 2020)",
+    "Vereador de Boa Vista (eleito em 2024)"
+   ],
+   "partidos": [
+    "PR",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Boa Vista"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002549297/RR"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "rodrigo-mesquita",
+   "nome": "Rodrigo Mesquita",
+   "nome_civil": "Rodrigo Fernandes Mesquita",
+   "partido": "PODE",
+   "situacao": "Novato na Câmara",
+   "votos": "19.962",
+   "pct": "6,26%",
+   "posicao": "3º mais votado de Roraima",
+   "nascimento": "13/05/1995",
+   "idade_posse": 31,
+   "naturalidade": "Boa Vista (RR)",
+   "profissao": "Empresário",
+   "cargos": [],
+   "partidos": [
+    "PODE"
+   ],
+   "eleicoes_tse": [],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002538184/RR"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "daniel-trindade",
+   "nome": "Daniel Trindade",
+   "nome_civil": "Daniel Pedreiro da Trindade",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "16.673",
+   "pct": "5,23%",
+   "posicao": "4º mais votado de Roraima",
+   "nascimento": "25/12/1983",
+   "idade_posse": 43,
+   "naturalidade": "Monte Alegre (PA)",
+   "profissao": "Servidor público estadual",
+   "cargos": [],
+   "partidos": [
+    "PSB",
+    "PPL",
+    "PTB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSB",
+     "situacao": "Suplente",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PPL",
+     "situacao": "Suplente",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Não eleito",
+     "local": "Cantá"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Cantá"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002534800/RR"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "duda-ramos",
+   "nome": "Duda Ramos",
+   "nome_civil": "Duda Brito Ramos",
+   "partido": "PODE",
+   "situacao": "Reeleito",
+   "votos": "16.111",
+   "pct": "5,05%",
+   "posicao": "5º mais votado de Roraima",
+   "nascimento": "19/05/1974",
+   "idade_posse": 52,
+   "naturalidade": "Benjamin Constant (AM)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PR",
+    "PSDB",
+    "MDB",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Suplente",
+     "local": "Amazonas"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Manaus"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Roraima"
+    }
+   ],
+   "camara_id": 220540,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220540
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "ze-haroldo-cathedral",
+   "nome": "Zé Haroldo Cathedral",
+   "nome_civil": "Jose Haroldo Figueiredo Campos",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "15.796",
+   "pct": "4,95%",
+   "posicao": "6º mais votado de Roraima",
+   "nascimento": "22/03/1982",
+   "idade_posse": 44,
+   "naturalidade": "Cuiabá (MT)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSD",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Roraima"
+    }
+   ],
+   "camara_id": 220536,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220536
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "joner-chagas",
+   "nome": "Joner Chagas",
+   "nome_civil": "Joner Chagas",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "15.713",
+   "pct": "4,93%",
+   "posicao": "7º mais votado de Roraima",
+   "nascimento": "28/02/1974",
+   "idade_posse": 52,
+   "naturalidade": "Santa Rosa (RS)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Vice-prefeito de Bonfim (eleito em 2012)",
+    "Prefeito de Bonfim (eleito em 2016)",
+    "Prefeito de Bonfim (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSDC",
+    "PRTB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vice-prefeito",
+     "partido": "PSDC",
+     "situacao": "Eleito",
+     "local": "Bonfim"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PRTB",
+     "situacao": "Eleito",
+     "local": "Bonfim"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito",
+     "local": "Bonfim"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002549303/RR"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "defensor-stelio-dener",
+   "nome": "Defensor Stélio Dener",
+   "nome_civil": "Stélio Dener de Souza Cruz",
+   "partido": "UNIÃO",
+   "situacao": "Reeleito",
+   "votos": "14.972",
+   "pct": "4,70%",
+   "posicao": "8º mais votado de Roraima",
+   "nascimento": "16/11/1972",
+   "idade_posse": 54,
+   "naturalidade": "Boa Vista (RR)",
+   "profissao": "Servidor público estadual",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "REPUBLICANOS",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "Roraima"
+    }
+   ],
+   "camara_id": 220539,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220539
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "nicoletti",
+   "nome": "Nicoletti",
+   "nome_civil": "Antonio Carlos Nicoletti",
+   "partido": "PL",
+   "situacao": "Vai da Câmara para o Senado",
+   "votos": "138.269",
+   "pct": "22,68%",
+   "posicao": "1º mais votado ao Senado em Roraima",
+   "nascimento": "21/07/1981",
+   "idade_posse": 45,
+   "naturalidade": "Ijuí (RS)",
+   "profissao": "Membro das forças armadas",
+   "cargos": [
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "UNIÃO",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por média",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSL",
+     "situacao": "Não eleito",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "UNIÃO",
+     "situacao": "Concorrendo",
+     "local": "Boa Vista"
+    }
+   ],
+   "camara_id": 204479,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002534804/RR"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "teresa-surita",
+   "nome": "Teresa Surita",
+   "nome_civil": "Maria Teresa Saenz Surita Guimarães",
+   "partido": "MDB",
+   "situacao": "Volta ao Congresso",
+   "votos": "117.270",
+   "pct": "19,24%",
+   "posicao": "2ª mais votada ao Senado em Roraima",
+   "nascimento": "14/08/1956",
+   "idade_posse": 70,
+   "naturalidade": "São Manuel (SP)",
+   "profissao": "Publicitária",
+   "cargos": [
+    "Prefeita de Boa Vista (eleita em 2004)",
+    "Deputada federal (2011–2015)",
+    "Prefeita de Boa Vista (eleita em 2012)",
+    "Prefeita de Boa Vista (eleita em 2016)"
+   ],
+   "partidos": [
+    "PPS",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Eleito",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Senador",
+     "partido": "PPS",
+     "situacao": "Não eleito",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Roraima"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Boa Vista"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Governador",
+     "partido": "MDB",
+     "situacao": "Não eleito",
+     "local": "Roraima"
+    }
+   ],
+   "camara_id": 160608,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/230002553006/RR"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 8,
+ "faixa": [
+  1,
+  8
+ ]
+}
