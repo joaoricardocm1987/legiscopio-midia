@@ -1,0 +1,287 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Rio Grande do Sul",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Rio Grande do Sul: 31 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_01.png"
+   }
+  },
+  {
+   "fala": "Maurício Marcon, do PL, foi reeleito com 379.834 votos. Na trajetória: Vereador de Caxias do Sul (eleito em 2020). Antes do PL, passou por PSDB, Novo e Podemos. No último mandato, apresentou 36 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_02.png"
+   }
+  },
+  {
+   "fala": "Fernanda Melchionna, do PSOL, foi reeleita com 280.262 votos. Na trajetória: Vereadora de Porto Alegre (eleita em 2008); Vereadora de Porto Alegre (eleita em 2012); Vereadora de Porto Alegre (eleita em 2016); Deputada federal (2019–2027). No último mandato, apresentou 26 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_03.png"
+   }
+  },
+  {
+   "fala": "Giovani Cherini, do PL, foi reeleito com 234.171 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). Antes do PL, passou por PDT. No último mandato, apresentou 38 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_04.png"
+   }
+  },
+  {
+   "fala": "Rony Gabriel, do Podemos, teve 223.643 votos e vai estrear na Câmara. Na trajetória: Vereador de Erechim (eleito em 2024). Antes do Podemos, passou por PDT, Republicanos e PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_05.png"
+   }
+  },
+  {
+   "fala": "Alceu Moreira, do MDB, foi reeleito com 217.208 votos. Profissão declarada à Justiça Eleitoral: comerciante. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 27 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_06.png"
+   }
+  },
+  {
+   "fala": "Maria do Rosario, do PT, foi reeleita com 173.788 votos. Na trajetória: Deputada federal (2003–2027). No último mandato, apresentou 29 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_07.png"
+   }
+  },
+  {
+   "fala": "Afonso Hamm, do PP, foi reeleito com 152.762 votos. Profissão declarada à Justiça Eleitoral: agrônomo. Na trajetória: Deputado federal (2003–2027). No último mandato, apresentou 23 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_08.png"
+   }
+  },
+  {
+   "fala": "Any Ortiz, do PP, foi reeleita com 151.433 votos. Na trajetória: Vereadora de Porto Alegre (eleita em 2012); Deputada estadual (eleita em 2014); Deputada estadual (eleita em 2018). Antes do PP, passou por PSDB e Cidadania. No último mandato, apresentou 35 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_09.png"
+   }
+  },
+  {
+   "fala": "Pedro Westphalen, do PP, foi reeleito com 128.095 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). No último mandato, apresentou 21 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_10.png"
+   }
+  },
+  {
+   "fala": "Covatti Filho, do PP, foi reeleito com 123.360 votos. Na trajetória: Deputado federal (2015–2027). No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_11.png"
+   }
+  },
+  {
+   "fala": "Osmar Terra, do PL, foi reeleito com 116.647 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado federal (1999–2027). Antes do PL, passou por MDB. No último mandato, apresentou 5 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_12.png"
+   }
+  },
+  {
+   "fala": "Daiana Santos, do PC do B, foi reeleita com 114.315 votos. Profissão declarada à Justiça Eleitoral: agente de saúde e sanitarista. Na trajetória: Vereadora de Porto Alegre (eleita em 2020). No último mandato, apresentou 24 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_13.png"
+   }
+  },
+  {
+   "fala": "Bohn Gass, do PT, foi reeleito com 111.196 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 2 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_14.png"
+   }
+  },
+  {
+   "fala": "Danrlei, do PSD, foi reeleito com 105.079 votos. Profissão declarada à Justiça Eleitoral: técnico em desportos. Na trajetória: Deputado federal (2011–2027). Antes do PSD, passou por PTB. No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_15.png"
+   }
+  },
+  {
+   "fala": "Marcelo Moraes, do PL, foi reeleito com 103.292 votos. Na trajetória: Vereador de Santa Cruz do Sul (eleito em 2008); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PL, passou por PTB. No último mandato, apresentou 7 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_16.png"
+   }
+  },
+  {
+   "fala": "Denise Pessôa, do PT, foi reeleita com 100.893 votos. Na trajetória: Vereadora de Caxias do Sul (eleita em 2012); Vereadora de Caxias do Sul (eleita em 2016); Vereadora de Caxias do Sul (eleita em 2020). No último mandato, apresentou 52 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_17.png"
+   }
+  },
+  {
+   "fala": "Lucas Redecker, do PSD, foi reeleito com 99.817 votos. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PSD, passou por PSDB. No último mandato, apresentou 22 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_18.png"
+   }
+  },
+  {
+   "fala": "Marcon, do PT, foi reeleito com 99.566 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_19.png"
+   }
+  },
+  {
+   "fala": "Jessé Sangalli, do PL, teve 94.625 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público federal. Na trajetória: Vereador de Viamão (eleito em 2016); Vereador de Porto Alegre (eleito em 2020); Vereador de Porto Alegre (eleito em 2024). Antes do PL, passou por PSDB e Cidadania. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_20.png"
+   }
+  },
+  {
+   "fala": "Gustavo Victorino, do Republicanos, teve 94.428 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: redator. Na trajetória: Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_21.png"
+   }
+  },
+  {
+   "fala": "Valdeci Oliveira, do PT, volta à Câmara com 93.419 votos. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). No último mandato, apresentou 13 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_22.png"
+   }
+  },
+  {
+   "fala": "Diogo Siqueira, do PL, teve 93.067 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: odontólogo. Na trajetória: Prefeito de Santa Tereza (eleito em 2008); Prefeito de Santa Tereza (eleito em 2012); Prefeito de Bento Gonçalves (eleito em 2020); Prefeito de Bento Gonçalves (eleito em 2024). Antes do PL, passou por PSDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_23.png"
+   }
+  },
+  {
+   "fala": "Felipe Camozzato, do Novo, teve 85.167 votos e vai estrear na Câmara. Na trajetória: Vereador de Porto Alegre (eleito em 2016); Vereador de Porto Alegre (eleito em 2020); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_24.png"
+   }
+  },
+  {
+   "fala": "Pompeo de Mattos, do PDT, foi reeleito com 83.934 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (1999–2011 e 2015–2027). No último mandato, apresentou 183 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_25.png"
+   }
+  },
+  {
+   "fala": "Carlos Gomes, do Republicanos, foi reeleito com 82.245 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do Republicanos, passou por PPS. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_26.png"
+   }
+  },
+  {
+   "fala": "Juvir Costella, do MDB, teve 77.933 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: economiário. Na trajetória: Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_27.png"
+   }
+  },
+  {
+   "fala": "Bibo Nunes, do PL, foi reeleito com 74.207 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PSD, PMDB e PSL. No último mandato, apresentou 66 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_28.png"
+   }
+  },
+  {
+   "fala": "Perondi, do PL, teve 73.974 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_29.png"
+   }
+  },
+  {
+   "fala": "Busato, do União Brasil, foi reeleito com 60.127 votos. Na trajetória: Vereador de Canoas (eleito em 2004); Deputado federal (2007–2019 e 2023–2027); Prefeito de Canoas (eleito em 2016). Antes do União Brasil, passou por PTB. No último mandato, apresentou 15 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_30.png"
+   }
+  },
+  {
+   "fala": "Sergio Zambiasi, do Podemos, teve 44.929 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: outros. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_31.png"
+   }
+  },
+  {
+   "fala": "Vilmar Zanchin, do MDB, teve 40.406 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Prefeito de Marau (eleito em 2004); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_32.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Sanderson, do PL, deixa a Câmara: foi eleito senador com 3.453.316 votos. Profissão declarada à Justiça Eleitoral: servidor público civil aposentado. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PSL. No último mandato, apresentou 42 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_33.png"
+   }
+  },
+  {
+   "fala": "Marcel Van Hattem, do Novo, deixa a Câmara: foi eleito senador com 3.449.053 votos. Profissão declarada à Justiça Eleitoral: política. Na trajetória: Vereador de Dois Irmãos (eleito em 2004); Deputado estadual (eleito em 2006); Deputado federal (2019–2027). Antes do Novo, passou por PP. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/23-rs/yt_34.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Rio Grande do Sul que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
