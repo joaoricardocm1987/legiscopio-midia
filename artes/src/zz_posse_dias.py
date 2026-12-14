@@ -2,7 +2,7 @@
 # Cada dia: carrosséis, telas, capa, Short e vídeo longo com a Lupa. Commit e push a cada dia.
 # Para depois de ~5 h; se faltar dia, basta alterar a linha "rodada" deste arquivo para continuar.
 # Quando todos os 31 dias estiverem prontos, se apaga.
-# rodada: 4
+# rodada: 5
 # Só roda quando ESTE arquivo muda no push (ou disparo manual): os pushes da rotina diária não iniciam outra geração.
 # Cada dia roda em processo separado, com limite proporcional ao tamanho do dia (até 150 min).
 import json, subprocess, sys, time, traceback
