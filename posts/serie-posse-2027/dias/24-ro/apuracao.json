@@ -1,0 +1,353 @@
+{
+ "gerado_em": "2026-12-14 03:40 UTC",
+ "pessoas": {
+  "lucio-mosquini": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Rondônia"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Rondônia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lucio-mosquini.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178954.jpg"
+   },
+   "camara": {
+    "PL": 89,
+    "PLP": 7,
+    "PEC": 0,
+    "total_autor_ou_coautor": 130,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "coronel-chrisostomo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Suplente",
+      "local": "Lages"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por média",
+      "local": "Rondônia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-chrisostomo.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204378.jpg"
+   },
+   "camara": {
+    "PL": 44,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 106,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "thiago-flores": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Suplente",
+      "local": "Rondônia"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Ariquemes"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/thiago-flores.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220597.jpg"
+   },
+   "camara": {
+    "PL": 31,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 71,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "joliane-furia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Não eleito",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joliane-furia.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002540003/RO"
+   }
+  },
+  "sofia-andrade": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Suplente",
+      "local": "Rondônia"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Porto Velho"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sofia-andrade.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002536886/RO"
+   }
+  },
+  "cristiane-lopes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Porto Velho"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Rondônia"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Não eleito",
+      "local": "Porto Velho"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por média",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/cristiane-lopes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220608.jpg"
+   },
+   "camara": {
+    "PL": 13,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 62,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "mauricio-carvalho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Porto Velho"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Vice-governador",
+      "partido": "PSDB",
+      "situacao": "2º turno",
+      "local": "Rondônia"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Porto Velho"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por média",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mauricio-carvalho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220609.jpg"
+   },
+   "camara": {
+    "PL": 30,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 63,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "jaime-gazola": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Porto Velho"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Suplente",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jaime-gazola.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002536041/RO"
+   }
+  },
+  "fernando-maximo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Rondônia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fernando-maximo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002539996/RO"
+   },
+   "camara": {
+    "PL": 74,
+    "PLP": 8,
+    "PEC": 0,
+    "total_autor_ou_coautor": 150,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "bruno-scheid": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/bruno-scheid.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/220002539995/RO"
+   }
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Rondônia",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Rondônia: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_01.png"
+   }
+  },
+  {
+   "fala": "Lucio Mosquini, do PL, foi reeleito com 158.421 votos. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Deputado federal (2015–2027). Antes do PL, passou por MDB. No último mandato, apresentou 96 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_02.png"
+   }
+  },
+  {
+   "fala": "Coronel Chrisóstomo, do PL, foi reeleito com 51.487 votos. Profissão declarada à Justiça Eleitoral: membro das forças armadas. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PMDB e PSL. No último mandato, apresentou 45 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_03.png"
+   }
+  },
+  {
+   "fala": "Thiago Flores, do União Brasil, foi reeleito com 43.143 votos. Profissão declarada à Justiça Eleitoral: policial civil. Na trajetória: Prefeito de Ariquemes (eleito em 2016). Antes do União Brasil, passou por MDB. No último mandato, apresentou 32 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_04.png"
+   }
+  },
+  {
+   "fala": "Joliane Furia, do PSD, teve 42.528 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: enfermeira. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_05.png"
+   }
+  },
+  {
+   "fala": "Sofia Andrade, do PL, teve 37.984 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: dona. Na trajetória: Vereadora de Porto Velho (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_06.png"
+   }
+  },
+  {
+   "fala": "Cristiane Lopes, do Podemos, foi reeleita com 37.005 votos. Na trajetória: Vereadora de Porto Velho (eleita em 2016). Antes do Podemos, passou por PP e União Brasil. No último mandato, apresentou 13 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_07.png"
+   }
+  },
+  {
+   "fala": "Maurício Carvalho, do União Brasil, foi reeleito com 36.242 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vereador de Porto Velho (eleito em 2016); Vice-prefeito de Porto Velho (eleito em 2020). Antes do União Brasil, passou por PSDB. No último mandato, apresentou 30 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_08.png"
+   }
+  },
+  {
+   "fala": "Dr. Jaime Gazola, do Podemos, teve 35.398 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Vereador de Porto Velho (eleito em 2008). Antes do Podemos, passou por PV. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Dr. Fernando Máximo, do PL, deixa a Câmara: foi eleito senador com 570.799 votos. Profissão declarada à Justiça Eleitoral: médico. Antes do PL, passou por União Brasil. No último mandato, apresentou 82 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_10.png"
+   }
+  },
+  {
+   "fala": "Bruno Scheid, do PL, foi eleito senador com 474.226 votos. Profissão declarada à Justiça Eleitoral: administrador. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/24-ro/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Rondônia que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
