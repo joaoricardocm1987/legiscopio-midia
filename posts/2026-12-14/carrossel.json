@@ -1,0 +1,14 @@
+{
+ "slides": [
+  {"tipo": "capa", "imagem": {"commons": "File:Congresso Nacional.jpg"}, "rotulo": "Pauta da Câmara", "titulo": "Maioridade penal aos 16: o que muda?", "destaque": "PEC 32/2015", "subtitulo": "Aprovada na comissão especial, pode ir ao Plenário da Câmara."},
+  {"tipo": "numero", "imagem": {"busca": "Brazil Chamber of Deputies building Brasilia"}, "valor": "22 a 7", "rotulo": "Placar da comissão especial da Câmara que aprovou a PEC em 8 de dezembro de 2026.", "fonte": "Fonte: Câmara dos Deputados"},
+  {"tipo": "texto", "imagem": {"busca": "courthouse justice gavel"}, "titulo": "O que diz o texto", "itens": ["Hoje, menores de 18 seguem o ECA: medida socioeducativa e internação de até 3 anos.", "A PEC reduz para 16 anos a idade para responder por qualquer crime.", "A pena seria cumprida em local separado dos adultos, com tratamento menos gravoso.", "O Congresso teria 180 dias para aprovar a lei com as regras. Não vale para fatos passados."], "nota": "Fonte: Câmara dos Deputados e Folha de Pernambuco"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se aprovar", "sim": ["Jovens de 16 e 17 anos respondem na Justiça criminal", "Pena cumprida em local separado dos adultos", "Fundos de segurança recebem parte da arrecadação de apostas"], "nao_rotulo": "Se não aprovar", "nao": ["Segue o ECA, com medidas socioeducativas", "Internação de no máximo 3 anos", "A Constituição mantém a idade penal em 18 anos"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Rodolfo Laterza", "cargo": "Presidente da Adepol (delegados de polícia)", "texto": "Critica a regra que trata todo menor de 18 como incapaz de responder por crimes: \"uma presunção legal absoluta\".", "onde": "Agência Câmara, 17/11/2026"},
+   {"lado": "Quem critica", "quem": "Rafael Oliveira", "cargo": "Rede Justiça Criminal", "texto": "Diz que não há prova de que a mudança reduza o crime e que a cadeia aproxima adolescentes do crime organizado.", "onde": "Correio Braziliense, 11/12/2026"},
+   {"lado": "Ponto de atenção", "quem": "Igor Novaes Lins", "cargo": "Pesquisador do Cebrap", "texto": "Estudo dele projeta cerca de 36 mil pessoas a mais nas prisões no pico, em 2037.", "onde": "Correio Braziliense, 11/12/2026"}
+  ]},
+  {"tipo": "final", "pergunta": "Você sabia que hoje a internação vai até 3 anos? Comenta SIM ou NÃO.", "fonte": "Fontes: Câmara dos Deputados, Folha de Pernambuco, Correio Braziliense, Agência Câmara, O Tempo e Gazeta do Povo"}
+ ]
+}

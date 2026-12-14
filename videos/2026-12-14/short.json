@@ -1,0 +1,18 @@
+{
+ "selo": "MAIORIDADE PENAL",
+ "cenas": [
+  {"fala": "Sabe quando o jornal fala em reduzir a maioridade penal? Uma proposta sobre isso avançou na Câmara e pode ir ao Plenário nesta semana.", "visual": {"tipo": "capa", "titulo": "Maioridade penal aos 16?", "subtitulo": "PEC 32/2015, na Câmara"}},
+  {"fala": "Na terça passada, uma comissão aprovou o texto por vinte e dois a sete. Ele baixa de dezoito para dezesseis anos a idade penal, para qualquer crime.", "visual": {"tipo": "numero", "titulo": "Na comissão", "valor": "22 a 7", "rotulo": "Comissão especial aprovou em 08/12/2026"}},
+  {"fala": "O que está em jogo: se aprovar, jovens de dezesseis e dezessete anos respondem na Justiça criminal. Se não, segue o Estatuto da Criança e do Adolescente, com internação de até três anos.", "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se aprovar: 16 e 17 anos respondem por crime", "Se não aprovar: segue o ECA, até 3 anos"]}},
+  {"fala": "Hoje, menores de dezoito cumprem medida socioeducativa. Com a PEC, a pena seria cumprida longe dos adultos, e uma lei teria de sair em cento e oitenta dias.", "visual": {"tipo": "comparacao", "titulo": "Hoje x com a PEC", "antes": {"valor": "ECA", "rotulo": "Medida socioeducativa, até 3 anos"}, "depois": {"valor": "Pena", "rotulo": "Em local separado dos adultos"}}},
+  {"fala": "Mas uma PEC muda a Constituição. Então precisa de trezentos e oito votos na Câmara, em dois turnos, e quarenta e nove no Senado. Nesta terça, o presidente da Câmara decide se pauta.", "visual": {"tipo": "etapas", "titulo": "Os próximos passos", "itens": ["Câmara: 308 votos", "Senado: 49 votos", "Promulgação"], "atual": 0}},
+  {"fala": "Quem defende, como os delegados, critica a presunção de que todo menor de dezoito não entende o crime. Quem critica, como a Rede Justiça Criminal, diz que a cadeia aproxima jovens das facções.", "visual": {"tipo": "comparacao", "titulo": "Os dois lados", "antes": {"valor": "A favor", "rotulo": "Delegados: critica a regra dos 18"}, "depois": {"valor": "Contra", "rotulo": "Rede Justiça Criminal: facções"}}},
+  {"fala": "Ponto de atenção: pesquisa de um cientista do Cebrap projeta cerca de trinta e seis mil presos a mais no pico, em dois mil e trinta e sete.", "visual": {"tipo": "numero", "titulo": "Ponto de atenção", "valor": "+36 mil", "rotulo": "presos no pico, em 2037, segundo estudo do Cebrap"}},
+  {"fala": "Você sabia que hoje a internação vai até três anos? Comenta SIM ou NÃO. E pra acompanhar, baixe o Legiscópio. O link está na legenda.", "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "SIM ou NÃO? Acompanhe: www.legiscopio.com.br/baixar"}}
+ ],
+ "youtube": {
+  "titulo": "Maioridade penal aos 16: o que muda se a PEC passar #Shorts",
+  "descricao": "Maioridade penal aos 16: a PEC pode ir ao Plenário da Câmara nesta semana.\nA PEC 32/2015, aprovada na comissão especial por 22 a 7 em 08/12/2026, reduz de 18 para 16 anos a idade para responder por qualquer crime, com pena em local separado dos adultos.\nComenta aqui embaixo: você sabia que hoje a internação vai até 3 anos? SIM ou NÃO\nO que está em jogo: se aprovar, jovens de 16 e 17 anos passam a responder na Justiça criminal; se não, segue o ECA, com internação de no máximo 3 anos.\nMais explicações no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1228863\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #SegurançaPública",
+  "tags": ["shorts", "maioridade penal", "redução da maioridade penal", "PEC 32/2015", "maioridade penal 16 anos", "Câmara dos Deputados"]
+ }
+}
