@@ -1,0 +1,224 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "São Paulo",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de São Paulo, parte 3 de 3: os deputados federais do 49º ao 70º mais votados, e os dois senadores eleitos.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_01.png"
+   }
+  },
+  {
+   "fala": "Enrico Misasi, do MDB, volta à Câmara com 106.225 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2019–2023). Antes do MDB, passou por PV. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_02.png"
+   }
+  },
+  {
+   "fala": "Coronel Telhada, do PP, exerceu o mandato atual como suplente e agora foi eleito com 104.513 votos. Profissão declarada à Justiça Eleitoral: policial militar. Na trajetória: Vereador de São Paulo (eleito em 2012); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do PP, passou por PSDB. No último mandato, apresentou 18 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_03.png"
+   }
+  },
+  {
+   "fala": "Paulo Freire, do PL, foi reeleito com 99.388 votos. Na trajetória: Deputado federal (2011–2027). Antes do PL, passou por PFL. No último mandato, apresentou 5 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_04.png"
+   }
+  },
+  {
+   "fala": "Marcos Neves, do PSD, teve 98.359 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: administrador. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Prefeito de Carapicuíba (eleito em 2016); Prefeito de Carapicuíba (eleito em 2020). Antes do PSD, passou por PSB, PV e PSDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_05.png"
+   }
+  },
+  {
+   "fala": "Jonas Donizette, do PSB, foi reeleito com 97.335 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2015 e 2023–2027); Prefeito de Campinas (eleito em 2016). No último mandato, apresentou 501 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_06.png"
+   }
+  },
+  {
+   "fala": "Miguel Lombardi, do PL, foi reeleito com 96.333 votos. Na trajetória: Vereador de Limeira (eleito em 2004); Vereador de Limeira (eleito em 2008); Vereador de Limeira (eleito em 2012); Deputado federal (2015–2027). No último mandato, apresentou 10 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_07.png"
+   }
+  },
+  {
+   "fala": "Saulo Pedroso, do PSD, teve 95.096 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vereador de Atibaia (eleito em 2008); Prefeito de Atibaia (eleito em 2012); Prefeito de Atibaia (eleito em 2016). Antes do PSD, passou por PP, PSD e PSB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_08.png"
+   }
+  },
+  {
+   "fala": "Altair Moraes, do Republicanos, teve 94.770 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_09.png"
+   }
+  },
+  {
+   "fala": "Jefferson Campos, do PL, foi reeleito com 92.286 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2003–2027). Antes do PL, passou por PSB, PSD e PSB. No último mandato, apresentou 10 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_10.png"
+   }
+  },
+  {
+   "fala": "Carlos Sampaio, do PSD, foi reeleito com 91.902 votos. Na trajetória: Deputado federal (2003–2027). Antes do PSD, passou por PSDB. No último mandato, apresentou 19 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_11.png"
+   }
+  },
+  {
+   "fala": "Maria Rosas, do Republicanos, foi reeleita com 91.690 votos. Na trajetória: Deputada federal (2019–2027). No último mandato, apresentou 37 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_12.png"
+   }
+  },
+  {
+   "fala": "Mario Frias, do PL, foi reeleito com 91.403 votos. Profissão declarada à Justiça Eleitoral: diretor de espetáculos públicos. No último mandato, apresentou 15 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_13.png"
+   }
+  },
+  {
+   "fala": "Delegado Paulo Bilynskyj, do PL, foi reeleito com 90.363 votos. No último mandato, apresentou 37 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_14.png"
+   }
+  },
+  {
+   "fala": "Carlos Bezerra Jr., do PSD, teve 89.414 votos e vai estrear na Câmara. Na trajetória: Vereador de São Paulo (eleito em 2008); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Vereador de São Paulo (eleito em 2020). Antes do PSD, passou por PSDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_15.png"
+   }
+  },
+  {
+   "fala": "Sirlange Manga, do União Brasil, teve 87.820 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresária. Na trajetória: 2º suplente (eleita em 2022). Antes do União Brasil, passou por PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_16.png"
+   }
+  },
+  {
+   "fala": "Milton Leite Filho, do União Brasil, teve 71.631 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do União Brasil, passou por PFL e DEM. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_17.png"
+   }
+  },
+  {
+   "fala": "Adriana Ventura, do Novo, foi reeleita com 69.083 votos. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Deputada federal (2019–2027). No último mandato, apresentou 0 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_18.png"
+   }
+  },
+  {
+   "fala": "Eduardo Cury, do PL, volta à Câmara com 66.860 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Prefeito de São José dos Campos (eleito em 2004); Prefeito de São José dos Campos (eleito em 2008); Deputado federal (2015–2023). Antes do PL, passou por PSDB. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_19.png"
+   }
+  },
+  {
+   "fala": "Wesley Cezar Lelinho, do PL, teve 66.673 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Antes do PL, passou por PSDB e PDT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_20.png"
+   }
+  },
+  {
+   "fala": "Gil Diniz, do PL, teve 63.398 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PL, passou por PSL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_21.png"
+   }
+  },
+  {
+   "fala": "Edinho Araujo, do PRD, volta à Câmara com 54.443 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (1999–2003 e 2011–2019); Prefeito de São José do Rio Preto (eleito em 2004); Prefeito de São José do Rio Preto (eleito em 2016); Prefeito de São José do Rio Preto (eleito em 2020). Antes do PRD, passou por PPS e MDB. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_22.png"
+   }
+  },
+  {
+   "fala": "Sônia Guajajara, do PSOL, foi reeleita com 54.207 votos. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_23.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Guilherme Derrite, do PP, deixa a Câmara: foi eleito senador com 13.273.880 votos. Na trajetória: Deputado federal (2019–2027). Antes do PP, passou por PP e PL. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_24.png"
+   }
+  },
+  {
+   "fala": "André do Prado, do PL, foi eleito senador com 12.703.089 votos. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/29-sp-3/yt_25.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de São Paulo que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

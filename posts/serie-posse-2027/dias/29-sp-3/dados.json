@@ -1,0 +1,1746 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "SP",
+ "estado": "São Paulo",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "por São Paulo",
+ "estado_art": "de São Paulo",
+ "deputados": [
+  {
+   "slug": "enrico-misasi",
+   "nome": "Enrico Misasi",
+   "nome_civil": "Enrico Van Blarcum de Graaff Misasi",
+   "partido": "MDB",
+   "situacao": "Volta à Câmara",
+   "votos": "106.225",
+   "pct": "0,45%",
+   "posicao": "49º mais votado de São Paulo",
+   "nascimento": "06/08/1994",
+   "idade_posse": 32,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Advogado",
+   "cargos": [
+    "Deputado federal (2019–2023)"
+   ],
+   "partidos": [
+    "PV",
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Suplente",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 204537,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 204537
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "coronel-telhada",
+   "nome": "Coronel Telhada",
+   "nome_civil": "Paulo Adriano Lopes Lucinda Telhada",
+   "partido": "PP",
+   "situacao": "Era suplente; agora eleito",
+   "votos": "104.513",
+   "pct": "0,44%",
+   "posicao": "50º mais votado de São Paulo",
+   "nascimento": "10/10/1961",
+   "idade_posse": 65,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Policial militar",
+   "cargos": [
+    "Vereador de São Paulo (eleito em 2012)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 222142,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 222142
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "paulo-freire",
+   "nome": "Paulo Freire",
+   "nome_civil": "Paulo Roberto Freire da Costa",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "99.388",
+   "pct": "0,42%",
+   "posicao": "51º mais votado de São Paulo",
+   "nascimento": "14/02/1955",
+   "idade_posse": 71,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PFL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PFL",
+     "situacao": "Concorrendo",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 160558,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160558
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "marcos-neves",
+   "nome": "Marcos Neves",
+   "nome_civil": "Marco Aurelio dos Santos Neves",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "98.359",
+   "pct": "0,41%",
+   "posicao": "52º mais votado de São Paulo",
+   "nascimento": "17/02/1975",
+   "idade_posse": 51,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Administrador",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Prefeito de Carapicuíba (eleito em 2016)",
+    "Prefeito de Carapicuíba (eleito em 2020)"
+   ],
+   "partidos": [
+    "PMDB",
+    "PSC",
+    "PSB",
+    "PV",
+    "PSDB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "Carapicuíba"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PMDB",
+     "situacao": "Média",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Não eleito",
+     "local": "Carapicuíba"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSC",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Carapicuíba"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PV",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PV",
+     "situacao": "Eleito",
+     "local": "Carapicuíba"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "Carapicuíba"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541102/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "jonas-donizette",
+   "nome": "Jonas Donizette",
+   "nome_civil": "Jonas Donizette Ferreira",
+   "partido": "PSB",
+   "situacao": "Reeleito",
+   "votos": "97.335",
+   "pct": "0,41%",
+   "posicao": "53º mais votado de São Paulo",
+   "nascimento": "25/06/1965",
+   "idade_posse": 61,
+   "naturalidade": "Monte Belo (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (2011–2015 e 2023–2027)",
+    "Prefeito de Campinas (eleito em 2016)"
+   ],
+   "partidos": [
+    "PSB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Campinas"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Não eleito",
+     "local": "Campinas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "2º turno",
+     "local": "Campinas"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Campinas"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 160548,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160548
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "miguel-lombardi",
+   "nome": "Miguel Lombardi",
+   "nome_civil": "Miguel Lombardi",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "96.333",
+   "pct": "0,41%",
+   "posicao": "54º mais votado de São Paulo",
+   "nascimento": "29/01/1964",
+   "idade_posse": 63,
+   "naturalidade": "Limeira (SP)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Limeira (eleito em 2004)",
+    "Vereador de Limeira (eleito em 2008)",
+    "Vereador de Limeira (eleito em 2012)",
+    "Deputado federal (2015–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Limeira"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "Limeira"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "Limeira"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PR",
+     "situacao": "Eleito por média",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 178985,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178985
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "saulo-pedroso",
+   "nome": "Saulo Pedroso",
+   "nome_civil": "Saulo Pedroso de Souza",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "95.096",
+   "pct": "0,40%",
+   "posicao": "55º mais votado de São Paulo",
+   "nascimento": "21/01/1983",
+   "idade_posse": 44,
+   "naturalidade": "Bragança Paulista (SP)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Vereador de Atibaia (eleito em 2008)",
+    "Prefeito de Atibaia (eleito em 2012)",
+    "Prefeito de Atibaia (eleito em 2016)"
+   ],
+   "partidos": [
+    "PP",
+    "PSD",
+    "PSB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Atibaia"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Média",
+     "local": "Atibaia"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Eleito",
+     "local": "Atibaia"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "Atibaia"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Suplente",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PSD",
+     "situacao": "Não eleito",
+     "local": "Atibaia"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541149/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "altair-moraes",
+   "nome": "Altair Moraes",
+   "nome_civil": "Altair Moraes de Oliveira",
+   "partido": "REPUBLICANOS",
+   "situacao": "Novato na Câmara",
+   "votos": "94.770",
+   "pct": "0,40%",
+   "posicao": "56º mais votado de São Paulo",
+   "nascimento": "25/09/1969",
+   "idade_posse": 57,
+   "naturalidade": "Recife (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PRB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002537973/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "jefferson-campos",
+   "nome": "Jefferson Campos",
+   "nome_civil": "Jefferson Alves de Campos",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "92.286",
+   "pct": "0,39%",
+   "posicao": "57º mais votado de São Paulo",
+   "nascimento": "26/10/1964",
+   "idade_posse": 62,
+   "naturalidade": "Ourinhos (SP)",
+   "profissao": "Advogado",
+   "cargos": [
+    "Deputado federal (2003–2027)"
+   ],
+   "partidos": [
+    "PTB",
+    "PSB",
+    "PSD",
+    "PSB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PTB",
+     "situacao": "Média",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 74273,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74273
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "carlos-sampaio",
+   "nome": "Carlos Sampaio",
+   "nome_civil": "Carlos Henrique Focesi Sampaio",
+   "partido": "PSD",
+   "situacao": "Reeleito",
+   "votos": "91.902",
+   "pct": "0,39%",
+   "posicao": "58º mais votado de São Paulo",
+   "nascimento": "31/03/1963",
+   "idade_posse": 63,
+   "naturalidade": "Campinas (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2003–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Campinas"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Campinas"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 74262,
+   "anos_camara": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 74262
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "maria-rosas",
+   "nome": "Maria Rosas",
+   "nome_civil": "Maria do Parto Mendes Rosas",
+   "partido": "REPUBLICANOS",
+   "situacao": "Reeleita",
+   "votos": "91.690",
+   "pct": "0,39%",
+   "posicao": "59ª mais votada de São Paulo",
+   "nascimento": "01/10/1965",
+   "idade_posse": 61,
+   "naturalidade": "Angra dos Reis (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (2019–2027)"
+   ],
+   "partidos": [
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PRB",
+     "situacao": "Eleito por média",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por média",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 204540,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204540
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "mario-frias",
+   "nome": "Mario Frias",
+   "nome_civil": "Mario Luis Frias",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "91.403",
+   "pct": "0,39%",
+   "posicao": "60º mais votado de São Paulo",
+   "nascimento": "09/10/1971",
+   "idade_posse": 55,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "Diretor de espetáculos públicos",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 220655,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220655
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "delegado-paulo-bilynskyj",
+   "nome": "Delegado Paulo Bilynskyj",
+   "nome_civil": "Paulo Francisco Muniz Bilynskyj",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "90.363",
+   "pct": "0,38%",
+   "posicao": "61º mais votado de São Paulo",
+   "nascimento": "10/03/1987",
+   "idade_posse": 39,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 220654,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220654
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "carlos-bezerra-jr",
+   "nome": "Carlos Bezerra Jr.",
+   "nome_civil": "Carlos Alberto de Quadros Bezerra Junior",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "89.414",
+   "pct": "0,38%",
+   "posicao": "62º mais votado de São Paulo",
+   "nascimento": "13/04/1968",
+   "idade_posse": 58,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de São Paulo (eleito em 2008)",
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Vereador de São Paulo (eleito em 2020)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2006,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Média",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PSD",
+     "situacao": "Suplente",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541112/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "sirlange-manga",
+   "nome": "Sirlange Manga",
+   "nome_civil": "Sirlange Rodrigues Frate Maganhato",
+   "partido": "UNIÃO",
+   "situacao": "Novata na Câmara",
+   "votos": "87.820",
+   "pct": "0,37%",
+   "posicao": "63ª mais votada de São Paulo",
+   "nascimento": "18/01/1979",
+   "idade_posse": 48,
+   "naturalidade": "Sorocaba (SP)",
+   "profissao": "Empresária",
+   "cargos": [
+    "2º suplente (eleita em 2022)"
+   ],
+   "partidos": [
+    "PL",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "2º Suplente",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002532355/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "milton-leite-filho",
+   "nome": "Milton Leite Filho",
+   "nome_civil": "Milton Leite da Silva Filho",
+   "partido": "UNIÃO",
+   "situacao": "Novato na Câmara",
+   "votos": "71.631",
+   "pct": "0,30%",
+   "posicao": "64º mais votado de São Paulo",
+   "nascimento": "03/08/1978",
+   "idade_posse": 48,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PFL",
+    "DEM",
+    "UNIÃO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PFL",
+     "situacao": "Renúncia/falecimento/cassação antes da eleição",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "DEM",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "UNIÃO",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002532378/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "adriana-ventura",
+   "nome": "Adriana Ventura",
+   "nome_civil": "Adriana Miguel Ventura",
+   "partido": "NOVO",
+   "situacao": "Reeleita",
+   "votos": "69.083",
+   "pct": "0,29%",
+   "posicao": "65ª mais votada de São Paulo",
+   "nascimento": "06/03/1969",
+   "idade_posse": 57,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Professora",
+   "cargos": [
+    "Deputada federal (2019–2027)"
+   ],
+   "partidos": [
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 204528,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204528
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "eduardo-cury",
+   "nome": "Eduardo Cury",
+   "nome_civil": "Eduardo Pedrosa Cury",
+   "partido": "PL",
+   "situacao": "Volta à Câmara",
+   "votos": "66.860",
+   "pct": "0,28%",
+   "posicao": "66º mais votado de São Paulo",
+   "nascimento": "19/09/1963",
+   "idade_posse": 63,
+   "naturalidade": "São José dos Campos (SP)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Prefeito de São José dos Campos (eleito em 2004)",
+    "Prefeito de São José dos Campos (eleito em 2008)",
+    "Deputado federal (2015–2023)"
+   ],
+   "partidos": [
+    "PSDB",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São José dos Campos"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PSDB",
+     "situacao": "Eleito",
+     "local": "São José dos Campos"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "São José dos Campos"
+    }
+   ],
+   "camara_id": 178977,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+   ],
+   "foto": {
+    "camara": 178977
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "wesley-cezar-lelinho",
+   "nome": "Wesley Cezar Lelinho",
+   "nome_civil": "Wesley Leonardo Cezar",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "66.673",
+   "pct": "0,28%",
+   "posicao": "67º mais votado de São Paulo",
+   "nascimento": "07/07/1981",
+   "idade_posse": 45,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "Empresário",
+   "cargos": [],
+   "partidos": [
+    "PSDB",
+    "PDT",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Não eleito",
+     "local": "Santana de Parnaíba"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002535994/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "gil-diniz",
+   "nome": "Gil Diniz",
+   "nome_civil": "Gildevanio Ilso dos Santos Diniz",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "63.398",
+   "pct": "0,27%",
+   "posicao": "68º mais votado de São Paulo",
+   "nascimento": "29/08/1986",
+   "idade_posse": 40,
+   "naturalidade": "Serra Talhada (PE)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002535936/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "edinho-araujo",
+   "nome": "Edinho Araujo",
+   "nome_civil": "Edson Edinho Coelho Araujo",
+   "partido": "PRD",
+   "situacao": "Volta à Câmara",
+   "votos": "54.443",
+   "pct": "0,23%",
+   "posicao": "69º mais votado de São Paulo",
+   "nascimento": "30/07/1949",
+   "idade_posse": 77,
+   "naturalidade": "Santa Fé do Sul (SP)",
+   "profissao": "Advogado",
+   "cargos": [
+    "Deputado federal (1999–2003 e 2011–2019)",
+    "Prefeito de São José do Rio Preto (eleito em 2004)",
+    "Prefeito de São José do Rio Preto (eleito em 2016)",
+    "Prefeito de São José do Rio Preto (eleito em 2020)"
+   ],
+   "partidos": [
+    "PPS",
+    "MDB",
+    "PRD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PPS",
+     "situacao": "Eleito",
+     "local": "São José do Rio Preto"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PMDB",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PMDB",
+     "situacao": "Eleito",
+     "local": "São José do Rio Preto"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "MDB",
+     "situacao": "Eleito",
+     "local": "São José do Rio Preto"
+    }
+   ],
+   "camara_id": 73447,
+   "anos_camara": [
+    1999,
+    2000,
+    2001,
+    2002,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "foto": {
+    "camara": 73447
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "sonia-guajajara",
+   "nome": "Sônia Guajajara",
+   "nome_civil": "Sônia Bone de Sousa Silva",
+   "partido": "PSOL",
+   "situacao": "Reeleita",
+   "votos": "54.207",
+   "pct": "0,23%",
+   "posicao": "70ª mais votada de São Paulo",
+   "nascimento": "06/03/1974",
+   "idade_posse": 52,
+   "naturalidade": "Amarante do Maranhão (MA)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSOL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Vice-presidente",
+     "partido": "PSOL",
+     "situacao": "Não eleito",
+     "local": "Brasil"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSOL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002539593/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "guilherme-derrite",
+   "nome": "Guilherme Derrite",
+   "nome_civil": "Guilherme Muraro Derrite",
+   "partido": "PP",
+   "situacao": "Vai da Câmara para o Senado",
+   "votos": "13.273.880",
+   "pct": "30,59%",
+   "posicao": "1º mais votado ao Senado em São Paulo",
+   "nascimento": "10/10/1984",
+   "idade_posse": 42,
+   "naturalidade": "Sorocaba (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "PL",
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": 204531,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541312/SP"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "andre-prado",
+   "nome": "André do Prado",
+   "nome_civil": "Andre Luis do Prado",
+   "partido": "PL",
+   "situacao": "Estreia no Congresso",
+   "votos": "12.703.089",
+   "pct": "29,28%",
+   "posicao": "2º mais votado ao Senado em São Paulo",
+   "nascimento": "07/06/1969",
+   "idade_posse": 57,
+   "naturalidade": "Guararema (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Eleito",
+     "local": "Guararema"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PR",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "São Paulo"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541308/SP"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  }
+ ],
+ "parte": [
+  3,
+  3
+ ],
+ "n_deputados_estado": 70,
+ "faixa": [
+  49,
+  70
+ ]
+}

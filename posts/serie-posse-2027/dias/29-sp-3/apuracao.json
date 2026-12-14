@@ -1,0 +1,1127 @@
+{
+ "gerado_em": "2026-12-14 07:39 UTC",
+ "pessoas": {
+  "enrico-misasi": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Suplente",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/enrico-misasi.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002533666/SP"
+   },
+   "camara": {
+    "PL": 2,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 26,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "coronel-telhada": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/coronel-telhada.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/222142.jpg"
+   },
+   "camara": {
+    "PL": 18,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 52,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "paulo-freire": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PFL",
+      "situacao": "Concorrendo",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/paulo-freire.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160558.jpg"
+   },
+   "camara": {
+    "PL": 5,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 23,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcos-neves": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Carapicuíba"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Média",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Carapicuíba"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Carapicuíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Carapicuíba"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Carapicuíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcos-neves.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541102/SP"
+   }
+  },
+  "jonas-donizette": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Campinas"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Campinas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "2º turno",
+      "local": "Campinas"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Campinas"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jonas-donizette.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160548.jpg"
+   },
+   "camara": {
+    "PL": 475,
+    "PLP": 26,
+    "PEC": 0,
+    "total_autor_ou_coautor": 526,
+    "viraram_lei": 2,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "miguel-lombardi": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Limeira"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Limeira"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Limeira"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/miguel-lombardi.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178985.jpg"
+   },
+   "camara": {
+    "PL": 10,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 37,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "saulo-pedroso": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Atibaia"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Média",
+      "local": "Atibaia"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Atibaia"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Atibaia"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Suplente",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Não eleito",
+      "local": "Atibaia"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/saulo-pedroso.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541149/SP"
+   }
+  },
+  "altair-moraes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/altair-moraes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002537973/SP"
+   }
+  },
+  "jefferson-campos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Média",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jefferson-campos.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74273.jpg"
+   },
+   "camara": {
+    "PL": 10,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 55,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "carlos-sampaio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Campinas"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Campinas"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carlos-sampaio.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74262.jpg"
+   },
+   "camara": {
+    "PL": 17,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 34,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "maria-rosas": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por média",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/maria-rosas.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204540.jpg"
+   },
+   "camara": {
+    "PL": 37,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 50,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "mario-frias": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/mario-frias.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220655.jpg"
+   },
+   "camara": {
+    "PL": 15,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 99,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "delegado-paulo-bilynskyj": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegado-paulo-bilynskyj.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220654.jpg"
+   },
+   "camara": {
+    "PL": 35,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 134,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "carlos-bezerra-jr": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Média",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Suplente",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PSD",
+      "situacao": "Suplente",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carlos-bezerra-jr.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541112/SP"
+   }
+  },
+  "sirlange-manga": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "2º Suplente",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sirlange-manga.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002532355/SP"
+   }
+  },
+  "milton-leite-filho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PFL",
+      "situacao": "Renúncia/falecimento/cassação antes da eleição",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/milton-leite-filho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002532378/SP"
+   }
+  },
+  "adriana-ventura": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "NOVO",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "NOVO",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/adriana-ventura.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204528.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "parcial": true
+   }
+  },
+  "eduardo-cury": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São José dos Campos"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "São José dos Campos"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Suplente",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "São José dos Campos"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/eduardo-cury.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002535975/SP"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ],
+    "parcial": true
+   }
+  },
+  "wesley-cezar-lelinho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Santana de Parnaíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/wesley-cezar-lelinho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002535994/SP"
+   }
+  },
+  "gil-diniz": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gil-diniz.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002535936/SP"
+   }
+  },
+  "edinho-araujo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Eleito",
+      "local": "São José do Rio Preto"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "São José do Rio Preto"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Eleito",
+      "local": "São José do Rio Preto"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/edinho-araujo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002534930/SP"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ],
+    "parcial": true
+   }
+  },
+  "sonia-guajajara": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Vice-presidente",
+      "partido": "PSOL",
+      "situacao": "Não eleito",
+      "local": "Brasil"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSOL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sonia-guajajara.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002539593/SP"
+   }
+  },
+  "guilherme-derrite": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/guilherme-derrite.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541312/SP"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 0,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "parcial": true
+   }
+  },
+  "andre-prado": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Guararema"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/andre-prado.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/250002541308/SP"
+   }
+  }
+ }
+}
