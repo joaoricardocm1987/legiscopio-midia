@@ -1,0 +1,1091 @@
+{
+ "gerado_em": "2026-12-14 00:55 UTC",
+ "pessoas": {
+  "pedro-campos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pedro-campos.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220667.jpg"
+   },
+   "camara": {
+    "PL": 23,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 99,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "jones-manoel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PCB",
+      "situacao": "Não eleito",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jones-manoel.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002550641/PE"
+   }
+  },
+  "anderson-ferreira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Média",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "2º turno",
+      "local": "Jaboatão dos Guararapes"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Jaboatão dos Guararapes"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/anderson-ferreira.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002539181/PE"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 2,
+    "viraram_lei": 0,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  "marcelo-gouveia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Paudalho"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Paudalho"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcelo-gouveia.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002534909/PE"
+   }
+  },
+  "rafa-nova-alianca": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Suplente",
+      "local": "Jaboatão dos Guararapes"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Concorrendo",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rafa-nova-alianca.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002544904/PE"
+   }
+  },
+  "silvio-costa-filho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PMN",
+      "situacao": "Eleito",
+      "local": "Recife"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMN",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vice-prefeito",
+      "partido": "PRB",
+      "situacao": "Não eleito",
+      "local": "Recife"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/silvio-costa-filho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204425.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 8,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "gilson-machado": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Senador",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Recife"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gilson-machado.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002534911/PE"
+   }
+  },
+  "felipe-carreras": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por média",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/felipe-carreras.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/72442.jpg"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 65,
+    "viraram_lei": 3,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "lula-fonte": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/lula-fonte.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220669.jpg"
+   },
+   "camara": {
+    "PL": 18,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 97,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rosa-amorim": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rosa-amorim.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002533313/PE"
+   }
+  },
+  "carlos-veras": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Tabira"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carlos-veras.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204426.jpg"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 54,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fernando-filho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Petrolina"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fernando-filho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/141431.jpg"
+   },
+   "camara": {
+    "PL": 0,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 9,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "gabriel-porto": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/gabriel-porto.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002540295/PE"
+   }
+  },
+  "fernando-monteiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fernando-monteiro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/92699.jpg"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 24,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "eduardo-moura": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "NOVO",
+      "situacao": "Eleito por média",
+      "local": "Recife"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/eduardo-moura.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002530336/PE"
+   }
+  },
+  "clarissa-tercio": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Não eleito",
+      "local": "Jaboatão dos Guararapes"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/clarissa-tercio.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220665.jpg"
+   },
+   "camara": {
+    "PL": 52,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 79,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "iza-arruda": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/iza-arruda.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220670.jpg"
+   },
+   "camara": {
+    "PL": 27,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 49,
+    "viraram_lei": 4,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "eliane-soares": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PFL",
+      "situacao": "Eleito",
+      "local": "Santa Cruz"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Santa Cruz"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Santa Cruz"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "AVANTE",
+      "situacao": "Eleito",
+      "local": "Santa Cruz"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/eliane-soares.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002540306/PE"
+   }
+  },
+  "guilherme-uchoa-junior": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vice-Prefeito",
+      "partido": "PDT",
+      "situacao": "Concorrendo",
+      "local": "Igarassu"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Suplente",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por média",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/guilherme-uchoa-junior.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002540312/PE"
+   }
+  },
+  "waldemar-oliveira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "1º Suplente",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/waldemar-oliveira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/91228.jpg"
+   },
+   "camara": {
+    "PL": 28,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 56,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "augusto-coutinho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PFL",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Média",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "SD",
+      "situacao": "Suplente",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "Eleito por média",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/augusto-coutinho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160665.jpg"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 50,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "clodoaldo-magalhaes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/clodoaldo-magalhaes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/88256.jpg"
+   },
+   "camara": {
+    "PL": 96,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 132,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "thiago-medina": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Recife"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/thiago-medina.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002539162/PE"
+   }
+  },
+  "liana-cirne": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Recife"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Recife"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/liana-cirne.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002533327/PE"
+   }
+  },
+  "ricardo-teobaldo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Limoeiro"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Limoeiro"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Limoeiro"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Não eleito",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ricardo-teobaldo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002534906/PE"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 10,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "humberto-costa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Senador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Recife"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/humberto-costa.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5008.jpg"
+   },
+   "senado": {
+    "PL": 122,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 457,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "marilia-arraes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Recife"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Recife"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Recife"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Pernambuco"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "2º turno",
+      "local": "Recife"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "2º turno",
+      "local": "Pernambuco"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marilia-arraes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/170002547771/PE"
+   },
+   "camara": {
+    "PL": 38,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 173,
+    "viraram_lei": 1,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  }
+ }
+}

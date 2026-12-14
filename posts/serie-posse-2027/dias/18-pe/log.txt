@@ -1,0 +1,3 @@
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351506/autores HTTP Error 504: Gateway Timeout
+  senado exemplo de autoria: {"Materia": {"Codigo": "124057", "IdentificacaoProcesso": "574834", "DescricaoIdentificacao": "PLS 740/2015", "Sigla": "PLS", "Numero": "740", "Ano": "2015", "Ementa": "Acrescenta o art. 216-B ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de constrangimento ofensivo ao pudor em transporte públicos.", "Data": "2015-11-17"}, "IndicadorAutorPrincipal": "Sim", "IndicadorOutrosAutores": "Não"}
+ffmpeg short: 0 

@@ -1,0 +1,245 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Pernambuco",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Pernambuco: 25 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_01.png"
+   }
+  },
+  {
+   "fala": "Pedro Campos, do PSB, foi reeleito com 261.555 votos. Profissão declarada à Justiça Eleitoral: engenheiro. No último mandato, apresentou 24 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_02.png"
+   }
+  },
+  {
+   "fala": "Jones Manoel, do PSOL, teve 249.077 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: crítico. Antes do PSOL, passou por PCB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_03.png"
+   }
+  },
+  {
+   "fala": "Anderson Ferreira, do PL, volta à Câmara com 185.429 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2011–2019); Prefeito de Jaboatão dos Guararapes (eleito em 2020). No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_04.png"
+   }
+  },
+  {
+   "fala": "Marcelo Gouveia, do Podemos, teve 183.124 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Prefeito de Paudalho (eleito em 2016); Prefeito de Paudalho (eleito em 2020). Antes do Podemos, passou por PSD. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_05.png"
+   }
+  },
+  {
+   "fala": "Rafa da Nova Aliança, do União Brasil, teve 183.089 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Antes do União Brasil, passou por PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_06.png"
+   }
+  },
+  {
+   "fala": "Silvio Costa Filho, do Republicanos, foi reeleito com 170.859 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do Republicanos, passou por PMN e PTB. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_07.png"
+   }
+  },
+  {
+   "fala": "Gilson Machado, do Podemos, teve 156.754 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: produtor agropecuário. Antes do Podemos, passou por PL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_08.png"
+   }
+  },
+  {
+   "fala": "Felipe Carreras, do PSB, foi reeleito com 148.971 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2015–2027). No último mandato, apresentou 23 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_09.png"
+   }
+  },
+  {
+   "fala": "Lula da Fonte, do PP, foi reeleito com 147.913 votos. No último mandato, apresentou 19 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_10.png"
+   }
+  },
+  {
+   "fala": "Rosa Amorim, do PT, teve 144.101 votos e vai estrear na Câmara. Na trajetória: Deputada estadual (eleita em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_11.png"
+   }
+  },
+  {
+   "fala": "Carlos Veras, do PT, foi reeleito com 133.118 votos. Na trajetória: Deputado federal (2019–2027). No último mandato, apresentou 8 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_12.png"
+   }
+  },
+  {
+   "fala": "Fernando Filho, do União Brasil, foi reeleito com 124.147 votos. Na trajetória: Deputado federal (2007–2027). Antes do União Brasil, passou por PSB e DEM. No último mandato, apresentou 0 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_13.png"
+   }
+  },
+  {
+   "fala": "Gabriel Porto, do PSB, teve 114.860 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_14.png"
+   }
+  },
+  {
+   "fala": "Fernando Monteiro, do PSD, foi reeleito com 113.844 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2015–2027). Antes do PSD, passou por PP. No último mandato, apresentou 17 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_15.png"
+   }
+  },
+  {
+   "fala": "Eduardo Moura, do Novo, teve 113.482 votos e vai estrear na Câmara. Na trajetória: Vereador de Recife (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_16.png"
+   }
+  },
+  {
+   "fala": "Clarissa Tércio, do PP, foi reeleita com 110.608 votos. Na trajetória: Deputada estadual (eleita em 2018). Antes do PP, passou por PSC. No último mandato, apresentou 52 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_17.png"
+   }
+  },
+  {
+   "fala": "Iza Arruda, do MDB, foi reeleita com 103.758 votos. Profissão declarada à Justiça Eleitoral: fisioterapeuta e terapeuta ocupacional. No último mandato, apresentou 27 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_18.png"
+   }
+  },
+  {
+   "fala": "Eliane Soares, do PSB, teve 102.396 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresária. Na trajetória: Prefeita de Santa Cruz (eleita em 2004); Prefeita de Santa Cruz (eleita em 2008); Prefeita de Santa Cruz (eleita em 2016); Prefeita de Santa Cruz (eleita em 2020). Antes do PSB, passou por PFL, PR e Avante. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_19.png"
+   }
+  },
+  {
+   "fala": "Guilherme Uchoa Junior, do PSD, foi reeleito com 98.569 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do PSD, passou por PSB, PSC e PSB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_20.png"
+   }
+  },
+  {
+   "fala": "Waldemar Oliveira, do Avante, foi reeleito com 97.152 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: 1º suplente (eleito em 2018). Antes do Avante, passou por PR. No último mandato, apresentou 28 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_21.png"
+   }
+  },
+  {
+   "fala": "Augusto Coutinho, do Republicanos, foi reeleito com 94.737 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). Antes do Republicanos, passou por PFL, DEM e Solidariedade. No último mandato, apresentou 21 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_22.png"
+   }
+  },
+  {
+   "fala": "Clodoaldo Magalhães, do PV, foi reeleito com 92.229 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do PV, passou por PSC, PTB e PSB. No último mandato, apresentou 100 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_23.png"
+   }
+  },
+  {
+   "fala": "Thiago Medina, do PL, teve 88.354 votos e vai estrear na Câmara. Na trajetória: Vereador de Recife (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_24.png"
+   }
+  },
+  {
+   "fala": "Liana Cirne, do PT, teve 85.039 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Vereadora de Recife (eleita em 2020); Vereadora de Recife (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_25.png"
+   }
+  },
+  {
+   "fala": "Ricardo Teobaldo, do Podemos, volta à Câmara com 59.951 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2006); Prefeito de Limoeiro (eleito em 2008); Prefeito de Limoeiro (eleito em 2012); Deputado federal (2015–2023). Antes do Podemos, passou por PMDB, PSDB e PTB. No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_26.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Humberto Costa, do PT, foi reeleito senador com 2.531.389 votos. Na trajetória: Senador (eleito em 2010); Senador (eleito em 2018). No último mandato, apresentou 126 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_27.png"
+   }
+  },
+  {
+   "fala": "Marília Arraes, do PDT, foi eleita senadora com 2.325.127 votos. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Vereadora de Recife (eleita em 2008); Vereadora de Recife (eleita em 2012); Vereadora de Recife (eleita em 2016); Deputada federal (2019–2023). Antes do PDT, passou por PSB, PT e Solidariedade. No último mandato, apresentou 40 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/18-pe/yt_28.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Pernambuco que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
