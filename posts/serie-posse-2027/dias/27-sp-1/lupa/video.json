@@ -1,0 +1,224 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "São Paulo",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de São Paulo, parte 1 de 3: os deputados federais do 1º ao 24º mais votados.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_01.png"
+   }
+  },
+  {
+   "fala": "Lucas Pavanato, do PL, teve 3.038.438 votos e vai estrear na Câmara. Na trajetória: Vereador de São Paulo (eleito em 2024). Antes do PL, passou por Novo. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_02.png"
+   }
+  },
+  {
+   "fala": "Erika Hilton, do PSOL, foi reeleita com 1.596.472 votos. Na trajetória: Vereadora de São Paulo (eleita em 2020). No último mandato, apresentou 68 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_03.png"
+   }
+  },
+  {
+   "fala": "Sâmia Bomfim, do PSOL, foi reeleita com 583.107 votos. Na trajetória: Vereadora de São Paulo (eleita em 2016); Deputada federal (2019–2027). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_04.png"
+   }
+  },
+  {
+   "fala": "Kim Kataguiri, do MISSÃO, foi reeleito com 520.071 votos. Na trajetória: Deputado federal (2019–2027). Antes do MISSÃO, passou por DEM e União Brasil. No último mandato, apresentou 246 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_05.png"
+   }
+  },
+  {
+   "fala": "Tabata Amaral, do PSB, foi reeleita com 476.383 votos. Na trajetória: Deputada federal (2019–2027). Antes do PSB, passou por PDT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_06.png"
+   }
+  },
+  {
+   "fala": "Renato Bolsonaro, do PL, teve 379.312 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Antes do PL, passou por PTB e PSL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_07.png"
+   }
+  },
+  {
+   "fala": "Sargento Nantes, do PP, teve 333.401 votos e vai estrear na Câmara. Na trajetória: Vereador de São Paulo (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_08.png"
+   }
+  },
+  {
+   "fala": "Delegado Palumbo, do Podemos, foi reeleito com 303.271 votos. Na trajetória: Vereador de São Paulo (eleito em 2020). Antes do Podemos, passou por MDB. No último mandato, apresentou 63 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_09.png"
+   }
+  },
+  {
+   "fala": "Guilherme Cortez, do PSOL, teve 275.450 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_10.png"
+   }
+  },
+  {
+   "fala": "Mauricio Neves, do PP, foi reeleito com 269.996 votos. Profissão declarada à Justiça Eleitoral: empresário. No último mandato, apresentou 52 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_11.png"
+   }
+  },
+  {
+   "fala": "Marcio Alvino, do PL, foi reeleito com 261.325 votos. Profissão declarada à Justiça Eleitoral: administrador. Na trajetória: Prefeito de Guararema (eleito em 2008); Prefeito de Guararema (eleito em 2012); Deputado federal (2015–2027). No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_12.png"
+   }
+  },
+  {
+   "fala": "Professora Luciene Cavalcante, do PSOL, exerceu o mandato atual como suplente e agora foi eleita com 253.778 votos. No último mandato, apresentou 45 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_13.png"
+   }
+  },
+  {
+   "fala": "Ana Carolina Oliveira, do Podemos, teve 246.741 votos e vai estrear na Câmara. Na trajetória: Vereadora de São Paulo (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_14.png"
+   }
+  },
+  {
+   "fala": "Baleia Rossi, do MDB, foi reeleito com 239.124 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado federal (2015–2027). No último mandato, apresentou 18 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_15.png"
+   }
+  },
+  {
+   "fala": "Luna Zarattini, do PT, teve 233.733 votos e vai estrear na Câmara. Na trajetória: Vereadora de São Paulo (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_16.png"
+   }
+  },
+  {
+   "fala": "Marina Helena, do Novo, teve 230.866 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: economista. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_17.png"
+   }
+  },
+  {
+   "fala": "Delegado Bruno Lima, do Podemos, foi reeleito com 217.952 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do Podemos, passou por PSL e PP. No último mandato, apresentou 33 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_18.png"
+   }
+  },
+  {
+   "fala": "Rosana Valle, do PL, foi reeleita com 213.752 votos. Na trajetória: Deputada federal (2019–2027). Antes do PL, passou por PSB. No último mandato, apresentou 37 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_19.png"
+   }
+  },
+  {
+   "fala": "Renata Abreu, do Podemos, foi reeleita com 199.100 votos. Na trajetória: Deputada federal (2015–2027). No último mandato, apresentou 197 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_20.png"
+   }
+  },
+  {
+   "fala": "Marcos Pereira, do Republicanos, foi reeleito com 196.681 votos. Na trajetória: Deputado federal (2019–2027). No último mandato, apresentou 10 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_21.png"
+   }
+  },
+  {
+   "fala": "Luiz Philippe de O e Bragança, do PL, foi reeleito com 187.743 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PSL. No último mandato, apresentou 39 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_22.png"
+   }
+  },
+  {
+   "fala": "Guilherme Piai, do Republicanos, teve 182.328 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: administrador. Antes do Republicanos, passou por PTB, PR e PSL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_23.png"
+   }
+  },
+  {
+   "fala": "Igor Soares, do PSD, teve 181.820 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vereador de Itapevi (eleito em 2008); Deputado estadual (eleito em 2014); Prefeito de Itapevi (eleito em 2016); Prefeito de Itapevi (eleito em 2020). Antes do PSD, passou por PP, PSC e Podemos. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_24.png"
+   }
+  },
+  {
+   "fala": "Paulo Alexandre Barbosa, do PSD, foi reeleito com 168.207 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2010); Prefeito de Santos (eleito em 2012); Prefeito de Santos (eleito em 2016). Antes do PSD, passou por PSDB. No último mandato, apresentou 21 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/27-sp-1/yt_25.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de São Paulo que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2358915 HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2358916 HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2363434/autores HTTP Error 504: Gateway Timeout
+ffmpeg short: 0 
