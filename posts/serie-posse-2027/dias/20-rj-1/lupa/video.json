@@ -1,0 +1,217 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Rio de Janeiro",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Rio de Janeiro, parte 1 de 2: os deputados federais do 1º ao 23º mais votados.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_01.png"
+   }
+  },
+  {
+   "fala": "Dr. Luizinho, do PP, foi reeleito com 213.904 votos. Na trajetória: Deputado federal (2019–2027). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_02.png"
+   }
+  },
+  {
+   "fala": "Rick Azevedo, do PSOL, teve 191.371 votos e vai estrear na Câmara. Na trajetória: Vereador de Rio de Janeiro (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_03.png"
+   }
+  },
+  {
+   "fala": "Lindbergh, do PT, foi reeleito com 181.768 votos. Na trajetória: Prefeito de Nova Iguaçu (eleito em 2004); Prefeito de Nova Iguaçu (eleito em 2008); Senador (eleito em 2010); Vereador de Rio de Janeiro (eleito em 2020). No último mandato, apresentou 51 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_04.png"
+   }
+  },
+  {
+   "fala": "Luciano Vieira, do PSDB, foi reeleito com 177.887 votos. Na trajetória: Vereador de Rio de Janeiro (eleito em 2020). Antes do PSDB, passou por Avante e PL. No último mandato, apresentou 31 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_05.png"
+   }
+  },
+  {
+   "fala": "Altineu Cortes, do PL, foi reeleito com 175.161 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do PL, passou por PMDB e PT. No último mandato, apresentou 2 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_06.png"
+   }
+  },
+  {
+   "fala": "Freixo, do PT, volta à Câmara com 172.969 votos. Profissão declarada à Justiça Eleitoral: historiador. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2023). Antes do PT, passou por PSOL e PSB. No último mandato, apresentou 13 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_07.png"
+   }
+  },
+  {
+   "fala": "Sóstenes Cavalcante, do PL, foi reeleito com 170.290 votos. Na trajetória: Deputado federal (2015–2027). Antes do PL, passou por PSD e DEM. No último mandato, apresentou 28 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_08.png"
+   }
+  },
+  {
+   "fala": "Rueda, do União Brasil, teve 155.836 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_09.png"
+   }
+  },
+  {
+   "fala": "Anielle Franco, do PT, teve 149.726 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: ministra. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_10.png"
+   }
+  },
+  {
+   "fala": "General Pazuello, do PL, foi reeleito com 146.148 votos. No último mandato, apresentou 42 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_11.png"
+   }
+  },
+  {
+   "fala": "Gutemberg Reis, do MDB, foi reeleito com 145.876 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2019–2027). No último mandato, apresentou 24 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_12.png"
+   }
+  },
+  {
+   "fala": "Soraya Santos, do PL, foi reeleita com 141.443 votos. Na trajetória: Deputada federal (2015–2027). Antes do PL, passou por PMDB. No último mandato, apresentou 16 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_13.png"
+   }
+  },
+  {
+   "fala": "Aureo Ribeiro, do Solidariedade, foi reeleito com 134.557 votos. Na trajetória: Deputado federal (2011–2027). Antes do Solidariedade, passou por PRTB. No último mandato, apresentou 171 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_14.png"
+   }
+  },
+  {
+   "fala": "Delegado Felipe Curi, do PP, teve 133.626 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público estadual. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_15.png"
+   }
+  },
+  {
+   "fala": "Talíria Petrone, do PSOL, foi reeleita com 122.500 votos. Na trajetória: Vereadora de Niterói (eleita em 2016); Deputada federal (2019–2027). No último mandato, apresentou 34 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_16.png"
+   }
+  },
+  {
+   "fala": "Manoela Peres, do PL, teve 117.648 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: odontóloga. Na trajetória: Prefeita de Saquarema (eleita em 2016); Prefeita de Saquarema (eleita em 2020). Antes do PL, passou por PTN e DEM. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_17.png"
+   }
+  },
+  {
+   "fala": "Dani Cunha, do PL, foi reeleita com 116.984 votos. Antes do PL, passou por MDB e União Brasil. No último mandato, apresentou 31 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_18.png"
+   }
+  },
+  {
+   "fala": "Daniel Soranz, do PSD, foi reeleito com 107.849 votos. Profissão declarada à Justiça Eleitoral: médico. No último mandato, apresentou 43 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_19.png"
+   }
+  },
+  {
+   "fala": "Julia de Castro, do PL, teve 103.880 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: historiadora. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_20.png"
+   }
+  },
+  {
+   "fala": "Elias Jabbour, do PC do B, teve 103.219 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público estadual. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_21.png"
+   }
+  },
+  {
+   "fala": "Diogo Balieiro Diniz, do PL, teve 102.026 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Prefeito de Resende (eleito em 2016); Prefeito de Resende (eleito em 2020). Antes do PL, passou por PSD e DEM. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_22.png"
+   }
+  },
+  {
+   "fala": "Renan Ferreirinha, do PSD, exerceu o mandato atual como suplente e agora foi eleito com 93.504 votos. Profissão declarada à Justiça Eleitoral: economista. Na trajetória: Deputado estadual (eleito em 2018). Antes do PSD, passou por PSB. No último mandato, apresentou 7 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_23.png"
+   }
+  },
+  {
+   "fala": "Rafael Satiê, do PL, teve 91.074 votos e vai estrear na Câmara. Na trajetória: Vereador de Rio de Janeiro (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/20-rj-1/yt_24.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Rio de Janeiro que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
