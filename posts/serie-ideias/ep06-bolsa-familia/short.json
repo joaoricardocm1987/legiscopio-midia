@@ -1,0 +1,33 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 6",
+ "cenas": [
+  {
+   "fala": "Imagine que, pra receber o Bolsa Família, você tivesse que trabalhar numa obra ou num serviço da sua cidade. Essa ideia está em debate.",
+   "visual": {"tipo": "capa", "titulo": "Bolsa Família ou frente de trabalho?", "subtitulo": "Ideias em Debate · Ep. 6"}
+  },
+  {
+   "fala": "Hoje, o programa atende dezenove milhões de famílias, cerca de quarenta e nove milhões de pessoas, segundo o Ministério do Desenvolvimento Social.",
+   "visual": {"tipo": "numero", "titulo": "Famílias atendidas", "valor": "19 mi", "rotulo": "famílias no Bolsa Família (nov/2026)"}
+  },
+  {
+   "fala": "O Livro Amarelo, plano de governo do partido Missão, propõe trocar o Bolsa Família por frentes de trabalho pagas, em projetos de interesse público, para quem está em idade de trabalhar. A meta, segundo o livro, é levar ao emprego formal.",
+   "visual": {"tipo": "lista", "titulo": "O que o livro propõe", "itens": ["Trocar o Bolsa Família", "Frentes de trabalho pagas", "Projetos de interesse público"]}
+  },
+  {
+   "fala": "Hoje, a lei não exige trabalho, só escola, vacina e pré-natal em dia. Quem arruma emprego mantém metade do valor por até doze meses. E, de janeiro a abril, beneficiários ficaram com sessenta e dois por cento do saldo de vagas com carteira.",
+   "visual": {"tipo": "texto", "titulo": "Como é hoje", "texto": "Sem exigência de trabalho. Com emprego, metade do valor por até 12 meses."}
+  },
+  {
+   "fala": "O que está em jogo: se mudar, receber passa a depender de trabalhar em projetos públicos, e o governo teria de criar essas vagas. Se nada mudar, o benefício segue ligado à renda, sem exigir trabalho.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se mudar: benefício ligado ao trabalho", "Se não mudar: benefício ligado à renda"]}
+  },
+  {
+   "fala": "No debate, há economistas que defendem mudar o programa para estimular o trabalho. E há pesquisadores que mostram que o emprego entre os mais pobres cresceu com o benefício maior.",
+   "visual": {"tipo": "lista", "titulo": "O debate", "itens": ["A favor: estimular o trabalho", "Contra: o emprego já cresceu"]}
+  },
+  {
+   "fala": "E você? Bolsa Família como é hoje ou frente de trabalho? Comenta BOLSA ou FRENTE. E pra acompanhar os projetos sobre o tema, baixe o Legiscópio, o link está na legenda.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Bolsa ou frente? Acompanhe no app: www.legiscopio.com.br/baixar"}
+  }
+ ]
+}

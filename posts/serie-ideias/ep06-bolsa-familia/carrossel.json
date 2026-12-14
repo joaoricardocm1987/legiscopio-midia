@@ -1,0 +1,88 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 6",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Bolsa Família ou frente de trabalho?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que propõe e como é hoje.",
+   "imagem": {"busca": "Brazilian family poor neighborhood"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "19 mi",
+   "rotulo": "de famílias recebem o Bolsa Família: cerca de 49 milhões de pessoas, em novembro de 2026.",
+   "fonte": "Fonte: Ministério do Desenvolvimento e Assistência Social (MDS), Agência Gov, 16/11/2026",
+   "imagem": {"busca": "Brazilian real banknotes"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Trocar o Bolsa Família por frentes de trabalho pagas para quem está em idade de trabalhar.",
+    "Os participantes atuariam em projetos de interesse público, com a meta de chegar ao emprego formal.",
+    "O livro diz que os gastos com Bolsa Família e BPC chegaram a cerca de R$ 285 bilhões em 2025."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {"busca": "construction workers Brazil street"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "Pela Lei 14.601/2023, entra quem tem renda de até R$ 218 por pessoa. O mínimo é R$ 600 por família.",
+    "Não há exigência de trabalho, só escola, vacinas e pré-natal. Com emprego, metade do valor por até 12 meses.",
+    "No Congresso, o PL 304/2026 (Câmara) e o PL 3718/2026 (Senado) facilitam o emprego sem perder o benefício."
+   ],
+   "nota": "Fontes: Lei 14.601/2023, MDS, Câmara dos Deputados e Senado Federal",
+   "imagem": {"commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se virar frente de trabalho",
+   "sim": [
+    "Receber passa a depender de trabalhar em projetos de interesse público",
+    "O poder público teria de criar e organizar as vagas em cada cidade"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "O benefício segue ligado à renda e a regras de escola e saúde, sem exigir trabalho",
+    "Beneficiários ficaram com 62,6% do saldo de vagas formais de jan. a abr. de 2026 (MDS)"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende mudar",
+     "quem": "Laura Muller Machado",
+     "cargo": "Economista, coordenadora de cursos de gestão pública do Insper",
+     "texto": "Diz que o formato atual desestimula o trabalho e defende transição gradual para quem arruma emprego.",
+     "onde": "BBC News Brasil, 30/10/2024"
+    },
+    {
+     "lado": "Quem contesta",
+     "quem": "Marcos Hecksher",
+     "cargo": "Pesquisador do Ipea",
+     "texto": "Estudo mostra que, com o benefício maior, o desemprego caiu e o emprego formal subiu entre os mais pobres.",
+     "onde": "Ipea, 24/06/2025"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Sergio Firpo",
+     "cargo": "Professor do Insper",
+     "texto": "Vê incentivo à informalidade no desenho atual, mas diz que não é verdade que beneficiário não quer trabalhar.",
+     "onde": "Folhapress, 02/10/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Bolsa Família como é hoje ou frente de trabalho? Comenta BOLSA ou FRENTE.",
+   "app_titulo": "Acompanhe os projetos sobre o Bolsa Família no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); MDS; Lei 14.601/2023; Câmara dos Deputados; Senado Federal; Ipea; BBC News Brasil; Folhapress."
+  }
+ ]
+}
