@@ -1,0 +1,436 @@
+{
+ "gerado_em": "2026-12-14 08:28 UTC",
+ "pessoas": {
+  "yandra-moura": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "UNIÃO",
+      "situacao": "Não eleito",
+      "local": "Aracaju"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/yandra-moura.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220564.jpg"
+   }
+  },
+  "claudio-mitidieri": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/claudio-mitidieri.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/260002541260/SE"
+   }
+  },
+  "joao-daniel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joao-daniel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178970.jpg"
+   },
+   "camara": {
+    "PL": 84,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 150,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "fabio-reis": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Suplente",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Lagarto"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabio-reis.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/171623.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 3,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "delegada-katarina": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Aracaju"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegada-katarina.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220561.jpg"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 48,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "icaro-valmir": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/icaro-valmir.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220563.jpg"
+   },
+   "camara": {
+    "PL": 10,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 48,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "capitao-samuel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito por média",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/capitao-samuel.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/229069.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 4,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "gustinho-ribeiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PV",
+      "situacao": "Eleito",
+      "local": "Lagarto"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PV",
+      "situacao": "Média",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gustinho-ribeiro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204408.jpg"
+   },
+   "camara": {
+    "PL": 5,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 17,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rogerio-carvalho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PT",
+      "situacao": "2º turno",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rogerio-carvalho.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5352.jpg"
+   },
+   "camara": {
+    "PL": 46,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 57,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   },
+   "senado": {
+    "PL": 220,
+    "PLP": 12,
+    "PEC": 5,
+    "total_autor_ou_coautor": 361,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "delegado-alessandro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "REDE",
+      "situacao": "Eleito",
+      "local": "Sergipe"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Sergipe"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegado-alessandro.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5982.jpg"
+   },
+   "senado": {
+    "PL": 175,
+    "PLP": 14,
+    "PEC": 8,
+    "total_autor_ou_coautor": 358,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  }
+ }
+}

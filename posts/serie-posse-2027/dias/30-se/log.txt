@@ -1,0 +1,9 @@
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351506/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2351506/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2402861/autores HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2402861/autores HTTP Error 504: Gateway Timeout
+câmara falhou yandra-moura HTTP Error 504: Gateway Timeout
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2352476/autores HTTP Error 504: Gateway Timeout
+  senado exemplo de autoria: {"Materia": {"Codigo": "115294", "IdentificacaoProcesso": "3038932", "DescricaoIdentificacao": "PEC 63/2013", "Sigla": "PEC", "Numero": "63", "Ano": "2013", "Ementa": "Acrescenta os §§ 9º e 10 ao art. 39 da Constituição, para instituir a parcela indenizatória de valorização por tempo na Magistratura e Ministério Público, e dá outras providências.", "Data": "2013-11-13"}, "IndicadorAutorPrincipal": "Não"}
+  senado exemplo de autoria: {"Materia": {"Codigo": "135125", "IdentificacaoProcesso": "7953572", "DescricaoIdentificacao": "RQS 10/2019", "Sigla": "RQS", "Numero": "10", "Ano": "2019", "Ementa": "Desarquivamento do PLS 224/2016.", "Data": "2019-02-06"}, "IndicadorAutorPrincipal": "Não"}
+ffmpeg short: 0 

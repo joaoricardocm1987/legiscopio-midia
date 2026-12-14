@@ -1,0 +1,126 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Sergipe",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Sergipe: 8 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_01.png"
+   }
+  },
+  {
+   "fala": "Yandra Moura, do União Brasil, foi reeleita com 115.903 votos. Profissão declarada à Justiça Eleitoral: advogada.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_02.png"
+   }
+  },
+  {
+   "fala": "Claudio Mitidieri, do PSB, teve 105.865 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_03.png"
+   }
+  },
+  {
+   "fala": "Joao Daniel, do PT, foi reeleito com 88.900 votos. Profissão declarada à Justiça Eleitoral: agricultor. Na trajetória: Deputado estadual (eleito em 2010); Deputado federal (2015–2027). No último mandato, apresentou 84 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_04.png"
+   }
+  },
+  {
+   "fala": "Fábio Reis, do PSD, foi reeleito com 81.533 votos. Na trajetória: Deputado federal (2011–2027). Antes do PSD, passou por MDB. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_05.png"
+   }
+  },
+  {
+   "fala": "Delegada Katarina, do PSD, foi reeleita com 71.592 votos. Na trajetória: Vice-prefeita de Aracaju (eleita em 2020). No último mandato, apresentou 21 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_06.png"
+   }
+  },
+  {
+   "fala": "Icaro de Valmir, do Republicanos, foi reeleito com 66.696 votos. Profissão declarada à Justiça Eleitoral: empresário. Antes do Republicanos, passou por PL. No último mandato, apresentou 11 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_07.png"
+   }
+  },
+  {
+   "fala": "Capitão Samuel, do União Brasil, exerceu o mandato atual como suplente e agora foi eleito com 66.342 votos. Profissão declarada à Justiça Eleitoral: policial militar. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do União Brasil, passou por PSL, PSC e PP. No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_08.png"
+   }
+  },
+  {
+   "fala": "Gustinho Ribeiro, do PP, foi reeleito com 58.289 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vereador de Lagarto (eleito em 2008); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PP, passou por PSD, Solidariedade e Republicanos. No último mandato, apresentou 6 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_09.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Rogerio Carvalho, do PT, foi reeleito senador com 511.142 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2015); Senador (eleito em 2018). No último mandato, apresentou 287 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_10.png"
+   }
+  },
+  {
+   "fala": "Delegado Alessandro, do MDB, foi reeleito senador com 399.775 votos. Na trajetória: Senador (eleito em 2018). Antes do MDB, passou por Rede e PSDB. No último mandato, apresentou 197 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/30-se/yt_11.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Sergipe que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
