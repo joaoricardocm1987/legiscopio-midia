@@ -6,14 +6,15 @@
    "rotulo": "Proposta em debate",
    "titulo": "Bolsa Família ou frente de trabalho?",
    "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que propõe e como é hoje.",
-   "imagem": {"busca": "Brazilian family poor neighborhood"}
+   "imagem": {
+    "commons": "File:20 Brazilian Real banknote featuring a Golden Lion Tamarin monkey.jpg"
+   }
   },
   {
    "tipo": "numero",
    "valor": "19 mi",
    "rotulo": "de famílias recebem o Bolsa Família: cerca de 49 milhões de pessoas, em novembro de 2026.",
-   "fonte": "Fonte: Ministério do Desenvolvimento e Assistência Social (MDS), Agência Gov, 16/11/2026",
-   "imagem": {"busca": "Brazilian real banknotes"}
+   "fonte": "Fonte: Ministério do Desenvolvimento e Assistência Social (MDS), Agência Gov, 16/11/2026"
   },
   {
    "tipo": "texto",
@@ -23,8 +24,7 @@
     "Os participantes atuariam em projetos de interesse público, com a meta de chegar ao emprego formal.",
     "O livro diz que os gastos com Bolsa Família e BPC chegaram a cerca de R$ 285 bilhões em 2025."
    ],
-   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
-   "imagem": {"busca": "construction workers Brazil street"}
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos."
   },
   {
    "tipo": "texto",
@@ -35,7 +35,9 @@
     "No Congresso, o PL 304/2026 (Câmara) e o PL 3718/2026 (Senado) facilitam o emprego sem perder o benefício."
    ],
    "nota": "Fontes: Lei 14.601/2023, MDS, Câmara dos Deputados e Senado Federal",
-   "imagem": {"commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"}
+   "imagem": {
+    "commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"
+   }
   },
   {
    "tipo": "jogo",
