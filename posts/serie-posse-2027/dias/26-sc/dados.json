@@ -1,0 +1,1242 @@
+{
+ "serie": "QUEM TOMA POSSE EM 2027",
+ "uf": "SC",
+ "estado": "Santa Catarina",
+ "posse": "1º de fevereiro de 2027",
+ "observacao": "Coletado automaticamente das fontes oficiais. Ordem: votação em 2026. Revisar antes de publicar.",
+ "estado_prep": "por Santa Catarina",
+ "estado_art": "de Santa Catarina",
+ "deputados": [
+  {
+   "slug": "julia-zanatta",
+   "nome": "Julia Zanatta",
+   "nome_civil": "Julia Pedroso Zanatta",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "560.223",
+   "pct": "13,15%",
+   "posicao": "1ª mais votada de Santa Catarina",
+   "nascimento": "20/03/1985",
+   "idade_posse": 41,
+   "naturalidade": "Criciúma (SC)",
+   "profissao": "Advogada",
+   "cargos": [
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Criciúma"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 220559,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220559
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "ana-paula-lima",
+   "nome": "Ana Paula Lima",
+   "nome_civil": "Ana Paula de Souza Lima",
+   "partido": "PT",
+   "situacao": "Reeleita",
+   "votos": "201.377",
+   "pct": "4,73%",
+   "posicao": "2ª mais votada de Santa Catarina",
+   "nascimento": "19/04/1964",
+   "idade_posse": 62,
+   "naturalidade": "Curitiba (PR)",
+   "profissao": "",
+   "cargos": [
+    "Deputada estadual (eleita em 2006)",
+    "Deputada estadual (eleita em 2010)",
+    "Deputada estadual (eleita em 2014)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Blumenau"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Suplente",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Blumenau"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Blumenau"
+    }
+   ],
+   "camara_id": 220556,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220556
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "professor-pedro-uczai",
+   "nome": "Professor Pedro Uczai",
+   "nome_civil": "Pedro Francisco Uczai",
+   "partido": "PT",
+   "situacao": "Reeleito",
+   "votos": "164.389",
+   "pct": "3,86%",
+   "posicao": "3º mais votado de Santa Catarina",
+   "nascimento": "10/03/1963",
+   "idade_posse": 63,
+   "naturalidade": "Descanso (SC)",
+   "profissao": "Professor de ensino superior",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado federal (2011–2027)"
+   ],
+   "partidos": [
+    "PT"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Chapecó"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vice-prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Chapecó"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PT",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PT",
+     "situacao": "Não eleito",
+     "local": "Chapecó"
+    }
+   ],
+   "camara_id": 160604,
+   "anos_camara": [
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 160604
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "jair-bolsonaro",
+   "nome": "Jair Bolsonaro",
+   "nome_civil": "Jair Renan Valle Bolsonaro",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "131.555",
+   "pct": "3,09%",
+   "posicao": "4º mais votado de Santa Catarina",
+   "nascimento": "10/04/1998",
+   "idade_posse": 28,
+   "naturalidade": "Rio de Janeiro (RJ)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Balneário Camboriú (eleito em 2024)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Balneário Camboriú"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002539371/SC"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "sargento-lima",
+   "nome": "Sargento Lima",
+   "nome_civil": "Carlos Henrique de Lima",
+   "partido": "PL",
+   "situacao": "Novato na Câmara",
+   "votos": "128.333",
+   "pct": "3,01%",
+   "posicao": "5º mais votado de Santa Catarina",
+   "nascimento": "06/08/1972",
+   "idade_posse": 54,
+   "naturalidade": "Belo Horizonte (MG)",
+   "profissao": "",
+   "cargos": [
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Joinville"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002539368/SC"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "pezenti",
+   "nome": "Pezenti",
+   "nome_civil": "Rafael Pezenti",
+   "partido": "MDB",
+   "situacao": "Reeleito",
+   "votos": "125.010",
+   "pct": "2,93%",
+   "posicao": "6º mais votado de Santa Catarina",
+   "nascimento": "06/06/1987",
+   "idade_posse": 39,
+   "naturalidade": "Petrolândia (SC)",
+   "profissao": "Redator",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "MDB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "MDB",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 161440,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 161440
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "gilson-marques",
+   "nome": "Gilson Marques",
+   "nome_civil": "Gilson Marques Vieira",
+   "partido": "NOVO",
+   "situacao": "Reeleito",
+   "votos": "117.197",
+   "pct": "2,75%",
+   "posicao": "7º mais votado de Santa Catarina",
+   "nascimento": "12/04/1981",
+   "idade_posse": 45,
+   "naturalidade": "Rio do Sul (SC)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "NOVO"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "NOVO",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 204365,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204365
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "giovana-mondardo",
+   "nome": "Giovana Mondardo",
+   "nome_civil": "Giovana Vito Mondardo",
+   "partido": "PCdoB",
+   "situacao": "Novata na Câmara",
+   "votos": "114.792",
+   "pct": "2,69%",
+   "posicao": "8ª mais votada de Santa Catarina",
+   "nascimento": "01/02/1993",
+   "idade_posse": 34,
+   "naturalidade": "Criciúma (SC)",
+   "profissao": "Odontóloga",
+   "cargos": [
+    "Vereadora de Criciúma (eleita em 2020)",
+    "Vereadora de Criciúma (eleita em 2024)"
+   ],
+   "partidos": [
+    "PCdoB"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "PC do B",
+     "situacao": "Eleito por média",
+     "local": "Criciúma"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PC do B",
+     "situacao": "Suplente",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PC do B",
+     "situacao": "Eleito por QP",
+     "local": "Criciúma"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002533831/SC"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "julio-garcia",
+   "nome": "Julio Garcia",
+   "nome_civil": "Julio Cesar Garcia",
+   "partido": "PSD",
+   "situacao": "Novato na Câmara",
+   "votos": "114.391",
+   "pct": "2,69%",
+   "posicao": "9º mais votado de Santa Catarina",
+   "nascimento": "28/03/1950",
+   "idade_posse": 76,
+   "naturalidade": "Florianópolis (SC)",
+   "profissao": "Servidor público estadual",
+   "cargos": [
+    "Deputado estadual (eleito em 2006)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PFL",
+    "PSD"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2006,
+     "cargo": "Deputado Estadual",
+     "partido": "PFL",
+     "situacao": "Eleito",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PSD",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002548535/SC"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "daniela-reinehr",
+   "nome": "Daniela Reinehr",
+   "nome_civil": "Daniela Cristina Reinehr",
+   "partido": "PL",
+   "situacao": "Reeleita",
+   "votos": "96.253",
+   "pct": "2,26%",
+   "posicao": "10ª mais votada de Santa Catarina",
+   "nascimento": "04/04/1977",
+   "idade_posse": 49,
+   "naturalidade": "Maravilha (SC)",
+   "profissao": "",
+   "cargos": [
+    "Vice-governadora (eleita em 2018)",
+    "Deputada federal (2023–2027)"
+   ],
+   "partidos": [
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2018,
+     "cargo": "Vice-governador",
+     "partido": "PSL",
+     "situacao": "Eleito",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 220557,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220557
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "ze-milton",
+   "nome": "Zé Milton",
+   "nome_civil": "Jose Milton Scheffer",
+   "partido": "PP",
+   "situacao": "Novato na Câmara",
+   "votos": "93.005",
+   "pct": "2,18%",
+   "posicao": "11º mais votado de Santa Catarina",
+   "nascimento": "13/09/1960",
+   "idade_posse": 66,
+   "naturalidade": "Sombrio (SC)",
+   "profissao": "Agrônomo",
+   "cargos": [
+    "Deputado estadual (eleito em 2010)",
+    "Deputado estadual (eleito em 2014)",
+    "Deputado estadual (eleito em 2018)",
+    "Deputado estadual (eleito em 2022)"
+   ],
+   "partidos": [
+    "PP"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Prefeito",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Sombrio"
+    },
+    {
+     "ano": 2010,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002541919/SC"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "paulinha",
+   "nome": "Paulinha",
+   "nome_civil": "Ana Paula da Silva",
+   "partido": "PODE",
+   "situacao": "Novata na Câmara",
+   "votos": "92.598",
+   "pct": "2,17%",
+   "posicao": "12ª mais votada de Santa Catarina",
+   "nascimento": "27/04/1975",
+   "idade_posse": 51,
+   "naturalidade": "Florianópolis (SC)",
+   "profissao": "",
+   "cargos": [
+    "Prefeita de Bombinhas (eleita em 2012)",
+    "Prefeita de Bombinhas (eleita em 2016)",
+    "Deputada estadual (eleita em 2018)",
+    "Deputada estadual (eleita em 2022)"
+   ],
+   "partidos": [
+    "PDT",
+    "PODE"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Bombinhas"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Não eleito",
+     "local": "Bombinhas"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Bombinhas"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Prefeito",
+     "partido": "PDT",
+     "situacao": "Eleito",
+     "local": "Bombinhas"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Estadual",
+     "partido": "PDT",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Estadual",
+     "partido": "PODE",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002538368/SC"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "ze-trovao",
+   "nome": "Zé Trovão",
+   "nome_civil": "Marcos Antonio Pereira Gomes",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "89.830",
+   "pct": "2,11%",
+   "posicao": "13º mais votado de Santa Catarina",
+   "nascimento": "22/07/1988",
+   "idade_posse": 38,
+   "naturalidade": "São Paulo (SP)",
+   "profissao": "",
+   "cargos": [
+    "Deputado federal (2023–2027)"
+   ],
+   "partidos": [
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 220558,
+   "anos_camara": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 220558
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "ricardo-guidi",
+   "nome": "Ricardo Guidi",
+   "nome_civil": "Ricardo Zanatta Guidi",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "78.698",
+   "pct": "1,85%",
+   "posicao": "14º mais votado de Santa Catarina",
+   "nascimento": "28/09/1977",
+   "idade_posse": 49,
+   "naturalidade": "Criciúma (SC)",
+   "profissao": "Empresário",
+   "cargos": [
+    "Deputado estadual (eleito em 2014)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PPS",
+    "PSD",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2014,
+     "cargo": "Deputado Estadual",
+     "partido": "PPS",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSD",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Prefeito",
+     "partido": "PL",
+     "situacao": "Não eleito",
+     "local": "Criciúma"
+    }
+   ],
+   "camara_id": 204362,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204362
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "daniel-freitas",
+   "nome": "Daniel Freitas",
+   "nome_civil": "Daniel Costa de Freitas",
+   "partido": "PL",
+   "situacao": "Reeleito",
+   "votos": "76.458",
+   "pct": "1,79%",
+   "posicao": "15º mais votado de Santa Catarina",
+   "nascimento": "03/04/1982",
+   "idade_posse": 44,
+   "naturalidade": "Criciúma (SC)",
+   "profissao": "",
+   "cargos": [
+    "Vereador de Criciúma (eleito em 2012)",
+    "Vereador de Criciúma (eleito em 2016)",
+    "Deputado federal (2019–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Criciúma"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Criciúma"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 204367,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 204367
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": false
+  },
+  {
+   "slug": "geovania-sa",
+   "nome": "Geovania de Sá",
+   "nome_civil": "Geovania de Sá",
+   "partido": "REPUBLICANOS",
+   "situacao": "Era suplente; agora eleita",
+   "votos": "74.603",
+   "pct": "1,75%",
+   "posicao": "16ª mais votada de Santa Catarina",
+   "nascimento": "30/03/1972",
+   "idade_posse": 54,
+   "naturalidade": "Criciúma (SC)",
+   "profissao": "",
+   "cargos": [
+    "Vereadora de Criciúma (eleita em 2012)",
+    "Deputada federal (2015–2027)"
+   ],
+   "partidos": [
+    "PSDB",
+    "REPUBLICANOS"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Criciúma"
+    },
+    {
+     "ano": 2014,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por média",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PSDB",
+     "situacao": "Suplente",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 178966,
+   "anos_camara": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "camara": 178966
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  }
+ ],
+ "senadores": [
+  {
+   "slug": "carol-toni",
+   "nome": "Carol de Toni",
+   "nome_civil": "Caroline Rodrigues de Toni",
+   "partido": "PL",
+   "situacao": "Vai da Câmara para o Senado",
+   "votos": "2.694.918",
+   "pct": "33,46%",
+   "posicao": "1ª mais votada ao Senado em Santa Catarina",
+   "nascimento": "01/09/1986",
+   "idade_posse": 40,
+   "naturalidade": "Chapecó (SC)",
+   "profissao": "",
+   "cargos": [
+    "Deputada federal (2019–2027)"
+   ],
+   "partidos": [
+    "PP",
+    "PSL",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Suplente",
+     "local": "Chapecó"
+    },
+    {
+     "ano": 2018,
+     "cargo": "Deputado Federal",
+     "partido": "PSL",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    },
+    {
+     "ano": 2022,
+     "cargo": "Deputado Federal",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Santa Catarina"
+    }
+   ],
+   "camara_id": 204369,
+   "anos_camara": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002541931/SC"
+   },
+   "fontes": [
+    "TSE",
+    "Câmara dos Deputados"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)",
+    "profissão"
+   ],
+   "fem": true
+  },
+  {
+   "slug": "carlos-bolsonaro",
+   "nome": "Carlos Bolsonaro",
+   "nome_civil": "Carlos Nantes Bolsonaro",
+   "partido": "PL",
+   "situacao": "Estreia no Congresso",
+   "votos": "2.041.840",
+   "pct": "25,35%",
+   "posicao": "2º mais votado ao Senado em Santa Catarina",
+   "nascimento": "07/12/1982",
+   "idade_posse": 44,
+   "naturalidade": "Resende (RJ)",
+   "profissao": "Outros",
+   "cargos": [
+    "Vereador de Rio de Janeiro (eleito em 2012)",
+    "Vereador de Rio de Janeiro (eleito em 2016)",
+    "Vereador de Rio de Janeiro (eleito em 2020)",
+    "Vereador de Rio de Janeiro (eleito em 2024)"
+   ],
+   "partidos": [
+    "PTB",
+    "PP",
+    "PSC",
+    "REPUBLICANOS",
+    "PL"
+   ],
+   "eleicoes_tse": [
+    {
+     "ano": 2004,
+     "cargo": "Vereador",
+     "partido": "PTB",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2008,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2012,
+     "cargo": "Vereador",
+     "partido": "PP",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2016,
+     "cargo": "Vereador",
+     "partido": "PSC",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2020,
+     "cargo": "Vereador",
+     "partido": "REPUBLICANOS",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    },
+    {
+     "ano": 2024,
+     "cargo": "Vereador",
+     "partido": "PL",
+     "situacao": "Eleito por QP",
+     "local": "Rio de Janeiro"
+    }
+   ],
+   "camara_id": null,
+   "anos_camara": [],
+   "foto": {
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002541935/SC"
+   },
+   "fontes": [
+    "TSE"
+   ],
+   "revisar": [
+    "trajetória montada automaticamente (TSE + mandatos)"
+   ],
+   "fem": false
+  }
+ ],
+ "parte": null,
+ "n_deputados_estado": 16,
+ "faixa": [
+  1,
+  16
+ ]
+}

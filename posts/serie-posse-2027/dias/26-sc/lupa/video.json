@@ -1,0 +1,182 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Santa Catarina",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de Santa Catarina: 16 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_01.png"
+   }
+  },
+  {
+   "fala": "Julia Zanatta, do PL, foi reeleita com 560.223 votos. Profissão declarada à Justiça Eleitoral: advogada. No último mandato, apresentou 82 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_02.png"
+   }
+  },
+  {
+   "fala": "Ana Paula Lima, do PT, foi reeleita com 201.377 votos. Na trajetória: Deputada estadual (eleita em 2006); Deputada estadual (eleita em 2010); Deputada estadual (eleita em 2014). No último mandato, apresentou 83 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_03.png"
+   }
+  },
+  {
+   "fala": "Professor Pedro Uczai, do PT, foi reeleito com 164.389 votos. Profissão declarada à Justiça Eleitoral: professor de ensino superior. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 48 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_04.png"
+   }
+  },
+  {
+   "fala": "Jair Bolsonaro, do PL, teve 131.555 votos e vai estrear na Câmara. Na trajetória: Vereador de Balneário Camboriú (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_05.png"
+   }
+  },
+  {
+   "fala": "Sargento Lima, do PL, teve 128.333 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PL, passou por PSL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_06.png"
+   }
+  },
+  {
+   "fala": "Pezenti, do MDB, foi reeleito com 125.010 votos. Profissão declarada à Justiça Eleitoral: redator. No último mandato, apresentou 42 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_07.png"
+   }
+  },
+  {
+   "fala": "Gilson Marques, do Novo, foi reeleito com 117.197 votos. Na trajetória: Deputado federal (2019–2027). No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_08.png"
+   }
+  },
+  {
+   "fala": "Giovana Mondardo, do PC do B, teve 114.792 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: odontóloga. Na trajetória: Vereadora de Criciúma (eleita em 2020); Vereadora de Criciúma (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_09.png"
+   }
+  },
+  {
+   "fala": "Julio Garcia, do PSD, teve 114.391 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público estadual. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PSD, passou por PFL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_10.png"
+   }
+  },
+  {
+   "fala": "Daniela Reinehr, do PL, foi reeleita com 96.253 votos. Na trajetória: Vice-governadora (eleita em 2018). Antes do PL, passou por PSL. No último mandato, apresentou 65 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_11.png"
+   }
+  },
+  {
+   "fala": "Zé Milton, do PP, teve 93.005 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: agrônomo. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_12.png"
+   }
+  },
+  {
+   "fala": "Paulinha, do Podemos, teve 92.598 votos e vai estrear na Câmara. Na trajetória: Prefeita de Bombinhas (eleita em 2012); Prefeita de Bombinhas (eleita em 2016); Deputada estadual (eleita em 2018); Deputada estadual (eleita em 2022). Antes do Podemos, passou por PDT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_13.png"
+   }
+  },
+  {
+   "fala": "Zé Trovão, do PL, foi reeleito com 89.830 votos. No último mandato, apresentou 45 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_14.png"
+   }
+  },
+  {
+   "fala": "Ricardo Guidi, do PL, foi reeleito com 78.698 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PL, passou por PPS e PSD. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_15.png"
+   }
+  },
+  {
+   "fala": "Daniel Freitas, do PL, foi reeleito com 76.458 votos. Na trajetória: Vereador de Criciúma (eleito em 2012); Vereador de Criciúma (eleito em 2016); Deputado federal (2019–2027). Antes do PL, passou por PP e PSL. No último mandato, apresentou 8 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_16.png"
+   }
+  },
+  {
+   "fala": "Geovania de Sá, do Republicanos, exerceu o mandato atual como suplente e agora foi eleita com 74.603 votos. Na trajetória: Vereadora de Criciúma (eleita em 2012); Deputada federal (2015–2027). Antes do Republicanos, passou por PSDB. No último mandato, apresentou 10 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_17.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Carol de Toni, do PL, deixa a Câmara: foi eleita senadora com 2.694.918 votos. Na trajetória: Deputada federal (2019–2027). Antes do PL, passou por PP e PSL. No último mandato, apresentou 34 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_18.png"
+   }
+  },
+  {
+   "fala": "Carlos Bolsonaro, do PL, foi eleito senador com 2.041.840 votos. Profissão declarada à Justiça Eleitoral: outros. Na trajetória: Vereador de Rio de Janeiro (eleito em 2012); Vereador de Rio de Janeiro (eleito em 2016); Vereador de Rio de Janeiro (eleito em 2020); Vereador de Rio de Janeiro (eleito em 2024). Antes do PL, passou por PP, PSC e Republicanos. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/26-sc/yt_19.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de Santa Catarina que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

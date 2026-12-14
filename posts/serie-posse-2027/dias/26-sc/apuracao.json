@@ -1,0 +1,808 @@
+{
+ "gerado_em": "2026-12-14 05:32 UTC",
+ "pessoas": {
+  "julia-zanatta": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Criciúma"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/julia-zanatta.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220559.jpg"
+   },
+   "camara": {
+    "PL": 77,
+    "PLP": 5,
+    "PEC": 0,
+    "total_autor_ou_coautor": 120,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ana-paula-lima": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Blumenau"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Blumenau"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Blumenau"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ana-paula-lima.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220556.jpg"
+   },
+   "camara": {
+    "PL": 80,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 147,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "professor-pedro-uczai": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Chapecó"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Chapecó"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Chapecó"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/professor-pedro-uczai.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160604.jpg"
+   },
+   "camara": {
+    "PL": 45,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 102,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "jair-bolsonaro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Balneário Camboriú"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jair-bolsonaro.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002539371/SC"
+   }
+  },
+  "sargento-lima": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Joinville"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sargento-lima.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002539368/SC"
+   }
+  },
+  "pezenti": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pezenti.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/161440.jpg"
+   },
+   "camara": {
+    "PL": 35,
+    "PLP": 7,
+    "PEC": 0,
+    "total_autor_ou_coautor": 109,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "gilson-marques": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "NOVO",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "NOVO",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gilson-marques.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204365.jpg"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 114,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "giovana-mondardo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PC do B",
+      "situacao": "Eleito por média",
+      "local": "Criciúma"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Suplente",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Criciúma"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/giovana-mondardo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002533831/SC"
+   }
+  },
+  "julio-garcia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PFL",
+      "situacao": "Eleito",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/julio-garcia.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002548535/SC"
+   }
+  },
+  "daniela-reinehr": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Vice-governador",
+      "partido": "PSL",
+      "situacao": "Eleito",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/daniela-reinehr.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220557.jpg"
+   },
+   "camara": {
+    "PL": 59,
+    "PLP": 6,
+    "PEC": 0,
+    "total_autor_ou_coautor": 122,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ze-milton": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Sombrio"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ze-milton.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002541919/SC"
+   }
+  },
+  "paulinha": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Bombinhas"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Não eleito",
+      "local": "Bombinhas"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Bombinhas"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Bombinhas"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/paulinha.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002538368/SC"
+   }
+  },
+  "ze-trovao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ze-trovao.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220558.jpg"
+   },
+   "camara": {
+    "PL": 41,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 127,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ricardo-guidi": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PPS",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Criciúma"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ricardo-guidi.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204362.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 18,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "daniel-freitas": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Criciúma"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Criciúma"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/daniel-freitas.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204367.jpg"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 52,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "geovania-sa": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Criciúma"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Suplente",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/geovania-sa.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178966.jpg"
+   },
+   "camara": {
+    "PL": 10,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 36,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "carol-toni": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Chapecó"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Santa Catarina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carol-toni.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002541931/SC"
+   },
+   "camara": {
+    "PL": 31,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 75,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "carlos-bolsonaro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carlos-bolsonaro.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/240002541935/SC"
+   }
+  }
+ }
+}
