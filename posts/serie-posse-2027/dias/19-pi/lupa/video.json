@@ -1,0 +1,140 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Piauí",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Piauí: 10 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_01.png"
+   }
+  },
+  {
+   "fala": "Georgiano, do PSD, teve 234.254 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PSD, passou por PSD e MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_02.png"
+   }
+  },
+  {
+   "fala": "Delegado Charles, do PV, teve 184.763 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público estadual. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_03.png"
+   }
+  },
+  {
+   "fala": "Castro Neto, do MDB, foi reeleito com 168.080 votos. Na trajetória: Deputado federal (2007–2011 e 2023–2027). Antes do MDB, passou por PSB e PSD. No último mandato, apresentou 8 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_04.png"
+   }
+  },
+  {
+   "fala": "Zé Santana, do PT, teve 132.210 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do PT, passou por MDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_05.png"
+   }
+  },
+  {
+   "fala": "Dr. Francisco, do PT, foi reeleito com 124.515 votos. Na trajetória: Prefeito de São Francisco do Piauí (eleito em 2008); Prefeito de São Francisco do Piauí (eleito em 2012); Deputado estadual (eleito em 2018). No último mandato, apresentou 16 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_06.png"
+   }
+  },
+  {
+   "fala": "Jadyel, do Republicanos, foi reeleito com 123.893 votos. Profissão declarada à Justiça Eleitoral: empresário. Antes do Republicanos, passou por PV. No último mandato, apresentou 25 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_07.png"
+   }
+  },
+  {
+   "fala": "Julio Arcoverde, do PP, foi reeleito com 101.799 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). No último mandato, apresentou 16 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_08.png"
+   }
+  },
+  {
+   "fala": "Marcos Aurélio, do MDB, foi reeleito com 98.097 votos. Na trajetória: Deputado federal (2019–2027). Antes do MDB, passou por MDB e PSD. No último mandato, apresentou 2 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_09.png"
+   }
+  },
+  {
+   "fala": "Flávio Nogueira, do PT, foi reeleito com 97.584 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2015–2027). Antes do PT, passou por PDT. No último mandato, apresentou 18 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_10.png"
+   }
+  },
+  {
+   "fala": "Wilson Martins, do PSD, teve 82.543 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médico. Antes do PSD, passou por PSB e PT. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_11.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Marcelo Castro, do MDB, foi reeleito senador com 1.307.833 votos. Na trajetória: Deputado federal (1999–2019); Senador (eleito em 2018). No último mandato, apresentou 31 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_12.png"
+   }
+  },
+  {
+   "fala": "Júlio César O Julim do Lula, do PSD, deixa a Câmara: foi eleito senador com 989.146 votos. Na trajetória: Deputado federal (2003–2027). Antes do PSD, passou por PFL e DEM. No último mandato, apresentou 17 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/19-pi/yt_13.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Piauí que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
