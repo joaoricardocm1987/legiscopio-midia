@@ -69,7 +69,19 @@ def juntar(lst):
     return lst[0] if len(lst) == 1 else ", ".join(lst[:-1]) + " e " + lst[-1]
 
 
+def sigla_no_nome(nome):
+    """Nome de urna com sigla vem do TSE em caixa alta e vira "Marina Jhc"; volta a sigla: "Marina JHC"."""
+    import re
+    out = []
+    for t in nome.split(" "):
+        if 2 <= len(t) <= 3 and t.isalpha() and not re.search("[aeiouyáéíóúãõâêô]", t.lower()) and t not in ("Jr", "Dr", "Sr", "Dra"):
+            t = t.upper()
+        out.append(t)
+    return " ".join(out)
+
+
 def refinar_pessoa(p, cargo_atual):
+    p["nome"] = sigla_no_nome(p["nome"])
     fem = p.get("posicao", "").split(" ")[0].endswith("ª")
     hist = p.get("eleicoes_tse") or []
     # situação
