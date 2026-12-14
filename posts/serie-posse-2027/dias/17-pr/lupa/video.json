@@ -1,0 +1,280 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Paraná",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Paraná: 30 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_01.png"
+   }
+  },
+  {
+   "fala": "Jeffrey Chiquini, do Novo, teve 425.399 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogado. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_02.png"
+   }
+  },
+  {
+   "fala": "Guilherme Kilter, do Novo, teve 269.832 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vereador de Curitiba (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_03.png"
+   }
+  },
+  {
+   "fala": "Sargento Fahur, do PL, foi reeleito com 242.643 votos. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PSDC e PSD. No último mandato, apresentou 17 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_04.png"
+   }
+  },
+  {
+   "fala": "Ana Júlia, do PT, teve 184.691 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogada. Na trajetória: Deputada estadual (eleita em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_05.png"
+   }
+  },
+  {
+   "fala": "Beto Preto, do PSD, foi reeleito com 177.032 votos. Na trajetória: Deputado estadual (eleito em 2006); Prefeito de Apucarana (eleito em 2012); Prefeito de Apucarana (eleito em 2016). Antes do PSD, passou por PPS e PT. No último mandato, apresentou 19 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_06.png"
+   }
+  },
+  {
+   "fala": "Zeca Dirceu, do PT, foi reeleito com 160.650 votos. Na trajetória: Prefeito de Cruzeiro do Oeste (eleito em 2004); Prefeito de Cruzeiro do Oeste (eleito em 2008); Deputado federal (2011–2027). No último mandato, apresentou 7 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_07.png"
+   }
+  },
+  {
+   "fala": "Rosangela Moro, do PL, foi reeleita com 146.417 votos. Antes do PL, passou por União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_08.png"
+   }
+  },
+  {
+   "fala": "Aliel Machado, do PV, foi reeleito com 118.691 votos. Na trajetória: Vereador de Ponta Grossa (eleito em 2012); Deputado federal (2015–2027). Antes do PV, passou por PC do B, Rede e PSB. No último mandato, apresentou 7 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_09.png"
+   }
+  },
+  {
+   "fala": "Renato Freitas, do PT, teve 115.227 votos e vai estrear na Câmara. Na trajetória: Vereador de Curitiba (eleito em 2020); Deputado estadual (eleito em 2022). Antes do PT, passou por PSOL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_10.png"
+   }
+  },
+  {
+   "fala": "Delegado Matheus Laiola, do União Brasil, foi reeleito com 113.690 votos. Profissão declarada à Justiça Eleitoral: policial civil. No último mandato, apresentou 35 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_11.png"
+   }
+  },
+  {
+   "fala": "Pedro Lupion, do Republicanos, foi reeleito com 109.874 votos. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do Republicanos, passou por DEM e PP. No último mandato, apresentou 12 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_12.png"
+   }
+  },
+  {
+   "fala": "Felipe Francischini, do Podemos, foi reeleito com 106.907 votos. Na trajetória: Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do Podemos, passou por Solidariedade, PSL e União Brasil. No último mandato, apresentou 8 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_13.png"
+   }
+  },
+  {
+   "fala": "Carol Dartora, do PT, foi reeleita com 101.823 votos. Profissão declarada à Justiça Eleitoral: professora. Na trajetória: Vereadora de Curitiba (eleita em 2020). No último mandato, apresentou 21 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_14.png"
+   }
+  },
+  {
+   "fala": "Paranhos, do PSD, teve 99.070 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Prefeito de Cascavel (eleito em 2016); Prefeito de Cascavel (eleito em 2020). Antes do PSD, passou por PMDB, PTB e PSC. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_15.png"
+   }
+  },
+  {
+   "fala": "Ricardo Barros, do PP, foi reeleito com 94.050 votos. Na trajetória: Deputado federal (1999–2011 e 2015–2027). No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_16.png"
+   }
+  },
+  {
+   "fala": "Leandre, do PSD, foi reeleita com 90.185 votos. Na trajetória: Deputada federal (2015–2027). Antes do PSD, passou por PV. No último mandato, apresentou 2 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_17.png"
+   }
+  },
+  {
+   "fala": "Paulo Litro, do União Brasil, foi reeleito com 88.601 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do União Brasil, passou por PSDB e PSD. No último mandato, apresentou 29 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_18.png"
+   }
+  },
+  {
+   "fala": "Toninho Wandscheer, do PP, foi reeleito com 88.157 votos. Na trajetória: Prefeito de Fazenda Rio Grande (eleito em 2004); Deputado estadual (eleito em 2010); Deputado federal (2015–2027). Antes do PP, passou por PPS, PT e PROS. No último mandato, apresentou 21 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_19.png"
+   }
+  },
+  {
+   "fala": "Da Costa do Perdeu Piá, do Podemos, teve 86.070 votos e vai estrear na Câmara. Na trajetória: Vereador de Curitiba (eleito em 2024). Antes do Podemos, passou por PROS e União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_20.png"
+   }
+  },
+  {
+   "fala": "Tião Medeiros, do PP, foi reeleito com 85.951 votos. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018). Antes do PP, passou por PTB. No último mandato, apresentou 42 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_21.png"
+   }
+  },
+  {
+   "fala": "Marcelo Belinati, do PP, volta à Câmara com 83.906 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Vereador de Londrina (eleito em 2008); Deputado federal (2015–2019); Prefeito de Londrina (eleito em 2016); Prefeito de Londrina (eleito em 2020). Antes do PP, passou por PSL. No último mandato, apresentou 169 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_22.png"
+   }
+  },
+  {
+   "fala": "Arilson Chiorato, do PT, teve 77.671 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_23.png"
+   }
+  },
+  {
+   "fala": "Vermelho, do PL, foi reeleito com 72.166 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2019–2027). Antes do PL, passou por PSDB, PTB e PSD. No último mandato, apresentou 25 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_24.png"
+   }
+  },
+  {
+   "fala": "Sergio Souza, do MDB, foi reeleito com 69.791 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2015–2027). No último mandato, apresentou 29 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_25.png"
+   }
+  },
+  {
+   "fala": "Henrique Mecabô, do Novo, teve 65.706 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: economista. Na trajetória: Vice-prefeito de Cascavel (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_26.png"
+   }
+  },
+  {
+   "fala": "Luizão Goulart, do PSD, volta à Câmara com 63.480 votos. Profissão declarada à Justiça Eleitoral: professor de ensino médio. Na trajetória: Deputado estadual (eleito em 2006); Prefeito de Pinhais (eleito em 2008); Prefeito de Pinhais (eleito em 2012); Deputado federal (2019–2023). Antes do PSD, passou por PT, PRB e Solidariedade. No último mandato, apresentou 49 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_27.png"
+   }
+  },
+  {
+   "fala": "Newton Bonin, do Republicanos, exerceu o mandato atual como suplente e agora foi eleito com 54.935 votos. Profissão declarada à Justiça Eleitoral: empresário. Antes do Republicanos, passou por Podemos e União Brasil. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_28.png"
+   }
+  },
+  {
+   "fala": "Delegado Francischini, do PL, volta à Câmara com 53.207 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2011–2019). Antes do PL, passou por PSDB, Solidariedade e PSL. No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_29.png"
+   }
+  },
+  {
+   "fala": "Ricardo Arruda, do PL, volta à Câmara com 51.663 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2011–2015); Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PL, passou por PSC e PSL. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_30.png"
+   }
+  },
+  {
+   "fala": "Paulo Martins, do Novo, volta à Câmara com 44.029 votos. Profissão declarada à Justiça Eleitoral: redator. Na trajetória: Deputado federal (2015–2023); Vice-prefeito de Curitiba (eleito em 2024). Antes do Novo, passou por PSC e PL. No último mandato, apresentou 49 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_31.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Filipe Barros, do PL, deixa a Câmara: foi eleito senador com 3.148.583 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Vereador de Londrina (eleito em 2016); Deputado federal (2019–2027). Antes do PL, passou por PRB e PSL. No último mandato, apresentou 8 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_32.png"
+   }
+  },
+  {
+   "fala": "Deltan Dallagnol, do Novo, deixa a Câmara: foi eleito senador com 2.904.594 votos. Profissão declarada à Justiça Eleitoral: advogado. Antes do Novo, passou por Podemos. No último mandato, apresentou 3 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/17-pr/yt_33.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Paraná que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

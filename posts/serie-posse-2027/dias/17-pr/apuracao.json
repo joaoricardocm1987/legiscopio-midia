@@ -1,0 +1,1460 @@
+{
+ "gerado_em": "2026-12-14 00:17 UTC",
+ "pessoas": {
+  "jeffrey-chiquini": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/jeffrey-chiquini.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542287/PR"
+   }
+  },
+  "guilherme-kilter": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "NOVO",
+      "situacao": "Eleito por QP",
+      "local": "Curitiba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/guilherme-kilter.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542296/PR"
+   }
+  },
+  "sargento-fahur": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSDC",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sargento-fahur.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204387.jpg"
+   },
+   "camara": {
+    "PL": 17,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 109,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ana-julia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Curitiba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ana-julia.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002536516/PR"
+   }
+  },
+  "beto-preto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Não eleito",
+      "local": "Apucarana"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PPS",
+      "situacao": "Média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Apucarana"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Apucarana"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Apucarana"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/beto-preto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220698.jpg"
+   },
+   "camara": {
+    "PL": 18,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 23,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "zeca-dirceu": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Cruzeiro do Oeste"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Cruzeiro do Oeste"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/zeca-dirceu.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160592.jpg"
+   },
+   "camara": {
+    "PL": 6,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 49,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "rosangela-moro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "São Paulo"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vice-prefeito",
+      "partido": "UNIÃO",
+      "situacao": "Não eleito",
+      "local": "Curitiba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/rosangela-moro.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547585/PR"
+   }
+  },
+  "aliel-machado": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PC do B",
+      "situacao": "Suplente",
+      "local": "Ponta Grossa"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Ponta Grossa"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "REDE",
+      "situacao": "2º turno",
+      "local": "Ponta Grossa"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PV",
+      "situacao": "Não eleito",
+      "local": "Ponta Grossa"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/aliel-machado.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178927.jpg"
+   },
+   "camara": {
+    "PL": 6,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 24,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "renato-freitas": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSOL",
+      "situacao": "Não eleito",
+      "local": "Curitiba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Curitiba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/renato-freitas.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002536522/PR"
+   }
+  },
+  "delegado-matheus-laiola": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegado-matheus-laiola.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220701.jpg"
+   },
+   "camara": {
+    "PL": 35,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 137,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "pedro-lupion": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pedro-lupion.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204395.jpg"
+   },
+   "camara": {
+    "PL": 8,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 54,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "felipe-francischini": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "SD",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/felipe-francischini.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204398.jpg"
+   },
+   "camara": {
+    "PL": 7,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 43,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "carol-dartora": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Curitiba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carol-dartora.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220704.jpg"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 85,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "paranhos": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Cascavel"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Concorrendo",
+      "local": "Cascavel"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSC",
+      "situacao": "Eleito",
+      "local": "Cascavel"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSC",
+      "situacao": "Eleito",
+      "local": "Cascavel"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/paranhos.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542324/PR"
+   }
+  },
+  "ricardo-barros": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Senador",
+      "partido": "PP",
+      "situacao": "Não eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ricardo-barros.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/73788.jpg"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 7,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "leandre": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PV",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/leandre.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178832.jpg"
+   },
+   "camara": {
+    "PL": 2,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 5,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "paulo-litro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/paulo-litro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220685.jpg"
+   },
+   "camara": {
+    "PL": 29,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 54,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "toninho-wandscheer": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PPS",
+      "situacao": "Eleito",
+      "local": "Fazenda Rio Grande"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PROS",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PROS",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/toninho-wandscheer.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178934.jpg"
+   },
+   "camara": {
+    "PL": 19,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 55,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "costa-perdeu-pia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PROS",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Curitiba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/costa-perdeu-pia.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547466/PR"
+   }
+  },
+  "tiao-medeiros": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/tiao-medeiros.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220684.jpg"
+   },
+   "camara": {
+    "PL": 38,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 66,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcelo-belinati": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PSL",
+      "situacao": "Eleito",
+      "local": "Londrina"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Londrina"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Não eleito",
+      "local": "Londrina"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Londrina"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Londrina"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcelo-belinati.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002532856/PR"
+   },
+   "camara": {
+    "PL": 165,
+    "PLP": 3,
+    "PEC": 1,
+    "total_autor_ou_coautor": 169,
+    "viraram_lei": 0,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  "arilson-chiorato": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/arilson-chiorato.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002536499/PR"
+   }
+  },
+  "vermelho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PTB",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSD",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/vermelho.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204396.jpg"
+   },
+   "camara": {
+    "PL": 23,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 70,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "sergio-souza": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "1º Suplente Senador",
+      "partido": "PMDB",
+      "situacao": "Concorrendo",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "MDB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/sergio-souza.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/178933.jpg"
+   },
+   "camara": {
+    "PL": 29,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 47,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "henrique-mecabo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "NOVO",
+      "situacao": "Não eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vice-prefeito",
+      "partido": "NOVO",
+      "situacao": "Eleito",
+      "local": "Cascavel"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/henrique-mecabo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542291/PR"
+   }
+  },
+  "luizao-goulart": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Pinhais"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PT",
+      "situacao": "Média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Pinhais"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Pinhais"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "Não eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "SOLIDARIEDADE",
+      "situacao": "Não eleito",
+      "local": "Curitiba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/luizao-goulart.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542318/PR"
+   },
+   "camara": {
+    "PL": 48,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 62,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "newton-bonin": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PODE",
+      "situacao": "Não eleito",
+      "local": "Pinhais"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/newton-bonin.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/229939.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 2,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "delegado-francischini": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "SD",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "Curitiba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/delegado-francischini.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547568/PR"
+   },
+   "camara": {
+    "PL": 9,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 11,
+    "viraram_lei": 0,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  "ricardo-arruda": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PSC",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por média",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ricardo-arruda.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547593/PR"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 1,
+    "viraram_lei": 0,
+    "anos": [
+     2011,
+     2012,
+     2013,
+     2014
+    ]
+   }
+  },
+  "paulo-martins": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Suplente",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Senador",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vice-prefeito",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Curitiba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/paulo-martins.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002542297/PR"
+   },
+   "camara": {
+    "PL": 45,
+    "PLP": 4,
+    "PEC": 0,
+    "total_autor_ou_coautor": 59,
+    "viraram_lei": 0,
+    "anos": [
+     2019,
+     2020,
+     2021,
+     2022
+    ]
+   }
+  },
+  "filipe-barros": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PRB",
+      "situacao": "Eleito por média",
+      "local": "Londrina"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/filipe-barros.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547660/PR"
+   },
+   "camara": {
+    "PL": 7,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 37,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "deltan-dallagnol": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PODE",
+      "situacao": "Eleito por QP",
+      "local": "Paraná"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/deltan-dallagnol.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/160002547661/PR"
+   },
+   "camara": {
+    "PL": 3,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 15,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  }
+ }
+}
