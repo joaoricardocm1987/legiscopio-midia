@@ -31,8 +31,6 @@ Pesquisa feita em 14/12/2026.
 Observação: Laura Muller Machado defende mudar o programa para estimular o trabalho (transição gradual, agentes que conectam famílias a vagas), não as frentes de trabalho em si. Não achamos especialista independente que defenda frentes de trabalho como substituto do programa.
 
 ## Fotos
-- Capa: {"busca": "Brazilian family poor neighborhood"}
-- Número: {"busca": "Brazilian real banknotes"}
-- Proposta: {"busca": "construction workers Brazil street"}
-- Como é hoje: File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg (Wikimedia Commons, já usado no Ep. 5)
-- Créditos finais em creditos_imagens.json (gerado pelo script).
+- Capa: File:20 Brazilian Real banknote featuring a Golden Lion Tamarin monkey.jpg — Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0). A 1ª busca ("Brazilian family poor neighborhood") trouxe uma capa de livro de genealogia e foi trocada.
+- Número e "O que o livro propõe": sem foto (a busca "construction workers Brazil street" não achou imagem livre).
+- Como é hoje: File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg — Agência Senado / Wikimedia Commons (CC BY 2.0).
