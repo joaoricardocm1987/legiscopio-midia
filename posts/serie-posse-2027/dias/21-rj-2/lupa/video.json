@@ -1,0 +1,231 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Rio de Janeiro",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez do Rio de Janeiro, parte 2 de 2: os deputados federais do 24º ao 46º mais votados, e os dois senadores eleitos.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_01.png"
+   }
+  },
+  {
+   "fala": "Glauber Braga, do PSOL, foi reeleito com 86.314 votos. Na trajetória: Deputado federal (2007–2027). Antes do PSOL, passou por PSB. No último mandato, apresentou 6 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_02.png"
+   }
+  },
+  {
+   "fala": "Renato Cozzolino, do PP, teve 84.516 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: administrador. Na trajetória: Deputado estadual (eleito em 2014); Deputado estadual (eleito em 2018); Prefeito de Magé (eleito em 2020); Prefeito de Magé (eleito em 2024). Antes do PP, passou por PR e PRP. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_03.png"
+   }
+  },
+  {
+   "fala": "Fabiano Horta, do PT, volta à Câmara com 82.902 votos. Profissão declarada à Justiça Eleitoral: veterinário. Na trajetória: Vereador de Maricá (eleito em 2012); Deputado federal (2015–2019); Prefeito de Maricá (eleito em 2016); Prefeito de Maricá (eleito em 2020). No último mandato, apresentou 6 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_04.png"
+   }
+  },
+  {
+   "fala": "Chris Tonietto, do PL, foi reeleita com 81.966 votos. Na trajetória: Deputada federal (2019–2027). Antes do PL, passou por PSL. No último mandato, apresentou 21 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_05.png"
+   }
+  },
+  {
+   "fala": "Poubel, do PL, teve 81.960 votos e vai estrear na Câmara. Na trajetória: Vereador de Maricá (eleito em 2016); Deputado estadual (eleito em 2018); Deputado estadual (eleito em 2022). Antes do PL, passou por PSD, DEM e PSL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_06.png"
+   }
+  },
+  {
+   "fala": "Wladimir Garotinho, do PL, teve 81.797 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: publicitário. Na trajetória: Deputado federal (2019–2023); Prefeito de Campos dos Goytacazes (eleito em 2024). Antes do PL, passou por PRP, PSD e PP. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_07.png"
+   }
+  },
+  {
+   "fala": "Douglas Gomes, do PL, teve 80.310 votos e vai estrear na Câmara. Na trajetória: Vereador de Niterói (eleito em 2020); Vereador de Niterói (eleito em 2024). Antes do PL, passou por PTC. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_08.png"
+   }
+  },
+  {
+   "fala": "Luiz Lima, do Novo, foi reeleito com 79.249 votos. Na trajetória: Deputado federal (2019–2027). Antes do Novo, passou por PSL e PL. No último mandato, apresentou 18 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_09.png"
+   }
+  },
+  {
+   "fala": "Pastor Henrique Vieira, do PSOL, foi reeleito com 77.584 votos. Na trajetória: Vereador de Niterói (eleito em 2012). No último mandato, apresentou 44 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_10.png"
+   }
+  },
+  {
+   "fala": "Márcio Rezende, do PSD, teve 75.148 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_11.png"
+   }
+  },
+  {
+   "fala": "Jandira Feghali, do PC do B, foi reeleita com 74.409 votos. Profissão declarada à Justiça Eleitoral: médica. Na trajetória: Deputada federal (1999–2007 e 2011–2027). No último mandato, apresentou 17 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_12.png"
+   }
+  },
+  {
+   "fala": "Leniel Borel, do PP, teve 72.658 votos e vai estrear na Câmara. Na trajetória: Vereador de Rio de Janeiro (eleito em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_13.png"
+   }
+  },
+  {
+   "fala": "Luis Carlos Gomes, do Republicanos, exerceu o mandato atual como suplente e agora foi eleito com 70.331 votos. Profissão declarada à Justiça Eleitoral: locutor e comentarista de rádio e televisão e radialista. No último mandato, apresentou 1 proposta como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_14.png"
+   }
+  },
+  {
+   "fala": "Marcos Tavares, do PDT, foi reeleito com 69.438 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Vereador de Duque de Caxias (eleito em 2012); Vereador de Duque de Caxias (eleito em 2016); Vereador de Duque de Caxias (eleito em 2020). Antes do PDT, passou por DC e Avante. No último mandato, apresentou 548 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_15.png"
+   }
+  },
+  {
+   "fala": "Diego Quaqua, do PT, teve 68.798 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Vice-prefeito de Maricá (eleito em 2020). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_16.png"
+   }
+  },
+  {
+   "fala": "Marcio Ribeiro, do PSD, teve 67.989 votos e vai estrear na Câmara. Na trajetória: Vereador de Rio de Janeiro (eleito em 2020); Vereador de Rio de Janeiro (eleito em 2024). Antes do PSD, passou por Avante. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_17.png"
+   }
+  },
+  {
+   "fala": "Thiago Gagliasso, do PL, teve 67.700 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_18.png"
+   }
+  },
+  {
+   "fala": "Nísia Trindade, do PT, teve 67.350 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: outros. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_19.png"
+   }
+  },
+  {
+   "fala": "Jorge Miranda, do PL, teve 67.298 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: vendedor de comércio varejista e atacadista. Na trajetória: Prefeito de Mesquita (eleito em 2016); Prefeito de Mesquita (eleito em 2020). Antes do PL, passou por PSDB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_20.png"
+   }
+  },
+  {
+   "fala": "Juninho do Pneu, do PSDB, foi reeleito com 64.440 votos. Profissão declarada à Justiça Eleitoral: estagiário e assemelhados. Na trajetória: Vereador de Nova Iguaçu (eleito em 2012); Vereador de Nova Iguaçu (eleito em 2016); Deputado federal (2019–2027); Vice-prefeito de Nova Iguaçu (eleito em 2020). Antes do PSDB, passou por PMDB, DEM e União Brasil. No último mandato, apresentou 102 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_21.png"
+   }
+  },
+  {
+   "fala": "Marcelo Queiroz, do PSDB, foi reeleito com 58.739 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Vereador de Rio de Janeiro (eleito em 2012). Antes do PSDB, passou por DEM e PP. No último mandato, apresentou 42 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_22.png"
+   }
+  },
+  {
+   "fala": "Bebeto, do PP, foi reeleito com 52.761 votos. Na trajetória: Vereador de São João de Meriti (eleito em 2012); Vereador de São João de Meriti (eleito em 2016); Vereador de São João de Meriti (eleito em 2020). Antes do PP, passou por PHS, PTB e PL. No último mandato, apresentou 33 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_23.png"
+   }
+  },
+  {
+   "fala": "Talita Galhardo, do PSDB, teve 46.780 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: jornalista e redatora. Na trajetória: Vereadora de Rio de Janeiro (eleita em 2024). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_24.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Carlos Portinho, do PL, foi reeleito senador com 4.264.932 votos. Na trajetória: 1º suplente (eleito em 2018). Antes do PL, passou por PSD. No último mandato, apresentou 35 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_25.png"
+   }
+  },
+  {
+   "fala": "Carlos Jordy, do PL, deixa a Câmara: foi eleito senador com 3.912.405 votos. Na trajetória: Vereador de Niterói (eleito em 2016); Deputado federal (2019–2027). Antes do PL, passou por PSC e PSL. No último mandato, apresentou 23 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/21-rj-2/yt_26.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos do Rio de Janeiro que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}

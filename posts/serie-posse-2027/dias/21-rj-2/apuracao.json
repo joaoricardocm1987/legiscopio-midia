@@ -1,0 +1,1045 @@
+{
+ "gerado_em": "2026-12-14 02:05 UTC",
+ "pessoas": {
+  "glauber-braga": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Média",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSOL",
+      "situacao": "Não eleito",
+      "local": "Nova Friburgo"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSOL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSOL",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/glauber-braga.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/152605.jpg"
+   },
+   "camara": {
+    "PL": 6,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 49,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "renato-cozzolino": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PR",
+      "situacao": "Não eleito",
+      "local": "Magé"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PRP",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Magé"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Magé"
+     }
+    ]
+   }
+  },
+  "fabiano-horta": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Suplente",
+      "local": "Maricá"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Maricá"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Maricá"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PT",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Maricá"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Maricá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/fabiano-horta.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002543065/RJ"
+   },
+   "camara": {
+    "PL": 6,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 6,
+    "viraram_lei": 0,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   }
+  },
+  "chris-tonietto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/chris-tonietto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204462.jpg"
+   },
+   "camara": {
+    "PL": 20,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 58,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "poubel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSD",
+      "situacao": "Não eleito",
+      "local": "Maricá"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "DEM",
+      "situacao": "Eleito por média",
+      "local": "Maricá"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/poubel.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532809/RJ"
+   }
+  },
+  "wladimir-garotinho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRP",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSD",
+      "situacao": "2º turno",
+      "local": "Campos dos Goytacazes"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Campos dos Goytacazes"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/wladimir-garotinho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532805/RJ"
+   }
+  },
+  "douglas-gomes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PTC",
+      "situacao": "Eleito por média",
+      "local": "Niterói"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Niterói"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/douglas-gomes.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532817/RJ"
+   }
+  },
+  "luiz-lima": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSL",
+      "situacao": "Não eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/luiz-lima.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204455.jpg"
+   },
+   "camara": {
+    "PL": 16,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 137,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "pastor-henrique-vieira": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSOL",
+      "situacao": "Eleito por média",
+      "local": "Niterói"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSOL",
+      "situacao": "Suplente",
+      "local": "Niterói"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSOL",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pastor-henrique-vieira.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220615.jpg"
+   },
+   "camara": {
+    "PL": 42,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 109,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcio-rezende": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/marcio-rezende.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002540190/RJ"
+   }
+  },
+  "jandira-feghali": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Senador",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PC do B",
+      "situacao": "Não eleito",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PC do B",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jandira-feghali.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74848.jpg"
+   },
+   "camara": {
+    "PL": 17,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 72,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "leniel-borel": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/leniel-borel.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002541078/RJ"
+   }
+  },
+  "luis-carlos-gomes": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/luis-carlos-gomes.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/222429.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 12,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcos-tavares": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PSDC",
+      "situacao": "Suplente",
+      "local": "Duque de Caxias"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSDC",
+      "situacao": "Eleito por QP",
+      "local": "Duque de Caxias"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSDC",
+      "situacao": "Eleito por média",
+      "local": "Duque de Caxias"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DC",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Duque de Caxias"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcos-tavares.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220604.jpg"
+   },
+   "camara": {
+    "PL": 541,
+    "PLP": 7,
+    "PEC": 0,
+    "total_autor_ou_coautor": 573,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "diego-quaqua": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Maricá"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/diego-quaqua.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002543072/RJ"
+   }
+  },
+  "marcio-ribeiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "AVANTE",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "AVANTE",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PSD",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcio-ribeiro.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002540185/RJ"
+   }
+  },
+  "thiago-gagliasso": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/thiago-gagliasso.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002535140/RJ"
+   }
+  },
+  "nisia-trindade": {
+   "tse": {
+    "eleicoes": []
+   },
+   "foto": {
+    "arquivo": "fotos/nisia-trindade.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002543091/RJ"
+   }
+  },
+  "jorge-miranda": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Mesquita"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Mesquita"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/jorge-miranda.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002532823/RJ"
+   }
+  },
+  "juninho-pneu": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Eleito por média",
+      "local": "Nova Iguaçu"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PR",
+      "situacao": "Concorrendo",
+      "local": "Nova Iguaçu"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Nova Iguaçu"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "DEM",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vice-prefeito",
+      "partido": "DEM",
+      "situacao": "Eleito",
+      "local": "Nova Iguaçu"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/juninho-pneu.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204457.jpg"
+   },
+   "camara": {
+    "PL": 102,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 119,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "marcelo-queiroz": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "DEM",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "DEM",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PP",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PP",
+      "situacao": "Não eleito",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/marcelo-queiroz.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160161.jpg"
+   },
+   "camara": {
+    "PL": 39,
+    "PLP": 3,
+    "PEC": 0,
+    "total_autor_ou_coautor": 113,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "bebeto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Vereador",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "São João de Meriti"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PHS",
+      "situacao": "Média",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Vereador",
+      "partido": "PHS",
+      "situacao": "Eleito",
+      "local": "São João de Meriti"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PHS",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PHS",
+      "situacao": "Eleito por QP",
+      "local": "São João de Meriti"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PHS",
+      "situacao": "Eleito por média",
+      "local": "São João de Meriti"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Vereador",
+      "partido": "PTB",
+      "situacao": "Eleito por QP",
+      "local": "São João de Meriti"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Vice-prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "São João de Meriti"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/bebeto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220612.jpg"
+   },
+   "camara": {
+    "PL": 32,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 61,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "talita-galhardo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2024,
+      "cargo": "Vereador",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/talita-galhardo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002550500/RJ"
+   }
+  },
+  "carlos-portinho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSD",
+      "situacao": "Suplente",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2018,
+      "cargo": "1º Suplente",
+      "partido": "PSD",
+      "situacao": "Eleito",
+      "local": "Rio de Janeiro"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carlos-portinho.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5936.jpg"
+   },
+   "senado": {
+    "PL": 28,
+    "PLP": 3,
+    "PEC": 4,
+    "total_autor_ou_coautor": 141,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  },
+  "carlos-jordy": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PSC",
+      "situacao": "Eleito por média",
+      "local": "Niterói"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Rio de Janeiro"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PL",
+      "situacao": "Não eleito",
+      "local": "Niterói"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/carlos-jordy.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/190002542888/RJ"
+   },
+   "camara": {
+    "PL": 21,
+    "PLP": 2,
+    "PEC": 0,
+    "total_autor_ou_coautor": 77,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  }
+ }
+}
