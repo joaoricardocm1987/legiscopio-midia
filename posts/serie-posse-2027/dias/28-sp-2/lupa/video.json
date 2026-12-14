@@ -1,0 +1,224 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "São Paulo",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez de São Paulo, parte 2 de 3: os deputados federais do 25º ao 48º mais votados.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_01.png"
+   }
+  },
+  {
+   "fala": "Felipe Becari, do Podemos, foi reeleito com 162.957 votos. Na trajetória: Vereador de São Paulo (eleito em 2020). Antes do Podemos, passou por PSD e União Brasil. No último mandato, apresentou 30 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_02.png"
+   }
+  },
+  {
+   "fala": "Thiago Surfista, do PL, teve 161.971 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: servidor público federal. Na trajetória: Vereador de Guarulhos (eleito em 2016); Vereador de Guarulhos (eleito em 2020); Vice-prefeito de Guarulhos (eleito em 2024). Antes do PL, passou por PRTB, PSD e Novo. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_03.png"
+   }
+  },
+  {
+   "fala": "Alencar Santana, do PT, foi reeleito com 160.264 votos. Na trajetória: Vereador de Guarulhos (eleito em 2008); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). No último mandato, apresentou 12 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_04.png"
+   }
+  },
+  {
+   "fala": "Capitão Augusto, do PL, foi reeleito com 153.745 votos. Na trajetória: Deputado federal (2007–2011 e 2015–2027). Antes do PL, passou por PV e PSB. No último mandato, apresentou 227 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_05.png"
+   }
+  },
+  {
+   "fala": "Jilmar Tatto, do PT, foi reeleito com 152.984 votos. Profissão declarada à Justiça Eleitoral: outros. Na trajetória: Deputado federal (2007–2015 e 2023–2027). No último mandato, apresentou 19 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_06.png"
+   }
+  },
+  {
+   "fala": "Celso Russomanno, do Republicanos, foi reeleito com 138.827 votos. Profissão declarada à Justiça Eleitoral: redator. Na trajetória: Deputado federal (1999–2011 e 2015–2027). Antes do Republicanos, passou por PP. No último mandato, apresentou 25 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_07.png"
+   }
+  },
+  {
+   "fala": "Thiago dos Reis, do PT, teve 137.240 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: administrador. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_08.png"
+   }
+  },
+  {
+   "fala": "Paulo Serra, do PSDB, teve 132.866 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: professor de ensino superior. Na trajetória: Vereador de Santo André (eleito em 2004); Vereador de Santo André (eleito em 2008); Prefeito de Santo André (eleito em 2016); Prefeito de Santo André (eleito em 2020). Antes do PSDB, passou por PFL. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_09.png"
+   }
+  },
+  {
+   "fala": "Sidney Cruz, do MDB, teve 130.951 votos e vai estrear na Câmara. Na trajetória: Vereador de São Paulo (eleito em 2020); Vereador de São Paulo (eleito em 2024). Antes do MDB, passou por PSOL e Solidariedade. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_10.png"
+   }
+  },
+  {
+   "fala": "João Cury, do MDB, exerceu o mandato atual como suplente e agora foi eleito com 130.915 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Prefeito de Botucatu (eleito em 2008); Prefeito de Botucatu (eleito em 2012). Antes do MDB, passou por PSDB. No último mandato, apresentou 5 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_11.png"
+   }
+  },
+  {
+   "fala": "Luiz Fernando Machado, do PL, volta à Câmara com 129.004 votos. Profissão declarada à Justiça Eleitoral: empresário. Na trajetória: Deputado federal (2007–2015); Deputado estadual (eleito em 2014); Prefeito de Jundiaí (eleito em 2016); Prefeito de Jundiaí (eleito em 2020). Antes do PL, passou por PSDC e PSDB. No último mandato, apresentou 8 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_12.png"
+   }
+  },
+  {
+   "fala": "Arlindo Chinaglia, do PT, foi reeleito com 124.121 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado federal (1999–2027). No último mandato, apresentou 21 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_13.png"
+   }
+  },
+  {
+   "fala": "Pastor Marco Feliciano, do PL, foi reeleito com 122.119 votos. Na trajetória: Deputado federal (2011–2027). Antes do PL, passou por PSC e Podemos. No último mandato, apresentou 36 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_14.png"
+   }
+  },
+  {
+   "fala": "Ney Santos, do Republicanos, teve 118.566 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: comerciante. Na trajetória: Vereador de Embu das Artes (eleito em 2012); Prefeito de Embu das Artes (eleito em 2016); Prefeito de Embu das Artes (eleito em 2020). Antes do Republicanos, passou por PSC. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_15.png"
+   }
+  },
+  {
+   "fala": "Carlos Zarattini, do PT, foi reeleito com 117.608 votos. Na trajetória: Deputado federal (2007–2027). No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_16.png"
+   }
+  },
+  {
+   "fala": "Edinho Silva, do PT, teve 115.341 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: professor de ensino superior. Na trajetória: Prefeito de Araraquara (eleito em 2004); Deputado estadual (eleito em 2010); Prefeito de Araraquara (eleito em 2016); Prefeito de Araraquara (eleito em 2020). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_17.png"
+   }
+  },
+  {
+   "fala": "Nilto Tatto, do PT, foi reeleito com 114.560 votos. Na trajetória: Deputado federal (2015–2027). No último mandato, apresentou 43 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_18.png"
+   }
+  },
+  {
+   "fala": "Natália Boulos, do PSOL, teve 114.552 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: advogada. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_19.png"
+   }
+  },
+  {
+   "fala": "Kiko Celeguim, do PT, foi reeleito com 113.158 votos. Profissão declarada à Justiça Eleitoral: relações-públicas. Na trajetória: Vereador de Franco da Rocha (eleito em 2004); Prefeito de Franco da Rocha (eleito em 2012); Prefeito de Franco da Rocha (eleito em 2016). No último mandato, apresentou 12 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_20.png"
+   }
+  },
+  {
+   "fala": "Motta, do PL, foi reeleito com 112.854 votos. Na trajetória: Deputado federal (2019–2027). Antes do PL, passou por PTB. No último mandato, apresentou 25 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_21.png"
+   }
+  },
+  {
+   "fala": "Juliana Cardoso, do PT, foi reeleita com 111.904 votos. Profissão declarada à Justiça Eleitoral: outros. Na trajetória: Vereadora de São Paulo (eleita em 2012); Vereadora de São Paulo (eleita em 2016); Vereadora de São Paulo (eleita em 2020). No último mandato, apresentou 35 propostas como única autora.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_22.png"
+   }
+  },
+  {
+   "fala": "Joao Paulo Cunha, do PT, volta à Câmara com 109.548 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (1999–2015). No último mandato, apresentou 9 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_23.png"
+   }
+  },
+  {
+   "fala": "Rodrigo Gambale, do Podemos, foi reeleito com 106.901 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do Podemos, passou por PSL. No último mandato, apresentou 27 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_24.png"
+   }
+  },
+  {
+   "fala": "Dra. Sandra Tadeu, do PL, teve 106.471 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: médica. Na trajetória: Vereadora de São Paulo (eleita em 2012); Vereadora de São Paulo (eleita em 2016); Vereadora de São Paulo (eleita em 2020); Vereadora de São Paulo (eleita em 2024). Antes do PL, passou por PMDB, DEM e União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/28-sp-2/yt_25.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos de São Paulo que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
