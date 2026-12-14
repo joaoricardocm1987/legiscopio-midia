@@ -1,0 +1,3 @@
+  nova tentativa https://dadosabertos.camara.leg.br/api/v2/proposicoes/2471383/autores HTTP Error 504: Gateway Timeout
+  senado exemplo de autoria: {"Materia": {"Codigo": "135120", "IdentificacaoProcesso": "7711916", "DescricaoIdentificacao": "PEC 1/2019", "Sigla": "PEC", "Numero": "1", "Ano": "2019", "Ementa": "Acrescenta ao art. 57 o §4º-A para dispor sobre o voto aberto na eleição das mesas no congresso.", "Data": "2019-02-06"}, "IndicadorAutorPrincipal": "Não"}
+ffmpeg short: 0 

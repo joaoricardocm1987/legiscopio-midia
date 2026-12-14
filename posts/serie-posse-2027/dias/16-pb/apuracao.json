@@ -1,0 +1,730 @@
+{
+ "gerado_em": "2026-12-13 23:54 UTC",
+ "pessoas": {
+  "cabo-gilberto-silva": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PROS",
+      "situacao": "Não eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Vereador",
+      "partido": "PRB",
+      "situacao": "Suplente",
+      "local": "João Pessoa"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSL",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/cabo-gilberto-silva.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220574.jpg"
+   },
+   "camara": {
+    "PL": 192,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 277,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "aguinaldo-ribeiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PP",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/aguinaldo-ribeiro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160527.jpg"
+   },
+   "camara": {
+    "PL": 2,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 9,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ricardo-coutinho": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "João Pessoa"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "João Pessoa"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "2º turno",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "João Pessoa"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Senador",
+      "partido": "PT",
+      "situacao": "Não eleito",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ricardo-coutinho.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/150002544167/PB"
+   }
+  },
+  "murilo-galdino": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2012,
+      "cargo": "Vereador",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Campina Grande"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/murilo-galdino.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/220584.jpg"
+   },
+   "camara": {
+    "PL": 62,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 77,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "hugo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PRB",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/hugo.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160674.jpg"
+   },
+   "camara": {
+    "PL": 1,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 16,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "wilson-santiago": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Senador",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Senador",
+      "partido": "PTB",
+      "situacao": "Não eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PTB",
+      "situacao": "Eleito por média",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "REPUBLICANOS",
+      "situacao": "Eleito por média",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/wilson-santiago.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74044.jpg"
+   },
+   "camara": {
+    "PL": 11,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 31,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "ruy-carneiro": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "João Pessoa"
+     },
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Vice-governador",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSDB",
+      "situacao": "Eleito por média",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2020,
+      "cargo": "Prefeito",
+      "partido": "PSDB",
+      "situacao": "Não eleito",
+      "local": "João Pessoa"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSC",
+      "situacao": "Eleito por média",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2024,
+      "cargo": "Prefeito",
+      "partido": "PODE",
+      "situacao": "Não eleito",
+      "local": "João Pessoa"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/ruy-carneiro.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/160635.jpg"
+   },
+   "camara": {
+    "PL": 23,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 45,
+    "viraram_lei": 1,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "gervasio-maia": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Estadual",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PSB",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/gervasio-maia.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/204394.jpg"
+   },
+   "camara": {
+    "PL": 13,
+    "PLP": 1,
+    "PEC": 0,
+    "total_autor_ou_coautor": 44,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "wellington-roberto": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PR",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito por média",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/wellington-roberto.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74043.jpg"
+   },
+   "camara": {
+    "PL": 4,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 30,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "damiao": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2006,
+      "cargo": "Deputado Federal",
+      "partido": "PL",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2010,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por média",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Federal",
+      "partido": "PDT",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Deputado Federal",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/damiao.jpg",
+    "credito": "Foto: Câmara dos Deputados",
+    "url": "https://www.camara.leg.br/internet/deputado/bandep/74467.jpg"
+   },
+   "camara": {
+    "PL": 5,
+    "PLP": 0,
+    "PEC": 0,
+    "total_autor_ou_coautor": 36,
+    "viraram_lei": 0,
+    "anos": [
+     2023,
+     2024,
+     2025,
+     2026
+    ]
+   }
+  },
+  "george-morais": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2022,
+      "cargo": "Deputado Estadual",
+      "partido": "UNIÃO",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/george-morais.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/150002538453/PB"
+   }
+  },
+  "pollyanna": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Pombal"
+     },
+     {
+      "ano": 2012,
+      "cargo": "Prefeito",
+      "partido": "PT",
+      "situacao": "Eleito",
+      "local": "Pombal"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Deputado Estadual",
+      "partido": "PSB",
+      "situacao": "Eleito por média",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Senador",
+      "partido": "PSB",
+      "situacao": "Não eleito",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/pollyanna.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/150002549646/PB"
+   }
+  },
+  "joao-azevedo": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2018,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/joao-azevedo.jpg",
+    "credito": "Foto: TSE (DivulgaCandContas)",
+    "url": "https://divulgacandcontas.tse.jus.br/divulga/rest/arquivo/img/20322002026/150002549793/PB"
+   }
+  },
+  "veneziano": {
+   "tse": {
+    "eleicoes": [
+     {
+      "ano": 2004,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Eleito",
+      "local": "Campina Grande"
+     },
+     {
+      "ano": 2008,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "2º turno",
+      "local": "Campina Grande"
+     },
+     {
+      "ano": 2014,
+      "cargo": "Deputado Federal",
+      "partido": "PMDB",
+      "situacao": "Eleito por QP",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2016,
+      "cargo": "Prefeito",
+      "partido": "PMDB",
+      "situacao": "Não eleito",
+      "local": "Campina Grande"
+     },
+     {
+      "ano": 2018,
+      "cargo": "Senador",
+      "partido": "PSB",
+      "situacao": "Eleito",
+      "local": "Paraíba"
+     },
+     {
+      "ano": 2022,
+      "cargo": "Governador",
+      "partido": "MDB",
+      "situacao": "Não eleito",
+      "local": "Paraíba"
+     }
+    ]
+   },
+   "foto": {
+    "arquivo": "fotos/veneziano.jpg",
+    "credito": "Foto: Senado Federal",
+    "url": "https://www.senado.leg.br/senadores/img/fotos-oficiais/senador5748.jpg"
+   },
+   "camara": {
+    "PL": 148,
+    "PLP": 4,
+    "PEC": 11,
+    "total_autor_ou_coautor": 163,
+    "viraram_lei": 1,
+    "anos": [
+     2015,
+     2016,
+     2017,
+     2018
+    ]
+   },
+   "senado": {
+    "PL": 155,
+    "PLP": 7,
+    "PEC": 8,
+    "total_autor_ou_coautor": 283,
+    "metodo": "autor principal sem outros autores (campo IndicadorOutrosAutores)"
+   }
+  }
+ }
+}

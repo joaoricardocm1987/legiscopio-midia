@@ -1,0 +1,154 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem toma posse",
+  "linha2": "Paraíba",
+  "destaque": "2027"
+ },
+ "cenas": [
+  {
+   "fala": "No dia primeiro de fevereiro de 2027, começa um novo ciclo no Congresso Nacional. Durante este mês, o Legiscópio apresenta, estado por estado, quem são os deputados federais e os senadores eleitos que tomam posse. Hoje é a vez da Paraíba: 12 deputados federais e 2 senadores.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/capa_video.png",
+    "tela_cheia": true
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio. Para cada um, você vai ver a trajetória, os partidos por onde passou e quantas propostas próprias apresentou no último mandato no Congresso. Vamos lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_01.png"
+   }
+  },
+  {
+   "fala": "Cabo Gilberto Silva, do PL, foi reeleito com 267.142 votos. Na trajetória: Deputado estadual (eleito em 2018). Antes do PL, passou por PROS, PRB e PSL. No último mandato, apresentou 192 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_02.png"
+   }
+  },
+  {
+   "fala": "Aguinaldo Ribeiro, do PP, foi reeleito com 180.720 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2027). No último mandato, apresentou 2 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_03.png"
+   }
+  },
+  {
+   "fala": "Ricardo Coutinho, do PT, teve 163.277 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: farmacêutico. Na trajetória: Prefeito de João Pessoa (eleito em 2004); Prefeito de João Pessoa (eleito em 2008); Governador (eleito em 2014). Antes do PT, passou por PSB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_04.png"
+   }
+  },
+  {
+   "fala": "Murilo Galdino, do Republicanos, foi reeleito com 149.302 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Vereador de Campina Grande (eleito em 2012). Antes do Republicanos, passou por PSB. No último mandato, apresentou 63 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_05.png"
+   }
+  },
+  {
+   "fala": "Hugo, do Republicanos, foi reeleito com 124.339 votos. Na trajetória: Deputado federal (2011–2027). Antes do Republicanos, passou por PMDB. No último mandato, apresentou 2 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_06.png"
+   }
+  },
+  {
+   "fala": "Wilson Santiago, do Republicanos, foi reeleito com 112.050 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Deputado federal (2003–2011 e 2019–2027). Antes do Republicanos, passou por PMDB e PTB. No último mandato, apresentou 11 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_07.png"
+   }
+  },
+  {
+   "fala": "Ruy Carneiro, do Podemos, foi reeleito com 102.885 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado federal (2011–2015 e 2019–2027). Antes do Podemos, passou por PSDB e PSC. No último mandato, apresentou 23 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_08.png"
+   }
+  },
+  {
+   "fala": "Gervásio Maia, do PC do B, foi reeleito com 96.918 votos. Na trajetória: Deputado estadual (eleito em 2006); Deputado estadual (eleito em 2010); Deputado estadual (eleito em 2014); Deputado federal (2019–2027). Antes do PC do B, passou por PMDB e PSB. No último mandato, apresentou 14 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_09.png"
+   }
+  },
+  {
+   "fala": "Wellington Roberto, do PSD, foi reeleito com 84.419 votos. Na trajetória: Deputado federal (2003–2027). Antes do PSD, passou por PL. No último mandato, apresentou 4 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_10.png"
+   }
+  },
+  {
+   "fala": "Dr° Damião, do União Brasil, foi reeleito com 74.632 votos. Profissão declarada à Justiça Eleitoral: médico. Na trajetória: Deputado federal (1999–2027). Antes do União Brasil, passou por PL e PDT. No último mandato, apresentou 5 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_11.png"
+   }
+  },
+  {
+   "fala": "George Morais, do PL, teve 57.454 votos e vai estrear na Câmara. Na trajetória: Deputado estadual (eleito em 2022). Antes do PL, passou por União Brasil. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_12.png"
+   }
+  },
+  {
+   "fala": "Pollyanna, do PP, teve 50.922 votos e vai estrear na Câmara. Profissão declarada à Justiça Eleitoral: veterinária. Na trajetória: Prefeita de Pombal (eleita em 2008); Prefeita de Pombal (eleita em 2012); Deputada estadual (eleita em 2018). Antes do PP, passou por PT e PSB. Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_13.png"
+   }
+  },
+  {
+   "fala": "Agora, o Senado. Joao Azevêdo, do PSB, foi eleito senador com 1.391.994 votos. Profissão declarada à Justiça Eleitoral: engenheiro. Na trajetória: Governador (eleito em 2018); Governador (eleito em 2022). Como ainda não teve mandato no Congresso, não tem propostas por lá.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_14.png"
+   }
+  },
+  {
+   "fala": "Veneziano, do MDB, foi reeleito senador com 974.550 votos. Profissão declarada à Justiça Eleitoral: advogado. Na trajetória: Prefeito de Campina Grande (eleito em 2004); Deputado federal (2015–2019); Senador (eleito em 2018). Antes do MDB, passou por PMDB e PSB. No último mandato, apresentou 333 propostas como único autor.",
+   "visual": {
+    "tipo": "imagem",
+    "arquivo": "posts/serie-posse-2027/dias/16-pb/yt_15.png"
+   }
+  },
+  {
+   "fala": "Esses são os eleitos da Paraíba que tomam posse em primeiro de fevereiro. A partir daí, você acompanha os votos, as propostas e a presença de cada um no aplicativo do Legiscópio, de graça, para Android e iPhone: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "Amanhã tem mais. Se você gostou, se inscreve no canal e compartilha com quem também quer saber quem representa o seu estado. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ]
+}
