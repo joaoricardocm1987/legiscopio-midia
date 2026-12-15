@@ -1,0 +1,14 @@
+{
+ "slides": [
+  {"tipo": "capa", "imagem": {"commons": "File:Livraria Cultura, Avenida Paulista, São Paulo, Brazil.jpg"}, "rotulo": "Pauta do Senado", "titulo": "Livro novo com no máximo 10% de desconto?", "destaque": "PLS 49/2015", "subtitulo": "Na pauta do Plenário do Senado nesta terça (15). Se aprovado, vai à Câmara."},
+  {"tipo": "numero", "imagem": {"busca": "books stacked bookstore shelf"}, "valor": "11 anos", "rotulo": "é o tempo de tramitação do projeto: ele foi apresentado em fevereiro de 2015 e só agora chega ao Plenário do Senado.", "fonte": "Fonte: Senado Federal"},
+  {"tipo": "texto", "imagem": {"commons": "File:Livraria do Senado (22622160063).jpg"}, "titulo": "O que diz o texto", "itens": ["A editora define um preço de capa para cada livro novo ou reedição, inclusive digital.", "Por 12 meses após o lançamento, a loja só pode dar até 10% de desconto.", "Ficam de fora didáticos da educação básica, obras raras, usadas ou esgotadas.", "Hoje não há limite: cada loja define o próprio desconto."], "nota": "Fonte: Senado Federal e Agência Senado"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se aprovar", "sim": ["O texto vai à Câmara dos Deputados", "Se virar lei: desconto máximo de 10% no 1º ano", "Mesma regra para livrarias físicas e sites"], "nao_rotulo": "Se não aprovar", "nao": ["O projeto é arquivado", "Cada loja segue livre para definir o desconto", "Nada muda no preço dos lançamentos"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Thais Pahl", "cargo": "Advogada do mercado editorial", "texto": "Cita estudos europeus: países com preço fixo venderam mais livros, sem alta perceptível no preço médio, e perderam menos livrarias.", "onde": "IDEA, 11/11/2024"},
+   {"lado": "Quem critica", "quem": "João Luiz Mauad", "cargo": "Diretor do Instituto Liberal", "texto": "Diz que o limite obriga grandes vendedores a subir preços e que \"o aumento médio dos preços irá reduzir a demanda\".", "onde": "Instituto Liberal, 28/06/2017"},
+   {"lado": "Ponto de atenção", "quem": "Saulo Bezerra", "cargo": "Advogado e colunista", "texto": "Sem tomar lado, lista riscos citados: lançamentos mais caros, menos estímulo à leitura e mais pirataria de livros digitais.", "onde": "O POVO+, 18/11/2024"}
+  ]},
+  {"tipo": "final", "pergunta": "Livraria ou internet: onde você compra livros? Comenta LIVRARIA ou INTERNET.", "fonte": "Fontes: Senado Federal, Agência Senado, Agência Brasil, A Tarde, IDEA, Instituto Liberal e O POVO+"}
+ ]
+}
