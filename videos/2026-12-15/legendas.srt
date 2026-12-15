@@ -1,0 +1,691 @@
+1
+00:00:00,102 --> 00:00:03,102
+Um projeto de lei pode ser aprovado no Senado sem
+
+2
+00:00:03,102 --> 00:00:04,947
+nunca passar pelo Plenário.
+
+3
+00:00:04,947 --> 00:00:06,868
+E esse é o caminho mais comum.
+
+4
+00:00:06,868 --> 00:00:08,828
+Hoje tem um exemplo na pauta:
+
+5
+00:00:08,828 --> 00:00:11,500
+o projeto que limita a dez por cento o desconto
+
+6
+00:00:11,500 --> 00:00:12,605
+em livro novo.
+
+7
+00:00:12,605 --> 00:00:15,092
+Uma comissão aprovou o texto em dois mil e vinte
+
+8
+00:00:15,092 --> 00:00:17,894
+e quatro, mas só agora ele chega ao Plenário.
+
+9
+00:00:17,894 --> 00:00:20,928
+Fica até o final que eu explico por quê.
+
+10
+00:00:21,480 --> 00:00:22,704
+Antes de começar:
+
+11
+00:00:22,704 --> 00:00:25,533
+se esse assunto te interessa, deixa o seu like,
+
+12
+00:00:25,533 --> 00:00:28,612
+se inscreve no canal e ativa o sininho pra não perder
+
+13
+00:00:28,612 --> 00:00:29,759
+os próximos.
+
+14
+00:00:29,759 --> 00:00:31,794
+Agora, vamos lá!
+
+15
+00:00:32,346 --> 00:00:35,504
+Eu sou a Lupa, do Legiscópio, e neste vídeo você
+
+16
+00:00:35,504 --> 00:00:38,336
+vai entender o que é a decisão terminativa, como
+
+17
+00:00:38,336 --> 00:00:41,678
+um recurso de apenas nove senadores muda esse caminho
+
+18
+00:00:41,678 --> 00:00:45,155
+e o que isso tem a ver com o preço dos livros.
+
+19
+00:00:45,708 --> 00:00:48,934
+Primeiro, o caminho que quase todo mundo imagina.
+
+20
+00:00:48,934 --> 00:00:51,158
+Um senador apresenta o projeto.
+
+21
+00:00:51,158 --> 00:00:54,079
+Ele passa pelas comissões, que são grupos menores
+
+22
+00:00:54,079 --> 00:00:56,619
+de parlamentares divididos por assunto.
+
+23
+00:00:56,619 --> 00:01:00,000
+Depois vai ao Plenário, com os oitenta e um senadores.
+
+24
+00:01:00,000 --> 00:01:02,948
+E só então segue para a Câmara dos Deputados e para
+
+25
+00:01:02,948 --> 00:01:05,286
+a sanção do presidente.
+
+26
+00:01:05,838 --> 00:01:08,825
+Só que, no Senado, boa parte dos projetos pula a
+
+27
+00:01:08,825 --> 00:01:10,222
+etapa do Plenário.
+
+28
+00:01:10,222 --> 00:01:13,170
+O Regimento Interno, no artigo noventa e um, deixa
+
+29
+00:01:13,170 --> 00:01:16,183
+as comissões decidirem sozinhas os projetos de lei
+
+30
+00:01:16,183 --> 00:01:18,841
+ordinária apresentados por senadores.
+
+31
+00:01:18,841 --> 00:01:21,643
+Ficam de fora, por exemplo, os códigos.
+
+32
+00:01:21,643 --> 00:01:24,854
+Quando a comissão vota um desses projetos, a decisão
+
+33
+00:01:24,854 --> 00:01:26,604
+vale pelo Senado inteiro.
+
+34
+00:01:26,604 --> 00:01:29,688
+Isso se chama decisão terminativa.
+
+35
+00:01:30,240 --> 00:01:33,122
+Segundo um estudo da Consultoria Legislativa do
+
+36
+00:01:33,122 --> 00:01:36,832
+Senado, a grande maioria dos projetos de lei ordinária
+
+37
+00:01:36,832 --> 00:01:38,190
+é aprovada assim.
+
+38
+00:01:38,190 --> 00:01:40,256
+A ideia é dividir o trabalho.
+
+39
+00:01:40,256 --> 00:01:43,703
+As comissões são organizadas por tema, como educação,
+
+40
+00:01:43,703 --> 00:01:47,059
+economia, saúde e justiça, e cada uma analisa os
+
+41
+00:01:47,059 --> 00:01:49,386
+projetos da sua área.
+
+42
+00:01:49,938 --> 00:01:51,043
+Uma dúvida comum:
+
+43
+00:01:51,043 --> 00:01:54,138
+se a comissão aprovou, o projeto já virou lei?
+
+44
+00:01:54,138 --> 00:01:54,836
+Não.
+
+45
+00:01:54,836 --> 00:01:58,428
+A decisão terminativa encerra só a etapa do Senado.
+
+46
+00:01:58,428 --> 00:02:01,901
+Se a comissão aprova, o projeto segue para a Câmara.
+
+47
+00:02:01,901 --> 00:02:04,809
+Se a comissão rejeita e ninguém recorre, o projeto
+
+48
+00:02:04,809 --> 00:02:06,540
+é arquivado.
+
+49
+00:02:07,092 --> 00:02:08,240
+Tem um detalhe.
+
+50
+00:02:08,240 --> 00:02:10,911
+Quando a comissão aprova um texto novo no lugar
+
+51
+00:02:10,911 --> 00:02:14,305
+do original, o chamado substitutivo, ele precisa
+
+52
+00:02:14,305 --> 00:02:15,937
+de uma segunda votação:
+
+53
+00:02:15,937 --> 00:02:17,424
+o turno suplementar.
+
+54
+00:02:17,424 --> 00:02:21,161
+Se ninguém apresentar emendas nessa fase, o substitutivo
+
+55
+00:02:21,161 --> 00:02:25,062
+é considerado aprovado de vez, sem nova votação.
+
+56
+00:02:25,614 --> 00:02:26,867
+Agora a saída.
+
+57
+00:02:26,867 --> 00:02:29,985
+Depois que a decisão da comissão é publicada, abre
+
+58
+00:02:29,985 --> 00:02:32,196
+um prazo de cinco dias úteis.
+
+59
+00:02:32,196 --> 00:02:35,498
+Nesse prazo, um décimo dos senadores, ou seja, pelo
+
+60
+00:02:35,498 --> 00:02:37,946
+menos nove, pode assinar um recurso.
+
+61
+00:02:37,946 --> 00:02:40,735
+Com esse recurso, o projeto vai para o Plenário,
+
+62
+00:02:40,735 --> 00:02:43,354
+e quem decide passa a ser o Senado inteiro.
+
+63
+00:02:43,354 --> 00:02:46,896
+Pelo Regimento, a admissão é automática.
+
+64
+00:02:47,448 --> 00:02:50,488
+Na Câmara dos Deputados existe algo parecido, com
+
+65
+00:02:50,488 --> 00:02:51,409
+outro nome:
+
+66
+00:02:51,409 --> 00:02:53,201
+apreciação conclusiva.
+
+67
+00:02:53,201 --> 00:02:56,267
+As comissões também podem dar a palavra final.
+
+68
+00:02:56,267 --> 00:02:59,306
+E o recurso para levar o projeto ao Plenário precisa
+
+69
+00:02:59,306 --> 00:03:02,346
+de cinquenta e dois deputados, o mesmo um décimo
+
+70
+00:03:02,346 --> 00:03:05,582
+da Casa, apresentado em até cinco sessões.
+
+71
+00:03:05,582 --> 00:03:09,762
+Lá, esse recurso ainda passa por votação no Plenário.
+
+72
+00:03:10,314 --> 00:03:12,159
+Agora o exemplo de hoje.
+
+73
+00:03:12,159 --> 00:03:15,159
+O projeto de lei do Senado número quarenta e nove,
+
+74
+00:03:15,159 --> 00:03:17,988
+de dois mil e quinze, foi apresentado em fevereiro
+
+75
+00:03:17,988 --> 00:03:19,343
+de dois mil e quinze.
+
+76
+00:03:19,343 --> 00:03:22,080
+Ele cria a política nacional do livro, com regras
+
+77
+00:03:22,080 --> 00:03:23,067
+para o preço.
+
+78
+00:03:23,067 --> 00:03:25,988
+Ficou conhecido como Lei do Preço de Capa, ou Lei
+
+79
+00:03:25,988 --> 00:03:27,563
+Cortez.
+
+80
+00:03:28,116 --> 00:03:29,908
+O texto diz o seguinte.
+
+81
+00:03:29,908 --> 00:03:32,961
+A editora define um preço de capa para cada livro
+
+82
+00:03:32,961 --> 00:03:36,106
+novo ou reedição, inclusive o digital.
+
+83
+00:03:36,106 --> 00:03:39,185
+Durante doze meses depois do lançamento, a loja
+
+84
+00:03:39,185 --> 00:03:42,421
+só pode vender com até dez por cento de desconto.
+
+85
+00:03:42,421 --> 00:03:45,882
+Ficam de fora os livros didáticos da educação básica,
+
+86
+00:03:45,882 --> 00:03:49,408
+as obras raras, usadas ou esgotadas e as edições
+
+87
+00:03:49,408 --> 00:03:51,749
+de até cem exemplares.
+
+88
+00:03:52,302 --> 00:03:55,013
+Em outubro de dois mil e vinte e quatro, a Comissão
+
+89
+00:03:55,013 --> 00:03:58,039
+de Educação e Cultura aprovou um substitutivo por
+
+90
+00:03:58,039 --> 00:03:59,634
+onze votos a dois.
+
+91
+00:03:59,634 --> 00:04:01,699
+Era uma decisão terminativa.
+
+92
+00:04:01,699 --> 00:04:05,634
+Como o texto era um substitutivo, veio o turno suplementar,
+
+93
+00:04:05,634 --> 00:04:08,397
+e ele foi adotado sem emendas em vinte e nove de
+
+94
+00:04:08,397 --> 00:04:09,839
+outubro.
+
+95
+00:04:10,392 --> 00:04:13,776
+Pelo rito, o projeto seguiria direto para a Câmara.
+
+96
+00:04:13,776 --> 00:04:16,895
+Mas, dentro do prazo, senadores apresentaram dois
+
+97
+00:04:16,895 --> 00:04:17,921
+recursos.
+
+98
+00:04:17,921 --> 00:04:21,066
+Num deles, assinaturas foram retiradas e ele deixou
+
+99
+00:04:21,066 --> 00:04:22,737
+de ter o mínimo exigido.
+
+100
+00:04:22,737 --> 00:04:25,829
+O outro ficou valendo, com treze assinaturas, quatro
+
+101
+00:04:25,829 --> 00:04:29,490
+a mais que o mínimo, e levou o projeto ao Plenário.
+
+102
+00:04:30,042 --> 00:04:32,203
+E aí o projeto entrou na fila.
+
+103
+00:04:32,203 --> 00:04:35,361
+Pela análise do Legiscópio com os dados da tramitação
+
+104
+00:04:35,361 --> 00:04:38,176
+no Senado, de doze de novembro de dois mil e vinte
+
+105
+00:04:38,176 --> 00:04:41,400
+e quatro, quando o recurso ficou valendo, até hoje,
+
+106
+00:04:41,400 --> 00:04:44,203
+são setecentos e sessenta e três dias.
+
+107
+00:04:44,203 --> 00:04:46,887
+Desde a apresentação, em dois mil e quinze, são
+
+108
+00:04:46,887 --> 00:04:49,413
+quatro mil, trezentos e onze dias.
+
+109
+00:04:49,413 --> 00:04:52,334
+Neste mês, ele chegou a entrar na pauta dos dias
+
+110
+00:04:52,334 --> 00:04:55,475
+nove e dez, mas não foi votado.
+
+111
+00:04:56,028 --> 00:04:59,004
+Agora, o que está em jogo na votação de hoje.
+
+112
+00:04:59,004 --> 00:05:02,123
+Se o Plenário aprovar, o texto vai para a Câmara.
+
+113
+00:05:02,123 --> 00:05:05,347
+E, se virar lei, livro recém-lançado só poderá ter
+
+114
+00:05:05,347 --> 00:05:08,307
+até dez por cento de desconto no primeiro ano.
+
+115
+00:05:08,307 --> 00:05:11,544
+Se o Plenário rejeitar, o projeto é arquivado, e
+
+116
+00:05:11,544 --> 00:05:14,439
+cada loja continua livre para definir o próprio
+
+117
+00:05:14,439 --> 00:05:16,014
+desconto.
+
+118
+00:05:16,566 --> 00:05:19,290
+Quem defende o projeto, como a Associação Nacional
+
+119
+00:05:19,290 --> 00:05:22,290
+de Livrarias, diz que os lançamentos são de vinte
+
+120
+00:05:22,290 --> 00:05:25,121
+a trinta por cento do faturamento de uma livraria,
+
+121
+00:05:25,121 --> 00:05:28,056
+e que limitar descontos protege as lojas menores
+
+122
+00:05:28,056 --> 00:05:30,424
+da concorrência dos grandes sites.
+
+123
+00:05:30,424 --> 00:05:33,727
+A advogada Thais Pahl, do mercado editorial, cita
+
+124
+00:05:33,727 --> 00:05:37,016
+estudos europeus em que países com preço fixo venderam
+
+125
+00:05:37,016 --> 00:05:40,968
+mais livros sem alta perceptível no preço médio.
+
+126
+00:05:41,520 --> 00:05:43,549
+Quem critica diz o contrário.
+
+127
+00:05:43,549 --> 00:05:46,878
+O diretor do Instituto Liberal, João Luiz Mauad,
+
+128
+00:05:46,878 --> 00:05:49,510
+escreveu que o limite obriga os grandes vendedores
+
+129
+00:05:49,510 --> 00:05:52,483
+a subir preços, e que o aumento médio dos preços
+
+130
+00:05:52,483 --> 00:05:55,102
+reduz a quantidade de livros vendidos.
+
+131
+00:05:55,102 --> 00:05:58,233
+Uma análise publicada no jornal O Povo lista ainda
+
+132
+00:05:58,233 --> 00:06:00,536
+outros riscos citados no debate:
+
+133
+00:06:00,536 --> 00:06:03,549
+menos estímulo à leitura e mais pirataria de livros
+
+134
+00:06:03,549 --> 00:06:05,250
+digitais.
+
+135
+00:06:05,802 --> 00:06:07,792
+A ideia não é nova no mundo.
+
+136
+00:06:07,792 --> 00:06:11,410
+Segundo reportagem do jornal A Tarde, a França limita
+
+137
+00:06:11,410 --> 00:06:14,252
+a cinco por cento o desconto em lançamentos desde
+
+138
+00:06:14,252 --> 00:06:16,963
+mil novecentos e oitenta e um, com a chamada Lei
+
+139
+00:06:16,963 --> 00:06:17,594
+Lang.
+
+140
+00:06:17,594 --> 00:06:20,344
+Por aqui, a regra seria de dez por cento por um
+
+141
+00:06:20,344 --> 00:06:21,563
+ano.
+
+142
+00:06:22,116 --> 00:06:24,224
+Agora, os próximos passos.
+
+143
+00:06:24,224 --> 00:06:27,171
+Se o Senado aprovar, o projeto vai para a Câmara
+
+144
+00:06:27,171 --> 00:06:28,435
+dos Deputados.
+
+145
+00:06:28,435 --> 00:06:31,540
+Lá, ele passa de novo por comissões e pode até ser
+
+146
+00:06:31,540 --> 00:06:35,106
+decidido de forma conclusiva, sem ir ao Plenário,
+
+147
+00:06:35,106 --> 00:06:38,092
+a não ser que cinquenta e dois deputados recorram.
+
+148
+00:06:38,092 --> 00:06:41,329
+Se for aprovado sem mudanças, segue para a sanção
+
+149
+00:06:41,329 --> 00:06:43,662
+ou o veto do presidente.
+
+150
+00:06:44,214 --> 00:06:46,138
+Resumindo em três pontos.
+
+151
+00:06:46,138 --> 00:06:46,914
+Primeiro:
+
+152
+00:06:46,914 --> 00:06:49,914
+no Senado, muitos projetos são decididos só numa
+
+153
+00:06:49,914 --> 00:06:53,059
+comissão, na chamada decisão terminativa.
+
+154
+00:06:53,059 --> 00:06:54,006
+Segundo:
+
+155
+00:06:54,006 --> 00:06:57,098
+nove senadores podem levar esse projeto ao Plenário
+
+156
+00:06:57,098 --> 00:06:58,256
+com um recurso.
+
+157
+00:06:58,256 --> 00:06:59,177
+Terceiro:
+
+158
+00:06:59,177 --> 00:07:01,967
+foi esse recurso que trouxe a Lei do Preço de Capa
+
+159
+00:07:01,967 --> 00:07:03,912
+à pauta de hoje.
+
+160
+00:07:04,464 --> 00:07:08,085
+Antes de ir, siga o Legiscópio nas redes sociais.
+
+161
+00:07:08,085 --> 00:07:11,862
+No Instagram e no TikTok, a gente é @legiscopio.
+
+162
+00:07:11,862 --> 00:07:14,796
+E o aplicativo do Legiscópio já está disponível
+
+163
+00:07:14,796 --> 00:07:17,138
+para Android e iPhone, de graça:
+
+164
+00:07:17,138 --> 00:07:21,906
+é só acessar www.legiscopio.com.br/baixar.
+
+165
+00:07:22,458 --> 00:07:25,761
+As fontes deste vídeo, do Regimento Interno do Senado,
+
+166
+00:07:25,761 --> 00:07:29,432
+da página do projeto no Senado, do estudo da Consultoria
+
+167
+00:07:29,432 --> 00:07:33,079
+Legislativa, da Câmara dos Deputados e das reportagens
+
+168
+00:07:33,079 --> 00:07:35,842
+e artigos citados, estão na descrição.
+
+169
+00:07:35,842 --> 00:07:39,158
+Se o vídeo te ajudou, se inscreva no canal e compartilhe
+
+170
+00:07:39,158 --> 00:07:40,961
+com quem gosta de livros.
+
+171
+00:07:40,961 --> 00:07:44,277
+O Legiscópio é independente e gratuito, e você pode
+
+172
+00:07:44,277 --> 00:07:47,290
+apoiar em apoia.se/legiscopio.
+
+173
+00:07:47,290 --> 00:07:49,139
+Até a próxima!
