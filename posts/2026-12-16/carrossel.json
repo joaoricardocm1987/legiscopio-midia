@@ -1,0 +1,14 @@
+{
+ "slides": [
+  {"tipo": "capa", "imagem": {"busca": "credit cards wallet"}, "rotulo": "Pauta do Senado", "titulo": "O governo vai comprar sua dívida atrasada?", "destaque": "MP 1.393/2026", "subtitulo": "Desenrola 3.0: aprovado na Câmara (365 a 105), pode ser votado hoje no Senado."},
+  {"tipo": "numero", "imagem": {"busca": "Brazilian real banknotes"}, "valor": "R$ 15 bi", "rotulo": "é o limite que a União pode gastar para comprar dívidas atrasadas, com desconto mínimo de 90% pago pelo credor.", "fonte": "Fonte: Congresso Nacional · MP 1.393/2026"},
+  {"tipo": "texto", "imagem": {"busca": "calculator bills debt"}, "titulo": "Como funciona", "itens": ["Vale para dívida abaixo de R$ 10 mil, atrasada de 720 a 1.645 dias (cerca de 2 a 4,5 anos).", "Credores vendem as dívidas em leilão; a União compra com desconto mínimo de 90%.", "Depois, o governo renegocia com quem deve: à vista ou parcelado, com juros.", "Não há inscrição: juros e parcelas serão definidos pelo Conselho Monetário Nacional."], "nota": "Fontes: Congresso Nacional, Agência Câmara e Agência Brasil"},
+  {"tipo": "jogo", "titulo": "O que está em jogo", "sim_rotulo": "Se o Senado aprovar", "sim": ["O texto vai à sanção e o programa vira lei", "MEIs entram na renegociação, como fez a Câmara", "Programa vale até 30/06/2028"], "nao_rotulo": "Se não votar até 04/03/2027", "nao": ["A medida provisória perde a validade", "MEIs ficam de fora do Desenrola 3.0", "Congresso decide o que vale para o que já foi feito"]},
+  {"tipo": "visoes", "titulo": "O que dizem especialistas", "itens": [
+   {"lado": "Quem defende", "quem": "Thaísa Durso", "cargo": "Especialista em finanças pessoais da Rico", "texto": "Vê o desconto como chance de reduzir muito uma dívida antiga, desde que a pessoa planeje como pagar o saldo.", "onde": "Jornal Resgate, 02/10/2026"},
+   {"lado": "Quem critica", "quem": "Ahmed El Khatib", "cargo": "Centro de Estudos em Finanças da Fecap", "texto": "Diz que é solução parcial para os MEIs: alivia dívidas antigas, mas não garante crédito mais barato nem que fiquem em dia.", "onde": "Fenacon, 27/11/2026"},
+   {"lado": "Ponto de atenção", "quem": "André Loes", "cargo": "Economista-chefe da Vivest", "texto": "Alerta que o governo como grande comprador pode encarecer as carteiras de dívidas e reduzir o alcance do programa.", "onde": "BM&C News, 28/09/2026"}
+  ]},
+  {"tipo": "final", "pergunta": "Se você tivesse uma dívida antiga, renegociaria? Comenta SIM ou NÃO.", "fonte": "Fontes: Câmara dos Deputados, Congresso Nacional, Agência Brasil, Metrópoles, Jornal Resgate, Fenacon e BM&C News"}
+ ]
+}
