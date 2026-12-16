@@ -1,0 +1,33 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 7",
+ "cenas": [
+  {
+   "fala": "Duas pessoas disputam a mesma vaga numa universidade federal. Uma veio da escola pública, a outra da particular. A regra deve ser igual para as duas?",
+   "visual": {"tipo": "capa", "titulo": "Cotas ou bolsas por mérito?", "subtitulo": "Ideias em Debate · Ep. 7"}
+  },
+  {
+   "fala": "Um dado: em dois mil e vinte e cinco, pela primeira vez, pretos, pardos e indígenas viraram maioria nas federais. Foram cinquenta vírgula um por cento das matrículas, segundo o MEC.",
+   "visual": {"tipo": "numero", "titulo": "Pretos, pardos e indígenas", "valor": "50,1%", "rotulo": "das matrículas nas universidades federais em 2025 (MEC/Inep)"}
+  },
+  {
+   "fala": "O Livro Amarelo, plano de governo do partido Missão, propõe acabar com as cotas e criar bolsas por mérito, além de priorizar a educação básica e os cursos de exatas.",
+   "visual": {"tipo": "lista", "titulo": "O que o livro propõe", "itens": ["Fim do sistema de cotas", "Bolsas por mérito", "Foco na educação básica"]}
+  },
+  {
+   "fala": "Hoje, a Lei de Cotas reserva pelo menos metade das vagas federais para quem estudou em escola pública, com vagas por renda, cor e deficiência. E, em abril, o Supremo derrubou uma lei estadual que proibia cotas raciais.",
+   "visual": {"tipo": "texto", "titulo": "Como é hoje", "texto": "Metade das vagas federais vai para quem estudou em escola pública, com vagas por renda, cor e deficiência."}
+  },
+  {
+   "fala": "O que está em jogo: se mudar, a vaga depende só da nota, com bolsas para os melhores, e a mudança passaria pelo Congresso e pelo Supremo. Se nada mudar, a reserva de vagas continua.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se mudar: só a nota, com bolsas", "Se não mudar: a reserva continua"]}
+  },
+  {
+   "fala": "No debate, um professor da UFMG diz que as cotas ampliaram o acesso e a renda das famílias. Já um estudo da Unesp aponta que cotistas não recuperam a diferença de nota ao longo do curso.",
+   "visual": {"tipo": "lista", "titulo": "O debate", "itens": ["A favor: cotas ampliaram o acesso", "Contra: diferença de nota persiste"]}
+  },
+  {
+   "fala": "E você? Na universidade, cotas ou bolsas por mérito? Comenta COTAS ou BOLSAS. E pra acompanhar os projetos sobre cotas, baixe o Legiscópio. O link está na legenda.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Cotas ou bolsas por mérito? Acompanhe no app: www.legiscopio.com.br/baixar"}
+  }
+ ]
+}

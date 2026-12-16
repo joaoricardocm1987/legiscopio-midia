@@ -1,0 +1,89 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 7",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Cotas ou bolsas por mérito na universidade?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que muda e como é hoje.",
+   "imagem": {"busca": "Universidade de Brasília campus"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "50,1%",
+   "rotulo": "das matrículas na graduação das universidades federais eram de pretos, pardos e indígenas em 2025. É a primeira vez que são maioria desde 2011.",
+   "fonte": "Fonte: Censo da Educação Superior 2025 (MEC/Inep), via Agência Gov (27/11/2026)",
+   "imagem": {"busca": "estudantes universitários sala de aula Brasil"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Acabar com o sistema de cotas e criar bolsas por mérito.",
+    "Priorizar a educação básica, com alfabetização pelo método fônico, como no Ceará.",
+    "Levar mais recursos a cursos de ciência, tecnologia, engenharia e matemática."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {"commons": "File:Instituto de Artes da Universidade de Brasília painel de azulejos Athos Bulcão.JPG"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "A Lei de Cotas reserva ao menos 50% das vagas federais a quem estudou em escola pública, com vagas por renda, cor e deficiência.",
+    "Em 2023, 51% dos cotistas das federais concluíram o curso, contra 41% dos não cotistas (Inep).",
+    "Na Câmara, o PL 4125/2021 quer cotas só por renda, e o PL 2941/2023 endurece a punição a fraudes."
+   ],
+   "nota": "Fontes: Agência Senado, Agência Gov (MEC/Inep) e Câmara dos Deputados",
+   "imagem": {"commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se as cotas virarem bolsas por mérito",
+   "sim": [
+    "A vaga passa a depender só da nota, com bolsas para os melhores",
+    "Mais foco na educação básica e em cursos de exatas, segundo a proposta",
+    "Exigiria lei federal e passaria pelo STF, que já validou as cotas"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "Segue a reserva de ao menos 50% das vagas federais",
+    "O debate sobre desempenho e fraudes continua no Congresso"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende as cotas",
+     "quem": "Rodrigo Ednilson de Jesus",
+     "cargo": "Professor da UFMG, coordenador de ações afirmativas",
+     "texto": "Diz que as cotas ampliaram o acesso e a renda das famílias e vê o fim delas como debate “antigo, atrasado”.",
+     "onde": "Agência Pública, 18/11/2026"
+    },
+    {
+     "lado": "Quem questiona",
+     "quem": "Marcelo Yamashita",
+     "cargo": "Professor da Unesp, coautor de estudo com 14,5 mil alunos",
+     "texto": "Estudo aponta que cotistas não recuperam a diferença de nota no curso; ele defende rediscutir as cotas.",
+     "onde": "Gazeta do Povo, 05/11/2025"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Samuel Bonna",
+     "cargo": "Coordenador do Instituto Atlantos",
+     "texto": "Vê as cotas como compensação necessária, mas diz que a raiz da desigualdade está na educação básica.",
+     "onde": "Gazeta do Povo, 14/06/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Na universidade: cotas ou bolsas por mérito? Comenta COTAS ou BOLSAS.",
+   "app_titulo": "Acompanhe os projetos sobre cotas no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); MEC/Inep; Agência Gov; Agência Senado; Câmara dos Deputados; Agência Brasil; Agência Pública; Gazeta do Povo."
+  }
+ ]
+}
