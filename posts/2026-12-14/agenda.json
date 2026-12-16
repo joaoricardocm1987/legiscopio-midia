@@ -329,9 +329,13 @@
    "camara_plen": [
     {
      "id_evento": 85757,
-     "hora": "11:00",
+     "hora": "11:49",
      "tipo": "Sessão Deliberativa",
      "itens": [
+      {
+       "id": "PAR 1/2026",
+       "ementa": "Da COMISSÃO MISTA DA MEDIDA PROVISÓRIA N° 1393, DE 2026, sobre Medida Provisória n° 1393, de 2026, que Altera a Lei nº 14.690, de 3 de outubro de 2023, para instituir a Modalidade Emergencial de Renegociação de Dívidas de Pessoas Físicas Inadimplentes - Desenrola Brasil 3.0 e prever a adoção de medidas de promoção do crédito responsável, altera a Medida Provisória nº 1.373, de 29 de junho de 2026, para estabelecer novo prazo para o Programa Extraordinário de Reequilíbrio Financeiro de Tomadores de Crédito Adimplentes - Desenrola Adimplentes, e dá outras providências."
+      },
       {
        "id": "PEP 2/0",
        "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
@@ -339,6 +343,10 @@
       {
        "id": "MSC 878/2026",
        "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026."
+      },
+      {
+       "id": "PL 8085/2014",
+       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores."
       },
       {
        "id": "PL 8132/2014",
@@ -357,8 +365,12 @@
        "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos."
       },
       {
-       "id": "PL 5389/2019",
-       "ementa": "Altera a Lei nº 9.933, de 20 de dezembro de 1999, com o intuito de transferir para o âmbito dos Estados e do Distrito Federal a execução das atividades neles mencionadas, e dá outras providências."
+       "id": "PPP 1/0",
+       "ementa": "Parecer proferido em Plenário pelo Relator Dep. Luiz Gastão (PSD/CE) pela:\n• Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária; e, no mérito, pela aprovação do Projeto de Lei nº 5.389, de 2019, e do Substitutivo da Comissão de Administração e Serviço Público, na forma da Subemenda Substitutiva adotada.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 5.389, de 2019, do Substitutivo da Comissão de Administração e Serviço Público e da Subemenda Substitutiva adotada pelo relator da Comissão de Finanças e Tributação."
+      },
+      {
+       "id": "PLP 108/2021",
+       "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir o enquadramento como Microempreendedor Individual (MEI) de pessoa com receita bruta anual igual ou inferior a                     R$ 130.000,00 (cento e trinta mil reais), bem como para permitir que o MEI contrate até 2 (dois) empregados"
       },
       {
        "id": "PL 1922/2022",
@@ -373,8 +385,8 @@
        "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana."
       },
       {
-       "id": "PL 2374/2023",
-       "ementa": "Altera a Lei n.º 11.947, de 16 de junho de 2009 e a Lei n.º 14.113, de 25 de dezembro de 2020 de modo a assegurar que haja a inclusão das escolas comunitárias e o repasse direto dos recursos do Programa Nacional de Alimentação Escolar – PNAE e do Programa Dinheiro Direto na Escola – PDDE, e dá outras providências."
+       "id": "PEP 1/0",
+       "ementa": "Parecer à Emenda de Plenário proferido pelo Relator Dep. Prof. Reginaldo Veras (PV/DF) pela:\n• Comissão de Educação, que conclui pela aprovação da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada.\n• Comissão de Finanças e Tributação, que conclui pela não implicação sobre as despesas ou receitas públicas; e, no mérito, pela aprovação da Emenda nº 1, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Educação.\n• Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa da Emenda de Plenário nº 1, na forma da Subemenda Substitutiva adotada pelo relator da Comissão de Educação."
       },
       {
        "id": "PL 573/2024",
@@ -389,16 +401,8 @@
        "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial."
       },
       {
-       "id": "PL 2500/2025",
-       "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, e a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para endurecer os requisitos de progressão de regime e livramento condicional de reincidentes em crimes patrimoniais praticados com violência ou grave ameaça à pessoa."
-      },
-      {
        "id": "PL 5229/2025",
        "ementa": "Dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares e dá outras providências."
-      },
-      {
-       "id": "PL 5430/2025",
-       "ementa": "Institui a campanha “Setembro Dourado”, com o objetivo de conscientizar a população a respeito do câncer infantojuvenil."
       },
       {
        "id": "PLP 226/2025",
@@ -409,24 +413,20 @@
        "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências"
       },
       {
-       "id": "PL 1893/2026",
-       "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990."
-      },
-      {
        "id": "PL 2427/2026",
        "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
       },
       {
-       "id": "PL 2493/2026",
-       "ementa": "Tipifica o crime de “indução, instigação e auxílio ao suicídio no contexto de violência doméstica"
+       "id": "PL 3024/2026",
+       "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências."
+      },
+      {
+       "id": "PL 3229/2026",
+       "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, para dispor sobre critérios técnicos que envolvam a modificação de serviços e a competência territorial das serventias de notas e de registros públicos."
       },
       {
        "id": "PL 3716/2026",
        "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
-      },
-      {
-       "id": "PL 5538/2026",
-       "ementa": "Altera a Lei nº 12.764, de 27 de dezembro de 2012, para dispor sobre a inclusão no trabalho, a atenção à saúde mental e a prevenção do suicídio de pessoas com transtorno do espectro autista na adolescência e na vida adulta (Lei Fernanda Fialho)."
       },
       {
        "id": "PLP 131/2026",
@@ -435,7 +435,7 @@
      ]
     }
    ],
-   "n_camara_com": 21,
+   "n_camara_com": 20,
    "senado_plen": [
     {
      "hora": "14:00",
@@ -447,12 +447,28 @@
        "ementa": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da reciclagem e ampliar o limite de dedução do imposto sobre a renda devido por pessoas jurídicas."
       },
       {
+       "id": "PL 3402/2026",
+       "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+      },
+      {
        "id": "PLS 49/2015",
        "ementa": "Institui a Política Nacional do Livro e regulação de preços."
       },
       {
+       "id": "PL 3543/2025",
+       "ementa": "Altera o Estatuto da Criança e do Adolescente, o Estatuto da Pessoa Idosa, o Estatuto da Pessoa com Deficiência, e a Lei nº 13.812, de 2019, para estabelecer a obrigatoriedade de alerta imediato em caso de desaparecimento de criança, de adolescente, de pessoa idosa e de pessoa com deficiência, denominado Alerta Pri."
+      },
+      {
        "id": "PL 3630/2025",
        "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o tratamento e a divulgação de dados pessoais, inclusive por meio de imagens e áudios, quando a captação ocorrer em situação de flagrante de crime em estabelecimento comercial."
+      },
+      {
+       "id": "MSF 74/2026",
+       "ementa": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal, autorização para contratação de operação de crédito externo no valor de US$ 278.000.000,00 (duzentos e setenta e oito milhões de dólares dos Estados Unidos da América), entre a República Federativa do Brasil, de interesse do Ministério da Fazenda, e o Banco Interamericano de Desenvolvimento - BID, cujos recursos destinam-se ao financiamento do \"Programa de Modernização da Gestão Fiscal do Ministério da Fazenda - PROFISCO-III - MF\"."
+      },
+      {
+       "id": "PRS 79/2026",
+       "ementa": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da Constituição Federal e dispõe sobre a Advocacia do Senado Federal."
       },
       {
        "id": "PL 4133/2023",
@@ -463,8 +479,16 @@
        "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará."
       },
       {
+       "id": "PL 4932/2023",
+       "ementa": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de recursos entre usuários e prestadoras de serviços de ativos virtuais por meio de contas de depósito ou de pagamento individualizadas, e para determinar a segregação patrimonial entre prestadoras de serviços de ativos virtuais e seus usuários; e altera a Lei nº 13.506, de 13 de novembro de 2017, para proibir a oferta ou a admissão a negociação ou registro de derivativos por prestadoras de serviços de ativos virtuais sem autorização da Comissão de Valores Mobiliários."
+      },
+      {
        "id": "PL 2720/2023",
        "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências."
+      },
+      {
+       "id": "PL 5742/2026",
+       "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil."
       },
       {
        "id": "PL 5017/2019",
@@ -493,14 +517,138 @@
   },
   {
    "data": "2026-12-16",
-   "camara_plen": [],
-   "n_camara_com": 20,
+   "camara_plen": [
+    {
+     "id_evento": 85774,
+     "hora": "12:00",
+     "tipo": "Sessão Deliberativa",
+     "itens": [
+      {
+       "id": "PEP 2/0",
+       "ementa": "Parecer às Emendas de Plenário proferido pela Relatora, Dep. Flávia Morais (PDT-GO) pela: • Comissão Especial, que conclui pela não implicação sobre as despesas ou receitas públicas, constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário com apoiamento regimental; e, no mérito, pela aprovação da Emenda número 29 (vinte e nove), com a Subemenda Substitutiva adotada, e pela rejeição das demais Emendas de Plenário com apoiamento regimental."
+      },
+      {
+       "id": "MSC 878/2026",
+       "ementa": "Submete à consideração do Congresso Nacional o texto do Acordo sobre a Criação da Organização Mundial de Cooperação em Inteligência Artificial (WAICO), assinado em Xangai, em 16 de julho de 2026."
+      },
+      {
+       "id": "PL 8085/2014",
+       "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores."
+      },
+      {
+       "id": "PL 8132/2014",
+       "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento."
+      },
+      {
+       "id": "PL 294/2015",
+       "ementa": "Altera as Leis nos 8.212 e 8.213, ambas de 24 de julho de 1991, que dispõem sobre os Planos de Custeio e de Benefícios da Previdência Social, para incluir o ministro de confissão religiosa de matriz africana como segurado individual."
+      },
+      {
+       "id": "PL 7687/2017",
+       "ementa": "Estabelece sanções para a discriminação contra profissionais de limpeza pública."
+      },
+      {
+       "id": "PL 3492/2019",
+       "ementa": "Altera os arts. 75, 121 e 129 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever o homicídio e lesão corporal de criança e adolescente como circunstância qualificadora do crime de homicídio e da lesão corporal e o art. 1º da Lei nº 8.072, de 25 de julho de 1990, para incluir o homicídio contra criança e adolescente e para impor ideologia de gênero no rol dos crimes hediondos."
+      },
+      {
+       "id": "PLP 108/2021",
+       "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para permitir o enquadramento como Microempreendedor Individual (MEI) de pessoa com receita bruta anual igual ou inferior a                     R$ 130.000,00 (cento e trinta mil reais), bem como para permitir que o MEI contrate até 2 (dois) empregados"
+      },
+      {
+       "id": "PL 1922/2022",
+       "ementa": "Altera a Lei n.º 11.445, de 5 de janeiro de 2007 (Lei de Saneamento Básico), para garantir o acesso à água potável e ao esgotamento sanitário como direitos humanos, e dá outras providências."
+      },
+      {
+       "id": "PL 896/2023",
+       "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para dispor sobre crimes praticados em razão de misoginia."
+      },
+      {
+       "id": "PL 2338/2023",
+       "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana."
+      },
+      {
+       "id": "PL 573/2024",
+       "ementa": "Autoriza a destinação de recursos oriundos de sites, redes sociais e plataformas digitais de entes públicos aos Fundos de Cultura."
+      },
+      {
+       "id": "PL 2616/2024",
+       "ementa": "Altera o art. 127 da Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, para dispor sobre a perda dos dias remidos."
+      },
+      {
+       "id": "PL 657/2025",
+       "ementa": "Altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial."
+      },
+      {
+       "id": "PL 5229/2025",
+       "ementa": "Dispõe sobre a produção, regularização, rotulagem, publicidade, comercialização, fiscalização e recolhimento de suplementos alimentares e dá outras providências."
+      },
+      {
+       "id": "PLP 226/2025",
+       "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências."
+      },
+      {
+       "id": "PRC 71/2025",
+       "ementa": "Cria a Bancada Cristã da Câmara dos Deputados e dá outras providências"
+      },
+      {
+       "id": "PL 1381/2026",
+       "ementa": "Institui o Dia Nacional do Ceará e do Cearense e da Cearense."
+      },
+      {
+       "id": "PPP 1/0",
+       "ementa": "Parecer proferido em Plenário pelo Relator Dep. André Figueiredo (PDT/CE) pela: • Comissão de Trabalho, que conclui pela aprovação do Projeto de Lei nº 1.893, de 2026, na forma do Substitutivo adotado pelo relator da Comissão de Administração e Serviço Público. • Comissão de Administração e Serviço Público, que conclui pela aprovação do Projeto de Lei nº 1.893, de 2026, com o Substitutivo adotado. • Comissão de Finanças e Tributação, que conclui pela não implicação em receitas ou despesas públicas do Projeto de Lei nº 1.893, de 2026, e do Substitutivo adotado pelo relator da Comissão de Administração e Serviço Público. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa do Projeto de Lei nº 1.893, de 2026, e do Substitutivo adotado pelo relator da Comissão de Administração e Serviço Público."
+      },
+      {
+       "id": "PL 2366/2026",
+       "ementa": "Esta Lei dispõe sobre procedimentos de investigação digital e interação entre órgãos públicos e empresas privadas na repressão a crimes"
+      },
+      {
+       "id": "PL 2427/2026",
+       "ementa": "Dispõe sobre a possibilidade dos fundos constitucionais de que trata o art. 159, inciso I, alínea c da Constituição Federal, e do Fundo de Desenvolvimento do Nordeste (FDNE), instituído pela Medida Provisória 2.156-5, de 24 de agosto de 2001, oferecerem garantias a operações de crédito voltadas à execução de projetos estruturantes."
+      },
+      {
+       "id": "PL 3024/2026",
+       "ementa": "Altera a Lei nº 6.015, de 31 de dezembro de 1973, para dispor sobre o registro da representação digital de direitos relativos a imóveis no Sistema de Registro Eletrônico de Imóveis – SREI, e dá outras providências."
+      },
+      {
+       "id": "PL 3229/2026",
+       "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, para dispor sobre critérios técnicos que envolvam a modificação de serviços e a competência territorial das serventias de notas e de registros públicos."
+      },
+      {
+       "id": "PL 3716/2026",
+       "ementa": "Revoga dispositivo da Lei nº 10.848, de 15 de março de 2004."
+      },
+      {
+       "id": "PL 6147/2026",
+       "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo."
+      },
+      {
+       "id": "PLP 131/2026",
+       "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
+      }
+     ]
+    }
+   ],
+   "n_camara_com": 26,
    "senado_plen": [
     {
-     "hora": "14:00",
+     "hora": "12:00",
      "tipo": "Sessão deliberativa ordinária",
      "casa": "SF",
      "itens": [
+      {
+       "id": "PL 1874/2022 (Substitutivo-CD)",
+       "ementa": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade na gestão corporativa, a produção e o consumo sustentáveis, e dá outras providências."
+      },
+      {
+       "id": "PL 4675/2025",
+       "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, a fim de dispor sobre os processos administrativos para designação de agentes econômicos de relevância sistêmica em mercados digitais e para estabelecimento de obrigações especiais a esses agentes e de criar a Superintendência Especial de Relevância Sistêmica, Livre Concorrência e Defesa do Consumidor em Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica (Cade)."
+      },
+      {
+       "id": "PL 2231/2022",
+       "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento."
+      },
       {
        "id": "PL 6124/2026",
        "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre a circulação em vias públicas de tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas e para disciplinar a emissão da Carteira Nacional de Habilitação; e altera o Regulamento a que se refere o Decreto nº 21.981, de 19 de outubro de 1932, para delimitar as atividades privativas dos leiloeiros."
@@ -515,15 +663,11 @@
       },
       {
        "id": "PL 1024/2020",
-       "ementa": "Altera a Lei nº 5.194, de 24 de dezembro de 1966, que regula o exercício das profissões de engenheiro, arquiteto e engenheiro-agrônomo; e revoga a Lei nº 8.195, de 26 de junho de 1991. Regula o exercício das profissões de engenheiro e de engenheiro-agrônomo e dá outras providências."
+       "ementa": "Altera a Lei nº 5.194, de 24 de dezembro de 1966, que regula o exercício das profissões de engenheiro, arquiteto e engenheiro-agronômo; e revoga a Lei nº 8.195, de 26 de junho de 1991."
       },
       {
        "id": "PL 6088/2023",
        "ementa": "Altera a Lei nº 5.868, de 12 de dezembro de 1972, para estabelecer em 5.000 m² (cinco mil metros quadrados) a fração mínima de parcelamento do imóvel rural."
-      },
-      {
-       "id": "PL 1874/2022 (Substitutivo-CD)",
-       "ementa": "Institui a Política Nacional de Economia Circular, estabelece mecanismos de estímulo, parâmetros e instrumentos de fortalecimento da responsabilidade na gestão corporativa, a produção e o consumo sustentáveis, e dá outras providências."
       },
       {
        "id": "PL 2413/2026",
@@ -546,18 +690,26 @@
        "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
       },
       {
+       "id": "PLP 342/2026",
+       "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para estender o diferimento do Imposto sobre Bens e Serviços (IBS) e da Contribuição Social sobre Bens e Serviços (CBS) às operações com produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura realizadas entre contribuintes sujeitos ao regime regular e para assegurar a manutenção dos créditos do fornecedor nas operações com diferimento."
+      },
+      {
+       "id": "PLP 45/2026",
+       "ementa": "Altera o art. 51 da Lei Complementar nº 214, de 16 de janeiro de 2025, acrescentando ao seu §2º o inciso III, a fim de resguardar o direito pleno de imunidade das instituições filantrópicas (com atuação na educação, saúde e assistência social, inclusive as organizações assistenciais e beneficentes das entidades religiosas) e evitar que haja substancial aumento de carga tributária para o segmento, na implementação da reforma da tributação."
+      },
+      {
        "id": "PDL 557/2026",
        "ementa": "Aprova o texto da Convenção Internacional de Hong Kong para a Reciclagem Segura e Ambientalmente Adequada de Navios de 2009 (HKC), para fins de adesão brasileira ao referido instrumento."
       }
      ]
     }
    ],
-   "n_senado_com": 8
+   "n_senado_com": 11
   },
   {
    "data": "2026-12-17",
    "camara_plen": [],
-   "n_camara_com": 3,
+   "n_camara_com": 5,
    "senado_plen": [
     {
      "hora": "12:00",
@@ -757,7 +909,7 @@
      "itens": []
     }
    ],
-   "n_senado_com": 0
+   "n_senado_com": 1
   },
   {
    "data": "2026-12-18",
