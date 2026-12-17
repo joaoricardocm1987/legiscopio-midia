@@ -1,0 +1,85 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "teenager learning to drive car"
+   },
+   "rotulo": "Votação na Câmara",
+   "titulo": "Dirigir aos 16 anos, com um adulto do lado?",
+   "destaque": "PL 8.085/2014",
+   "subtitulo": "Aprovado na Câmara na madrugada de 17/12; o texto volta ao Senado."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "city street traffic cars Brazil"
+   },
+   "valor": "5h às 23h59",
+   "rotulo": "é o horário em que jovens de 16 e 17 anos poderiam dirigir: só carro, só na cidade e com adulto habilitado há 2 anos.",
+   "fonte": "Fonte: Agência Câmara"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "driving school car instructor"
+   },
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Permissão só na categoria B (carro); moto continua a partir dos 18.",
+    "Jovens: 10 aulas práticas de 50 min. Adultos: mínimo sobe de 2 para 5 (A e B).",
+    "Aos 18, sem infração grave ou gravíssima, a CNH sai automática e sem custo.",
+    "Radar oculto proibido; sem placa, limite cai de 80 para 70 km/h em vias rápidas."
+   ],
+   "nota": "Fontes: Agência Câmara e O Tempo"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar",
+   "sim": [
+    "Jovens de 16 e 17 anos dirigem carro acompanhados",
+    "Mínimo de aulas práticas sobe de 2 para 5",
+    "Radar passa a exigir estudo técnico público"
+   ],
+   "nao_rotulo": "Se o Senado rejeitar",
+   "nao": [
+    "Fica de fora a permissão aos 16 anos",
+    "Habilitação continua só a partir dos 18",
+    "Regras de radar e velocidade seguem como hoje"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Yomara Ribeiro",
+     "cargo": "Associação de Trânsito de Santa Catarina (Atraesc)",
+     "texto": "Defende a permissão aos 16, desde que com carga teórica maior e prática supervisionada e registrada.",
+     "onde": "Agência Câmara, 15/04/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Paulo Guimarães",
+     "cargo": "CEO do Observatório Nacional de Segurança Viária",
+     "texto": "Diz que a inexperiência eleva o risco e que a CNH automática aos 18 deveria exigir experiência comprovada.",
+     "onde": "Exame, 13/12/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Danielle Fortes",
+     "cargo": "Presidente da Abrinst",
+     "texto": "Estima que as novas exigências podem fazer o custo da habilitação voltar a passar de R$ 3 mil.",
+     "onde": "O Tempo, 09/12/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Na sua família, com que idade cada um aprendeu a dirigir? Comenta 16, 18 ou DEPOIS.",
+   "fonte": "Fontes: Câmara dos Deputados, Metrópoles, O Tempo, Exame e Agência Câmara"
+  }
+ ]
+}
