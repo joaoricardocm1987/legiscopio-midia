@@ -1,0 +1,127 @@
+{
+ "selo": "CNH AOS 16",
+ "cenas": [
+  {
+   "fala": "Dirigir com dezesseis anos, com um adulto do lado. A Câmara aprovou isso nesta madrugada. Mas calma: ainda não vale. Funciona assim.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Volante aos 16?",
+    "subtitulo": "PL 8.085/2014 · aprovado na Câmara"
+   }
+  },
+  {
+   "fala": "O projeto de lei oito mil e oitenta e cinco, de dois mil e catorze, reforma o Código de Trânsito. Segundo o Metrópoles, ele junta duzentas e setenta e uma propostas.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O que foi aprovado",
+    "valor": "271 propostas",
+    "rotulo": "no PL 8.085/2014 · Fonte: Metrópoles"
+   }
+  },
+  {
+   "fala": "Regra número um: só carro, só dentro da cidade e só das cinco da manhã às vinte e três e cinquenta e nove.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1 · Só carro, só na cidade",
+    "valor": "5h às 23h59",
+    "rotulo": "permissão na categoria B, em vias urbanas"
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o Senado aprovar e houver sanção, jovens de dezesseis e dezessete anos vão poder dirigir acompanhados. Se o Senado rejeitar, a habilitação continua só a partir dos dezoito.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se o Senado aprovar: dirigir aos 16, com adulto",
+     "Se o Senado rejeitar: só aos 18, como hoje"
+    ]
+   }
+  },
+  {
+   "fala": "Regra número dois: nunca sozinho. Do lado, um adulto com carteira há pelo menos dois anos. Segundo o Metrópoles, ele responde se o jovem cometer crime de trânsito.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2 · Nunca sozinho",
+    "valor": "2 anos",
+    "rotulo": "de habilitação, no mínimo, para o acompanhante"
+   }
+  },
+  {
+   "fala": "Regra número três: dez aulas práticas para tirar a permissão. E aos dezoito, sem infração grave ou gravíssima, a carteira sai automática e sem custo.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "3 · CNH aos 18",
+    "itens": [
+     "10 aulas práticas",
+     "Dirige acompanhado",
+     "CNH automática aos 18"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "Hoje, só tira carteira quem tem dezoito anos. E uma resolução do Contran reduziu o mínimo de aulas práticas para duas. O texto da Câmara sobe para cinco.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Aulas: hoje e depois",
+    "antes": {
+     "valor": "2",
+     "rotulo": "hoje (Contran)"
+    },
+    "depois": {
+     "valor": "5",
+     "rotulo": "texto da Câmara (A e B)"
+    }
+   }
+  },
+  {
+   "fala": "Pra quem já dirige: radar só com estudo técnico público e sinalização, e radar escondido fica proibido. Sem placa, o limite cai de oitenta para setenta nas vias rápidas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Pra quem já dirige",
+    "itens": [
+     "Radar só com estudo técnico",
+     "Radar escondido proibido",
+     "Sem placa: de 80 para 70 km/h"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende, como o relator, fala em permissão supervisionada, como nos Estados Unidos. Quem critica, como o Observatório Nacional de Segurança Viária, cita dados americanos sobre o risco maior de acidentes fatais entre jovens.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "permissão supervisionada"
+    },
+    "depois": {
+     "valor": "Ressalvas",
+     "rotulo": "risco maior entre jovens"
+    }
+   }
+  },
+  {
+   "fala": "Agora, o Senado analisa as mudanças e pode aceitar ou rejeitar cada uma. Depois vem a sanção. Ainda não há data, e até lá nada muda.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Senado analisa",
+     "Sanção",
+     "Regras valem"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Você deixaria um jovem de dezesseis anos dirigir com você do lado? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Deixaria um jovem de 16 dirigir com você do lado? SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
