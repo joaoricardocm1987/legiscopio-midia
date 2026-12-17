@@ -1,0 +1,325 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Dirigir aos 16?",
+  "linha2": "As regras",
+  "destaque": "5h às 23h59"
+ },
+ "cenas": [
+  {
+   "fala": "Um jovem de dezesseis anos dirigindo, com um adulto do lado. Nesta madrugada, a Câmara aprovou a reforma do Código de Trânsito que cria essa permissão: só carro, só na cidade e das cinco da manhã até quase meia-noite. Mas ainda não vale: o texto volta ao Senado. Fica até o final que eu explico quem pode ser o acompanhante e o que muda para quem já dirige.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "CNH aos 16 anos",
+    "subtitulo": "Câmara aprova permissão com acompanhante"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender três coisas: quais são as regras dessa permissão, o que muda nas aulas, nos radares e na velocidade, e o que ainda falta para tudo isso virar lei.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Permissão para dirigir",
+    "valor": "16 e 17 anos",
+    "rotulo": "só carro, só na cidade, com acompanhante"
+   }
+  },
+  {
+   "fala": "Começando pelo que aconteceu. A sessão da Câmara começou na quarta-feira, dezesseis, e a votação só terminou depois da meia-noite. O Plenário aprovou um substitutivo ao projeto de lei oito mil e oitenta e cinco, de dois mil e catorze. Substitutivo é quando o relator reescreve o projeto por inteiro. Segundo o Metrópoles, esse texto junta duzentas e setenta e uma propostas de mudança no Código de Trânsito.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O que foi aprovado",
+    "valor": "271 propostas",
+    "rotulo": "reunidas no PL 8.085/2014 · Fonte: Metrópoles"
+   }
+  },
+  {
+   "fala": "Fizemos as contas com os dados abertos da Câmara. Numa das votações nominais da madrugada, um destaque tentava mudar um trecho do texto. O Plenário manteve o texto do relator por duzentos e vinte e um votos a cento e vinte e nove, com três abstenções. Pelo cálculo do Legiscópio, foram sessenta e dois vírgula seis por cento dos votos para manter o texto. Orientaram pela manutenção o governo, a oposição, a minoria, o PL e o Novo, entre outros. A maioria, a federação do PT e a federação PSOL e Rede orientaram contra.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Votação do destaque",
+    "itens": [
+     {
+      "rotulo": "Manter o texto",
+      "valor": 221,
+      "texto": "221"
+     },
+     {
+      "rotulo": "Mudar o texto",
+      "valor": 129,
+      "texto": "129"
+     },
+     {
+      "rotulo": "Abstenção",
+      "valor": 3,
+      "texto": "3"
+     }
+    ],
+    "nota": "Cálculo do Legiscópio: 62,6% para manter · Fonte: Câmara (dados abertos)"
+   }
+  },
+  {
+   "fala": "Agora, as regras da permissão. Pelo texto aprovado, jovens de dezesseis e dezessete anos podem pedir uma permissão para dirigir na categoria B, que é a dos carros. Vale só em vias urbanas, ou seja, dentro da cidade, e só das cinco da manhã às vinte e três horas e cinquenta e nove minutos. Moto continua só a partir dos dezoito anos, segundo o jornal O Tempo.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "As regras",
+    "itens": [
+     "Só carro (categoria B)",
+     "Só em vias urbanas",
+     "Das 5h às 23h59"
+    ]
+   }
+  },
+  {
+   "fala": "E nunca sozinho. No banco do lado, precisa estar um adulto com mais de dezoito anos e com carteira há pelo menos dois anos. Segundo o Metrópoles, se o jovem cometer um crime de trânsito, quem responde é o acompanhante. Na prática, ele vira uma espécie de instrutor da família.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Quem vai do lado",
+    "valor": "2 anos",
+    "rotulo": "de habilitação, no mínimo, para o acompanhante"
+   }
+  },
+  {
+   "fala": "Para tirar a permissão, o jovem passa pela formação de condutor. O relator aumentou para dez o número mínimo de aulas práticas, de cinquenta minutos cada. Isso é o dobro do mínimo de cinco aulas que o texto prevê para adultos tirarem carteira de carro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Aulas para os jovens",
+    "valor": "10 aulas",
+    "rotulo": "práticas, de 50 minutos cada"
+   }
+  },
+  {
+   "fala": "Quando o jovem completa dezoito anos, vem a carteira definitiva. Se ele não tiver cometido infração grave ou gravíssima, nem repetido infração média, a CNH é emitida de forma automática e sem custo. Se tiver, não recebe a carteira automática.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Dos 16 aos 18",
+    "itens": [
+     "Permissão aos 16",
+     "Dirige acompanhado",
+     "CNH automática aos 18"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "Para comparar, vamos ver como é hoje. Pela lei atual, só pode tirar habilitação quem tem dezoito anos. E desde dezembro de dois mil e vinte e cinco, uma resolução do Contran, o Conselho Nacional de Trânsito, acabou com a obrigação de fazer aulas em autoescola e reduziu o mínimo de aulas práticas para duas. O texto da Câmara põe na lei um mínimo de cinco horas-aula práticas para carro e moto, e dez para as categorias C, D e E.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Aulas práticas mínimas",
+    "antes": {
+     "valor": "2",
+     "rotulo": "hoje, pela resolução do Contran"
+    },
+    "depois": {
+     "valor": "5",
+     "rotulo": "pelo texto da Câmara (A e B)"
+    }
+   }
+  },
+  {
+   "fala": "Segundo a Agência Câmara, vários parlamentares veem essa parte como uma resposta à resolução do Contran. O texto também muda o nome das autoescolas, que passam a se chamar escolas de trânsito, e manda os Detrans fiscalizarem as aulas. E prevê um auxílio de mil reais por mês, durante seis meses, para cada instrutor dessas escolas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Escolas de trânsito",
+    "itens": [
+     "Autoescola vira escola de trânsito",
+     "Detrans fiscalizam as aulas",
+     "R$ 1 mil por instrutor, por 6 meses"
+    ]
+   }
+  },
+  {
+   "fala": "Tem mudança para motorista profissional também. A idade mínima para tirar as categorias D e E, de ônibus e de caminhões com reboque, cai de vinte e um para vinte anos.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Categorias D e E",
+    "antes": {
+     "valor": "21 anos",
+     "rotulo": "idade mínima hoje"
+    },
+    "depois": {
+     "valor": "20 anos",
+     "rotulo": "pelo texto da Câmara"
+    }
+   }
+  },
+  {
+   "fala": "Outra parte mexe com quem já dirige: os radares. Para instalar um radar, vai ser preciso um estudo técnico público antes, e sinalização. Ficam proibidos os radares escondidos e os contratos que pagam as empresas por uma porcentagem das multas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Radares",
+    "texto": "Estudo técnico público antes de instalar, sinalização, fim do radar oculto e do contrato pago por percentual das multas."
+   }
+  },
+  {
+   "fala": "E a velocidade padrão também muda. Onde não houver placa, o limite cai de oitenta para setenta quilômetros por hora nas vias de trânsito rápido. Nas vias arteriais, que são as grandes avenidas com semáforo, cai de sessenta para cinquenta.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Limite sem placa",
+    "antes": {
+     "valor": "80 km/h",
+     "rotulo": "hoje, via de trânsito rápido"
+    },
+    "depois": {
+     "valor": "70 km/h",
+     "rotulo": "pelo texto da Câmara"
+    }
+   }
+  },
+  {
+   "fala": "Tem ainda um ponto sobre o custo da carteira. Pelo texto, cinco por cento do dinheiro arrecadado com multas de trânsito, em cada estado e no Distrito Federal, vai pagar a habilitação de pessoas de baixa renda.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "CNH social",
+    "valor": "5%",
+    "rotulo": "das multas para a CNH de pessoas de baixa renda"
+   }
+  },
+  {
+   "fala": "Agora, o que está em jogo. Se o Senado aprovar e o presidente sancionar, jovens de dezesseis e dezessete anos vão poder dirigir carro acompanhados, e mudam as regras de aulas, radares e velocidade. Se o Senado rejeitar as mudanças, a permissão fica de fora e a habilitação continua só a partir dos dezoito anos.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se o Senado aprovar: dirigir aos 16, com adulto",
+     "Se o Senado rejeitar: só aos 18, como hoje"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende a proposta, como o relator, diz que a ideia não é dar carteira de motorista a um jovem de dezesseis anos, e sim uma permissão supervisionada. Ele cita Estados Unidos, Reino Unido e Suíça, onde, segundo ele, a habilitação em etapas ajudou a reduzir mortes no trânsito. Defensores também dizem que a carteira é um passo para o primeiro emprego.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Permissão supervisionada, não carteira plena. Habilitação em etapas, como em outros países. Ajuda no primeiro emprego."
+   }
+  },
+  {
+   "fala": "Quem critica, como parlamentares contrários na comissão especial, diz que preocupa ver adolescentes dirigindo nas grandes cidades. E pergunta por que o jovem precisaria dirigir se já está com um adulto habilitado ao lado. Segundo o jornal O Tempo, o PT votou contra o texto na comissão.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem critica",
+    "itens": [
+     "Adolescentes no trânsito das cidades",
+     "Por que dirigir se há um adulto?"
+    ]
+   }
+  },
+  {
+   "fala": "Entre especialistas, as visões também variam. Numa audiência na Câmara, em abril, Yomara Ribeiro, da Associação de Trânsito do Estado de Santa Catarina, defendeu a permissão, desde que com mais aulas de teoria e prática supervisionada e registrada.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O que dizem especialistas",
+    "antes": {
+     "valor": "Atraesc",
+     "rotulo": "a favor, com prática registrada"
+    },
+    "depois": {
+     "valor": "ONSV",
+     "rotulo": "ressalvas sobre risco e preparo"
+    }
+   }
+  },
+  {
+   "fala": "Já Paulo Guimarães, CEO do Observatório Nacional de Segurança Viária, faz ressalvas. Ele cita dados dos Estados Unidos: lá, motoristas de dezesseis a dezenove anos se envolvem em acidentes fatais numa taxa quase três vezes maior que a de quem tem mais de vinte. Para ele, a carteira automática aos dezoito deveria exigir experiência comprovada.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Ponto de atenção",
+    "valor": "quase 3x",
+    "rotulo": "taxa de acidentes fatais de 16 a 19 anos nos EUA, citada pelo ONSV"
+   }
+  },
+  {
+   "fala": "E quanto vai custar tirar a carteira? Os números variam. Segundo o jornal O Tempo, o relator diz que a habilitação deve ficar entre mil e mil e trinta reais. Danielle Fortes, presidente da entidade Abrinst, estima que as novas exigências podem fazer o custo voltar a passar de três mil reais.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Quanto vai custar?",
+    "itens": [
+     {
+      "rotulo": "Estimativa do relator",
+      "valor": 1030,
+      "texto": "até R$ 1.030"
+     },
+     {
+      "rotulo": "Estimativa da Abrinst",
+      "valor": 3000,
+      "texto": "acima de R$ 3 mil"
+     }
+    ],
+    "nota": "Fonte: O Tempo (09/12/2026)"
+   }
+  },
+  {
+   "fala": "Os próximos passos. O projeto começou no Senado e chegou à Câmara em novembro de dois mil e catorze. Pelo cálculo do Legiscópio, foram doze anos até a aprovação na Câmara. Agora, o Senado analisa as mudanças feitas pelos deputados e pode aceitar ou rejeitar cada uma delas. Ainda não há data marcada. Depois, o texto vai à sanção do presidente. Até lá, nada muda.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Câmara aprovou",
+     "Senado analisa",
+     "Sanção",
+     "Regras passam a valer"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Resumindo em três pontos. Um: jovens de dezesseis e dezessete anos poderão dirigir carro, na cidade, com um adulto do lado, se o texto virar lei. Dois: o mínimo de aulas práticas sobe, e radar escondido fica proibido. Três: por enquanto nada mudou, porque falta o Senado e a sanção.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo em 3 pontos",
+    "itens": [
+     "Aos 16, só com adulto e na cidade",
+     "Mais aulas; radar oculto proibido",
+     "Ainda falta o Senado e a sanção"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo, da Câmara dos Deputados, da Agência Câmara e das reportagens e entrevistas citadas, estão na descrição. Se o vídeo te ajudou, se inscreva no canal e compartilhe com quem tem filho adolescente ou está tirando a carteira. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "CNH aos 16 anos: o que a Câmara aprovou e quando pode valer",
+  "descricao": "CNH aos 16 anos: a Câmara aprovou a permissão para jovens de 16 e 17 anos dirigirem com acompanhante.\nCNH aos 16 (PL 8.085/2014): entenda as regras da permissão (só carro, em vias urbanas, das 5h às 23h59, com adulto habilitado há 2 anos), a CNH automática aos 18, as novas aulas práticas, as mudanças em radares e limites de velocidade e o que falta no Senado.\n\nComenta aqui embaixo: com quantos anos você aprendeu a dirigir? Conta se a mudança afetaria a sua família.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nAgência Câmara (17/12/2026) — https://www.camara.leg.br/noticias/1330794-camara-aprova-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas\nCâmara dos Deputados — ficha de tramitação do PL 8.085/2014 — https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=749470\nCâmara dos Deputados — dados abertos da votação do destaque (221 a 129) — https://dadosabertos.camara.leg.br/api/v2/votacoes/749470-479\nCâmara dos Deputados — orientações de bancada — https://dadosabertos.camara.leg.br/api/v2/votacoes/749470-479/orientacoes\nMetrópoles (17/12/2026) — https://www.metropoles.com/brasil/camara-aprova-projeto-que-autoriza-adolescente-a-partir-de-16-anos-dirigir\nO Tempo (09/12/2026) — https://www.otempo.com.br/politica/congresso/2026/12/9/comissao-da-camara-aprova-direcao-aos-16-anos-e-aumenta-aulas-para-tirar-habilitacao\nExame (Paulo Guimarães, ONSV, 13/12/2026) — https://exame.com/brasil/adolescentes-com-cnh-entenda-o-projeto-aprovado-na-camara-e-o-que-dizem-especialistas/\nAgência Câmara (Yomara Ribeiro, Atraesc, 15/04/2026) — https://www.camara.leg.br/noticias/1263729-especialistas-sugerem-permissao-para-jovens-de-16-anos-dirigirem-com-supervisao\nContran — Resolução 1.020/2025 — https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #Trânsito",
+  "tags": [
+   "CNH aos 16 anos",
+   "dirigir aos 16 anos",
+   "PL 8085/2014",
+   "permissão para dirigir aos 16",
+   "novo Código de Trânsito",
+   "CNH aos 16 quando começa a valer",
+   "radar oculto proibido",
+   "aulas práticas CNH",
+   "Legiscópio"
+  ]
+ },
+ "comentario": "Com quantos anos você aprendeu a dirigir? Conta aqui se a permissão aos 16, com um adulto do lado, faria diferença na sua família."
+}
