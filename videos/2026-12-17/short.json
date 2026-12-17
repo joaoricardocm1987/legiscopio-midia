@@ -1,0 +1,104 @@
+{
+ "selo": "CNH AOS 16",
+ "cenas": [
+  {
+   "fala": "Dirigir com dezesseis anos, com um adulto do lado. A Câmara aprovou isso nesta madrugada. Mas calma: ainda não vale. Funciona assim.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Volante aos 16?",
+    "subtitulo": "PL 8.085/2014 · aprovado na Câmara"
+   }
+  },
+  {
+   "fala": "Regra número um: só carro, só dentro da cidade e só das cinco da manhã às vinte e três e cinquenta e nove.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1 · Só carro, só na cidade",
+    "valor": "5h às 23h59",
+    "rotulo": "permissão na categoria B, em vias urbanas"
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o Senado aprovar e houver sanção, jovens de dezesseis e dezessete anos vão poder dirigir acompanhados. Se o Senado rejeitar, a habilitação continua só a partir dos dezoito.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se o Senado aprovar: dirigir aos 16, com adulto",
+     "Se o Senado rejeitar: só aos 18, como hoje"
+    ]
+   }
+  },
+  {
+   "fala": "Regra número dois: nunca sozinho. Do lado, um adulto com carteira há pelo menos dois anos. Segundo o Metrópoles, ele responde se o jovem cometer crime de trânsito.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2 · Nunca sozinho",
+    "valor": "2 anos",
+    "rotulo": "de habilitação, no mínimo, para o acompanhante"
+   }
+  },
+  {
+   "fala": "Regra número três: dez aulas práticas para tirar a permissão. E aos dezoito, sem infração grave ou gravíssima, a carteira sai automática e sem custo.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "3 · CNH aos 18",
+    "itens": [
+     "10 aulas práticas",
+     "Dirige acompanhado",
+     "CNH automática aos 18"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "E tem mudança pra quem já dirige: sem placa, o limite cai de oitenta para setenta quilômetros por hora nas vias de trânsito rápido. E radar escondido fica proibido.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Pra quem já dirige",
+    "antes": {
+     "valor": "80 km/h",
+     "rotulo": "hoje, sem placa"
+    },
+    "depois": {
+     "valor": "70 km/h",
+     "rotulo": "pelo texto da Câmara"
+    }
+   }
+  },
+  {
+   "fala": "Quem defende fala em permissão supervisionada, como em outros países. Quem critica, como o Observatório Nacional de Segurança Viária, lembra que motoristas muito jovens se envolvem mais em acidentes fatais.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "permissão supervisionada"
+    },
+    "depois": {
+     "valor": "Ressalvas",
+     "rotulo": "risco maior entre jovens"
+    }
+   }
+  },
+  {
+   "fala": "Você deixaria um jovem de dezesseis anos dirigir com você do lado? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Deixaria um jovem de 16 dirigir com você do lado? SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "CNH aos 16 anos: as 3 regras que a Câmara aprovou #Shorts",
+  "descricao": "Dirigir aos 16 anos, com um adulto do lado: a Câmara aprovou.\nA reforma do Código de Trânsito (PL 8.085/2014) cria uma permissão para jovens de 16 e 17 anos dirigirem carro, só na cidade, das 5h às 23h59 e com adulto habilitado há 2 anos. O texto volta ao Senado.\nComenta aqui embaixo: você deixaria um jovem de 16 anos dirigir com você do lado? SIM ou NÃO.\nO que está em jogo: se o Senado aprovar e houver sanção, jovens de 16 e 17 anos poderão dirigir carro acompanhados; se o Senado rejeitar, a habilitação continua só a partir dos 18 anos.\nVídeo completo no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/noticias/1330794-camara-aprova-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Trânsito",
+  "tags": [
+   "CNH aos 16 anos",
+   "dirigir aos 16",
+   "PL 8085/2014",
+   "Código de Trânsito",
+   "shorts"
+  ]
+ }
+}
