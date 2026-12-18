@@ -1,0 +1,33 @@
+{
+ "data": "2026-12-18",
+ "camara_plen": [],
+ "camara_com": [
+  {
+   "hora": "09:00",
+   "sigla": "CPASF",
+   "nome": "Previdência e Assistência",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CMULHER",
+   "nome": "Defesa dos Direitos da Mulher",
+   "tipo": "Audiência Pública: Avanços legislativos e jurisprudenciais do Estado brasileiro acerca da Convenção de Haia de 1980 1) CAROLINE RIEKEHR TABOSA (Participação Remota Confirmada) Procuradora Nacional da União de Assuntos Internacionais Procuradoria-Geral da União 2) MINISTRO GUSTAVO TEIXEIRA CHADID (Participação Remota Confirmada) Chefe da Divisão de Cooperação Jurídica Internacional (DCJI) Ministério das Relações Exteriores 3) EUTÁLIA BARBOSA (Participação Presencial Confirmada) Secretária-Executiva Ministério das Mulheres 4) STELLA FURQUIM (a Confirmar) Diretora Grupo de Apoio a Mulheres no Exterior 5) CAROLINA SOARES CASTELLIANO DE CASTRO (a Confirmar) Defensora Pública Federal Defensoria Pública da União (DPU) 6) JANAÍNA ALBUQUERQUE AZEVEDO GOMES (Participação Presencial Confirmada) Coordenadora Jurídica REVIBRA Europa 7) NATALIE DE CASTRO ALVES (Participação Presencial Confirmada) Cofundadora Instituto Nós por Elas"
+  }
+ ],
+ "senado_plen": [],
+ "senado_com": [
+  {
+   "hora": "09:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Audiência pública"
+  }
+ ],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png",
+  "agenda_3.png"
+ ],
+ "semana_arquivos": []
+}
