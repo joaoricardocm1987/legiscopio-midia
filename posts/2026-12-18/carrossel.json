@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "commons": "File:Brasilia Congresso Nacional 05 2007 221.jpg"
+   },
+   "rotulo": "Votação no Congresso",
+   "titulo": "Para onde vão R$ 7,5 trilhões em 2027?",
+   "destaque": "PLN 24/2026",
+   "subtitulo": "Aprovado pelo Congresso em 17/12; agora vai à sanção presidencial."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "Brazilian real banknotes money"
+   },
+   "valor": "R$ 1.743",
+   "rotulo": "é o salário mínimo previsto para 2027. O valor final sai por decreto, com a inflação até novembro.",
+   "fonte": "Fonte: Agência Câmara e Agência Senado"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "Esplanada dos Ministérios Brasília"
+   },
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Despesas de R$ 7,5 trilhões; R$ 2,2 trilhões são para refinanciar a dívida pública.",
+    "Emendas: R$ 57,4 bi diretas + R$ 11,3 bi em ações do Executivo = R$ 68,7 bi.",
+    "Saúde: R$ 282,7 bilhões. Educação: R$ 213,6 bilhões.",
+    "Meta: superávit de R$ 73,2 bi (0,5% do PIB), com margem de R$ 36,6 bi."
+   ],
+   "nota": "Fontes: Agência Câmara, Agência Senado e Agência Brasil"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": [
+    "Salário mínimo previsto de R$ 1.743 (decreto define)",
+    "R$ 68,7 bilhões reservados para emendas",
+    "Meta de superávit de R$ 73,2 bilhões"
+   ],
+   "nao_rotulo": "Como era antes",
+   "nao": [
+    "Salário mínimo de R$ 1.621 em 2026",
+    "Emendas de R$ 61 bilhões em 2026, segundo O Tempo"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Rubens Costa",
+     "cargo": "Consultor da Associação Mineira de Municípios",
+     "texto": "Vê as emendas como saída para cidades que não conseguem entrar em programas federais, como o Proinfância.",
+     "onde": "Agência Senado, 16/01/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Juliana Sakai",
+     "cargo": "Diretora-executiva da Transparência Brasil",
+     "texto": "Critica o volume das emendas e a falta de ligação com programas estruturantes; fala em \"rede de favores\".",
+     "onde": "Agência Câmara, 20/05/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Dalmo Palmeira",
+     "cargo": "Economista e assessor de Orçamento do Senado",
+     "texto": "Diz que parlamentares conhecem as demandas locais, mas que a liberdade para destinar emendas é ampla demais.",
+     "onde": "Agência Senado, 16/01/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você sabe onde as emendas foram usadas na sua cidade? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Agência Senado, Agência Câmara, Agência Brasil, Agência Gov e O Tempo"
+  }
+ ]
+}
