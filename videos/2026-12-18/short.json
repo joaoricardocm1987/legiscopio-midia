@@ -1,0 +1,79 @@
+{
+ "selo": "ORÇAMENTO 2027",
+ "cenas": [
+  {
+   "fala": "Sabe aquele novo valor do salário mínimo que sai todo fim de ano? O de 2027 já tem previsão. Ontem o Congresso aprovou o Orçamento. Esses são os três números que mexem com você.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "3 números do Orçamento 2027",
+    "subtitulo": "Aprovado pelo Congresso em 17/12"
+   }
+  },
+  {
+   "fala": "Primeiro: o salário mínimo previsto para 2027 é de mil setecentos e quarenta e três reais. Hoje, ele é de mil seiscentos e vinte e um. O valor final sai por decreto.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Salário mínimo",
+    "valor": "R$ 1.743",
+    "rotulo": "previsto para 2027. Hoje: R$ 1.621."
+   }
+  },
+  {
+   "fala": "O que muda agora: são cento e vinte e dois reais a mais por mês, uma alta de sete e meio por cento, pelo cálculo do Legiscópio. Como era antes: mil seiscentos e vinte e um reais em 2026.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: mínimo previsto de R$ 1.743",
+     "Como era antes: R$ 1.621 em 2026"
+    ]
+   }
+  },
+  {
+   "fala": "Segundo: as emendas, o dinheiro que deputados e senadores indicam para as cidades. São sessenta e oito vírgula sete bilhões de reais, o maior valor desde 2014, segundo o jornal O Tempo.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2º · Emendas",
+    "valor": "R$ 68,7 bi",
+    "rotulo": "para emendas de deputados e senadores. Em 2026: R$ 61 bi."
+   }
+  },
+  {
+   "fala": "Terceiro: a meta. O governo precisa fechar 2027 arrecadando setenta e três vírgula dois bilhões de reais a mais do que gasta, sem contar os juros da dívida. Isso é o superávit.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "3º · Meta fiscal",
+    "valor": "R$ 73,2 bi",
+    "rotulo": "de superávit: arrecadar mais do que gasta, sem contar juros."
+   }
+  },
+  {
+   "fala": "As emendas dividem especialistas. Associações de municípios dizem que a verba chega a cidades pequenas. A Transparência Brasil aponta falta de transparência e de ligação com programas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Os dois lados",
+    "texto": "Municípios: a verba chega às cidades pequenas. Transparência Brasil: falta transparência."
+   }
+  },
+  {
+   "fala": "E pra você: o seu salário ou benefício segue o mínimo? Comenta SIM ou NÃO. E pra acompanhar o Orçamento, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Seu salário segue o mínimo? SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Orçamento 2027 aprovado: os 3 números que mexem com você #Shorts",
+  "descricao": "O salário mínimo de 2027 já tem valor previsto. E não é o único número que mexe com você.\nO Congresso aprovou em 17/12 o Orçamento de 2027 (PLN 24/2026): mínimo previsto de R$ 1.743, R$ 68,7 bilhões em emendas e meta de superávit de R$ 73,2 bilhões. O texto vai à sanção.\nComenta aqui embaixo: o seu salário ou benefício segue o mínimo? SIM ou NÃO\nO que está em jogo: o que muda agora, mínimo previsto de R$ 1.743 em 2027; como era antes, R$ 1.621 em 2026.\nMais explicações no canal Legiscópio.\n\nFonte: Congresso Nacional (Agência Senado) — https://www12.senado.leg.br/radio/1/noticia/2026/12/17/congresso-aprova-orcamento-de-7-5-trilhoes-para-2027\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #SalárioMínimo",
+  "tags": [
+   "orçamento 2027",
+   "salário mínimo 2027",
+   "emendas parlamentares",
+   "PLN 24/2026",
+   "Congresso",
+   "shorts"
+  ]
+ }
+}
