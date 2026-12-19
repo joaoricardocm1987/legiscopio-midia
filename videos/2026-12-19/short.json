@@ -1,0 +1,95 @@
+{
+ "selo": "SEMANA NO CONGRESSO",
+ "cenas": [
+  {
+   "fala": "Quatro decisões desta semana mexem com o seu salário, as suas dívidas, o trânsito e a inteligência artificial.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "4 decisões da semana",
+    "valor": "4",
+    "rotulo": "Câmara e Senado · 14 a 18/12/2026"
+   }
+  },
+  {
+   "fala": "Em primeiro, a inteligência artificial. A urgência do marco legal da IA passou na Câmara por duzentos e noventa e oito a cento e cinquenta e quatro. O texto está na pauta desta segunda.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Marco da IA",
+    "valor": "298 a 154",
+    "rotulo": "urgência na Câmara · PL 2.338/2023 · 16/12/2026"
+   }
+  },
+  {
+   "fala": "Se a Câmara aprovar, o texto volta ao Senado, com regras conforme o risco e pagamento a autores pelo treino da IA. Se não aprovar, o Brasil segue sem uma lei geral de IA.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se aprovar: texto volta ao Senado",
+     "Se não aprovar: sem lei geral de IA"
+    ]
+   }
+  },
+  {
+   "fala": "A Associação Nacional de Jornais apoia o pagamento a autores e jornais. Já a advogada Andrezza Bizutti critica a multa calculada sobre a receita mundial das empresas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Os dois lados",
+    "texto": "A favor: pagar autores e jornais. Crítica: multa sobre a receita mundial das empresas."
+   }
+  },
+  {
+   "fala": "Em segundo, o Orçamento de dois mil e vinte e sete foi aprovado, com salário mínimo previsto de mil setecentos e quarenta e três reais.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "2º · Salário mínimo",
+    "antes": {
+     "valor": "R$ 1.621",
+     "rotulo": "em 2026"
+    },
+    "depois": {
+     "valor": "R$ 1.743",
+     "rotulo": "previsto para 2027"
+    }
+   }
+  },
+  {
+   "fala": "Em terceiro, o Desenrola três ponto zero vai à sanção: dívidas atrasadas de até dez mil reais, com desconto mínimo de noventa por cento, agora também para os MEIs.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "3º · Desenrola 3.0",
+    "valor": "90%",
+    "rotulo": "desconto mínimo · dívidas de até R$ 10 mil · vai à sanção"
+   }
+  },
+  {
+   "fala": "Em quarto, a Câmara aprovou a direção aos dezesseis anos: só de carro, na cidade e com um adulto habilitado do lado. O texto volta ao Senado.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "4º · Direção aos 16",
+    "valor": "16 anos",
+    "rotulo": "com acompanhante · PL 8.085/2014 · volta ao Senado"
+   }
+  },
+  {
+   "fala": "Você usa inteligência artificial no dia a dia? Comenta SIM ou NÃO. E pra acompanhar essas propostas, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Você usa IA no dia a dia? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Semana no Congresso: lei da IA, mínimo de 2027 e Desenrola #Shorts",
+  "descricao": "Você usa inteligência artificial? A Câmara pode votar as regras nesta segunda.\nResumo da semana de 14 a 18/12/2026: urgência do marco legal da IA (PL 2.338/2023) aprovada por 298 a 154; Orçamento de 2027 com mínimo previsto de R$ 1.743; Desenrola 3.0 com MEIs vai à sanção; e direção aos 16 anos aprovada na Câmara.\nComenta aqui embaixo: você usa IA no dia a dia? SIM ou NÃO.\nO que está em jogo: se a Câmara aprovar o marco da IA, o texto volta ao Senado; se não, o Brasil segue sem lei geral de inteligência artificial.\nVídeo completo no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #InteligênciaArtificial",
+  "tags": [
+   "semana no Congresso",
+   "marco legal da IA",
+   "salário mínimo 2027",
+   "Desenrola 3.0",
+   "CNH aos 16 anos",
+   "shorts"
+  ]
+ }
+}
