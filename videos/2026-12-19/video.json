@@ -1,0 +1,307 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Mínimo de 2027",
+  "linha2": "e lei da IA",
+  "destaque": "R$ 1.743"
+ },
+ "cenas": [
+  {
+   "fala": "Nesta semana, o Congresso aprovou o Orçamento de dois mil e vinte e sete, com salário mínimo previsto de mil setecentos e quarenta e três reais. Mandou à sanção o Desenrola três ponto zero e a Câmara liberou a direção para jovens de dezesseis anos. Na segunda, pode votar as regras da inteligência artificial. Fica até o final que eu explico o que já vale e o que ainda falta.",
+   "visual": {
+    "tipo": "capa_semana",
+    "titulo": "Resumão da semana",
+    "subtitulo": "na Câmara e no Senado",
+    "periodo": "14 a 18 de dezembro de 2026"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender para onde vão sete vírgula cinco trilhões de reais, quem pode renegociar dívidas no novo Desenrola e o que muda para quem usa inteligência artificial.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Orçamento de 2027",
+    "valor": "R$ 7,5 tri",
+    "rotulo": "em despesas · PLN 24/2026 · aprovado em 17/12/2026"
+   }
+  },
+  {
+   "fala": "Começando pelo dinheiro. Na noite de quinta, dezessete, o Congresso aprovou em sessão conjunta o PLN vinte e quatro, de dois mil e vinte e seis. É a Lei Orçamentária, que diz quanto o governo pode gastar no ano que vem e em quê. São sete vírgula cinco trilhões de reais em despesas. Mas cerca de dois vírgula dois trilhões servem só para refinanciar a dívida pública, ou seja, trocar títulos que vencem por títulos novos.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Para onde vai o dinheiro",
+    "itens": [
+     {
+      "rotulo": "Refinanciar a dívida",
+      "valor": 2200,
+      "texto": "R$ 2,2 tri"
+     },
+     {
+      "rotulo": "Saúde",
+      "valor": 282.7,
+      "texto": "R$ 282,7 bi"
+     },
+     {
+      "rotulo": "Educação",
+      "valor": 213.6,
+      "texto": "R$ 213,6 bi"
+     },
+     {
+      "rotulo": "Emendas",
+      "valor": 68.7,
+      "texto": "R$ 68,7 bi"
+     }
+    ],
+    "nota": "Fontes: Agência Senado, Agência Câmara e Agência Brasil"
+   }
+  },
+  {
+   "fala": "O ponto que mais mexe com o seu bolso é o salário mínimo. O Orçamento prevê mil setecentos e quarenta e três reais em dois mil e vinte e sete. Hoje, ele é de mil seiscentos e vinte e um. Pelas contas do Legiscópio, a diferença é de cerca de sete vírgula cinco por cento. Mas atenção: o valor final sai por decreto, com a inflação fechada até novembro.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Salário mínimo",
+    "antes": {
+     "valor": "R$ 1.621",
+     "rotulo": "valor de 2026"
+    },
+    "depois": {
+     "valor": "R$ 1.743",
+     "rotulo": "previsto para 2027 · decreto define"
+    }
+   }
+  },
+  {
+   "fala": "As emendas de deputados e senadores, que é o dinheiro que eles indicam para obras e serviços nas cidades, somam sessenta e oito vírgula sete bilhões de reais, segundo a Agência Brasil. A meta é fechar o ano com superávit de setenta e três vírgula dois bilhões. O texto agora vai à sanção presidencial.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Emendas no Orçamento",
+    "valor": "R$ 68,7 bi",
+    "rotulo": "emendas parlamentares previstas para 2027 · Agência Brasil"
+   }
+  },
+  {
+   "fala": "Agora, o Desenrola três ponto zero, que é a medida provisória mil trezentos e noventa e três. Na terça, quinze, a Câmara aprovou o texto por trezentos e sessenta e cinco votos a cento e cinco. Na quarta, o Senado aprovou com uma mudança. E na madrugada de quinta, a Câmara rejeitou essa mudança e mandou o texto à sanção.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O caminho do Desenrola 3.0",
+    "itens": [
+     "Câmara: 365 a 105 (15/12)",
+     "Senado aprova com mudança (16/12)",
+     "Câmara rejeita a mudança (17/12)",
+     "Sanção presidencial"
+    ],
+    "atual": 3
+   }
+  },
+  {
+   "fala": "Funciona assim. A União compra dos credores, em leilão, dívidas atrasadas, com desconto mínimo de noventa por cento. Ganha prioridade quem oferecer o maior desconto. Depois, a dívida é renegociada com quem deve, por meio dos bancos federais. O limite para essas compras é de quinze bilhões de reais, e o programa vai até junho de dois mil e vinte e oito.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Como funciona",
+    "texto": "A União compra a dívida com desconto mínimo de 90% e renegocia com quem deve. Limite: R$ 15 bilhões."
+   }
+  },
+  {
+   "fala": "Entram dívidas de até dez mil reais no valor original, que em vinte e cinco de setembro estavam atrasadas há mais de setecentos e vinte dias e menos de mil seiscentos e quarenta e cinco. A mudança principal no Congresso foi incluir os MEIs, os microempreendedores individuais, além das pessoas físicas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem pode entrar",
+    "itens": [
+     "Dívida original de até R$ 10 mil",
+     "Atraso de 720 a 1.645 dias em 25/09",
+     "Pessoas físicas e MEIs"
+    ]
+   }
+  },
+  {
+   "fala": "O que está em jogo agora é a sanção. Se o presidente sancionar, os MEIs também podem renegociar as dívidas pelo programa. Se vetar esse trecho, o programa segue como a medida provisória original, só para pessoas físicas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Desenrola: o que está em jogo",
+    "itens": [
+     "Se sancionar: MEIs também renegociam",
+     "Se vetar o trecho: só pessoas físicas"
+    ]
+   }
+  },
+  {
+   "fala": "A terceira decisão é sobre trânsito. A Câmara aprovou o PL oito mil e oitenta e cinco, de dois mil e catorze, que reforma o Código de Trânsito. O ponto que mais chamou atenção: jovens de dezesseis e dezessete anos vão poder tirar uma permissão para dirigir carro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Direção aos 16 anos",
+    "valor": "16 e 17",
+    "rotulo": "anos · permissão para dirigir carro acompanhado · PL 8.085/2014"
+   }
+  },
+  {
+   "fala": "Mas com regras. Só carro, só em vias urbanas, das cinco da manhã às onze e cinquenta e nove da noite, e sempre com um acompanhante habilitado há pelo menos dois anos. Aos dezoito, sem infração grave ou gravíssima, a carteira sai de forma automática e sem custo.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "As regras para os jovens",
+    "itens": [
+     "Só carro e só na cidade",
+     "Das 5h às 23h59",
+     "Com adulto habilitado há 2 anos",
+     "CNH automática aos 18"
+    ]
+   }
+  },
+  {
+   "fala": "Só que isso ainda não vale. O projeto começou no Senado, então volta para lá. Se o Senado aprovar e houver sanção, jovens de dezesseis e dezessete anos poderão dirigir acompanhados. Se o Senado rejeitar, a habilitação continua só a partir dos dezoito.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Trânsito: o que está em jogo",
+    "itens": [
+     "Se o Senado aprovar: 16 e 17 dirigem com adulto",
+     "Se não aprovar: CNH só aos 18 anos"
+    ]
+   }
+  },
+  {
+   "fala": "A quarta decisão envolve os bancos. Por quatrocentos e dez votos a dezenove, a Câmara aprovou o PL dois mil setecentos e vinte, de dois mil e vinte e três. Ele proíbe bancos de negar conta ou crédito a uma pessoa politicamente exposta só por causa do cargo, e isso vale também para parentes e empresas ligadas a ela.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Contas e crédito",
+    "valor": "410 a 19",
+    "rotulo": "Câmara · PL 2.720/2023 · 16/12/2026 · vai à sanção"
+   }
+  },
+  {
+   "fala": "O banco ainda pode recusar, mas com uma análise de risco individual. Nesse caso, precisa explicar por escrito em até cinco dias úteis, e o cliente tem trinta dias úteis para recorrer. Quem perder os prazos paga multa de dez mil reais por dia. A pena de prisão do texto original da Câmara caiu. O projeto vai à sanção.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "O que muda nos bancos",
+    "texto": "Recusa só com análise de risco, explicada em até 5 dias úteis. Multa de R$ 10 mil por dia de atraso."
+   }
+  },
+  {
+   "fala": "No Senado, um projeto mexe com a reforma tributária no campo. O PL trezentos e quarenta e dois, de dois mil e vinte e seis, deixa o produtor rural adiar o IBS e a CBS, os novos impostos sobre consumo, na venda de produtos in natura. Quem compra paga depois, na revenda. O valor do imposto não muda. O texto vai à Câmara.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "IBS e CBS no campo",
+    "antes": {
+     "valor": "Insumos",
+     "rotulo": "hoje, só eles podem adiar o imposto"
+    },
+    "depois": {
+     "valor": "Produtos",
+     "rotulo": "in natura também, pelo PL 342/2026"
+    }
+   }
+  },
+  {
+   "fala": "E chegamos à inteligência artificial. Na quarta, dezesseis, a Câmara aprovou a urgência do PL dois mil trezentos e trinta e oito, de dois mil e vinte e três, o marco legal da IA, por duzentos e noventa e oito votos a cento e cinquenta e quatro. A urgência precisa de duzentos e cinquenta e sete votos. Pelas contas do Legiscópio, passou com quarenta e um a mais.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Urgência do marco da IA",
+    "valor": "298 a 154",
+    "rotulo": "41 votos acima dos 257 exigidos · cálculo do Legiscópio"
+   }
+  },
+  {
+   "fala": "O relator apresentou um texto novo, que muda boa parte da versão aprovada pelo Senado em dois mil e vinte e quatro. Pelo parecer divulgado pela imprensa, os sistemas têm regras conforme o risco. Quem usa obras para treinar IA deve pagar os autores, que podem proibir o uso. E a multa pode chegar a dois por cento do faturamento global do grupo, sem o teto de cinquenta milhões que o Senado tinha previsto.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que diz o novo texto",
+    "itens": [
+     "Regras conforme o risco",
+     "Pagamento a autores pelo treino",
+     "Multa de até 2% da receita global",
+     "Conselho de IA ligado à Casa Civil"
+    ]
+   }
+  },
+  {
+   "fala": "O texto está na pauta da sessão de segunda, vinte e um. Se a Câmara aprovar, o projeto volta ao Senado, que dá a palavra final. Se não aprovar, o Brasil segue sem uma lei geral para a inteligência artificial. E como o recesso começa no dia vinte e três, a votação tende a ficar para dois mil e vinte e sete.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "IA: o que está em jogo",
+    "itens": [
+     "Se aprovar: texto volta ao Senado",
+     "Se não aprovar: Brasil segue sem lei geral de IA"
+    ]
+   }
+  },
+  {
+   "fala": "E o que dizem especialistas? O presidente da Associação Nacional de Jornais, Marcelo Rech, apoia a regra que obriga as plataformas a pagar autores e jornais. Já a advogada Andrezza Bizutti alerta que a multa sobre a receita mundial pode pesar para empresas com pouca receita no Brasil. E oitenta e quatro entidades, a maioria empresariais, pediram mais tempo para debater o texto.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Os dois lados da IA",
+    "texto": "A favor: pagamento a autores e jornais. Crítica: multa sobre a receita mundial e pouco tempo de debate."
+   }
+  },
+  {
+   "fala": "Para a próxima semana, fique de olho. Na segunda, a Câmara tem sessão marcada com o marco da IA na pauta. No dia vinte e três começa o recesso. E o Orçamento, o Desenrola e o projeto dos bancos aguardam a sanção ou o veto do presidente.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "De olho na próxima semana",
+    "itens": [
+     "21/12: marco da IA na pauta",
+     "23/12: começa o recesso",
+     "Sanções: Orçamento, Desenrola e bancos"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Recapitulando: Orçamento de dois mil e vinte e sete aprovado, Desenrola com MEIs a caminho da sanção, direção aos dezesseis aprovada na Câmara, regras para contas de pessoas politicamente expostas, imposto adiado no campo aprovado no Senado e o marco da inteligência artificial pronto para votação.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo da semana",
+    "itens": [
+     "Orçamento de 2027: aprovado",
+     "Desenrola 3.0: vai à sanção",
+     "Direção aos 16: volta ao Senado",
+     "Contas de PEPs: 410 a 19",
+     "Marco da IA: pauta de 21/12"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo são a Câmara dos Deputados, o Senado Federal, as agências oficiais e as reportagens citadas, e os links estão na descrição. Se este resumo te ajudou, se inscreva no canal e compartilhe com quem quer acompanhar o Congresso. O Legiscópio é um projeto independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Semana no Congresso: Orçamento de 2027, Desenrola 3.0 e lei da IA",
+  "descricao": "Salário mínimo de 2027, Desenrola 3.0 e lei da IA: o que o Congresso decidiu nesta semana.\nSemana no Congresso de 14 a 18/12/2026: Orçamento de 2027 (PLN 24/2026) aprovado com mínimo previsto de R$ 1.743; MP do Desenrola 3.0 com MEIs vai à sanção; direção aos 16 anos (PL 8.085/2014) aprovada na Câmara; PL 2.720/2023 sobre contas de pessoas politicamente expostas aprovado por 410 a 19; IBS e CBS adiados no campo (PL 342/2026); e o marco legal da inteligência artificial (PL 2.338/2023) na pauta de 21/12.\n\nComenta aqui embaixo: Você usa inteligência artificial no trabalho, na escola ou no dia a dia? Conta aqui o que você acha que a lei deveria garantir.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nAgência Senado — Orçamento de 2027 aprovado — https://www12.senado.leg.br/radio/1/noticia/2026/12/17/congresso-aprova-orcamento-de-7-5-trilhoes-para-2027\nAgência Brasil — Orçamento de 2027 — https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes\nAgência Câmara — Desenrola 3.0 na Câmara — https://www.camara.leg.br/noticias/1330061-camara-aprova-mp-do-desenrola-brasil-3-0-com-inclusao-de-meis-em-renegociacao-de-dividas\nCâmara (dados abertos) — emenda do Senado rejeitada — https://dadosabertos.camara.leg.br/api/v2/votacoes/2647154-70\nAgência Sebrae — Desenrola vai à sanção — https://agenciasebrae.com.br/economia-e-politica/desenrola-3-0-renegociacao-de-dividas-bancarias-do-mei-segue-para-sancao-do-presidente-da-republica/\nAgência Câmara — direção aos 16 anos — https://www.camara.leg.br/noticias/1330794-camara-aprova-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas\nA Crítica — PL 2.720/2023 (410 a 19) — https://acritica.net/nacional/camara-aprova-pl-2720-banco-conta-pessoa-politicamente-exposta-sancao/\nReforma Tributária — PL 342/2026 no Senado — https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senado-aprova-projeto-que-permite-adiar-pagamento-de-cbs-e-ibs-sobre-produtos-rurais-in-natura-texto-segue-para-camara/\nCâmara (dados abertos) — urgência do PL 2.338/2023 — https://dadosabertos.camara.leg.br/api/v2/proposicoes/2487262/votacoes\nCâmara (dados abertos) — pauta de 21/12 — https://dadosabertos.camara.leg.br/api/v2/eventos/85802/pauta\nMobile Time — especialistas sobre o marco da IA — https://www.mobiletime.com.br/noticias/19/12/2026/marco-legal-da-ia-espec-2/\nRadar Digital — multas e governança — https://www.radardigital.ai/en/articles/ai-legal-framework-vote-12-21-fine-global-revenue/\nVTV News — direitos autorais (Marcelo Rech) — https://vtvnews.com.br/noticias/politica/marco-legal-ia-pagamento-direitos-autorais-bb/\nBrasil 247 — carta de 84 entidades — https://www.brasil247.com/brasil/marco-legal-da-ia-avanca-na-camara-em-meio-a-alertas-de-84-entidades\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #InteligênciaArtificial",
+  "tags": [
+   "semana no Congresso",
+   "Orçamento 2027",
+   "salário mínimo 2027",
+   "Desenrola 3.0",
+   "CNH aos 16 anos",
+   "marco legal da IA",
+   "PL 2338/2023",
+   "Congresso Nacional",
+   "Câmara dos Deputados"
+  ]
+ },
+ "comentario": "Você usa inteligência artificial no trabalho, na escola ou no dia a dia? Conta aqui o que você acha que a lei deveria garantir."
+}
