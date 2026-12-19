@@ -1,0 +1,108 @@
+{
+ "selo": "SEMANA NO CONGRESSO",
+ "cenas": [
+  {
+   "fala": "Cinco decisões desta semana mexem com o seu salário, as suas dívidas, o trânsito e a inteligência artificial.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "5 decisões da semana",
+    "valor": "5",
+    "rotulo": "Câmara e Senado · 14 a 18/12/2026"
+   }
+  },
+  {
+   "fala": "Em primeiro, a inteligência artificial. A urgência do marco legal da IA passou na Câmara por duzentos e noventa e oito a cento e cinquenta e quatro, quarenta e um votos acima do mínimo, pelas contas do Legiscópio.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Marco da IA",
+    "valor": "298 a 154",
+    "rotulo": "41 acima dos 257 exigidos · cálculo do Legiscópio"
+   }
+  },
+  {
+   "fala": "O relator apresentou um texto novo. Pelo parecer divulgado pela imprensa, os sistemas têm regras conforme o risco, autores recebem pelo uso de obras no treino, e a multa vai até dois por cento do faturamento global.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O novo texto",
+    "itens": [
+     "Regras conforme o risco",
+     "Pagamento a autores",
+     "Multa de até 2% global"
+    ]
+   }
+  },
+  {
+   "fala": "Se a Câmara aprovar nesta segunda, o texto volta ao Senado para a palavra final. Se não aprovar, o Brasil segue sem uma lei geral de IA, e a votação tende a ficar para dois mil e vinte e sete.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se aprovar: texto volta ao Senado",
+     "Se não aprovar: sem lei geral de IA"
+    ]
+   }
+  },
+  {
+   "fala": "A Associação Nacional de Jornais apoia o pagamento a autores e jornais. Já a advogada Andrezza Bizutti critica a multa calculada sobre a receita mundial das empresas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Os dois lados",
+    "texto": "A favor: pagar autores e jornais. Crítica: multa sobre a receita mundial das empresas."
+   }
+  },
+  {
+   "fala": "Em segundo, o Orçamento de dois mil e vinte e sete foi aprovado, com salário mínimo previsto de mil setecentos e quarenta e três reais. O valor final sai por decreto.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "2º · Salário mínimo",
+    "antes": {
+     "valor": "R$ 1.621",
+     "rotulo": "em 2026"
+    },
+    "depois": {
+     "valor": "R$ 1.743",
+     "rotulo": "previsto para 2027"
+    }
+   }
+  },
+  {
+   "fala": "Em terceiro, o Desenrola três ponto zero vai à sanção. A União compra dívidas atrasadas de até dez mil reais com desconto mínimo de noventa por cento e renegocia com quem deve. Os MEIs também entram.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "3º · Desenrola 3.0",
+    "itens": [
+     "União compra a dívida",
+     "Desconto mínimo de 90%",
+     "Renegocia com quem deve"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "Em quarto, a Câmara aprovou a direção aos dezesseis anos: só de carro, na cidade e com um adulto habilitado do lado. O texto volta ao Senado.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "4º · Direção aos 16",
+    "valor": "16 anos",
+    "rotulo": "com acompanhante · PL 8.085/2014 · volta ao Senado"
+   }
+  },
+  {
+   "fala": "Em quinto, por quatrocentos e dez a dezenove, a Câmara proibiu bancos de negar conta a uma pessoa politicamente exposta só por causa do cargo. O texto vai à sanção.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "5º · Contas em banco",
+    "valor": "410 a 19",
+    "rotulo": "Câmara · PL 2.720/2023 · vai à sanção"
+   }
+  },
+  {
+   "fala": "Você usa inteligência artificial no dia a dia? Comenta SIM ou NÃO. E pra acompanhar essas propostas, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Você usa IA no dia a dia? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
