@@ -1,0 +1,33 @@
+{
+ "selo": "IDEIAS EM DEBATE · EP. 8",
+ "cenas": [
+  {
+   "fala": "Quatro em cada dez brasileiros dizem ver facção ou grupo criminoso atuando no bairro onde moram. Até onde o Estado pode ir pra enfrentar isso?",
+   "visual": {"tipo": "capa", "titulo": "Facções: até onde o Estado pode ir?", "subtitulo": "Ideias em Debate · Ep. 8"}
+  },
+  {
+   "fala": "O tamanho do problema: segundo pesquisa Datafolha para o Fórum Brasileiro de Segurança Pública, de maio de dois mil e vinte e seis, são cerca de sessenta e oito milhões de pessoas.",
+   "visual": {"tipo": "numero", "titulo": "Grupos criminosos no bairro", "valor": "41,2%", "rotulo": "dos brasileiros percebem (FBSP/Datafolha, 2026)"}
+  },
+  {
+   "fala": "O Livro Amarelo, plano de governo do partido Missão, propõe o chamado direito penal do inimigo contra facções, estado de defesa e Forças Armadas em áreas dominadas, confisco de bens com ônus da prova invertido e superpresídios.",
+   "visual": {"tipo": "lista", "titulo": "O que o livro propõe", "itens": ["Direito penal do inimigo", "Estado de defesa e Forças Armadas", "Confisco e superpresídios"]}
+  },
+  {
+   "fala": "Como é hoje: em março entrou em vigor a Lei Antifacção, com vinte a quarenta anos de prisão para líderes. E em dezembro, uma emenda à Constituição mandou líderes para presídios de segurança máxima.",
+   "visual": {"tipo": "texto", "titulo": "Como é hoje", "texto": "Lei Antifacção (2026): 20 a 40 anos para líderes. Emenda 142: líderes em segurança máxima."}
+  },
+  {
+   "fala": "O que está em jogo: com as propostas do livro, o Estado teria mais poder contra facções, mas juristas veem choque com direitos garantidos na Constituição. Se nada mudar, valem as leis aprovadas este ano.",
+   "visual": {"tipo": "lista", "titulo": "O que está em jogo", "itens": ["Se mudar: mais poder, menos garantias", "Se não mudar: valem as leis de 2026"]}
+  },
+  {
+   "fala": "No debate, há promotor que defende penas maiores e confisco de bens de facções. E há professora de direito penal que vê o direito penal do inimigo como preocupante.",
+   "visual": {"tipo": "lista", "titulo": "O debate", "itens": ["A favor: penas maiores e confisco", "Contra: risco a direitos da Constituição"]}
+  },
+  {
+   "fala": "E você? Vale endurecer contra as facções mesmo que isso limite direitos? Comenta SIM ou NÃO. E pra acompanhar os projetos sobre facções, baixe o Legiscópio. O link está na legenda.",
+   "visual": {"tipo": "texto", "titulo": "Comenta aí", "texto": "Sim ou não? Acompanhe no app: www.legiscopio.com.br/baixar"}
+  }
+ ]
+}
