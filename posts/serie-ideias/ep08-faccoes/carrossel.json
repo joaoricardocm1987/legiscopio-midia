@@ -1,0 +1,89 @@
+{
+ "serie": "IDEIAS EM DEBATE · EP. 8",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Proposta em debate",
+   "titulo": "Facções: até onde o Estado pode ir?",
+   "subtitulo": "A ideia está no Livro Amarelo, plano de governo do partido Missão. Veja o que muda e como é hoje.",
+   "imagem": {"busca": "viatura polícia militar Brasil rua"}
+  },
+  {
+   "tipo": "numero",
+   "valor": "41,2%",
+   "rotulo": "dos brasileiros de 16 anos ou mais percebem a atuação de grupos criminosos no bairro onde moram: cerca de 68,7 milhões de pessoas.",
+   "fonte": "Fonte: Datafolha para o Fórum Brasileiro de Segurança Pública (maio/2026), via O Povo",
+   "imagem": {"busca": "bairro periferia cidade brasileira vista aérea"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o livro propõe",
+   "itens": [
+    "Adotar o “direito penal do inimigo”, com regras mais duras e menos garantias para membros de facções.",
+    "Estado de defesa e Forças Armadas em áreas dominadas, e líderes presos em superpresídios como o CECOT.",
+    "Banir facções na Justiça, tirar direitos políticos de membros e inverter o ônus da prova no confisco."
+   ],
+   "nota": "Fonte: Livro Amarelo (resumo), partido Missão, 2026 · O Legiscópio não apoia partidos.",
+   "imagem": {"busca": "presídio segurança máxima Brasil muralha"}
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como é hoje",
+   "itens": [
+    "A Lei Antifacção (Lei 15.358/2026) prevê 20 a 40 anos de prisão para líderes e amplia o confisco de bens.",
+    "A Emenda Constitucional 142, de dezembro, manda líderes para presídios de segurança máxima.",
+    "Na Câmara, o PL 1283/2025 quer enquadrar ações de facções na Lei Antiterrorismo e segue em análise."
+   ],
+   "nota": "Fontes: Agência Senado, Agência Gov, Diario de Pernambuco e Câmara dos Deputados",
+   "imagem": {"commons": "File:Imagens de Brasília - Fachada do Palácio do Congresso Nacional (53457492293).jpg"}
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se as propostas do livro forem adotadas",
+   "sim": [
+    "Mais poder ao Estado e menos garantias para quem for apontado como membro de facção",
+    "Estado de defesa e Forças Armadas em áreas dominadas",
+    "Juristas apontam choque com direitos que são cláusula pétrea na Constituição"
+   ],
+   "nao_rotulo": "Se nada mudar",
+   "nao": [
+    "Valem a Lei Antifacção e a Emenda 142, aprovadas em 2026",
+    "O projeto que trata facções como terrorismo segue em debate na Câmara"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O debate",
+   "itens": [
+    {
+     "lado": "Quem defende mais rigor",
+     "quem": "Lincoln Gakiya",
+     "cargo": "Promotor do MP-SP, há mais de 20 anos contra o crime organizado",
+     "texto": "Apoia penas maiores e o confisco de bens de facções, com o investigado provando a origem do dinheiro.",
+     "onde": "DW, via IstoÉ, 18/11/2025"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Roberta Duboc Pedrinha",
+     "cargo": "Professora de Direito Penal da UFF e do Instituto dos Advogados Brasileiros",
+     "texto": "Vê o “direito penal do inimigo” num plano de segurança como “absolutamente preocupante”.",
+     "onde": "Agência Pública, 17/08/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Bruno Paes Manso",
+     "cargo": "Pesquisador do Núcleo de Estudos da Violência da USP",
+     "texto": "Diz que a prisão em massa fortaleceu as facções e defende inteligência e rastrear o dinheiro do crime.",
+     "onde": "Diário do Nordeste, 07/06/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Endurecer contra as facções, mesmo que isso limite direitos? Comenta SIM ou NÃO.",
+   "app_titulo": "Acompanhe os projetos sobre facções no app",
+   "fonte": "Fontes: Livro Amarelo (partido Missão); SBT News; FBSP/Datafolha; Agência Senado; Agência Gov; Câmara dos Deputados; DW; Agência Pública; Diário do Nordeste."
+  }
+ ]
+}
