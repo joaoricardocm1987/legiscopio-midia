@@ -1,0 +1,85 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "smartphone repair technician"
+   },
+   "rotulo": "Pauta da Câmara",
+   "titulo": "Celular quebrou e não tem peça? Isso pode mudar",
+   "destaque": "PL 805/2024",
+   "subtitulo": "Aprovado no Senado, está na pauta da Câmara de segunda (21). Se passar sem mudanças, vai à sanção."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "electronic spare parts circuit board"
+   },
+   "valor": "5 anos",
+   "rotulo": "é o prazo mínimo para garantir peças e ferramentas, contado da chegada do produto ao mercado. Pode chegar a 20 anos por regulamento.",
+   "fonte": "Fonte: PL 805/2024, texto aprovado no Senado"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "electronics repair workshop tools"
+   },
+   "titulo": "Como é hoje e o que muda",
+   "itens": [
+    "Hoje, o CDC exige peças enquanto o produto é fabricado e, depois, por “período razoável”.",
+    "O projeto deixa você consertar em qualquer oficina, não só na autorizada.",
+    "A marca não pode recusar reparo por conserto anterior fora da rede, salvo dano irreversível comprovado.",
+    "Fica proibido travar o aparelho ou dar alerta só por usar peça que não é da marca."
+   ],
+   "nota": "Fontes: Código de Defesa do Consumidor (art. 32) e PL 805/2024 (Senado Federal)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se a Câmara aprovar",
+   "sim": [
+    "Peças e ferramentas por pelo menos 5 anos",
+    "Conserto em qualquer oficina, com acesso a manuais",
+    "Multa de R$ 10 mil a R$ 50 milhões; regras em 180 dias"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "Peças só enquanto fabricar e por “tempo razoável”",
+    "Sem prazo mínimo em anos na lei",
+    "Sem regra na lei contra o pareamento de peças"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Karina Nunes Fritz",
+     "cargo": "Advogada, doutora em Direito pela Univ. Humboldt de Berlim",
+     "texto": "Vê o direito ao reparo como avanço: sem ele, o dono perde poder sobre o próprio bem e o fabricante cria um “feudalismo digital”.",
+     "onde": "Migalhas, 04/06/2024"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Jonas Sales Fernandes da Silva",
+     "cargo": "Articulista da coluna Migalhas Consumeristas",
+     "texto": "Vê avanço, mas diz que 5 anos desde o lançamento protegem pouco quem compra o modelo depois, e que falta garantir atualização de software.",
+     "onde": "Migalhas, 27/11/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Israel Guratti",
+     "cargo": "Gerente de Tecnologia da Abinee (indústria eletroeletrônica)",
+     "texto": "Ao debater outro projeto sobre peças, disse que a lei atual já segue práticas internacionais e que o prazo deve variar conforme o tipo de produto.",
+     "onde": "Abinee, 15/08/2019"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Já te disseram que não tinha peça pro seu aparelho? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Câmara dos Deputados, Senado Federal, Código de Defesa do Consumidor, Migalhas, Abinee e Atlas Público"
+  }
+ ]
+}
