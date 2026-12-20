@@ -1,0 +1,109 @@
+{
+ "selo": "DIREITO AO REPARO",
+ "cenas": [
+  {
+   "fala": "Sabe quando o celular quebra e a loja diz que não tem mais peça? Um projeto que a Câmara pode votar nesta segunda quer mudar isso.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Acabou o “não tem peça”?",
+    "subtitulo": "PL 805/2024, na Câmara"
+   }
+  },
+  {
+   "fala": "Hoje, a lei manda ter peças enquanto o produto é fabricado e, depois, por um tempo razoável, sem prazo em anos. O projeto fixa no mínimo cinco anos.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Peças de reposição",
+    "antes": {
+     "valor": "Tempo razoável",
+     "rotulo": "Regra de hoje (CDC)"
+    },
+    "depois": {
+     "valor": "5 anos",
+     "rotulo": "Mínimo, se o projeto passar"
+    }
+   }
+  },
+  {
+   "fala": "O que está em jogo: se a Câmara aprovar sem mudanças, vai à sanção, e as peças ficam garantidas por pelo menos cinco anos. Se não aprovar, segue a regra atual, sem prazo em anos.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se aprovar: peças por 5 anos ou mais",
+     "Se não aprovar: só por “tempo razoável”"
+    ]
+   }
+  },
+  {
+   "fala": "E não é só peça. O consumidor pode consertar em qualquer oficina. A fabricante não pode recusar o reparo só porque o aparelho passou por uma oficina independente.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Como funciona",
+    "itens": [
+     "Quebrou",
+     "Qualquer oficina",
+     "Marca não recusa"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Também fica proibido o aparelho travar ou dar alerta de erro só por usar peça que não é da marca. A multa vai de dez mil a cinquenta milhões de reais.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Peça pareada e multa",
+    "valor": "R$ 50 mi",
+    "rotulo": "multa máxima. A mínima é de R$ 10 mil."
+   }
+  },
+  {
+   "fala": "Quem defende diz que haverá mais conserto e menos lixo eletrônico. Críticos, como senadores que pediram votação no Plenário, dizem que o texto é amplo e não teve audiência pública.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Os dois lados",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "Mais conserto, menos lixo"
+    },
+    "depois": {
+     "valor": "Contra",
+     "rotulo": "Texto amplo, sem audiência"
+    }
+   }
+  },
+  {
+   "fala": "Se a Câmara mudar o texto, ele volta ao Senado. Virando lei, as regras valem cento e oitenta dias depois.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximo passo",
+    "itens": [
+     "Senado: aprovado",
+     "Câmara: segunda (21)",
+     "Sanção ou volta"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Você já ouviu que não tinha peça pro seu aparelho? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Já ouviu “não tem peça”? SIM ou NÃO? Acompanhe: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Direito ao reparo: peças por 5 anos para celular e TV? #Shorts",
+  "descricao": "Já ouviu “não tem mais peça” na assistência técnica?\nO PL 805/2024, aprovado no Senado e na pauta da Câmara desta segunda (21), obriga fabricantes a garantir peças e ferramentas por pelo menos 5 anos e libera o conserto em qualquer oficina.\nComenta aqui embaixo: já te disseram que não tinha peça pro seu aparelho? SIM ou NÃO\nO que está em jogo: se a Câmara aprovar sem mudanças, o texto vai à sanção e as peças ficam garantidas por no mínimo 5 anos; se não, segue a regra atual, de peças por “período razoável”, sem prazo em anos.\nMais explicações no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655687\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #DireitoDoConsumidor",
+  "tags": [
+   "shorts",
+   "direito ao reparo",
+   "obsolescência programada",
+   "PL 805/2024",
+   "peças de reposição",
+   "Código de Defesa do Consumidor"
+  ]
+ }
+}
