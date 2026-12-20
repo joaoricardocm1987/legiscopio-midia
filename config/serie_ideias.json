@@ -9,6 +9,6 @@
     {"ep": 5, "pasta": "ep05-salario-minimo", "data": "2026-12-12", "status": "pronto"},
     {"ep": 6, "pasta": "ep06-bolsa-familia", "data": "2026-12-14", "status": "pronto"},
     {"ep": 7, "pasta": "ep07-cotas", "data": "2026-12-16", "status": "pronto"},
-    {"ep": 8, "pasta": "ep08-faccoes", "data": "2026-12-18", "status": "pendente"}
+    {"ep": 8, "pasta": "ep08-faccoes", "data": "2026-12-18", "status": "pronto"}
   ]
 }
