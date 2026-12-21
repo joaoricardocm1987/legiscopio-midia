@@ -6,11 +6,7 @@
    "rotulo": "Novidade no app",
    "titulo": "Quer opinar sobre projetos do Senado?",
    "destaque": "e-Cidadania",
-   "subtitulo": "A nova aba do Legiscópio mostra as consultas públicas e leva você ao site oficial para votar.",
-   "imagem": {
-    "local": "ecidadania.png",
-    "credito": "Captura do app Legiscópio"
-   }
+   "subtitulo": "A nova aba do Legiscópio mostra as consultas públicas e leva você ao site oficial para votar."
   },
   {
    "tipo": "texto",
@@ -33,8 +29,8 @@
    ],
    "nota": "Disponível no Android e no iPhone",
    "imagem": {
-    "local": "ecidadania.png",
-    "credito": "Captura do app Legiscópio"
+    "local": "ecidadania_topo.png",
+    "credito": "Tela do app Legiscópio"
    }
   },
   {
@@ -57,14 +53,15 @@
    ],
    "nota": "O app não compara bancadas nem comissões",
    "imagem": {
-    "local": "emendas_bancadas.png",
-    "credito": "Captura do app Legiscópio"
+    "local": "emendas_topo.png",
+    "credito": "Tela do app Legiscópio"
    }
   },
   {
    "tipo": "final",
    "pergunta": "Você já votou numa consulta pública do Senado? Comenta SIM ou NÃO 👇",
-   "fonte": "Fontes: Senado Federal (e-Cidadania) e Portal da Transparência do Governo Federal"
+   "fonte": "Fontes: Senado Federal (e-Cidadania) e Portal da Transparência do Governo Federal",
+   "app_titulo": "Baixe e teste a aba e-Cidadania"
   }
  ]
 }
