@@ -1,0 +1,193 @@
+{
+ "data": "2026-12-21",
+ "camara_plen": [
+  {
+   "id_evento": 85802,
+   "hora": "10:00",
+   "tipo": "Sessão Deliberativa",
+   "itens": [
+    {
+     "id": "OBJ 2/2026",
+     "ementa": "Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para o período de 23 de dezembro de 2026 a 31 de janeiro de 2027 (Art. 58, § 4º, da Constituição Federal)."
+    },
+    {
+     "id": "PEP 1/0",
+     "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas."
+    },
+    {
+     "id": "PL 8132/2014",
+     "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento."
+    },
+    {
+     "id": "PL 2338/2023",
+     "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana."
+    },
+    {
+     "id": "PLP 226/2025",
+     "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências."
+    },
+    {
+     "id": "PL 3229/2026",
+     "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, para dispor sobre critérios técnicos que envolvam a modificação de serviços e a competência territorial das serventias de notas e de registros públicos."
+    },
+    {
+     "id": "PLP 131/2026",
+     "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
+    },
+    {
+     "id": "PL 4281/2023",
+     "ementa": "Institui o Dia Nacional do Nascituro, a ser comemorado, anualmente, em 8 de outubro, e a Semana de Defesa e Promoção da Vida, a ser comemorada na semana que o antecede."
+    },
+    {
+     "id": "PL 6059/2026",
+     "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares."
+    },
+    {
+     "id": "PL 5086/2026",
+     "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social."
+    },
+    {
+     "id": "PL 805/2024",
+     "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo"
+    },
+    {
+     "id": "PRC 63/2026",
+     "ementa": "Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições."
+    }
+   ]
+  }
+ ],
+ "camara_com": [
+  {
+   "hora": "09:00",
+   "sigla": "CEXTUBER",
+   "nome": "Tuberculose",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CIDOSO",
+   "nome": "Defesa dos Direitos da Pessoa Idosa",
+   "tipo": "Votações"
+  },
+  {
+   "hora": "15:00",
+   "sigla": "CPD",
+   "nome": "Defesa dos Direitos das Pessoas com Deficiência",
+   "tipo": "Seminário: Políticas públicas para as pessoas com deficiência no período de 2023 a 2026 e planejamento governamental de 2027 a 2030 Convidados: . FRANCISCO ALEXANDRE DOURADO MAPURUNGA, Diretor de Políticas de Educação Especial na Perspectiva Inclusiva do Ministério da Educação - MEC; (CONFIRMADO) . CLEUNICE BOHN DE LIMA, Presidente da Federação Brasileira das Associações de Síndrome de Down; (CONFIRMADA) . ROBERTO TINÉ, Presidente do Conselho Nacional dos Direitos da Pessoa com Deficiência - CONADE; (CONFIRMADO) . DEILA DO NASCIMENTO MARTINS CAVALCANTE, Presidente do Conselho Nacional dos Direitos da Criança e do Adolescente - Conanda; . ALEXANDRE DA SILVA, Presidente do Conselho Nacional dos Direitos da Pessoa Idosa; . IVANA CLÁUDIA LEAL DE SOUZA, Presidente do Conselho Nacional dos Direitos Humanos - CNDH; . LUCIANA VIEGAS, representante do Vidas negras importam - VNDI; (CONFIRMADA) . CARLOS DE SOUZA MACIEL, Diretor do Sindicato dos Professores do Distrito Federal - SINPRO-DF - e da Central Única dos Trabalhadores do Distrito Federal - CUT-DF. (CONFIRMADO) Em atendimento ao Requerimento nº 46/2026-CPD, de autoria da deputada Erika Kokay."
+  }
+ ],
+ "senado_plen": [],
+ "senado_com": [],
+ "semana": [
+  {
+   "data": "2026-12-21",
+   "camara_plen": [
+    {
+     "id_evento": 85802,
+     "hora": "10:00",
+     "tipo": "Sessão Deliberativa",
+     "itens": [
+      {
+       "id": "OBJ 2/2026",
+       "ementa": "Eleição dos Membros da Câmara dos Deputados que comporão a Comissão Representativa do Congresso Nacional para o período de 23 de dezembro de 2026 a 31 de janeiro de 2027 (Art. 58, § 4º, da Constituição Federal)."
+      },
+      {
+       "id": "PEP 1/0",
+       "ementa": "Parecer às Emendas de Plenário proferido pelo Relator Dep. Rodrigo de Castro (UNIÃO/MG) pela: • Comissão de Finanças e Tributação, que conclui pela compatibilidade e adequação financeira e orçamentária de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas. • Comissão de Constituição e Justiça e de Cidadania, que conclui pela constitucionalidade, juridicidade e boa técnica legislativa de todas as Emendas de Plenário apresentadas; e, no mérito, pela rejeição de todas as Emendas de Plenário apresentadas."
+      },
+      {
+       "id": "PL 8132/2014",
+       "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento."
+      },
+      {
+       "id": "PL 2338/2023",
+       "ementa": "Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na centralidade da pessoa humana."
+      },
+      {
+       "id": "PLP 226/2025",
+       "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências."
+      },
+      {
+       "id": "PL 3229/2026",
+       "ementa": "Altera a Lei nº 8.935, de 18 de novembro de 1994, para dispor sobre critérios técnicos que envolvam a modificação de serviços e a competência territorial das serventias de notas e de registros públicos."
+      },
+      {
+       "id": "PLP 131/2026",
+       "ementa": "Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável à alienação de imóvel decorrente de parcelamento do solo aos parcelamentos em relação aos quais haja contrato de parceria averbado na matrícula do imóvel."
+      },
+      {
+       "id": "PL 4281/2023",
+       "ementa": "Institui o Dia Nacional do Nascituro, a ser comemorado, anualmente, em 8 de outubro, e a Semana de Defesa e Promoção da Vida, a ser comemorada na semana que o antecede."
+      },
+      {
+       "id": "PL 6059/2026",
+       "ementa": "Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica, centros de treinamento físico e estabelecimentos similares."
+      },
+      {
+       "id": "PL 5086/2026",
+       "ementa": "Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que instituam sistemas de beneficência e assistência mútua de interesse social."
+      },
+      {
+       "id": "PL 805/2024",
+       "ementa": "Altera a Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), para coibir a obsolescência programada e regular o direito ao reparo"
+      },
+      {
+       "id": "PRC 63/2026",
+       "ementa": "Altera o Regimento Interno da Câmara dos Deputados para dispor sobre o procedimento de elaboração e apreciação da redação final e da redação do vencido das proposições."
+      }
+     ]
+    }
+   ],
+   "n_camara_com": 3,
+   "senado_plen": [],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2026-12-22",
+   "camara_plen": [],
+   "n_camara_com": 1,
+   "senado_plen": [
+    {
+     "hora": "14:00",
+     "tipo": "Sessão deliberativa ordinária",
+     "casa": "SF",
+     "itens": []
+    }
+   ],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2026-12-23",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2026-12-24",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2026-12-25",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  }
+ ],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png",
+  "agenda_3.png"
+ ],
+ "semana_arquivos": [
+  "semana_1.png",
+  "semana_2.png",
+  "semana_3.png",
+  "semana_4.png"
+ ]
+}
