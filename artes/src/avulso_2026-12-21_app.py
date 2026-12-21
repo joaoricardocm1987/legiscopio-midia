@@ -51,3 +51,4 @@ if (VID / "short.mp4").exists():
         "tags": ["shorts", "e-Cidadania", "consulta pública Senado", "Legiscópio", "app Legiscópio"]}
     (DIA_V / "short.json").write_text(json.dumps(sh, ensure_ascii=False, indent=1), encoding="utf-8")
 subprocess.run(["git", "add", str(CAR.parent), str(VID), str(DIA_P), str(DIA_V)], check=False, cwd=ROOT)
+# rodada 2 (reenvio)
