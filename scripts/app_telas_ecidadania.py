@@ -69,6 +69,12 @@ def gerar(pasta):
             pg.set_content(f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body>{corpo}</body></html>")
             pg.wait_for_timeout(300)
             pg.screenshot(path=str(pasta / nome))
+        # recortes do topo das telas para os painéis do carrossel (formato largo)
+        pg.set_viewport_size({"width": 380, "height": 608})
+        for nome, corpo, altura in (("ecidadania_topo.png", ECID, 250), ("emendas_topo.png", BANC, 230)):
+            pg.set_content(f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body>{corpo}</body></html>")
+            pg.wait_for_timeout(300)
+            pg.screenshot(path=str(pasta / nome), clip={"x": 0, "y": 0, "width": 380, "height": altura})
         b.close()
 
 
