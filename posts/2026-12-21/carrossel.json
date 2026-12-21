@@ -1,0 +1,67 @@
+{
+ "serie": "NOVIDADE NO APP",
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Novidade no app",
+   "titulo": "Quer opinar sobre projetos do Senado?",
+   "destaque": "e-Cidadania",
+   "subtitulo": "A nova aba do Legiscópio mostra as consultas públicas e leva você ao site oficial para votar."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que é o e-Cidadania",
+   "itens": [
+    "É o portal do Senado em que qualquer pessoa pode votar SIM ou NÃO em projetos que estão tramitando.",
+    "O resultado não decide a votação no Plenário: é uma consulta que os senadores podem acompanhar.",
+    "Para votar, você faz login no site do Senado."
+   ],
+   "nota": "Fonte: Senado Federal (e-Cidadania)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como usar no app",
+   "itens": [
+    "Abra Proposições e toque na aba e-Cidadania.",
+    "Busque pelo número (ex.: PL 1234/2025) ou filtre por tema e tipo.",
+    "Veja os votos registrados no arquivo diário do Senado.",
+    "Toque em “Abrir no e-Cidadania” e vote no site oficial."
+   ],
+   "nota": "Disponível no Android e no iPhone",
+   "imagem": {
+    "local": "ecidadania_topo.png",
+    "credito": "Tela do app Legiscópio"
+   }
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Fique de olho",
+   "itens": [
+    "Quem vota é você, no site do Senado: o app não registra votos.",
+    "Os números do app vêm do arquivo que o Senado atualiza uma vez por dia; no site, a contagem é em tempo real.",
+    "Consulta pública não é pesquisa de opinião."
+   ],
+   "nota": "Fonte: Senado Federal (e-Cidadania)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "E mais: emendas coletivas",
+   "itens": [
+    "Emendas de bancada (uma por estado) e de comissão, separadas das individuais.",
+    "Quanto foi empenhado, liquidado e pago, de 2023 em diante.",
+    "Dados do Portal da Transparência do Governo Federal."
+   ],
+   "nota": "O app não compara bancadas nem comissões",
+   "imagem": {
+    "local": "emendas_topo.png",
+    "credito": "Tela do app Legiscópio"
+   }
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você já votou numa consulta pública do Senado? Comenta SIM ou NÃO 👇",
+   "fonte": "Fontes: Senado Federal (e-Cidadania) e Portal da Transparência do Governo Federal",
+   "app_titulo": "Baixe e teste a aba e-Cidadania"
+  }
+ ]
+}
