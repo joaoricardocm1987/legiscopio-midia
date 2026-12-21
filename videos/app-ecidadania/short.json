@@ -1,0 +1,121 @@
+{
+ "cenas": [
+  {
+   "tela": "ecidadania.png",
+   "tipo": "capa",
+   "secao": "NOVIDADE",
+   "titulo": "e-Cidadania no app",
+   "fala": "Sabia que você pode dizer sim ou não a projetos que estão no Senado? Agora o app do Legiscópio tem a aba e-Cidadania.",
+   "destaques": [
+    {
+     "caixa": [
+      256,
+      56,
+      372,
+      86
+     ],
+     "em": "e-Cidadania",
+     "rotulo": "Aba nova",
+     "toque": true
+    }
+   ]
+  },
+  {
+   "tela": "ecidadania.png",
+   "transicao": "lado",
+   "secao": "E-CIDADANIA",
+   "titulo": "Projetos em consulta",
+   "fala": "Ela mostra as matérias que ainda tramitam no Senado. Dá pra buscar pelo número ou filtrar por tema.",
+   "destaques": [
+    {
+     "caixa": [
+      8,
+      253,
+      372,
+      397
+     ],
+     "em": "matérias",
+     "rotulo": "Projeto em tramitação"
+    },
+    {
+     "caixa": [
+      8,
+      96,
+      372,
+      168
+     ],
+     "em": "buscar",
+     "rotulo": "Busca e filtros"
+    }
+   ]
+  },
+  {
+   "tela": "ecidadania.png",
+   "transicao": "lado",
+   "secao": "E-CIDADANIA",
+   "titulo": "Vote no site do Senado",
+   "fala": "Achou um projeto? Toque em abrir no e-Cidadania e vote direto no site oficial do Senado. O app não registra votos e não é pesquisa de opinião.",
+   "destaques": [
+    {
+     "caixa": [
+      250,
+      368,
+      364,
+      392
+     ],
+     "em": "Toque",
+     "rotulo": "Abrir no e-Cidadania",
+     "toque": true
+    },
+    {
+     "caixa": [
+      8,
+      180,
+      372,
+      238
+     ],
+     "em": "registra",
+     "rotulo": "Como funciona"
+    }
+   ]
+  },
+  {
+   "tela": "emendas_bancadas.png",
+   "transicao": "lado",
+   "secao": "EMENDAS",
+   "titulo": "Emendas coletivas",
+   "fala": "E tem mais: as emendas de bancada e de comissão, com quanto foi empenhado e pago, direto do Portal da Transparência.",
+   "destaques": [
+    {
+     "caixa": [
+      12,
+      56,
+      176,
+      82
+     ],
+     "em": "bancada",
+     "rotulo": "Bancadas e comissões"
+    },
+    {
+     "caixa": [
+      10,
+      122,
+      330,
+      215
+     ],
+     "em": "empenhado",
+     "rotulo": "Empenhado e pago"
+    }
+   ]
+  },
+  {
+   "tela": "feed.png",
+   "tipo": "fim",
+   "transicao": "lado",
+   "secao": "BAIXE",
+   "titulo": "Android e iPhone",
+   "fala": "É de graça, para Android e iPhone: legiscopio ponto com ponto br barra baixar.",
+   "destaques": []
+  }
+ ]
+}
