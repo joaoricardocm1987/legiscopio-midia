@@ -291,111 +291,14 @@
    "tipo": "Visita Técnica"
   }
  ],
- "senado_plen": [
-  {
-   "hora": "14:00",
-   "tipo": "Sessão deliberativa ordinária",
-   "casa": "SF",
-   "itens": [
-    {
-     "id": "PL 351/2019",
-     "ementa": "Institui a Força Nacional do Sistema Único de Saúde (FN-SUS)."
-    },
-    {
-     "id": "PL 5807/2025",
-     "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de posse de artefatos e embalagens para falsificação de produtos alimentícios, bebidas ou suplementos alimentares, incluir bebidas e suplementos alimentares no tipo penal previsto no art. 272 e estabelecer qualificadora para o resultado morte ou lesão corporal grave ou gravíssima nesse crime; altera a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para incluir entre os crimes hediondos o crime de falsificação, corrupção, adulteração ou alteração de substâncias, produtos alimentícios, bebidas ou suplementos alimentares na sua forma qualificada; e altera as Leis nºs 8.176, de 8 de fevereiro de 1991, 12.305, de 2 de agosto de 2010, e 9.478, de 6 de agosto de 1997."
-    },
-    {
-     "id": "PL 1257/2021",
-     "ementa": "Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), para assegurar o acesso a tecnologias direcionadas à preservação da saúde mental e cognitiva da pessoa idosa."
-    }
-   ]
-  }
- ],
- "senado_com": [
-  {
-   "hora": "09:00",
-   "sigla": "CCJ",
-   "nome": "Constituição, Justiça e Cidadania",
-   "tipo": "Votações (20 itens)"
-  },
-  {
-   "hora": "09:00",
-   "sigla": "CAS",
-   "nome": "Assuntos Sociais",
-   "tipo": "Votações (10 itens)"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CRE",
-   "nome": "Relações Exteriores e Defesa Nacional",
-   "tipo": "Votações (9 itens)"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CCT",
-   "nome": "Ciência, Tecnologia, Inovação e Informática",
-   "tipo": "Votações (53 itens)"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CE",
-   "nome": "Educação e Cultura",
-   "tipo": "Extraordinária"
-  },
-  {
-   "hora": "10:30",
-   "sigla": "CCTVACIN",
-   "nome": "Subcomissão Permanente do Acompanhamento do Desenvolvimento Científico e Tecnológico de Vacinas de Interesse Nacional",
-   "tipo": "Votações (1 itens)"
-  },
-  {
-   "hora": "11:00",
-   "sigla": "CDHYANOM",
-   "nome": "Subcomissão Permanente dos povos  indígenas Yanomami",
-   "tipo": "Votações (1 itens)"
-  },
-  {
-   "hora": "11:00",
-   "sigla": "CI",
-   "nome": "Serviços de Infraestrutura",
-   "tipo": "Votações (5 itens)"
-  },
-  {
-   "hora": "11:30",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Votações (18 itens)"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CRA",
-   "nome": "Agricultura e Reforma Agrária",
-   "tipo": "Extraordinária"
-  },
-  {
-   "hora": "14:00",
-   "sigla": "CE",
-   "nome": "Educação e Cultura",
-   "tipo": "Audiência pública"
-  },
-  {
-   "hora": "14:10",
-   "sigla": "CRA",
-   "nome": "Agricultura e Reforma Agrária",
-   "tipo": "Votações (11 itens)"
-  }
- ],
+ "senado_plen": [],
+ "senado_com": [],
  "arquivos": [
   "agenda_1.png",
   "agenda_2.png",
   "agenda_3.png",
   "agenda_4.png",
-  "agenda_5.png",
-  "agenda_6.png",
-  "agenda_7.png",
-  "agenda_8.png",
-  "agenda_9.png"
+  "agenda_5.png"
  ],
  "semana_arquivos": []
 }

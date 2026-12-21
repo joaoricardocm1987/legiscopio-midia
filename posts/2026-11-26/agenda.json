@@ -84,45 +84,12 @@
   }
  ],
  "senado_plen": [],
- "senado_com": [
-  {
-   "hora": "09:00",
-   "sigla": "CTFC",
-   "nome": "Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor",
-   "tipo": "Audiência pública"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Outros eventos"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Audiência pública"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CRE",
-   "nome": "Relações Exteriores e Defesa Nacional",
-   "tipo": "Votações (9 itens)"
-  },
-  {
-   "hora": "15:00",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Outros eventos"
-  }
- ],
+ "senado_com": [],
  "arquivos": [
   "agenda_1.png",
   "agenda_2.png",
   "agenda_3.png",
-  "agenda_4.png",
-  "agenda_5.png",
-  "agenda_6.png"
+  "agenda_4.png"
  ],
  "semana_arquivos": []
 }

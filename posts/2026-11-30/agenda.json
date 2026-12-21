@@ -3,28 +3,21 @@
  "camara_plen": [],
  "camara_com": [],
  "senado_plen": [],
- "senado_com": [
-  {
-   "hora": "10:00",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Audiência pública"
-  }
- ],
+ "senado_com": [],
  "semana": [
   {
    "data": "2026-11-30",
    "camara_plen": [],
    "n_camara_com": 0,
    "senado_plen": [],
-   "n_senado_com": 1
+   "n_senado_com": 0
   },
   {
    "data": "2026-12-01",
    "camara_plen": [],
    "n_camara_com": 2,
    "senado_plen": [],
-   "n_senado_com": 5
+   "n_senado_com": 0
   },
   {
    "data": "2026-12-02",
@@ -98,52 +91,8 @@
     }
    ],
    "n_camara_com": 35,
-   "senado_plen": [
-    {
-     "hora": "14:00",
-     "tipo": "Sessão deliberativa ordinária",
-     "casa": "SF",
-     "itens": [
-      {
-       "id": "PL 4606/2019",
-       "ementa": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de seus capítulos e versículos, e garante a pregação do seu conteúdo em todo o território nacional."
-      },
-      {
-       "id": "PEC 1/2025",
-       "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União."
-      },
-      {
-       "id": "MPV 1383/2026",
-       "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica."
-      },
-      {
-       "id": "PL 6461/2019",
-       "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023."
-      },
-      {
-       "id": "MPV 1384/2026",
-       "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de novecentos e vinte e quatro milhões, novecentos e oitenta e cinco mil e novecentos e sessenta reais, para os fins que especifica."
-      },
-      {
-       "id": "PL 2896/2022",
-       "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
-      },
-      {
-       "id": "MPV 1397/2026",
-       "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de seis bilhões, quatrocentos e noventa e quatro milhões, duzentos e noventa e seis mil e quatrocentos e quarenta e seis reais, para o fim que especifica."
-      },
-      {
-       "id": "PL 3446/2019",
-       "ementa": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre as práticas previstas na Política Nacional de Práticas Integrativas e Complementares (PNPIC), no âmbito do Sistema Único de Saúde (SUS)."
-      },
-      {
-       "id": "PRS 61/2026",
-       "ementa": "Denomina \"Senado Cultural - Senador Eunício Oliveira\" o espaço do Senado Federal atualmente denominado Senado Cultural, situado no Setor de Clubes Esportivos Norte, em Brasília, Distrito Federal."
-      }
-     ]
-    }
-   ],
-   "n_senado_com": 11
+   "senado_plen": [],
+   "n_senado_com": 0
   },
   {
    "data": "2026-12-03",
@@ -198,7 +147,7 @@
    ],
    "n_camara_com": 5,
    "senado_plen": [],
-   "n_senado_com": 5
+   "n_senado_com": 0
   },
   {
    "data": "2026-12-04",
@@ -248,17 +197,13 @@
    "n_senado_com": 0
   }
  ],
- "arquivos": [
-  "agenda_1.png",
-  "agenda_2.png"
- ],
+ "arquivos": [],
  "semana_arquivos": [
   "semana_1.png",
   "semana_2.png",
   "semana_3.png",
   "semana_4.png",
   "semana_5.png",
-  "semana_6.png",
-  "semana_7.png"
+  "semana_6.png"
  ]
 }

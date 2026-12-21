@@ -59,7 +59,7 @@
  ],
  "camara_com": [
   {
-   "hora": "09:00",
+   "hora": "09:41",
    "sigla": "CEXTUBER",
    "nome": "Tuberculose",
    "tipo": "Votações"
@@ -74,7 +74,7 @@
    "hora": "15:00",
    "sigla": "CPD",
    "nome": "Defesa dos Direitos das Pessoas com Deficiência",
-   "tipo": "Seminário: Políticas públicas para as pessoas com deficiência no período de 2023 a 2026 e planejamento governamental de 2027 a 2030 Convidados: . FRANCISCO ALEXANDRE DOURADO MAPURUNGA, Diretor de Políticas de Educação Especial na Perspectiva Inclusiva do Ministério da Educação - MEC; (CONFIRMADO) . CLEUNICE BOHN DE LIMA, Presidente da Federação Brasileira das Associações de Síndrome de Down; (CONFIRMADA) . ROBERTO TINÉ, Presidente do Conselho Nacional dos Direitos da Pessoa com Deficiência - CONADE; (CONFIRMADO) . DEILA DO NASCIMENTO MARTINS CAVALCANTE, Presidente do Conselho Nacional dos Direitos da Criança e do Adolescente - Conanda; . ALEXANDRE DA SILVA, Presidente do Conselho Nacional dos Direitos da Pessoa Idosa; . IVANA CLÁUDIA LEAL DE SOUZA, Presidente do Conselho Nacional dos Direitos Humanos - CNDH; . LUCIANA VIEGAS, representante do Vidas negras importam - VNDI; (CONFIRMADA) . CARLOS DE SOUZA MACIEL, Diretor do Sindicato dos Professores do Distrito Federal - SINPRO-DF - e da Central Única dos Trabalhadores do Distrito Federal - CUT-DF. (CONFIRMADO) Em atendimento ao Requerimento nº 46/2026-CPD, de autoria da deputada Erika Kokay."
+   "tipo": "Seminário: Políticas públicas para as pessoas com deficiência no período de 2023 a 2026 e planejamento governamental de 2027 a 2030 Convidados: . FRANCISCO ALEXANDRE DOURADO MAPURUNGA, Diretor de Políticas de Educação Especial na Perspectiva Inclusiva do Ministério da Educação - MEC; (CONFIRMADO) . CLEUNICE BOHN DE LIMA, Presidente da Federação Brasileira das Associações de Síndrome de Down; (CONFIRMADA) . ROBERTO TINÉ, Presidente do Conselho Nacional dos Direitos da Pessoa com Deficiência - CONADE; (CONFIRMADO) . DEILA DO NASCIMENTO MARTINS CAVALCANTE, Presidente do Conselho Nacional dos Direitos da Criança e do Adolescente - Conanda; . ALEXANDRE DA SILVA, Presidente do Conselho Nacional dos Direitos da Pessoa Idosa; . RONALDO DE ALMEIDA NETO, vice-presidente do Conselho Nacional dos Direitos Humanos; (CONFIRMADO) . LUCIANA VIEGAS, representante do Vidas negras importam - VNDI; (CONFIRMADA) . CARLOS DE SOUZA MACIEL, Diretor do Sindicato dos Professores do Distrito Federal - SINPRO-DF - e da Central Única dos Trabalhadores do Distrito Federal - CUT-DF. (CONFIRMADO) Em atendimento ao Requerimento nº 46/2026-CPD, de autoria da deputada Erika Kokay."
   }
  ],
  "senado_plen": [],
@@ -147,14 +147,7 @@
    "data": "2026-12-22",
    "camara_plen": [],
    "n_camara_com": 1,
-   "senado_plen": [
-    {
-     "hora": "14:00",
-     "tipo": "Sessão deliberativa ordinária",
-     "casa": "SF",
-     "itens": []
-    }
-   ],
+   "senado_plen": [],
    "n_senado_com": 0
   },
   {

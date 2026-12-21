@@ -16,18 +16,10 @@
   }
  ],
  "senado_plen": [],
- "senado_com": [
-  {
-   "hora": "09:00",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Audiência pública"
-  }
- ],
+ "senado_com": [],
  "arquivos": [
   "agenda_1.png",
-  "agenda_2.png",
-  "agenda_3.png"
+  "agenda_2.png"
  ],
  "semana_arquivos": []
 }

@@ -155,58 +155,13 @@
    "tipo": "Simpósio"
   }
  ],
- "senado_plen": [
-  {
-   "hora": "10:00",
-   "tipo": "Sessão deliberativa ordinária",
-   "casa": "SF",
-   "itens": [
-    {
-     "id": "PEC 26/2026",
-     "ementa": "Altera a Constituição Federal para dispor sobre transparência remuneratória; o incidente de conformidade no âmbito do Conselho Nacional de Justiça, a câmara de conciliação prévia para precatórios de elevado valor; a instituição pela União de contribuição de intervenção no domínio econômico sobre serviços digitais prestados por agentes econômicos de grande porte; programa permanente de aperfeiçoamento da gestão de benefícios; a criação pela União de Fundo de Investimentos Estruturantes; a instituição do Conselho Federal de Governança Fiscal; mecanismo de contenção de despesas acionado quando constatado o crescimento da dívida pública; a explicitação dos critérios para a concessão de benefícios da seguridade social nas vias administrativa e judicial; e dá outras providências."
-    },
-    {
-     "id": "PL 6155/2026",
-     "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária."
-    },
-    {
-     "id": "PL 3630/2025",
-     "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o tratamento e a divulgação de dados pessoais, inclusive por meio de imagens e áudios, quando a captação ocorrer em situação de flagrante de crime em estabelecimento comercial."
-    },
-    {
-     "id": "PLS 49/2015",
-     "ementa": "Institui a Política Nacional do Livro e regulação de preços."
-    }
-   ]
-  }
- ],
- "senado_com": [
-  {
-   "hora": "10:00",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Audiência pública"
-  },
-  {
-   "hora": "10:00",
-   "sigla": "CAS",
-   "nome": "Assuntos Sociais",
-   "tipo": "Extraordinária"
-  },
-  {
-   "hora": "10:15",
-   "sigla": "CAS",
-   "nome": "Assuntos Sociais",
-   "tipo": "Audiência pública"
-  }
- ],
+ "senado_plen": [],
+ "senado_com": [],
  "arquivos": [
   "agenda_1.png",
   "agenda_2.png",
   "agenda_3.png",
-  "agenda_4.png",
-  "agenda_5.png",
-  "agenda_6.png"
+  "agenda_4.png"
  ],
  "semana_arquivos": []
 }
