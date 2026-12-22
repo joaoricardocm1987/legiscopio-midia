@@ -1,0 +1,85 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "broken smartphone screen repair"
+   },
+   "rotulo": "Vai à sanção",
+   "titulo": "Direito ao reparo aprovado: o que muda pra você?",
+   "destaque": "PL 805/2024",
+   "subtitulo": "A Câmara aprovou em 21/12 e o texto vai à sanção. As regras valem 180 dias após a publicação."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "electronic spare parts repair tools"
+   },
+   "valor": "5 anos",
+   "rotulo": "é o mínimo para fabricantes e importadores oferecerem peças e ferramentas, contado da chegada do produto ao mercado.",
+   "fonte": "Fonte: Câmara dos Deputados (21/12/2026)"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "electronics repair shop workbench"
+   },
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Obsolescência programada vira prática abusiva no Código de Defesa do Consumidor.",
+    "Você escolhe onde consertar e decide se mantém a garantia de fábrica.",
+    "A autorizada só pode recusar se um conserto anterior comprometeu a segurança, com prova.",
+    "Na Câmara, a multa máxima caiu de R$ 50 milhões para R$ 50 mil."
+   ],
+   "nota": "Fontes: Câmara dos Deputados e Correio Braziliense (21/12/2026)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se for sancionado",
+   "sim": [
+    "Peças e ferramentas por pelo menos 5 anos",
+    "Conserto em qualquer oficina, com acesso a manuais",
+    "Multa de R$ 10 mil a R$ 50 mil; vale em 180 dias"
+   ],
+   "nao_rotulo": "Se for vetado",
+   "nao": [
+    "Peças enquanto fabricar e por “período razoável”",
+    "Sem prazo mínimo em anos na lei",
+    "Sem capítulo de direito ao reparo no CDC"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Karina Nunes Fritz",
+     "cargo": "Advogada, doutora em Direito pela Univ. Humboldt de Berlim",
+     "texto": "Vê o direito ao reparo como avanço e parte do direito de propriedade; critica o controle de software e peças após a venda.",
+     "onde": "Migalhas, 04/06/2024"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Jonas Sales Fernandes da Silva",
+     "cargo": "Articulista da coluna Migalhas Consumeristas",
+     "texto": "Vê avanço, mas diz que 5 anos desde o lançamento protegem pouco quem compra o modelo depois, e que falta garantir atualização de software.",
+     "onde": "Migalhas, 27/11/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Israel Guratti",
+     "cargo": "Gerente de Tecnologia da Abinee (indústria eletroeletrônica)",
+     "texto": "Ao debater outro projeto sobre peças, disse que a lei atual já segue práticas internacionais e que o prazo deve variar conforme o produto.",
+     "onde": "Abinee, 15/08/2019"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Quando o aparelho quebra, você conserta ou troca? Comenta CONSERTO ou TROCO.",
+   "fonte": "Fontes: Câmara dos Deputados, Senado Federal, Código de Defesa do Consumidor, Correio Braziliense, SBT News, Migalhas e Abinee"
+  }
+ ]
+}
