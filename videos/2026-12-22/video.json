@@ -1,0 +1,309 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Aprovou,",
+  "linha2": "já vale?",
+  "destaque": "180 dias"
+ },
+ "comentario": "Você já teve que esperar uma lei aprovada começar a valer? Conta aqui qual regra nova você está esperando.",
+ "cenas": [
+  {
+   "fala": "A Câmara aprovou nesta segunda o direito ao reparo, que obriga fabricantes a garantir peças por pelo menos cinco anos. Mas quem levou o celular à assistência hoje não viu nada mudar. Aprovar não é o mesmo que valer. Ainda faltam a sanção, a publicação e um prazo de cento e oitenta dias. Fica até o final que eu explico essa conta e o que pode atrasar uma lei.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Quando a lei começa a valer?",
+    "subtitulo": "Direito ao reparo: só 180 dias após a publicação"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender quanto tempo o presidente tem para decidir, por que tantas leis esperam meses antes de valer e o que muda no conserto do seu celular.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O prazo do reparo",
+    "valor": "180 dias",
+    "rotulo": "depois da publicação, para as regras do direito ao reparo valerem"
+   }
+  },
+  {
+   "fala": "Primeiro, o caminho completo. Depois de aprovado nas duas Casas, o projeto vai para o presidente da República, que sanciona ou veta. Depois vem a publicação no Diário Oficial da União. E só então começa a contar o prazo para a lei entrar em vigor. São quatro etapas, e cada uma tem regra própria.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O caminho até valer",
+    "itens": [
+     "Aprovação no Congresso",
+     "Sanção ou veto",
+     "Publicação",
+     "Entrada em vigor"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Começando pela sanção. A Constituição, no artigo sessenta e seis, dá ao presidente quinze dias úteis, contados a partir do recebimento do texto, para sancionar ou vetar. Se ele ficar em silêncio até o fim desse prazo, o projeto é considerado sancionado. É a chamada sanção tácita.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O prazo do presidente",
+    "valor": "15 dias úteis",
+    "rotulo": "para sancionar ou vetar, contados do recebimento (Constituição, art. 66)"
+   }
+  },
+  {
+   "fala": "O veto pode ser total ou só de alguns trechos. A parte vetada não entra na lei. Depois, o Congresso analisa o veto em sessão conjunta e pode derrubá-lo com a maioria absoluta dos deputados e dos senadores. Aí o trecho volta a fazer parte da lei.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "E se houver veto?",
+    "texto": "A parte vetada fica de fora. O Congresso pode derrubar o veto com maioria absoluta de deputados e de senadores."
+   }
+  },
+  {
+   "fala": "Sancionada, a lei precisa ser promulgada e publicada. A publicação no Diário Oficial da União é o marco: é a partir dela que todo mundo passa a ter como conhecer a lei. E, se o presidente não promulgar em quarenta e oito horas nos casos de sanção tácita, quem promulga é o presidente do Senado.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "A publicação",
+    "texto": "A data no Diário Oficial da União é o ponto de partida para contar quando a lei começa a valer."
+   }
+  },
+  {
+   "fala": "Agora, a pergunta do título. Quando a lei começa a valer? A resposta está numa lei de mil novecentos e quarenta e dois, a Lei de Introdução às Normas do Direito Brasileiro. O artigo primeiro diz que, se a própria lei não disser nada, ela passa a vigorar quarenta e cinco dias depois de publicada.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A regra geral",
+    "valor": "45 dias",
+    "rotulo": "se a lei não disser nada, ela começa a valer 45 dias após publicada (LINDB, art. 1º)"
+   }
+  },
+  {
+   "fala": "Só que hoje quase toda lei diz a data. A Lei Complementar noventa e cinco, de mil novecentos e noventa e oito, que ensina como as leis devem ser escritas, manda indicar a vigência de forma expressa. E reserva a frase entra em vigor na data de sua publicação para as leis de pequena repercussão.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Na hora ou depois?",
+    "antes": {
+     "valor": "Na publicação",
+     "rotulo": "leis de pequena repercussão"
+    },
+    "depois": {
+     "valor": "Após X dias",
+     "rotulo": "leis com prazo de adaptação (LC 95, art. 8º)"
+    }
+   }
+  },
+  {
+   "fala": "Esse tempo entre a publicação e a entrada em vigor tem nome: vacância da lei. Muita gente ouve o termo em latim, vacatio legis. É o período em que a lei já existe, já foi publicada, mas ainda não obriga ninguém. Serve para que as pessoas e as empresas conheçam a regra e se preparem.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Vacância da lei",
+    "texto": "A lei já foi publicada, mas ainda não obriga ninguém. Em latim: vacatio legis."
+   }
+  },
+  {
+   "fala": "A contagem também tem regra. Conta o dia da publicação e conta o último dia do prazo. A lei entra em vigor no dia seguinte. Pelo cálculo do Legiscópio, se o direito ao reparo for publicado em quinze de janeiro de dois mil e vinte e sete, só como exemplo, as regras começam a valer em catorze de julho.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "A conta dos dias",
+    "antes": {
+     "valor": "15/01/2027",
+     "rotulo": "publicação (data de exemplo)"
+    },
+    "depois": {
+     "valor": "14/07/2027",
+     "rotulo": "começa a valer, 180 dias depois · cálculo do Legiscópio"
+    }
+   }
+  },
+  {
+   "fala": "Agora, o que o direito ao reparo muda quando valer. O projeto de lei oitocentos e cinco, de dois mil e vinte e quatro, transforma a obsolescência programada em prática abusiva no Código de Defesa do Consumidor. Obsolescência programada é reduzir de propósito a vida útil de um produto ou travar o conserto com alertas de incompatibilidade.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que diz o texto",
+    "itens": [
+     "Obsolescência vira prática abusiva",
+     "Peças e ferramentas por 5 anos ou mais",
+     "Você escolhe a oficina"
+    ]
+   }
+  },
+  {
+   "fala": "Fabricantes, produtores e importadores vão ter que oferecer peças, ferramentas e manuais por, no mínimo, cinco anos, contados da chegada do produto ao mercado. Você escolhe onde consertar e decide se mantém a garantia de fábrica. Hoje, o Código só fala em manter peças enquanto o produto é fabricado e, depois, por período razoável.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Hoje e depois",
+    "antes": {
+     "valor": "Período razoável",
+     "rotulo": "CDC hoje, depois que a fabricação acaba"
+    },
+    "depois": {
+     "valor": "5 anos",
+     "rotulo": "mínimo do PL 805, desde a chegada ao mercado"
+    }
+   }
+  },
+  {
+   "fala": "A assistência autorizada só vai poder recusar um aparelho já consertado em outra oficina se esse conserto tiver comprometido a qualidade ou a segurança de forma comprovada. E o texto exige ao menos uma plataforma digital no país com informações sobre reparos, peças e oficinas independentes.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Mais regras",
+    "itens": [
+     "Recusa só com dano comprovado",
+     "Plataforma nacional de reparo",
+     "Acesso igual para oficinas"
+    ]
+   }
+  },
+  {
+   "fala": "Algumas coisas mudaram na Câmara, segundo a Agência Câmara. Uma emenda de redação reduziu a multa máxima de cinquenta milhões para cinquenta mil reais, e o piso ficou em dez mil. Saiu a possibilidade de um regulamento ampliar o prazo das peças para até vinte anos. E saiu o trecho que proibia a serialização de peças: o relator disse que ele atrapalharia o programa Celular Seguro, que bloqueia aparelhos roubados.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que mudou na Câmara",
+    "itens": [
+     "Multa máx.: R$ 50 mi → R$ 50 mil",
+     "Saiu o prazo de até 20 anos",
+     "Saiu a regra da serialização"
+    ]
+   }
+  },
+  {
+   "fala": "Um dado do Legiscópio, com a tramitação do Senado e da Câmara. O projeto foi apresentado no Senado em quinze de março de dois mil e vinte e quatro e ficou lá novecentos e setenta e nove dias. Na Câmara, foram só trinta e dois dias, com urgência aprovada. No total, mil e onze dias até a aprovação final.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Dias em cada Casa",
+    "itens": [
+     {
+      "rotulo": "Senado",
+      "valor": 979,
+      "texto": "979 dias"
+     },
+     {
+      "rotulo": "Câmara",
+      "valor": 32,
+      "texto": "32 dias"
+     }
+    ],
+    "nota": "De 15/03/2024 a 21/12/2026 · cálculo do Legiscópio com dados do Senado e da Câmara"
+   }
+  },
+  {
+   "fala": "O que está em jogo agora. Se o texto for sancionado, as peças ficam garantidas por pelo menos cinco anos e o conserto pode ser feito onde você quiser, cento e oitenta dias depois da publicação. Se for vetado, continua a regra atual do Código, de peças por período razoável depois que a fabricação acaba.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se sancionado: peças por 5 anos",
+     "Se vetado: segue o “período razoável”"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende a ideia, como a advogada e professora Karina Nunes Fritz, doutora pela Universidade Humboldt de Berlim, escreveu no site Migalhas que o direito ao reparo faz parte do direito de propriedade. Ela critica o controle que fabricantes mantêm sobre software e peças depois da venda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Direito ao reparo como parte do direito de propriedade, contra o controle de peças e software após a venda."
+   }
+  },
+  {
+   "fala": "Do outro lado, a Abinee, associação da indústria eletroeletrônica, já defendeu no Senado, ao debater outro projeto sobre peças, que a lei brasileira segue práticas internacionais e que o prazo deveria variar pelo ciclo tecnológico de cada produto. E um articulista do Migalhas apontou que cinco anos desde o lançamento protegem pouco quem compra o modelo mais tarde.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem critica",
+    "texto": "Prazo deveria variar por produto; e 5 anos desde o lançamento protegem pouco quem compra depois."
+   }
+  },
+  {
+   "fala": "Tem leis que demoram ainda mais, porque dependem de regulamentação. É quando o texto diz que um decreto ou outra norma vai detalhar como a regra funciona. Enquanto esse detalhe não sai, parte da lei pode ficar sem efeito prático. No direito ao reparo, o prazo de cinco anos já está escrito na própria lei.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Depende de regulamento?",
+    "valor": "Decreto",
+    "rotulo": "algumas leis só funcionam na prática depois que o Executivo detalha as regras"
+   }
+  },
+  {
+   "fala": "Há também exceções. A medida provisória, editada pelo presidente, vale na hora, com força de lei, e depois precisa ser aprovada pelo Congresso. Já a lei que cria ou aumenta imposto tem que esperar: em regra, só vale no ano seguinte e depois de noventa dias da publicação, como manda o artigo cento e cinquenta da Constituição.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "As exceções",
+    "antes": {
+     "valor": "MP",
+     "rotulo": "vale na hora, com força de lei"
+    },
+    "depois": {
+     "valor": "Imposto",
+     "rotulo": "aumento espera o ano seguinte e 90 dias"
+    }
+   }
+  },
+  {
+   "fala": "Os próximos passos do direito ao reparo. A Câmara envia o texto para o presidente, que tem quinze dias úteis para sancionar ou vetar. Depois vem a publicação. E, a partir dela, começam a contar os cento e oitenta dias. Se houver veto, o Congresso ainda pode analisar depois do recesso.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Aprovado (21/12)",
+     "Sanção: 15 dias úteis",
+     "Publicação",
+     "Vale 180 dias depois"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Resumindo em três pontos. Primeiro: aprovado no Congresso ainda não é lei, falta a sanção. Segundo: depois de publicada, a lei pode ter um período de vacância, e o direito ao reparo tem cento e oitenta dias. Terceiro: quando a lei não diz nada, valem os quarenta e cinco dias da Lei de Introdução.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O resumo em 3 pontos",
+    "itens": [
+     "Aprovado ainda não é lei",
+     "Reparo: 180 dias após publicar",
+     "Sem prazo na lei: 45 dias"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo, da Constituição, da Lei de Introdução, da Lei Complementar noventa e cinco, das páginas do projeto na Câmara e no Senado e dos artigos citados, estão na descrição. Se o vídeo te ajudou, se inscreva no canal e compartilhe com quem vive com o celular na assistência. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Quando uma lei começa a valer? Sanção, vigência e regulamentação",
+  "descricao": "Quando uma lei começa a valer? Aprovar no Congresso não é o mesmo que valer.\nSanção em 15 dias úteis, publicação no Diário Oficial, vacância da lei (vacatio legis), a regra dos 45 dias da LINDB, regulamentação, medida provisória e anterioridade dos impostos, com o exemplo do direito ao reparo (PL 805/2024), aprovado pela Câmara em 21/12/2026 e com vigência de 180 dias após a publicação.\n\nComenta aqui embaixo: Você já teve que esperar uma lei aprovada começar a valer? Conta aqui qual regra nova você está esperando.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nCâmara dos Deputados — PL 805/2024 (tramitação) — https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655687\nAgência Câmara (21/12/2026) — https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos\nCâmara dos Deputados — votações de 21/12/2026 (dados abertos) — https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-21&dataFim=2026-12-22&ordem=DESC&ordenarPor=dataHoraRegistro\nSenado Federal — PL 805/2024 — https://www25.senado.leg.br/web/atividade/materias/-/materia/162652\nConstituição Federal, art. 66 — https://brasil.justia.com/nacionales/constituicao-da-republica-federativa-do-brasil-de-1988/titulo-iv/capitulo-i/secao-viii\nLei de Introdução às Normas do Direito Brasileiro (Decreto-Lei 4.657/1942) — https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm\nLei Complementar 95/1998 — https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm\nCódigo de Defesa do Consumidor (Lei 8.078/1990) — https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm\nTJDFT — Princípio da anterioridade nonagesimal — https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/direito-constitucional/principio-da-anterioridade-nonagesimal\nCorreio Braziliense (21/12/2026) — https://www.correiobraziliense.com.br/politica/2026/12/7558110-fim-da-obsolescencia-programada-nova-regra-amplia-direito-ao-reparo.html\nSBT News (21/12/2026) — https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-projeto-que-tenta-barrar-obsolescencia-programada\nMigalhas (Karina Nunes Fritz, 04/06/2024) — https://www.migalhas.com.br/coluna/german-report/408552/direito-ao-reparo-na-era-do-feudalismo-digital\nMigalhas (Jonas Sales Fernandes da Silva, 27/11/2026) — https://www.migalhas.com.br/coluna/migalhas-consumeristas/469312/obsolescencia-programada-entre-o-pl-805-24-o-cdc-e-o-stj\nAbinee (15/08/2019) — https://www.abinee.org.br/abinee-defende-ciclo-tecnologico-de-produtos-em-pl-sobre-pecas-de-reposicao/\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #ProcessoLegislativo",
+  "tags": [
+   "quando uma lei começa a valer",
+   "vacatio legis",
+   "vigência da lei",
+   "sanção presidencial prazo",
+   "lei aprovada já vale",
+   "direito ao reparo",
+   "PL 805/2024",
+   "obsolescência programada",
+   "processo legislativo",
+   "Legiscópio"
+  ]
+ }
+}
