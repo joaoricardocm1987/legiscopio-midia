@@ -181,14 +181,75 @@
    "tipo": "Votações"
   }
  ],
- "senado_plen": [],
- "senado_com": [],
+ "senado_plen": [
+  {
+   "hora": "14:00",
+   "tipo": "Sessão deliberativa ordinária",
+   "casa": "SF",
+   "itens": [
+    {
+     "id": "PL 6461/2019",
+     "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023."
+    },
+    {
+     "id": "PL 5809/2025",
+     "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei dos Crimes Ambientais), para tipificar o crime de tráfico de animais silvestres e aumentar penas de crimes nela previstos."
+    },
+    {
+     "id": "PL 5894/2025",
+     "ementa": "Institui o Plano Nacional de Cultura (PNC) para o decênio 2026-2036; e altera a Lei nº 14.399, de 8 de julho de 2022."
+    },
+    {
+     "id": "PL 1134/2025",
+     "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), para dispor sobre os padrões de segurança e de saúde dos motoristas profissionais em relação aos veículos por eles conduzidos."
+    },
+    {
+     "id": "PL 4921/2026",
+     "ementa": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18ª Região, sem aumento de despesas."
+    }
+   ]
+  }
+ ],
+ "senado_com": [
+  {
+   "hora": "09:00",
+   "sigla": "CMA",
+   "nome": "Meio Ambiente",
+   "tipo": "Votações (15 itens)"
+  },
+  {
+   "hora": "09:30",
+   "sigla": "CDR",
+   "nome": "Desenvolvimento Regional e Turismo",
+   "tipo": "Votações (8 itens)"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CAE",
+   "nome": "Assuntos Econômicos",
+   "tipo": "Votações (7 itens)"
+  },
+  {
+   "hora": "11:00",
+   "sigla": "CSP",
+   "nome": "Segurança Pública",
+   "tipo": "Extraordinária"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CE",
+   "nome": "Educação e Cultura",
+   "tipo": "Audiência pública"
+  }
+ ],
  "arquivos": [
   "agenda_1.png",
   "agenda_2.png",
   "agenda_3.png",
   "agenda_4.png",
-  "agenda_5.png"
+  "agenda_5.png",
+  "agenda_6.png",
+  "agenda_7.png"
  ],
  "semana_arquivos": []
 }

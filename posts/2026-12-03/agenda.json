@@ -82,11 +82,44 @@
   }
  ],
  "senado_plen": [],
- "senado_com": [],
+ "senado_com": [
+  {
+   "hora": "09:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "09:30",
+   "sigla": "CDR",
+   "nome": "Desenvolvimento Regional e Turismo",
+   "tipo": "Extraordinária"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CAS",
+   "nome": "Assuntos Sociais",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Outros eventos"
+  },
+  {
+   "hora": "15:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Outros eventos"
+  }
+ ],
  "arquivos": [
   "agenda_1.png",
   "agenda_2.png",
-  "agenda_3.png"
+  "agenda_3.png",
+  "agenda_4.png",
+  "agenda_5.png"
  ],
  "semana_arquivos": []
 }

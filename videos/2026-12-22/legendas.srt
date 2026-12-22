@@ -1,0 +1,755 @@
+1
+00:00:00,102 --> 00:00:03,181
+A Câmara aprovou nesta segunda o direito ao reparo,
+
+2
+00:00:03,181 --> 00:00:05,865
+que obriga fabricantes a garantir peças por pelo
+
+3
+00:00:05,865 --> 00:00:07,342
+menos cinco anos.
+
+4
+00:00:07,342 --> 00:00:10,118
+Mas quem levou o celular à assistência hoje não
+
+5
+00:00:10,118 --> 00:00:11,394
+viu nada mudar.
+
+6
+00:00:11,394 --> 00:00:13,513
+Aprovar não é o mesmo que valer.
+
+7
+00:00:13,513 --> 00:00:16,776
+Ainda faltam a sanção, a publicação e um prazo de
+
+8
+00:00:16,776 --> 00:00:18,473
+cento e oitenta dias.
+
+9
+00:00:18,473 --> 00:00:21,131
+Fica até o final que eu explico essa conta e o que
+
+10
+00:00:21,131 --> 00:00:23,327
+pode atrasar uma lei.
+
+11
+00:00:23,880 --> 00:00:25,104
+Antes de começar:
+
+12
+00:00:25,104 --> 00:00:27,933
+se esse assunto te interessa, deixa o seu like,
+
+13
+00:00:27,933 --> 00:00:31,012
+se inscreve no canal e ativa o sininho pra não perder
+
+14
+00:00:31,012 --> 00:00:32,159
+os próximos.
+
+15
+00:00:32,159 --> 00:00:34,194
+Agora, vamos lá!
+
+16
+00:00:34,746 --> 00:00:37,865
+Eu sou a Lupa, do Legiscópio, e neste vídeo você
+
+17
+00:00:37,865 --> 00:00:40,312
+vai entender quanto tempo o presidente tem para
+
+18
+00:00:40,312 --> 00:00:43,525
+decidir, por que tantas leis esperam meses antes
+
+19
+00:00:43,525 --> 00:00:47,292
+de valer e o que muda no conserto do seu celular.
+
+20
+00:00:47,844 --> 00:00:49,886
+Primeiro, o caminho completo.
+
+21
+00:00:49,886 --> 00:00:53,057
+Depois de aprovado nas duas Casas, o projeto vai
+
+22
+00:00:53,057 --> 00:00:55,689
+para o presidente da República, que sanciona ou
+
+23
+00:00:55,689 --> 00:00:56,413
+veta.
+
+24
+00:00:56,413 --> 00:00:59,781
+Depois vem a publicação no Diário Oficial da União.
+
+25
+00:00:59,781 --> 00:01:02,676
+E só então começa a contar o prazo para a lei entrar
+
+26
+00:01:02,676 --> 00:01:03,465
+em vigor.
+
+27
+00:01:03,465 --> 00:01:07,469
+São quatro etapas, e cada uma tem regra própria.
+
+28
+00:01:08,022 --> 00:01:09,683
+Começando pela sanção.
+
+29
+00:01:09,683 --> 00:01:12,551
+A Constituição, no artigo sessenta e seis, dá ao
+
+30
+00:01:12,551 --> 00:01:15,696
+presidente quinze dias úteis, contados a partir
+
+31
+00:01:15,696 --> 00:01:18,880
+do recebimento do texto, para sancionar ou vetar.
+
+32
+00:01:18,880 --> 00:01:21,788
+Se ele ficar em silêncio até o fim desse prazo,
+
+33
+00:01:21,788 --> 00:01:24,209
+o projeto é considerado sancionado.
+
+34
+00:01:24,209 --> 00:01:26,903
+É a chamada sanção tácita.
+
+35
+00:01:27,456 --> 00:01:30,775
+O veto pode ser total ou só de alguns trechos.
+
+36
+00:01:30,775 --> 00:01:32,985
+A parte vetada não entra na lei.
+
+37
+00:01:32,985 --> 00:01:36,380
+Depois, o Congresso analisa o veto em sessão conjunta
+
+38
+00:01:36,380 --> 00:01:39,722
+e pode derrubá-lo com a maioria absoluta dos deputados
+
+39
+00:01:39,722 --> 00:01:41,090
+e dos senadores.
+
+40
+00:01:41,090 --> 00:01:44,418
+Aí o trecho volta a fazer parte da lei.
+
+41
+00:01:44,970 --> 00:01:48,710
+Sancionada, a lei precisa ser promulgada e publicada.
+
+42
+00:01:48,710 --> 00:01:51,960
+A publicação no Diário Oficial da União é o marco:
+
+43
+00:01:51,960 --> 00:01:54,644
+é a partir dela que todo mundo passa a ter como
+
+44
+00:01:54,644 --> 00:01:55,815
+conhecer a lei.
+
+45
+00:01:55,815 --> 00:01:58,341
+E, se o presidente não promulgar em quarenta e oito
+
+46
+00:01:58,341 --> 00:02:01,512
+horas nos casos de sanção tácita, quem promulga
+
+47
+00:02:01,512 --> 00:02:03,852
+é o presidente do Senado.
+
+48
+00:02:04,404 --> 00:02:06,525
+Agora, a pergunta do título.
+
+49
+00:02:06,525 --> 00:02:08,275
+Quando a lei começa a valer?
+
+50
+00:02:08,275 --> 00:02:11,170
+A resposta está numa lei de mil novecentos e quarenta
+
+51
+00:02:11,170 --> 00:02:14,170
+e dois, a Lei de Introdução às Normas do Direito
+
+52
+00:02:14,170 --> 00:02:15,091
+Brasileiro.
+
+53
+00:02:15,091 --> 00:02:17,683
+O artigo primeiro diz que, se a própria lei não
+
+54
+00:02:17,683 --> 00:02:20,762
+disser nada, ela passa a vigorar quarenta e cinco
+
+55
+00:02:20,762 --> 00:02:23,237
+dias depois de publicada.
+
+56
+00:02:23,790 --> 00:02:26,609
+Só que hoje quase toda lei diz a data.
+
+57
+00:02:26,609 --> 00:02:29,530
+A Lei Complementar noventa e cinco, de mil novecentos
+
+58
+00:02:29,530 --> 00:02:32,174
+e noventa e oito, que ensina como as leis devem
+
+59
+00:02:32,174 --> 00:02:35,095
+ser escritas, manda indicar a vigência de forma
+
+60
+00:02:35,095 --> 00:02:36,030
+expressa.
+
+61
+00:02:36,030 --> 00:02:38,964
+E reserva a frase entra em vigor na data de sua
+
+62
+00:02:38,964 --> 00:02:42,575
+publicação para as leis de pequena repercussão.
+
+63
+00:02:43,128 --> 00:02:46,049
+Esse tempo entre a publicação e a entrada em vigor
+
+64
+00:02:46,049 --> 00:02:46,852
+tem nome:
+
+65
+00:02:46,852 --> 00:02:48,118
+vacância da lei.
+
+66
+00:02:48,118 --> 00:02:51,565
+Muita gente ouve o termo em latim, vacatio legis.
+
+67
+00:02:51,565 --> 00:02:54,762
+É o período em que a lei já existe, já foi publicada,
+
+68
+00:02:54,762 --> 00:02:56,552
+mas ainda não obriga ninguém.
+
+69
+00:02:56,552 --> 00:02:59,433
+Serve para que as pessoas e as empresas conheçam
+
+70
+00:02:59,433 --> 00:03:01,649
+a regra e se preparem.
+
+71
+00:03:02,202 --> 00:03:04,336
+A contagem também tem regra.
+
+72
+00:03:04,336 --> 00:03:07,349
+Conta o dia da publicação e conta o último dia do
+
+73
+00:03:07,349 --> 00:03:08,099
+prazo.
+
+74
+00:03:08,099 --> 00:03:10,705
+A lei entra em vigor no dia seguinte.
+
+75
+00:03:10,705 --> 00:03:13,757
+Pelo cálculo do Legiscópio, se o direito ao reparo
+
+76
+00:03:13,757 --> 00:03:16,323
+for publicado em quinze de janeiro de dois mil e
+
+77
+00:03:16,323 --> 00:03:19,652
+vinte e sete, só como exemplo, as regras começam
+
+78
+00:03:19,652 --> 00:03:22,235
+a valer em catorze de julho.
+
+79
+00:03:22,788 --> 00:03:25,909
+Agora, o que o direito ao reparo muda quando valer.
+
+80
+00:03:25,909 --> 00:03:28,764
+O projeto de lei oitocentos e cinco, de dois mil
+
+81
+00:03:28,764 --> 00:03:32,067
+e vinte e quatro, transforma a obsolescência programada
+
+82
+00:03:32,067 --> 00:03:35,633
+em prática abusiva no Código de Defesa do Consumidor.
+
+83
+00:03:35,633 --> 00:03:38,685
+Obsolescência programada é reduzir de propósito
+
+84
+00:03:38,685 --> 00:03:41,712
+a vida útil de um produto ou travar o conserto com
+
+85
+00:03:41,712 --> 00:03:44,477
+alertas de incompatibilidade.
+
+86
+00:03:45,030 --> 00:03:47,977
+Fabricantes, produtores e importadores vão ter que
+
+87
+00:03:47,977 --> 00:03:51,333
+oferecer peças, ferramentas e manuais por, no mínimo,
+
+88
+00:03:51,333 --> 00:03:55,138
+cinco anos, contados da chegada do produto ao mercado.
+
+89
+00:03:55,138 --> 00:03:58,085
+Você escolhe onde consertar e decide se mantém a
+
+90
+00:03:58,085 --> 00:03:59,625
+garantia de fábrica.
+
+91
+00:03:59,625 --> 00:04:02,349
+Hoje, o Código só fala em manter peças enquanto
+
+92
+00:04:02,349 --> 00:04:06,575
+o produto é fabricado e, depois, por período razoável.
+
+93
+00:04:07,127 --> 00:04:09,851
+A assistência autorizada só vai poder recusar um
+
+94
+00:04:09,851 --> 00:04:12,496
+aparelho já consertado em outra oficina se esse
+
+95
+00:04:12,496 --> 00:04:15,825
+conserto tiver comprometido a qualidade ou a segurança
+
+96
+00:04:15,825 --> 00:04:17,381
+de forma comprovada.
+
+97
+00:04:17,381 --> 00:04:20,275
+E o texto exige ao menos uma plataforma digital
+
+98
+00:04:20,275 --> 00:04:23,947
+no país com informações sobre reparos, peças e oficinas
+
+99
+00:04:23,947 --> 00:04:25,865
+independentes.
+
+100
+00:04:26,418 --> 00:04:29,444
+Algumas coisas mudaram na Câmara, segundo a Agência
+
+101
+00:04:29,444 --> 00:04:30,223
+Câmara.
+
+102
+00:04:30,223 --> 00:04:33,052
+Uma emenda de redação reduziu a multa máxima de
+
+103
+00:04:33,052 --> 00:04:36,013
+cinquenta milhões para cinquenta mil reais, e o
+
+104
+00:04:36,013 --> 00:04:37,329
+piso ficou em dez mil.
+
+105
+00:04:37,329 --> 00:04:40,131
+Saiu a possibilidade de um regulamento ampliar o
+
+106
+00:04:40,131 --> 00:04:42,723
+prazo das peças para até vinte anos.
+
+107
+00:04:42,723 --> 00:04:46,171
+E saiu o trecho que proibia a serialização de peças:
+
+108
+00:04:46,171 --> 00:04:48,684
+o relator disse que ele atrapalharia o programa
+
+109
+00:04:48,684 --> 00:04:52,619
+Celular Seguro, que bloqueia aparelhos roubados.
+
+110
+00:04:53,172 --> 00:04:56,330
+Um dado do Legiscópio, com a tramitação do Senado
+
+111
+00:04:56,330 --> 00:04:57,319
+e da Câmara.
+
+112
+00:04:57,319 --> 00:05:00,241
+O projeto foi apresentado no Senado em quinze de
+
+113
+00:05:00,241 --> 00:05:03,359
+março de dois mil e vinte e quatro e ficou lá novecentos
+
+114
+00:05:03,359 --> 00:05:05,096
+e setenta e nove dias.
+
+115
+00:05:05,096 --> 00:05:07,964
+Na Câmara, foram só trinta e dois dias, com urgência
+
+116
+00:05:07,964 --> 00:05:08,912
+aprovada.
+
+117
+00:05:08,912 --> 00:05:13,014
+No total, mil e onze dias até a aprovação final.
+
+118
+00:05:13,566 --> 00:05:15,200
+O que está em jogo agora.
+
+119
+00:05:15,200 --> 00:05:18,529
+Se o texto for sancionado, as peças ficam garantidas
+
+120
+00:05:18,529 --> 00:05:21,266
+por pelo menos cinco anos e o conserto pode ser
+
+121
+00:05:21,266 --> 00:05:24,542
+feito onde você quiser, cento e oitenta dias depois
+
+122
+00:05:24,542 --> 00:05:25,674
+da publicação.
+
+123
+00:05:25,674 --> 00:05:28,937
+Se for vetado, continua a regra atual do Código,
+
+124
+00:05:28,937 --> 00:05:32,029
+de peças por período razoável depois que a fabricação
+
+125
+00:05:32,029 --> 00:05:33,480
+acaba.
+
+126
+00:05:34,032 --> 00:05:36,795
+Quem defende a ideia, como a advogada e professora
+
+127
+00:05:36,795 --> 00:05:40,322
+Karina Nunes Fritz, doutora pela Universidade Humboldt
+
+128
+00:05:40,322 --> 00:05:43,272
+de Berlim, escreveu no site Migalhas que o direito
+
+129
+00:05:43,272 --> 00:05:47,706
+ao reparo faz propriedade Ela critica o controle
+
+130
+00:05:47,706 --> 00:05:50,285
+que fabricantes mantêm sobre software e peças parte
+
+131
+00:05:50,285 --> 00:05:50,837
+do direito de da venda propriedade.
+
+132
+00:05:50,837 --> 00:05:50,837
+Ela critica o controle que fabricantes mantêm sobre
+
+133
+00:05:50,837 --> 00:05:52,170
+software e peças depois da venda.
+
+134
+00:05:52,722 --> 00:05:55,762
+Do outro lado, a Abinee, associação da indústria
+
+135
+00:05:55,762 --> 00:05:59,117
+eletroeletrônica, já defendeu no Senado, ao debater
+
+136
+00:05:59,117 --> 00:06:02,054
+outro projeto sobre peças, que a lei brasileira
+
+137
+00:06:02,054 --> 00:06:05,054
+segue práticas internacionais e que o prazo deveria
+
+138
+00:06:05,054 --> 00:06:08,383
+variar pelo ciclo tecnológico de cada produto.
+
+139
+00:06:08,383 --> 00:06:11,383
+E um articulista do Migalhas apontou que cinco anos
+
+140
+00:06:11,383 --> 00:06:14,041
+desde o lançamento protegem pouco quem compra o
+
+141
+00:06:14,041 --> 00:06:16,091
+modelo mais tarde.
+
+142
+00:06:16,644 --> 00:06:19,368
+Tem leis que demoram ainda mais, porque dependem
+
+143
+00:06:19,368 --> 00:06:20,792
+de regulamentação.
+
+144
+00:06:20,792 --> 00:06:23,726
+É quando o texto diz que um decreto ou outra norma
+
+145
+00:06:23,726 --> 00:06:25,936
+vai detalhar como a regra funciona.
+
+146
+00:06:25,936 --> 00:06:28,857
+Enquanto esse detalhe não sai, parte da lei pode
+
+147
+00:06:28,857 --> 00:06:30,726
+ficar sem efeito prático.
+
+148
+00:06:30,726 --> 00:06:33,910
+No direito ao reparo, o prazo de cinco anos já está
+
+149
+00:06:33,910 --> 00:06:36,174
+escrito na própria lei.
+
+150
+00:06:36,726 --> 00:06:38,295
+Há também exceções.
+
+151
+00:06:38,295 --> 00:06:41,308
+A medida provisória, editada pelo presidente, vale
+
+152
+00:06:41,308 --> 00:06:44,268
+na hora, com força de lei, e depois precisa ser
+
+153
+00:06:44,268 --> 00:06:46,031
+aprovada pelo Congresso.
+
+154
+00:06:46,031 --> 00:06:49,466
+Já a lei que cria ou aumenta imposto tem que esperar:
+
+155
+00:06:49,466 --> 00:06:52,729
+em regra, só vale no ano seguinte e depois de noventa
+
+156
+00:06:52,729 --> 00:06:55,689
+dias da publicação, como manda o artigo cento e
+
+157
+00:06:55,689 --> 00:06:58,128
+cinquenta da Constituição.
+
+158
+00:06:58,680 --> 00:07:01,328
+Os próximos passos do direito ao reparo.
+
+159
+00:07:01,328 --> 00:07:04,078
+A Câmara envia o texto para o presidente, que tem
+
+160
+00:07:04,078 --> 00:07:06,906
+quinze dias úteis para sancionar ou vetar.
+
+161
+00:07:06,906 --> 00:07:08,709
+Depois vem a publicação.
+
+162
+00:07:08,709 --> 00:07:11,670
+E, a partir dela, começam a contar os cento e oitenta
+
+163
+00:07:11,670 --> 00:07:12,446
+dias.
+
+164
+00:07:12,446 --> 00:07:15,328
+Se houver veto, o Congresso ainda pode analisar
+
+165
+00:07:15,328 --> 00:07:17,418
+depois do recesso.
+
+166
+00:07:17,970 --> 00:07:19,894
+Resumindo em três pontos.
+
+167
+00:07:19,894 --> 00:07:20,736
+Primeiro:
+
+168
+00:07:20,736 --> 00:07:24,170
+aprovado no Congresso ainda não é lei, falta a sanção.
+
+169
+00:07:24,170 --> 00:07:25,104
+Segundo:
+
+170
+00:07:25,104 --> 00:07:27,841
+depois de publicada, a lei pode ter um período de
+
+171
+00:07:27,841 --> 00:07:30,999
+vacância, e o direito ao reparo tem cento e oitenta
+
+172
+00:07:30,999 --> 00:07:31,789
+dias.
+
+173
+00:07:31,789 --> 00:07:32,486
+Terceiro:
+
+174
+00:07:32,486 --> 00:07:35,302
+quando a lei não diz nada, valem os quarenta e cinco
+
+175
+00:07:35,302 --> 00:07:37,860
+dias da Lei de Introdução.
+
+176
+00:07:38,412 --> 00:07:42,033
+Antes de ir, siga o Legiscópio nas redes sociais.
+
+177
+00:07:42,033 --> 00:07:45,810
+No Instagram e no TikTok, a gente é @legiscopio.
+
+178
+00:07:45,810 --> 00:07:48,744
+E o aplicativo do Legiscópio já está disponível
+
+179
+00:07:48,744 --> 00:07:51,086
+para Android e iPhone, de graça:
+
+180
+00:07:51,086 --> 00:07:55,854
+é só acessar www.legiscopio.com.br/baixar.
+
+181
+00:07:56,406 --> 00:07:59,354
+As fontes deste vídeo, da Constituição, da Lei de
+
+182
+00:07:59,354 --> 00:08:02,485
+Introdução, da Lei Complementar noventa e cinco,
+
+183
+00:08:02,485 --> 00:08:05,498
+das páginas do projeto na Câmara e no Senado e dos
+
+184
+00:08:05,498 --> 00:08:08,435
+artigos citados, estão na descrição.
+
+185
+00:08:08,435 --> 00:08:11,725
+Se o vídeo te ajudou, se inscreva no canal e compartilhe
+
+186
+00:08:11,725 --> 00:08:14,356
+com quem vive com o celular na assistência.
+
+187
+00:08:14,356 --> 00:08:17,672
+O Legiscópio é independente e gratuito, e você pode
+
+188
+00:08:17,672 --> 00:08:20,685
+apoiar em apoia.se/legiscopio.
+
+189
+00:08:20,685 --> 00:08:22,560
+Até a próxima!

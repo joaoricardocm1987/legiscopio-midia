@@ -281,14 +281,129 @@
    "tipo": "Audiência Pública: Ensino de Filosofia e Sociologia no Brasil: importância e desafios de implementação nas redes de ensino <p>1) PAULA REGINA GOMES (Participação confirmada) - Vice-Presidenta da <span style=\"font-size: 12pt; line-height: 107%; font-family: Arial, sans-serif;\">Federação Nacional dos Sociólogos do Brasil (FNSB);</span></p><p></p><p>2) RAILTON NASCIMENTO SOUZA (Participação confirmada) - Coordenador-Geral da Confederação Nacional dos Trabalhadores em Estabelecimentos de Ensino (CONTEE);</p><p></p><p>3) FÁTIMA SILVA (Participação confirmada) - Presidenta da Confederação Nacional dos Trabalhadores em Educação (CNTE);</p><p></p><p>4) DIEGO FELIPE DE SOUZA QUEIROZ (Participação confirmada) - Presidente da Associação dos Professores de Filosofia (Aprofil-RJ);</p><p></p><p>5) CRISTIANO BODART (Participação confirmada) - Presidente da Associação Brasileira de Ensino de Ciências Sociais (Abecs);</p><p></p><p>6) LETÍCIA HOLANDA (Participação confirmada) - Diretora de Relações Institucionais da União Nacional dos Estudantes (UNE);</p><p></p><p>7) ROBERTA PONTES (Participação confirmada) - Presidenta da União Brasileira dos Estudantes Secundaristas (Ubes);</p><p></p><p>8) SIMONE MEUCCI (Participação confirmada) - Integrante do Comitê de Pesquisa sobre o Ensino de Sociologia da Sociedade Brasileira de Sociologia (SBS);</p><p></p><p>9) JOSÉ RICARDO ALBERNÁS LIMA (Participação confirmada) - Coordenador de Ensino Médio do Ministério da Educação (MEC);</p><p></p><p>10) DAIANE OLIVEIRA LOPES ANDRADE (Participação confirmada) - Coordenadora de Estratégia da Educação Básica do Ministério da Educação;</p><p></p><p>11) SELMA LEITE GALINDO DA SILVA (Participação confirmada) - Presidenta da Associação de Professores de Filosofia e Filósofos do Estado de São Paulo (Aproffesp);</p><p></p><p>12) VINÍCIUS COIMBRA (Participação confirmada) - Presidente da Federação Nacional de Estudantes de Filosofia (Fenefil);</p><p></p><p>13) OFÉLIA FERRAZ (Participação confirmada) - Presidente da Associação Profissional dos Sociólogos do Estado do RJ (APSERJ);</p><p></p><p>14) ISAAC FERREIRA CAVALCANTE (Participação confirmada) - Diretor Executivo da Associação Nacional dos Sociólogos e Sociólogas (ANASOBR);</p><p></p><p>15) NEUZA APARECIDA OLIVEIRA PERES (Participação confirmada) - Presidenta da Associação dos Professores e Professoras de Filosofia e Filósofos do Brasil (Aproffib);</p><p></p><p>16) PAULO GRACINO JÚNIOR (a Confirmar) - Professor do Departamento de Sociologia da Universidade de Brasília;</p><p></p><p>17) WANDERSON FLOR DO NASCIMENTO (Participação confirmada) - Professor do Departamento de Filosofia da Universidade de Brasília;</p><p></p><p>18) ANTÔNIO CLÁUDIO MENEZES (Participação confirmada) - Presidente do Sindicato dos Sociólogos do Estado do Rio de Janeiro (SINDSERJ);</p><p></p><p>19) EDUARDO SALLES DE OLIVEIRA BARRA (a Confirmar) - Coordenador do Departamento de Filosofia da Universidade Federal do Paraná;</p><p></p><p>20) VOLMER ÁUREO PIANCA (Confirmado) - Tesoureiro Geral do Sindicato de Especialistas de Educação do Magistério Oficial do Estado de São Paulo (UDEMO)</p><p></p><p>21) JOSÉ ALDO CAMURÇA DE ARAÚJO NETO (Participação confirmada) - Presidente da Associação Brasileira de Ensino de Filosofia (ABEFil).</p><p></p><p>(REQ n° 49/2026 CE, do Deputado Reimont)</p><p></p>"
   }
  ],
- "senado_plen": [],
- "senado_com": [],
+ "senado_plen": [
+  {
+   "hora": "14:00",
+   "tipo": "Sessão deliberativa ordinária",
+   "casa": "SF",
+   "itens": [
+    {
+     "id": "PL 4606/2019",
+     "ementa": "Veda qualquer alteração, adaptação, edição, supressão ou adição nos textos da Bíblia Sagrada, para manter a inviolabilidade de seus capítulos e versículos, e garante a pregação do seu conteúdo em todo o território nacional."
+    },
+    {
+     "id": "PEC 1/2025",
+     "ementa": "Altera a Constituição Federal para garantir que os recursos transferidos pela União ao Fundo Constitucional do Distrito Federal (FCDF) sejam corrigidos anualmente pela variação da receita corrente líquida (RCL) da União."
+    },
+    {
+     "id": "MPV 1383/2026",
+     "ementa": "Abre crédito extraordinário, em favor do Ministério da Integração e do Desenvolvimento Regional, no valor de R$ 360.000.000,00, para o fim que especifica."
+    },
+    {
+     "id": "PL 6461/2019",
+     "ementa": "Institui o Estatuto do Aprendiz; e altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943 (CLT), e as Leis nºs 6.019, de 3 de janeiro de 1974, e 14.601, de 19 de junho de 2023."
+    },
+    {
+     "id": "MPV 1384/2026",
+     "ementa": "Abre crédito extraordinário, em favor dos Ministérios do Desenvolvimento Agrário e Agricultura Familiar e do Desenvolvimento e Assistência Social, Família e Combate à Fome, no valor de novecentos e vinte e quatro milhões, novecentos e oitenta e cinco mil e novecentos e sessenta reais, para os fins que especifica."
+    },
+    {
+     "id": "PL 2896/2022",
+     "ementa": "Altera a Lei nº 13.303, de 30 de junho de 2016, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho de administração e para a diretoria das estatais e sobre os gastos com publicidade e patrocínio da empresa pública e da sociedade de economia mista e suas subsidiárias, e a Lei nº 9.986, de 18 de julho de 2000, para dispor sobre as vedações a serem observadas na indicação de pessoas para o conselho diretor ou a diretoria colegiada das agências reguladoras."
+    },
+    {
+     "id": "MPV 1397/2026",
+     "ementa": "Abre crédito extraordinário, em favor de Encargos Financeiros da União, no valor de seis bilhões, quatrocentos e noventa e quatro milhões, duzentos e noventa e seis mil e quatrocentos e quarenta e seis reais, para o fim que especifica."
+    },
+    {
+     "id": "PL 3446/2019",
+     "ementa": "Altera a Lei nº 13.830, de 13 de maio de 2019, para autorizar a inclusão da equoterapia entre as práticas previstas na Política Nacional de Práticas Integrativas e Complementares (PNPIC), no âmbito do Sistema Único de Saúde (SUS)."
+    },
+    {
+     "id": "PRS 61/2026",
+     "ementa": "Denomina \"Senado Cultural - Senador Eunício Oliveira\" o espaço do Senado Federal atualmente denominado Senado Cultural, situado no Setor de Clubes Esportivos Norte, em Brasília, Distrito Federal."
+    }
+   ]
+  }
+ ],
+ "senado_com": [
+  {
+   "hora": "09:00",
+   "sigla": "CAS",
+   "nome": "Assuntos Sociais",
+   "tipo": "Votações (10 itens)"
+  },
+  {
+   "hora": "09:00",
+   "sigla": "CCJ",
+   "nome": "Constituição, Justiça e Cidadania",
+   "tipo": "Votações (14 itens)"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CCT",
+   "nome": "Ciência, Tecnologia, Inovação e Informática",
+   "tipo": "Votações (42 itens)"
+  },
+  {
+   "hora": "10:30",
+   "sigla": "CEsp",
+   "nome": "Esporte",
+   "tipo": "Votações (3 itens)"
+  },
+  {
+   "hora": "10:30",
+   "sigla": "CE",
+   "nome": "Educação e Cultura",
+   "tipo": "Votações (11 itens)"
+  },
+  {
+   "hora": "11:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Votações (16 itens)"
+  },
+  {
+   "hora": "13:30",
+   "sigla": "CE",
+   "nome": "Educação e Cultura",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CSP",
+   "nome": "Segurança Pública",
+   "tipo": "Votações (6 itens)"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CMMPV 1399/2026",
+   "nome": "Mista da Medida Provisória n° 1399, de 2026",
+   "tipo": "Reunião"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CMMPV 1393/2026",
+   "nome": "Mista da Medida Provisória n° 1393, de 2026",
+   "tipo": "Votações (1 itens)"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CPCMS",
+   "nome": "Representação Brasileira no Parlamento do Mercosul",
+   "tipo": "Reunião"
+  }
+ ],
  "arquivos": [
   "agenda_1.png",
   "agenda_2.png",
   "agenda_3.png",
   "agenda_4.png",
-  "agenda_5.png"
+  "agenda_5.png",
+  "agenda_6.png",
+  "agenda_7.png",
+  "agenda_8.png",
+  "agenda_9.png"
  ],
  "semana_arquivos": []
 }

@@ -231,14 +231,142 @@
    "tipo": "Audiência Pública: Instruir o PL 4.227/2019, que \"confere ao Município de Jaguaretama/CE, o título de Capital Nacional do Espiritismo 1) LUCIANO PINHEIRO KLEIN FILHO | Autor do livro \"Bezerra de Menezes: o homem, seu tempo e sua missão\"; (Confirmado) 2) OLGA FREIRE | Presidente da Associação Peter Pan. (Confirmada)"
   }
  ],
- "senado_plen": [],
- "senado_com": [],
+ "senado_plen": [
+  {
+   "hora": "14:00",
+   "tipo": "Sessão deliberativa ordinária",
+   "casa": "SF",
+   "itens": [
+    {
+     "id": "PL 1361/2025",
+     "ementa": "Altera a Lei nº 14.260, de 8 de dezembro de 2021, para tornar permanentes os incentivos à indústria da reciclagem e ampliar o limite de dedução do imposto sobre a renda devido por pessoas jurídicas."
+    },
+    {
+     "id": "PL 3402/2026",
+     "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017, para dispor sobre as operações de financiamento à inovação e à digitalização com recursos do Fundo de Amparo ao Trabalhador (FAT) repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES)."
+    },
+    {
+     "id": "PLS 49/2015",
+     "ementa": "Institui a Política Nacional do Livro e regulação de preços."
+    },
+    {
+     "id": "PL 3543/2025",
+     "ementa": "Altera o Estatuto da Criança e do Adolescente, o Estatuto da Pessoa Idosa, o Estatuto da Pessoa com Deficiência, e a Lei nº 13.812, de 2019, para estabelecer a obrigatoriedade de alerta imediato em caso de desaparecimento de criança, de adolescente, de pessoa idosa e de pessoa com deficiência, denominado Alerta Pri."
+    },
+    {
+     "id": "PL 3630/2025",
+     "ementa": "Altera a Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais), para permitir o tratamento e a divulgação de dados pessoais, inclusive por meio de imagens e áudios, quando a captação ocorrer em situação de flagrante de crime em estabelecimento comercial."
+    },
+    {
+     "id": "MSF 74/2026",
+     "ementa": "Submete à apreciação do Senado Federal, nos termos do art. 52, incisos V e VII, da Constituição Federal, autorização para contratação de operação de crédito externo no valor de US$ 278.000.000,00 (duzentos e setenta e oito milhões de dólares dos Estados Unidos da América), entre a República Federativa do Brasil, de interesse do Ministério da Fazenda, e o Banco Interamericano de Desenvolvimento - BID, cujos recursos destinam-se ao financiamento do \"Programa de Modernização da Gestão Fiscal do Ministério da Fazenda - PROFISCO-III - MF\"."
+    },
+    {
+     "id": "PRS 79/2026",
+     "ementa": "Ratifica atos praticados no exercício das atribuições do Senado Federal previstas no inciso XIII do art. 52 da Constituição Federal e dispõe sobre a Advocacia do Senado Federal."
+    },
+    {
+     "id": "PL 4133/2023",
+     "ementa": "Dispõe sobre a política industrial, tecnológica, de inovação e de comércio exterior brasileira; altera as Leis nºs 15.122, de 11 de abril de 2025, 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), 8.987, de 13 de fevereiro de 1995, e 11.079, de 30 de dezembro de 2004; e revoga dispositivo da Lei nº 14.195, de 26 de agosto de 2021."
+    },
+    {
+     "id": "PL 6047/2026",
+     "ementa": "Denomina \"Lago Senador Eunício Oliveira\" o reservatório do Açude Público Fronteiras, conhecido como Lago de Fronteiras, no Município de Crateús, no Estado do Ceará."
+    },
+    {
+     "id": "PL 4932/2023",
+     "ementa": "Altera a Lei nº 14.478, de 21 de dezembro de 2022, para estabelecer a obrigatoriedade de transferência de recursos entre usuários e prestadoras de serviços de ativos virtuais por meio de contas de depósito ou de pagamento individualizadas, e para determinar a segregação patrimonial entre prestadoras de serviços de ativos virtuais e seus usuários; e altera a Lei nº 13.506, de 13 de novembro de 2017, para proibir a oferta ou a admissão a negociação ou registro de derivativos por prestadoras de serviços de ativos virtuais sem autorização da Comissão de Valores Mobiliários."
+    },
+    {
+     "id": "PL 2720/2023",
+     "ementa": "Tipifica crimes de discriminação contra pessoas expostas politicamente, contra pessoas que estejam respondendo a investigação preliminar, a termo circunstanciado, a inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa ou contra pessoas que figurem como parte ré de processo judicial em curso; altera a Lei nº 13.506, de 13 de novembro de 2017, para prescrever os procedimentos a serem adotados pelas instituições financeiras nos casos de negativa de abertura ou manutenção de conta ou de recusa na concessão de crédito; e dá outras providências."
+    },
+    {
+     "id": "PL 5742/2026",
+     "ementa": "Dispõe sobre medidas tributárias e aduaneiras referentes à realização da Copa do Mundo Feminina da Fédération Internationale de Football Association (FIFA) 2027 na República Federativa do Brasil."
+    },
+    {
+     "id": "PL 5017/2019",
+     "ementa": "Altera a Lei nº 10.438, de 26 de abril de 2002, para conceder descontos especiais nas tarifas de energia elétrica utilizada para atividade de irrigação, aquicultura e exploração de poços semiartesianos para dessedentação humana."
+    },
+    {
+     "id": "PL 2926/2023",
+     "ementa": "Dispõe sobre as instituições operadoras de infraestruturas do mercado financeiro no âmbito do Sistema de Pagamentos Brasileiro; altera o Decreto-Lei nº 73, de 21 de novembro de 1966, e as Leis nºs 6.385, de 7 de dezembro de 1976, 11.101, de 9 de fevereiro de 2005, e 12.865, de 9 de outubro de 2013; e revoga a Lei nº 10.214, de 27 de março de 2001, e dispositivos das Leis nºs 4.595, de 31 de dezembro de 1964, 12.810, de 15 de maio de 2013, 13.506, de 13 de novembro de 2017, e 13.986, de 7 de abril de 2020."
+    },
+    {
+     "id": "PL 2231/2022",
+     "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para permitir a realização de sustentação oral no julgamento de habeas corpus e no de agravo interno interposto contra decisão monocrática que extinguir habeas corpus ou lhe negar seguimento."
+    },
+    {
+     "id": "PRS 56/2026",
+     "ementa": "Cria, no âmbito do Senado Federal, o Observatório do Desenvolvimento Nacional, destinado ao acompanhamento de objetivos estratégicos, indicadores-chave nacionais e metas do planejamento do desenvolvimento nacional."
+    },
+    {
+     "id": "PRS 67/2024",
+     "ementa": "Dispõe sobre a realização periódica das pesquisas de amplo interesse público do Senado Federal."
+    }
+   ]
+  }
+ ],
+ "senado_com": [
+  {
+   "hora": "09:00",
+   "sigla": "CESPNE",
+   "nome": "Subcomissão Permanente do Plano Nacional de Educação",
+   "tipo": "Extraordinária"
+  },
+  {
+   "hora": "09:00",
+   "sigla": "CRE",
+   "nome": "Relações Exteriores e Defesa Nacional",
+   "tipo": "Votações (13 itens)"
+  },
+  {
+   "hora": "09:00",
+   "sigla": "CSP",
+   "nome": "Segurança Pública",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "10:00",
+   "sigla": "CTFC",
+   "nome": "Transparência, Governança, Fiscalização e Controle e Defesa do Consumidor",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "11:00",
+   "sigla": "CSP",
+   "nome": "Segurança Pública",
+   "tipo": "Votações (18 itens)"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CMCVM",
+   "nome": "Mista de Combate à Violência contra a Mulher",
+   "tipo": "Audiência pública"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CMMPV 1393/2026",
+   "nome": "Mista da Medida Provisória n° 1393, de 2026",
+   "tipo": "Votações (1 itens)"
+  },
+  {
+   "hora": "14:30",
+   "sigla": "CPCMS",
+   "nome": "Representação Brasileira no Parlamento do Mercosul",
+   "tipo": "Audiência pública"
+  }
+ ],
  "arquivos": [
   "agenda_1.png",
   "agenda_2.png",
   "agenda_3.png",
   "agenda_4.png",
-  "agenda_5.png"
+  "agenda_5.png",
+  "agenda_6.png",
+  "agenda_7.png",
+  "agenda_8.png"
  ],
  "semana_arquivos": []
 }

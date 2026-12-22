@@ -1,0 +1,19 @@
+{
+ "data": "2026-12-22",
+ "camara_plen": [],
+ "camara_com": [
+  {
+   "hora": "10:00",
+   "sigla": "EVENTOS",
+   "nome": "Outros Eventos",
+   "tipo": "Outro Evento"
+  }
+ ],
+ "senado_plen": [],
+ "senado_com": [],
+ "arquivos": [
+  "agenda_1.png",
+  "agenda_2.png"
+ ],
+ "semana_arquivos": []
+}
