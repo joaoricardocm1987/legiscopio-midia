@@ -1,0 +1,128 @@
+{
+ "selo": "DIREITO AO REPARO",
+ "cenas": [
+  {
+   "fala": "Quase todo mundo acha que lei aprovada já vale. Não é bem assim. O direito ao reparo, aprovado nesta segunda pela Câmara, ainda vai demorar meses para valer.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Aprovou, já vale?",
+    "subtitulo": "O caso do direito ao reparo"
+   }
+  },
+  {
+   "fala": "O projeto de lei oitocentos e cinco obriga fabricantes e importadores a garantir peças, ferramentas e manuais por pelo menos cinco anos, contados da chegada do produto ao mercado.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Peças garantidas",
+    "valor": "5 anos",
+    "rotulo": "mínimo, desde a chegada do produto ao mercado"
+   }
+  },
+  {
+   "fala": "E mais: você escolhe onde consertar, decide se mantém a garantia, e a obsolescência programada vira prática abusiva no Código de Defesa do Consumidor.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que diz o texto",
+    "itens": [
+     "Oficina à sua escolha",
+     "Garantia a seu critério",
+     "Obsolescência é abusiva"
+    ]
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o texto for sancionado, as peças ficam garantidas por cinco anos ou mais. Se for vetado, segue a regra atual, de peças por período razoável depois do fim da fabricação.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se sancionado: peças por 5 anos",
+     "Se vetado: segue o “período razoável”"
+    ]
+   }
+  },
+  {
+   "fala": "Na Câmara, a multa máxima caiu de cinquenta milhões para cinquenta mil reais. E saiu o trecho sobre serialização de peças, para não atrapalhar o programa Celular Seguro.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Mudou na Câmara",
+    "antes": {
+     "valor": "R$ 50 mi",
+     "rotulo": "multa máxima do Senado"
+    },
+    "depois": {
+     "valor": "R$ 50 mil",
+     "rotulo": "multa máxima aprovada"
+    }
+   }
+  },
+  {
+   "fala": "Agora, por que ainda não vale. Primeiro passo: a sanção. O presidente tem quinze dias úteis para sancionar ou vetar. Se ficar em silêncio, vira sanção tácita.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Sanção",
+    "valor": "15 dias úteis",
+    "rotulo": "para sancionar ou vetar (Constituição, art. 66)"
+   }
+  },
+  {
+   "fala": "Segundo: a publicação no Diário Oficial da União. É dessa data que começa a contagem do prazo para a lei valer.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "2º · Publicação",
+    "texto": "A data no Diário Oficial é o ponto de partida da contagem."
+   }
+  },
+  {
+   "fala": "Terceiro: a vacância da lei, o tempo para todo mundo se preparar. No direito ao reparo, são cento e oitenta dias. Quando a lei não diz nada, são quarenta e cinco.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "3º · Vacância",
+    "antes": {
+     "valor": "45 dias",
+     "rotulo": "regra geral (LINDB)"
+    },
+    "depois": {
+     "valor": "180 dias",
+     "rotulo": "direito ao reparo"
+    }
+   }
+  },
+  {
+   "fala": "Quem defende, como a advogada Karina Nunes Fritz, diz que consertar faz parte do direito de propriedade. A Abinee, da indústria eletrônica, já defendeu prazos diferentes para cada tipo de produto.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "direito de consertar o que é seu"
+    },
+    "depois": {
+     "valor": "Ressalva",
+     "rotulo": "prazo por tipo de produto"
+    }
+   }
+  },
+  {
+   "fala": "Os próximos passos: sanção ou veto, publicação e, cento e oitenta dias depois, as regras passam a valer. Se houver veto, o Congresso pode analisar depois do recesso.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Sanção ou veto",
+     "Publicação",
+     "Vale 180 dias depois"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Você sabia que lei aprovada não vale na hora? Comenta EU SABIA ou APRENDI. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Sabia que lei aprovada não vale na hora? EU SABIA ou APRENDI. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
