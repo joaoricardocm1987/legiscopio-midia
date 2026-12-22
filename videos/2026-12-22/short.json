@@ -1,0 +1,100 @@
+{
+ "selo": "DIREITO AO REPARO",
+ "cenas": [
+  {
+   "fala": "Quase todo mundo acha que lei aprovada já vale. Não é bem assim. O direito ao reparo, aprovado nesta segunda, mostra isso.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Aprovou, já vale?",
+    "subtitulo": "O caso do direito ao reparo"
+   }
+  },
+  {
+   "fala": "O projeto obriga fabricantes e importadores a garantir peças e ferramentas por pelo menos cinco anos. E você escolhe a oficina.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Peças garantidas",
+    "valor": "5 anos",
+    "rotulo": "mínimo, desde a chegada do produto ao mercado"
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o texto for sancionado, as peças ficam garantidas por cinco anos ou mais. Se for vetado, segue a regra atual, de peças por período razoável depois do fim da fabricação.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se sancionado: peças por 5 anos",
+     "Se vetado: segue o “período razoável”"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro passo: a sanção. O presidente tem quinze dias úteis para sancionar ou vetar. Se ficar em silêncio, vira sanção tácita.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Sanção",
+    "valor": "15 dias úteis",
+    "rotulo": "para sancionar ou vetar (Constituição, art. 66)"
+   }
+  },
+  {
+   "fala": "Segundo: a publicação no Diário Oficial da União. É dessa data que começa a contagem.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "2º · Publicação",
+    "texto": "A data no Diário Oficial é o ponto de partida da contagem."
+   }
+  },
+  {
+   "fala": "Terceiro: a vacância da lei. No direito ao reparo, são cento e oitenta dias. Se a lei não dissesse nada, seriam quarenta e cinco.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "3º · Vacância",
+    "antes": {
+     "valor": "45 dias",
+     "rotulo": "regra geral (LINDB)"
+    },
+    "depois": {
+     "valor": "180 dias",
+     "rotulo": "direito ao reparo"
+    }
+   }
+  },
+  {
+   "fala": "Quem defende diz que consertar faz parte do direito de quem comprou. A indústria eletrônica já defendeu prazos diferentes para cada tipo de produto.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "direito de consertar o que é seu"
+    },
+    "depois": {
+     "valor": "Ressalva",
+     "rotulo": "prazo por tipo de produto"
+    }
+   }
+  },
+  {
+   "fala": "Você sabia que lei aprovada não vale na hora? Comenta EU SABIA ou APRENDI. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Sabia que lei aprovada não vale na hora? EU SABIA ou APRENDI. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Lei aprovada já vale? O caso do direito ao reparo #Shorts",
+  "descricao": "Lei aprovada já vale? Não: o direito ao reparo mostra o caminho até a lei valer.\nA Câmara aprovou em 21/12 o PL 805/2024, que garante peças por pelo menos 5 anos. Agora o presidente tem 15 dias úteis para sancionar ou vetar e, depois da publicação, as regras valem em 180 dias.\nComenta aqui embaixo: você sabia que lei aprovada não vale na hora? EU SABIA ou APRENDI.\nO que está em jogo: se for sancionado, peças e ferramentas por pelo menos 5 anos e conserto onde você quiser; se for vetado, segue a regra atual do CDC, de peças por “período razoável” depois do fim da fabricação.\nVídeo completo no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #DireitoDoConsumidor",
+  "tags": [
+   "direito ao reparo",
+   "quando a lei começa a valer",
+   "vacatio legis",
+   "PL 805/2024",
+   "sanção presidencial",
+   "shorts"
+  ]
+ }
+}
