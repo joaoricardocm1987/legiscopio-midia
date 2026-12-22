@@ -13,7 +13,14 @@
       "fase": "Votação no Plenário da Câmara adiada em 21/12/2026; previsão de volta à pauta em fevereiro de 2027",
       "resumo": "Câmara adiou para 2027 a votação do marco legal da IA, que classifica sistemas por nível de risco e trata de direitos autorais no treino de IA.",
       "em_jogo": "Se aprovar (agora só em 2027): empresas passam a ter obrigações conforme o risco de cada sistema de IA, com fiscalização e punições, e regras de remuneração de autores. Como a Câmara mudou o texto, ele voltaria ao Senado. Se não: o país segue sem lei geral de IA.",
-      "veiculos": ["Metrópoles", "Correio Braziliense", "Brasil de Fato", "O Tempo", "ND+", "VTV News"],
+      "veiculos": [
+        "Metrópoles",
+        "Correio Braziliense",
+        "Brasil de Fato",
+        "O Tempo",
+        "ND+",
+        "VTV News"
+      ],
       "fontes": [
         "https://www.metropoles.com/brasil/apos-impasse-camara-decide-adiar-votacao-do-marco-legal-da-ia",
         "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html",
@@ -32,7 +39,16 @@
       "fase": "Veto total derrubado em sessão do Congresso em 17/12/2026; vai à promulgação",
       "resumo": "Congresso derrubou o veto ao contrato de primeiro emprego: FGTS de 2% a 6% e INSS patronal de 10% para jovens de 18 a 29 anos sem carteira assinada.",
       "em_jogo": "O que muda: na contratação de jovens de 18 a 29 anos que nunca tiveram carteira assinada (e que tenham se matriculado em curso superior, técnico ou EJA), o depósito de FGTS cai de 8% para 6% (4% em pequenas empresas e entidades sem fins lucrativos, 2% em microempresas) e o INSS patronal, de 20% para 10%. Contrato de 6 meses a 2 anos, limitado a 10% dos empregados; não vale para trabalho intermitente, doméstico, rural ou público. Como era: o veto de 18/06/2026 tinha barrado tudo. Ainda depende de promulgação e de regulamentação pelo governo.",
-      "veiculos": ["Agência Senado", "Diário do Centro do Mundo", "Contábeis", "ClickPB", "Mix Vale", "JM Online", "Difusora Mossoró", "Sou Brasília"],
+      "veiculos": [
+        "Agência Senado",
+        "Diário do Centro do Mundo",
+        "Contábeis",
+        "ClickPB",
+        "Mix Vale",
+        "JM Online",
+        "Difusora Mossoró",
+        "Sou Brasília"
+      ],
       "fontes": [
         "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens",
         "https://difusoramossoro.com.br/congresso-derruba-veto-de-lula-e-aprova-reducao-do-fgts-para-contratacao-de-jovens-veja-como-votaram-deputados-e-senadores-do-rn/"
@@ -49,7 +65,17 @@
       "fase": "Votação concluída na Câmara em 16/12/2026 (410 a 19, 7 abstenções); vai à sanção",
       "resumo": "Projeto proíbe bancos de recusar conta ou crédito a pessoas politicamente expostas só por essa condição; recusa terá de ser justificada por escrito.",
       "em_jogo": "Se sancionado: recusa de conta ou crédito a pessoa politicamente exposta (políticos, membros do Judiciário e parentes) ou a investigados e réus só por essa condição passa a ser proibida; o banco terá 5 dias úteis para justificar por escrito, o cliente pode recorrer em 30 dias úteis e o banco decide em 15; multa de R$ 10 mil por dia de atraso. Vigência 180 dias após a publicação. Se vetado: volta ao Congresso para análise do veto.",
-      "veiculos": ["SBT News", "Sul21", "O Liberal", "Times Brasil (CNBC)", "Itatiaia", "A Crítica (MS)", "NC News", "Space Money", "Mix Vale"],
+      "veiculos": [
+        "SBT News",
+        "Sul21",
+        "O Liberal",
+        "Times Brasil (CNBC)",
+        "Itatiaia",
+        "A Crítica (MS)",
+        "NC News",
+        "Space Money",
+        "Mix Vale"
+      ],
       "fontes": [
         "https://www.mixvale.com.br/2026/12/21/camara-aprova-projeto-que-proibe-bancos-de-negar-conta-a-politicos/",
         "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-punir-bancos-que-negam-contas-a-politicos-incluindo-reus",
@@ -66,7 +92,10 @@
       "fase": "Substitutivo aprovado no Plenário da Câmara em 21/12/2026 (sem placar registrado na API; turno único); vai ao Senado",
       "resumo": "Câmara aprovou regras de segurança para academias: profissional de educação física durante todo o horário, questionário de saúde e desfibrilador nas maiores.",
       "em_jogo": "Se virar lei: cada unidade precisa de ao menos um profissional de educação física enquanto estiver aberta; aluno preenche questionário de saúde na matrícula e na renovação (anual) e, se responder 'sim' a alguma pergunta, apresenta atestado médico; academias com mais de 1.000 alunos ativos por unidade precisam ter desfibrilador e treinar a equipe. Se o Senado não aprovar: nada muda.",
-      "veiculos": ["Agência Câmara", "O Rebate"],
+      "veiculos": [
+        "Agência Câmara",
+        "O Rebate"
+      ],
       "fontes": [
         "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias",
         "https://dadosabertos.camara.leg.br/api/v2/votacoes/2661182-18",
@@ -83,7 +112,9 @@
       "fase": "Aprovado no Plenário do Senado em 21/12/2026 com mudança; volta à Câmara",
       "resumo": "Senado aprovou regras de negociação coletiva entre governo e servidores, com ao menos uma rodada anual sobre salário, carreira e condições de trabalho.",
       "em_jogo": "Se virar lei: negociação permanente entre administração pública e entidades de servidores, com pelo menos uma rodada por ano sobre remuneração, carreira e condições de trabalho; regras de representação sindical e licença remunerada para mandato sindical (Lei 8.112/1990). O Senado mudou o texto (associação pode negociar se tiver 10 anos OU 25% da categoria), por isso volta à Câmara — só em 2027.",
-      "veiculos": ["Agência Senado"],
+      "veiculos": [
+        "Agência Senado"
+      ],
       "fontes": [
         "https://www12.senado.leg.br/noticias/materias/2026/12/21/negociacao-coletiva-no-servico-publico-volta-a-camara-com-mudanca-do-senado",
         "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=1893&ano=2026"
@@ -100,7 +131,9 @@
       "fase": "Aprovado no Senado em 21/12/2026; vai à sanção",
       "resumo": "Professor em função pedagógica nas secretarias de Educação e afastado para formação poderá contar esse tempo como magistério, inclusive para aposentadoria especial.",
       "em_jogo": "O que muda (se sancionado): o tempo de professores em funções predominantemente pedagógicas no órgão gestor da rede de ensino e o afastamento para programas de formação ou pós-graduação stricto sensu passam a contar como efetivo exercício do magistério, requisito da aposentadoria especial. Como era: a LDB não previa expressamente esses casos.",
-      "veiculos": ["Agência Senado"],
+      "veiculos": [
+        "Agência Senado"
+      ],
       "fontes": [
         "https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio"
       ],
@@ -110,6 +143,8 @@
     }
   ],
   "conceitos_terca": null,
-  "escolhidos": [],
+  "escolhidos": [
+    6
+  ],
   "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
 }
