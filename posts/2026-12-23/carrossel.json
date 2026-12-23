@@ -1,0 +1,77 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "teacher classroom Brazil school"
+   },
+   "rotulo": "Vai à sanção",
+   "titulo": "Tempo fora da sala conta para a aposentadoria do professor?",
+   "destaque": "PL 2.709/2022",
+   "subtitulo": "O Senado aprovou em 21/12 e o texto vai à sanção do presidente."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "school blackboard chalk"
+   },
+   "valor": "5 anos",
+   "rotulo": "a menos na idade mínima: é o que a Constituição garante ao professor que comprova o tempo exigido de magistério.",
+   "fonte": "Fonte: Agência Senado e Constituição Federal"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "office desk documents education"
+   },
+   "titulo": "Como é hoje",
+   "itens": [
+    "A LDB conta como magistério a sala de aula, a direção e a coordenação pedagógica dentro da escola.",
+    "A secretaria de Educação não é escola: a cessão para fora das escolas interrompe a contagem.",
+    "Para o STF, a regra vale para professores de carreira, em funções pedagógicas."
+   ],
+   "nota": "Fontes: Agência Senado e Nota Informativa 122/2026 do Ministério da Previdência"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se for sancionado",
+   "sim": [
+    "Trabalho pedagógico na secretaria conta como magistério",
+    "Afastamento para mestrado ou doutorado não interrompe",
+    "Esse tempo entra na aposentadoria especial"
+   ],
+   "nao_rotulo": "Se for vetado",
+   "nao": [
+    "Só conta o trabalho dentro da escola",
+    "Tempo na secretaria segue fora da conta",
+    "O veto volta para análise do Congresso"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Julio Martins",
+     "cargo": "Advogado especialista em Direito Previdenciário",
+     "texto": "Avalia que a mudança busca isonomia entre as funções de magistério e reforça a valorização dos profissionais da educação.",
+     "onde": "Previdenciarista, 27/10/2025"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Cristiane Vansuita",
+     "cargo": "Advogada do instituto de previdência de Joinville (Ipreville)",
+     "texto": "Pela leitura dela do STF, só contam funções pedagógicas de professores de carreira; tarefas burocráticas ficam de fora.",
+     "onde": "Revista da PGM de Joinville, dez/2023"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você acha que esse tempo deve contar? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Senado Federal, Agência Senado, Ministério da Previdência, Previdenciarista e Revista da PGM de Joinville"
+  }
+ ]
+}
