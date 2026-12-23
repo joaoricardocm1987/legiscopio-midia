@@ -1,0 +1,164 @@
+{
+  "data_publicacao": "2026-12-24",
+  "gerado_em": "2026-12-23T19:45-03:00",
+  "dia_da_semana": "quinta-feira (vídeo de notícia); véspera de Natal; Congresso em recesso desde 23/12 até 01/02/2027",
+  "recomendado": 1,
+  "motivo_recomendacao": "Decisão já tomada e à espera de sanção, mexe com emprego de jovens (cotas de aprendiz), está em vários veículos com entidades pedindo veto e ainda não virou post.",
+  "opcoes": [
+    {
+      "n": 1,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Estatuto do Aprendiz / regras do jovem aprendiz",
+      "proposicao": "PL 6.461/2019 (Câmara, após mudanças do Senado)",
+      "fase": "Câmara concluiu a votação em 16/12/2026 mantendo mudanças do Senado; enviado à sanção em 18/12/2026 (situação na API: 'Aguardando Sanção')",
+      "resumo": "Estatuto do Aprendiz vai à sanção: mantém cota de 5% a 15%, mas tira da base de cálculo funções vedadas a menores de 18; entidades estudantis pedem veto.",
+      "em_jogo": "Se sancionado: aprendiz de 14 a 24 anos (sem limite para pessoa com deficiência); contrato de até 2 anos (3 para curso técnico e pessoa com deficiência) e possibilidade de dois contratos seguidos; cota de 5% a 15% em médias e grandes empresas, sem contar na base funções incompatíveis com menores de 18 (insalubres, perigosas, noturnas etc.) e com isenção para empregadores rurais, pessoas físicas e entes públicos estatutários; multa passa a R$ 1.500 por aprendiz não contratado por mês (até 5 meses por autuação); prioridade a alunos de escola pública e jovens vulneráveis. Se vetado (no todo ou em parte): trechos vetados voltam ao Congresso. Estimativas de vagas afetadas (377 mil, segundo o CIEE; até 728 mil, segundo a Ubes) são de entidades, não oficiais.",
+      "veiculos": [
+        "Correio Braziliense",
+        "Metrópoles",
+        "O Povo",
+        "Jornal de Brasília",
+        "Sul21",
+        "Acessa.com",
+        "A Crítica (MS)",
+        "Fenacon",
+        "Tribuna do Sertão"
+      ],
+      "fontes": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2234260",
+        "https://sul21.com.br/noticias/politica/2026/12/camara-aprova-estatuto-do-aprendiz-texto-vai-a-sancao-presidencial/",
+        "https://www.correiobraziliense.com.br/economia/2026/12/7557495-vagas-de-aprendiz-em-risco.html"
+      ],
+      "nota": 8,
+      "nota_detalhe": "repercussão 3 + proximidade 3 (prazo de sanção correndo) + interesse 2",
+      "aviso": "Placar da votação final não encontrado nas fontes lidas; conferir em /proposicoes/2234260/votacoes antes de publicar números."
+    },
+    {
+      "n": 2,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Socorro ao BRB / MP do Banco de Brasília (caso Master)",
+      "proposicao": "MP 1.408/2026 (Congresso Nacional)",
+      "fase": "Editada em 19/12/2026, já em vigor; precisa ser votada por Câmara e Senado (prazos suspensos no recesso)",
+      "resumo": "MP autoriza a Caixa a emprestar R$ 3 bi ao BRB, em 10 anos, e cria regime para transferir obrigações de depósitos judiciais a uma estatal do DF.",
+      "em_jogo": "Se o Congresso aprovar: vira lei o empréstimo de R$ 3 bilhões da Caixa ao BRB (juros de até 100% do CDI, garantia em ativos do DF) e o regime que transfere cerca de R$ 24 bilhões em obrigações ligadas a depósitos judiciais para uma estatal distrital, com a Caixa responsável pelos pagamentos; a União não dá garantia nem assume dívidas. Se não aprovar no prazo: a MP perde a validade. Depósitos bancários comuns não estão incluídos.",
+      "veiculos": [
+        "Congresso em Foco",
+        "SBT News",
+        "Folha de Pernambuco",
+        "Forbes Brasil",
+        "O Povo",
+        "Suno",
+        "Times Brasil (CNBC)",
+        "Space Money",
+        "Brasil 247",
+        "Mix Vale",
+        "A Crítica (MS)",
+        "Agência Brasil (Radioagência)"
+      ],
+      "fontes": [
+        "https://www.congressoemfoco.com.br/noticia/132670/lula-autoriza-por-mp-emprestimo-de-r-3-bilhoes-da-caixa-ao-brb",
+        "https://pnba.com.br/politica/recesso-parlamentar-congresso-comissao-representativa-2027/",
+        "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/congresso-deve-retomar-projetos-polemicos-em-fevereiro-de-2027"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 3 + proximidade 1 (votação só após o recesso) + interesse 1",
+      "aviso": "Tema com ângulo de escândalo financeiro (Banco Master): manter o foco no texto da MP e na tramitação, sem nomes."
+    },
+    {
+      "n": 3,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Misoginia como crime",
+      "proposicao": "PL 896/2023 (Câmara; já aprovado pelo Senado)",
+      "fase": "Pronto para pauta no Plenário da Câmara, em urgência; não votado antes do recesso (fica para 2027)",
+      "resumo": "Projeto que torna crime a misoginia, nos moldes da Lei do Racismo, ficou para 2027 sem acordo na Câmara; listas de pendências do Congresso o destacam.",
+      "em_jogo": "Se aprovar: ódio ou aversão a mulheres passa a ser crime previsto na Lei 7.716/1989 (Lei do Racismo), com pena de 2 a 5 anos de prisão e multa, segundo o texto descrito pela imprensa; se a Câmara mudar o texto, volta ao Senado. Se não: segue sem tipo penal específico. Ponto de divergência: a redação sobre liberdade de expressão.",
+      "veiculos": [
+        "Metrópoles",
+        "RIC",
+        "Agência Brasil (Radioagência)",
+        "NC News",
+        "Gazeta Brasil",
+        "Pense Jornal"
+      ],
+      "fontes": [
+        "https://www.metropoles.com/brasil/maioridade-fim-da-reeleicao-e-mais-o-que-congresso-deixou-para-2027",
+        "https://ric.com.br/politica/veja-quais-votacoes-importantes-ficaram-para-2027-no-congresso-nacional/",
+        "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/congresso-deve-retomar-projetos-polemicos-em-fevereiro-de-2027",
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612930"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 2 + proximidade 0 + interesse 2",
+      "aviso": "Pena de 2 a 5 anos vem da reportagem (Metrópoles); conferir no texto do relatório antes de publicar."
+    },
+    {
+      "n": 4,
+      "grupo": "Decisão do Congresso",
+      "assunto": "FGTS menor no primeiro emprego",
+      "proposicao": "PL 5.228/2019 (Veto 34/2026, Congresso Nacional)",
+      "fase": "Veto total derrubado em sessão do Congresso em 17/12/2026; vai à promulgação",
+      "resumo": "Congresso derrubou o veto ao contrato de primeiro emprego: FGTS de 2% a 6% e INSS patronal de 10% para jovens de 18 a 29 anos sem carteira assinada.",
+      "em_jogo": "O que muda: na contratação de jovens de 18 a 29 anos que nunca tiveram carteira assinada (matriculados em curso superior, técnico ou EJA), o FGTS cai de 8% para 6% (4% em pequenas empresas e entidades sem fins lucrativos, 2% em microempresas) e o INSS patronal, de 20% para 10%. Contrato de 6 meses a 2 anos, até 10% dos empregados; não vale para trabalho intermitente, doméstico, rural ou público. Como era: o veto de 18/06/2026 tinha barrado tudo. Depende de promulgação e de regulamentação do governo.",
+      "veiculos": [
+        "Agência Senado",
+        "SBT News",
+        "Diário do Centro do Mundo",
+        "Contábeis",
+        "Mix Vale"
+      ],
+      "fontes": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens",
+        "https://sbtnews.sbt.com.br/noticia/politica/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-do-judiciario"
+      ],
+      "nota": 7,
+      "nota_detalhe": "repercussão 2 + proximidade 3 + interesse 2",
+      "aviso": "Já esteve na lista de 23/12 (opção 2), não escolhido e não publicado. Placar não informado nas fontes oficiais lidas. Combina com a opção 1 (ambos sobre emprego de jovens)."
+    },
+    {
+      "n": 5,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Bancos não poderão negar conta a políticos sem justificar",
+      "proposicao": "PL 2.720/2023 (Câmara, após substitutivo do Senado)",
+      "fase": "Votação concluída na Câmara em 16/12/2026; vai à sanção (situação na API: 'Aguardando Autógrafos na Mesa')",
+      "resumo": "Projeto obriga bancos a justificar por escrito, em 5 dias úteis, a recusa de conta ou crédito a pessoas politicamente expostas, investigados e réus.",
+      "em_jogo": "Se sancionado: recusa de conta ou crédito a pessoa politicamente exposta (e parentes, colaboradores próximos e empresas ligadas), investigados ou réus terá de ser justificada tecnicamente por escrito em 5 dias úteis, sob multa de R$ 10 mil por dia; cliente pode recorrer; vale também para emissores de cartão; a condição de pessoa politicamente exposta passa a durar 6 meses após deixar o cargo (hoje, 5 anos). O Senado retirou a pena de prisão para funcionários de banco. Se vetado: volta ao Congresso.",
+      "veiculos": [
+        "SBT News",
+        "Sul21",
+        "O Liberal",
+        "Times Brasil (CNBC)",
+        "Itatiaia",
+        "Mix Vale"
+      ],
+      "fontes": [
+        "https://sbtnews.sbt.com.br/noticia/politica/camara-aprova-punir-bancos-que-negam-contas-a-politicos-incluindo-reus",
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2364109"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 2 + proximidade 2 + interesse 1",
+      "aviso": "Já esteve na lista de 23/12 (opção 3), não escolhido e não publicado. Placar não reconferido nesta execução."
+    },
+    {
+      "n": 6,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Educador físico obrigatório e desfibrilador em academias",
+      "proposicao": "PL 6.059/2026 (Câmara)",
+      "fase": "Substitutivo aprovado no Plenário da Câmara em 21/12/2026 (sem placar registrado na API); vai ao Senado",
+      "resumo": "Câmara aprovou regras para academias: profissional de educação física em todo o horário, questionário de saúde e desfibrilador nas com mais de 1.000 alunos.",
+      "em_jogo": "Se virar lei: cada unidade precisa de ao menos um profissional de educação física durante todo o funcionamento; aluno preenche questionário de saúde na matrícula e na renovação anual e, se responder 'sim' a alguma pergunta, apresenta atestado (com exceções definidas em regulamento); academias com mais de 1.000 matrículas ativas precisam de desfibrilador e equipe treinada. Se o Senado não aprovar: nada muda. Senado só volta a votar em fevereiro.",
+      "veiculos": [
+        "Agência Câmara",
+        "O Rebate"
+      ],
+      "fontes": [
+        "https://www.camara.leg.br/noticias/1331972-camara-aprova-projeto-que-exige-profissional-de-educacao-fisica-em-academias",
+        "https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-18&dataFim=2026-12-23&ordem=DESC&ordenarPor=dataHoraRegistro&itens=100"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 1 + proximidade 1 + interesse 2",
+      "aviso": "Já esteve na lista de 23/12 (opção 4), não escolhido e não publicado."
+    }
+  ],
+  "conceitos_terca": null,
+  "escolhidos": [],
+  "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
+}
