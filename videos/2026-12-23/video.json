@@ -1,0 +1,284 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Fora da sala",
+  "linha2": "conta tempo?",
+  "destaque": "5 anos"
+ },
+ "comentario": "Você é professor ou já trabalhou numa secretaria de Educação? Conta aqui se essa mudança faria diferença na sua aposentadoria.",
+ "cenas": [
+  {
+   "fala": "Professor que sai da sala de aula para a secretaria de Educação pode estar perdendo tempo de aposentadoria. Nesta segunda, o Senado aprovou um projeto que muda isso: o trabalho pedagógico na secretaria e o afastamento para mestrado ou doutorado passam a contar como magistério. O texto vai à sanção. Fica até o final que eu explico por que hoje esse tempo não conta e quem pode ser afetado.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Aposentadoria de professor",
+    "subtitulo": "Tempo na secretaria pode contar"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender três coisas: o que o projeto muda na lei, por que a regra de hoje deixa esse tempo de fora, e o que ainda falta para a mudança valer.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Aposentadoria especial",
+    "valor": "5 anos",
+    "rotulo": "a menos na idade mínima para o professor"
+   }
+  },
+  {
+   "fala": "O projeto é o PL dois mil setecentos e nove, de dois mil e vinte e dois. PL quer dizer projeto de lei. Ele foi aprovado pelo Plenário do Senado na segunda-feira, vinte e um de dezembro, com uma emenda de redação. A ficha do Senado registra dois votos contrários. Como já tinha passado pela Câmara, o texto agora vai para a sanção do presidente.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O que foi aprovado",
+    "valor": "PL 2.709/2022",
+    "rotulo": "aprovado no Plenário do Senado em 21/12/2026"
+   }
+  },
+  {
+   "fala": "O texto muda a LDB, a Lei de Diretrizes e Bases da Educação, de mil novecentos e noventa e seis. É ela que diz o que conta como função de magistério. Hoje, o artigo sessenta e sete fala em três coisas: dar aula, dirigir a escola e fazer coordenação ou assessoramento pedagógico. Mas tudo isso dentro de um estabelecimento de educação básica.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Como é hoje",
+    "itens": [
+     "Dar aula",
+     "Dirigir a escola",
+     "Coordenação pedagógica na escola"
+    ]
+   }
+  },
+  {
+   "fala": "E aí está o ponto. Uma nota do Ministério da Previdência, de dois mil e vinte e seis, resume o entendimento atual: a secretaria de Educação não é estabelecimento de ensino. Por isso, quando o professor é cedido para fora das escolas, a contagem do tempo de magistério é interrompida.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Secretaria não é escola",
+    "texto": "Pela regra atual, o professor cedido para fora das escolas interrompe a contagem do tempo de magistério."
+   }
+  },
+  {
+   "fala": "Isso pesa porque a aposentadoria do professor tem uma regra própria. A Constituição dá cinco anos a menos na idade mínima para quem comprova o tempo exigido de magistério na educação infantil, no ensino fundamental ou no médio. Quem fica anos fora da escola pode precisar trabalhar mais tempo até se aposentar.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Por que pesa",
+    "antes": {
+     "valor": "Fora da escola",
+     "rotulo": "tempo não conta como magistério"
+    },
+    "depois": {
+     "valor": "Na escola",
+     "rotulo": "tempo conta para a regra especial"
+    }
+   }
+  },
+  {
+   "fala": "Um exemplo concreto é a regra do professor federal, depois da reforma da Previdência de dois mil e dezenove. Ele pode se aposentar aos cinquenta e sete anos, se for mulher, ou aos sessenta, se for homem. Mas precisa de vinte e cinco anos de contribuição exclusivamente em magistério, segundo o Ministério da Previdência.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Exemplo: professor federal",
+    "valor": "57 e 60 anos",
+    "rotulo": "com 25 anos só em magistério · Fonte: Ministério da Previdência"
+   }
+  },
+  {
+   "fala": "Estados e municípios têm suas próprias regras de aposentadoria para os professores das redes deles. A Constituição deixa para a lei de cada um definir o tempo de magistério exigido. O que o projeto faz é mudar a definição nacional do que conta como função de magistério.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Cada rede tem suas regras",
+    "texto": "A Constituição deixa para cada ente fixar o tempo exigido. O projeto muda a definição nacional de função de magistério."
+   }
+  },
+  {
+   "fala": "Agora, a primeira mudança. Pelo texto aprovado, o trabalho de professores em atividades de caráter predominantemente pedagógico no órgão gestor da rede de ensino passa a ser função de magistério. Na prática, o órgão gestor é a secretaria de Educação do município, do estado ou do Distrito Federal.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Mudança 1: a secretaria",
+    "texto": "Trabalho predominantemente pedagógico no órgão gestor da rede de ensino passa a contar como magistério."
+   }
+  },
+  {
+   "fala": "A segunda mudança vale para quem se afasta para estudar. O afastamento para programas de treinamento, formação ou pós-graduação stricto sensu, que é o mestrado e o doutorado, passa a ser considerado continuidade do exercício do magistério. Ou seja, a contagem não para enquanto o professor se qualifica.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Mudança 2: estudar",
+    "itens": [
+     "Professor em sala",
+     "Afastado para mestrado",
+     "Volta à escola"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Essa discussão não é nova. Em dois mil e seis, uma lei incluiu a direção e a coordenação pedagógica entre as funções de magistério. Em dois mil e oito, o Supremo Tribunal Federal confirmou essa regra, mas para funções pedagógicas exercidas em escolas e por professores de carreira.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Como chegamos aqui",
+    "itens": [
+     "2006: lei inclui direção e coordenação",
+     "2008: STF confirma, só na escola",
+     "2026: Senado aprova a secretaria"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "O projeto foi apresentado na Câmara em três de novembro de dois mil e vinte e dois. Lá, ele tramitou de forma conclusiva, ou seja, foi decidido nas comissões, sem passar pelo Plenário. Chegou ao Senado em dezembro de dois mil e vinte e cinco. A Comissão de Educação aprovou o parecer em nove de dezembro deste ano, com pedido de urgência.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "A tramitação",
+    "itens": [
+     "Câmara: 03/11/2022",
+     "Senado recebe: 22/12/2025",
+     "Comissão de Educação: 09/12/2026",
+     "Plenário: 21/12/2026"
+    ],
+    "atual": 3
+   }
+  },
+  {
+   "fala": "Fizemos as contas com as datas oficiais. Segundo o cálculo do Legiscópio, o projeto passou mil cento e quarenta e cinco dias na Câmara e trezentos e sessenta e quatro dias no Senado. No total, foram mil quinhentos e nove dias, pouco mais de quatro anos, da apresentação até a aprovação final.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Quanto tempo levou",
+    "itens": [
+     {
+      "rotulo": "Na Câmara",
+      "valor": 1145,
+      "texto": "1.145 dias"
+     },
+     {
+      "rotulo": "No Senado",
+      "valor": 364,
+      "texto": "364 dias"
+     }
+    ],
+    "nota": "Cálculo do Legiscópio com datas da Câmara e do Senado"
+   }
+  },
+  {
+   "fala": "O que está em jogo é isto. Se o texto for sancionado, o trabalho pedagógico na secretaria e o afastamento para mestrado ou doutorado passam a contar como magistério para a aposentadoria especial. Se for vetado, segue a regra atual: só conta o trabalho feito dentro da escola, e o veto volta para análise do Congresso.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se for sancionado: tempo na secretaria conta",
+     "Se for vetado: só conta o tempo na escola"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende o projeto fala em igualdade. O autor, na justificativa, diz que a lei de dois mil e seis deixou de fora os profissionais de coordenação e assessoramento das secretarias. O relator no Senado afirmou que separar escola e secretaria cria uma distinção artificial entre funções que são pedagógicas, e defendeu a formação como parte da carreira.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Igualdade entre funções pedagógicas na escola e na secretaria. Formação como parte da carreira do professor."
+   }
+  },
+  {
+   "fala": "Do outro lado, a ficha do Senado registra dois votos contrários, sem detalhar os motivos. Nas discussões técnicas sobre o tema, a ressalva mais frequente é sobre o limite: o que é trabalho pedagógico e o que é tarefa administrativa dentro de uma secretaria. Os tribunais vêm decidindo esses casos de formas diferentes.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem critica",
+    "itens": [
+     "Dois votos contrários no Senado",
+     "Onde termina o pedagógico?",
+     "Tribunais com decisões diferentes"
+    ]
+   }
+  },
+  {
+   "fala": "E o que dizem os especialistas? O advogado previdenciarista Julio Martins avalia que a mudança busca isonomia entre as funções e reforça a valorização dos profissionais da educação. Já Cristiane Vansuita, advogada do instituto de previdência dos servidores de Joinville, escreveu que, pela leitura das decisões do Supremo, só contam funções pedagógicas de professores de carreira, e que tarefas burocráticas ficam de fora.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O que dizem especialistas",
+    "antes": {
+     "valor": "Isonomia",
+     "rotulo": "Julio Martins, advogado previdenciarista"
+    },
+    "depois": {
+     "valor": "Limites",
+     "rotulo": "Cristiane Vansuita, Ipreville"
+    }
+   }
+  },
+  {
+   "fala": "Quem pode ser afetado? Pelo texto, os professores que atuam em funções predominantemente pedagógicas nas secretarias, como coordenação e assessoramento, e os que se afastam para formação. O texto fala em atividades exercidas por professores. As fontes lidas não trazem estimativa de quantos professores seriam alcançados.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem pode ser afetado?",
+    "itens": [
+     "Professor em função pedagógica na secretaria",
+     "Professor afastado para mestrado ou doutorado"
+    ]
+   }
+  },
+  {
+   "fala": "Agora, os próximos passos. O presidente tem quinze dias úteis para sancionar ou vetar, no todo ou em parte. Se sancionar, a lei vale a partir da publicação, como prevê o próprio texto. Se houver veto, o Congresso analisa e pode manter ou derrubar a decisão.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Senado aprovou",
+     "Sanção ou veto",
+     "Publicação: passa a valer"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Resumindo em três pontos. Primeiro: hoje, o tempo de professor na secretaria de Educação não conta como magistério. Segundo: o projeto aprovado faz esse tempo e o afastamento para estudar contarem para a aposentadoria especial. Terceiro: ainda falta a sanção.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo em 3 pontos",
+    "itens": [
+     "Hoje: secretaria não conta",
+     "Projeto: secretaria e estudo contam",
+     "Falta a sanção"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo, do Senado Federal, da Câmara dos Deputados, do Ministério da Previdência e dos especialistas citados, estão na descrição. Se o vídeo te ajudou, se inscreva no canal e compartilhe com um professor. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Aposentadoria de professor: tempo na secretaria vai contar?",
+  "descricao": "Aposentadoria de professor: o tempo na secretaria de Educação pode passar a contar como magistério.\nAposentadoria especial do professor (PL 2.709/2022): entenda por que hoje o trabalho pedagógico na secretaria de Educação e o afastamento para mestrado ou doutorado ficam de fora, o que o Senado aprovou em 21/12/2026 e o que falta para valer.\n\nComenta aqui embaixo: você é professor ou já trabalhou numa secretaria de Educação? Conta se essa mudança faria diferença na sua aposentadoria.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nAgência Senado (21/12/2026) — https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio\nSenado Federal — tramitação do PL 2.709/2022 — https://www25.senado.leg.br/web/atividade/materias/-/materia/172273\nSenado Federal — parecer da Comissão de Educação — https://legis.senado.leg.br/sdleg-getter/documento/download/e3f9e8ad-cb22-4a5d-b2d2-381558920dc9\nAgência Senado (09/12/2026, via Tribuna do Sertão) — https://www.tribunadosertao.com.br/politica/2026/12/09/1040649-ce-aprova-funcoes-pedagogicas-em-secretarias-de-educacao-como-magisterio\nCâmara dos Deputados — dados abertos do PL 2.709/2022 — https://dadosabertos.camara.leg.br/api/v2/proposicoes/2336501\nMinistério da Previdência — Nota Informativa 122/2026 — https://www.gov.br/previdencia/pt-br/assuntos/rpps/legislacao-dos-rpps/2025/NotaInformativaSEIn1222026MPSAposentadoriadoprofessoreefeitosdaLein15.326de2026.pdf\nCongresso em Foco (21/12/2026) — https://www.congressoemfoco.com.br/noticia/132708/senado-aprova-novas-regras-para-aposentadoria-especial-de-docentes\nJulio Martins, Previdenciarista (27/10/2025) — https://previdenciarista.com/blog/supervisores-de-educacao-poderao-ter-direito-a-aposentadoria-especial/\nCristiane Vansuita, Revista da PGM de Joinville (dez/2023) — https://joinville.sc.gov.br/wp-content/uploads/2024/06/A-contagem-de-tempo-em-atividade-de-magisterio-para-fins-de-aposentadoria-especial-do-Professor-Readaptado-EBOOK-RPGMJ-Ano-1-Numero-1-2023.pdf\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #Educação",
+  "tags": [
+   "aposentadoria de professor",
+   "aposentadoria especial professor",
+   "PL 2709/2022",
+   "professor secretaria de educação aposentadoria",
+   "tempo de magistério",
+   "coordenador pedagógico aposentadoria",
+   "LDB artigo 67",
+   "Legiscópio"
+  ]
+ }
+}
