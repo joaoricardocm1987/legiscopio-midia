@@ -1,0 +1,108 @@
+{
+ "selo": "APOSENTADORIA DO PROFESSOR",
+ "cenas": [
+  {
+   "fala": "Quase todo mundo acha que professor que vai trabalhar na secretaria de Educação continua contando tempo de magistério. Hoje, não é bem assim. Funciona assim.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Fora da sala, conta?",
+    "subtitulo": "PL 2.709/2022 · vai à sanção"
+   }
+  },
+  {
+   "fala": "Primeiro: a aposentadoria especial dá ao professor cinco anos a menos na idade mínima. Mas só conta o tempo de magistério: dar aula, dirigir a escola ou coordenar dentro dela.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1 · A regra especial",
+    "valor": "5 anos",
+    "rotulo": "a menos na idade mínima, com tempo de magistério"
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o texto for sancionado, o trabalho pedagógico na secretaria e o afastamento para estudar passam a contar. Se for vetado, só conta o tempo dentro da escola, como hoje.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se for sancionado: tempo na secretaria conta",
+     "Se for vetado: só conta o tempo na escola"
+    ]
+   }
+  },
+  {
+   "fala": "Segundo: a secretaria de Educação não é escola. Pela regra atual, quando o professor é cedido para fora das escolas, a contagem para, segundo o Ministério da Previdência.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "2 · Secretaria não é escola",
+    "antes": {
+     "valor": "Escola",
+     "rotulo": "tempo conta"
+    },
+    "depois": {
+     "valor": "Secretaria",
+     "rotulo": "hoje, não conta"
+    }
+   }
+  },
+  {
+   "fala": "Terceiro: o Senado aprovou nesta segunda o projeto que muda isso. Trabalho predominantemente pedagógico na secretaria vira função de magistério. E mestrado ou doutorado não interrompem a contagem.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "3 · O que muda",
+    "itens": [
+     "Função pedagógica na secretaria",
+     "Mestrado e doutorado contam",
+     "Entra na aposentadoria especial"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Quem defende fala em igualdade entre funções pedagógicas na escola e na secretaria. A ressalva técnica é separar o pedagógico do administrativo. No Senado, houve dois votos contrários.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "Igualdade",
+     "rotulo": "quem defende"
+    },
+    "depois": {
+     "valor": "Limites",
+     "rotulo": "ressalva técnica"
+    }
+   }
+  },
+  {
+   "fala": "Agora, o presidente tem quinze dias úteis para sancionar ou vetar. Se sancionar, a regra vale a partir da publicação.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "E agora?",
+    "itens": [
+     "Senado aprovou",
+     "Sanção ou veto",
+     "Vale na publicação"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Tem professor na sua família? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Tem professor na sua família? SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Aposentadoria de professor: tempo na secretaria vai contar? #Shorts",
+  "descricao": "Professor que vai para a secretaria de Educação perde tempo de aposentadoria? Hoje, pode perder.\nO Senado aprovou em 21/12 o PL 2.709/2022: o trabalho pedagógico na secretaria e o afastamento para mestrado ou doutorado passam a contar como magistério. O texto vai à sanção.\nComenta aqui embaixo: tem professor na sua família? SIM ou NÃO.\nO que está em jogo: se for sancionado, o tempo na secretaria e o afastamento para estudar passam a contar para a aposentadoria especial; se for vetado, só conta o trabalho dentro da escola, como hoje.\nVídeo completo no canal Legiscópio.\n\nFonte: Agência Senado — https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Educação",
+  "tags": [
+   "aposentadoria de professor",
+   "aposentadoria especial professor",
+   "PL 2709/2022",
+   "tempo de magistério",
+   "shorts"
+  ]
+ }
+}
