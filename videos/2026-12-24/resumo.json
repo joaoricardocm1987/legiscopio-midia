@@ -1,0 +1,127 @@
+{
+ "selo": "MP DO BRB",
+ "cenas": [
+  {
+   "fala": "Tem dinheiro de processo para receber? Ele pode estar guardado no BRB, o Banco de Brasília. E uma medida provisória acaba de mudar quem paga esse dinheiro.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Quem paga o seu alvará?",
+    "subtitulo": "MP 1.408/2026 · já está valendo"
+   }
+  },
+  {
+   "fala": "Segundo a Agência Brasil, são cerca de vinte e quatro bilhões de reais em obrigações de cinco tribunais: DF, Alagoas, Bahia, Maranhão e Paraíba.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O tamanho da conta",
+    "valor": "R$ 24 bi",
+    "rotulo": "em obrigações de 5 tribunais · Agência Brasil"
+   }
+  },
+  {
+   "fala": "Entram depósitos judiciais, precatórios, que são dívidas do governo reconhecidas na Justiça, e RPVs. Conta de cliente não entra.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que entra",
+    "itens": [
+     "Depósitos judiciais",
+     "Precatórios e RPVs",
+     "Conta de cliente: não entra"
+    ]
+   }
+  },
+  {
+   "fala": "O que está em jogo na votação: Se o Congresso aprovar, o pagamento pela Caixa e o empréstimo viram lei de vez. Se não votar no prazo, a MP perde a validade.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se o Congresso aprovar: vira lei de vez",
+     "Se não votar no prazo: a MP perde a validade"
+    ]
+   }
+  },
+  {
+   "fala": "Funciona assim. O BRB passa esses valores para uma estatal do Distrito Federal, que assume a dívida. E quem paga, na prática, é a Caixa.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Como funciona",
+    "itens": [
+     "BRB transfere",
+     "Estatal do DF assume",
+     "Caixa paga"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "Para quem vai receber, o saldo passa a render o maior valor entre a poupança e a correção prevista no processo. Vale o que for mais vantajoso.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Quanto rende",
+    "antes": {
+     "valor": "Poupança",
+     "rotulo": "uma opção"
+    },
+    "depois": {
+     "valor": "Processo",
+     "rotulo": "a outra · vale a maior"
+    }
+   }
+  },
+  {
+   "fala": "Tem também o empréstimo. A Caixa pode emprestar até três bilhões de reais ao BRB, em dez anos, com juros de até cem por cento do CDI. A União não dá garantia: quem garante é o Distrito Federal.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O empréstimo",
+    "valor": "R$ 3 bi",
+    "rotulo": "da Caixa ao BRB, em até 10 anos"
+   }
+  },
+  {
+   "fala": "Mas tem uma condição: os cinco tribunais precisam aderir ao acordo, homologado pelo Supremo em dezoito de dezembro, e assinar contratos de pelo menos quinze anos com a Caixa.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A condição",
+    "valor": "5 de 5",
+    "rotulo": "tribunais precisam aderir ao acordo"
+   }
+  },
+  {
+   "fala": "O governo federal diz que a União não assume dívidas. Já o economista Roberto Luis Troster vê risco de o prejuízo ir parar no contribuinte.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "Proteção",
+     "rotulo": "quem defende"
+    },
+    "depois": {
+     "valor": "Risco",
+     "rotulo": "quem critica"
+    }
+   }
+  },
+  {
+   "fala": "O recesso para a contagem do prazo. O primeiro prazo vai até vinte e nove de março e, com a prorrogação, chega a vinte e oito de maio, pelo cálculo do Legiscópio.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O prazo",
+    "itens": [
+     "Recesso: relógio parado",
+     "29/03: 1º prazo",
+     "28/05: prazo final*"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Você sabia que dinheiro de processo fica guardado em banco? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Você sabia que dinheiro de processo fica em banco? SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
