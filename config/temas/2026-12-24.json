@@ -159,6 +159,9 @@
     }
   ],
   "conceitos_terca": null,
-  "escolhidos": [],
+  "escolhidos": [
+    2,
+    1
+  ],
   "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
 }
