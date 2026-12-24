@@ -1,0 +1,119 @@
+{
+  "data_publicacao": "2026-12-25",
+  "gerado_em": "2026-12-24T19:50-03:00",
+  "dia_da_semana": "sexta-feira (Natal); não é terça, quarta, quinta nem sábado; Congresso em recesso desde 23/12 até 01/02/2027",
+  "recomendado": 4,
+  "motivo_recomendacao": "Lei nova (promulgada em 23/12), vale em todo o país, interessa a quem presta concurso de PM e bombeiros e ainda não virou post.",
+  "opcoes": [
+    {
+      "n": 1,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Fim da reeleição e mandato de 5 anos",
+      "proposicao": "PEC 12/2022 (Senado)",
+      "fase": "Votação no Senado adiada para 2027 (decisão de 18/12/2026); aprovada na CCJ em 2025",
+      "resumo": "Senado deixou para 2027 a PEC que acaba com a reeleição para presidente, governador e prefeito e fixa mandatos de 5 anos, sem acordo sobre a transição.",
+      "em_jogo": "Se aprovar (texto da CCJ): fim da reeleição para presidente, governadores e prefeitos; mandatos de 5 anos; eleições municipais e gerais unificadas a partir de 2034; transição com mandatos de 6 anos para prefeitos e vereadores eleitos em 2028. Precisa de 49 votos no Senado e 308 na Câmara, em dois turnos em cada Casa. Ponto de divergência: duração do mandato de senador. Se não: segue a regra atual (uma reeleição, mandatos de 4 anos).",
+      "veiculos": ["InfoMoney", "Folha de Pernambuco", "O Globo (via Imirante)", "Jovem Pan", "A Crítica (MS)", "Metrópoles", "RIC", "Space Money", "ABC do ABC", "Diário do Nordeste"],
+      "fontes": [
+        "https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/",
+        "https://www.folhape.com.br/politica/fim-da-reeleicao-volta-a-pauta-do-congresso-e-divide-opinioes/531082/",
+        "https://m.imirante.com/noticias/brasil/2026/12/18/ipolitica-senado-federal-adia-2027-pec-veta-reeleicao"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 3 + proximidade 0 (só em 2027) + interesse 1",
+      "aviso": "Tema de regra eleitoral: tratar só do texto e da tramitação, sem candidaturas. Situação não conferida na API do Senado nesta execução."
+    },
+    {
+      "n": 2,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Maioridade penal aos 16 anos",
+      "proposicao": "PEC 32/2015 (Câmara; com PECs 8/2026 e 9/2026)",
+      "fase": "Aprovada na comissão especial em 08/12/2026; não foi votada no Plenário da Câmara antes do recesso — fica para 2027",
+      "resumo": "PEC que reduz a maioridade penal de 18 para 16 anos não chegou ao Plenário da Câmara antes do recesso, por divergência entre líderes; fica para 2027.",
+      "em_jogo": "Se aprovar: adolescentes a partir de 16 anos passam a responder criminalmente como adultos (segundo o texto da comissão, para qualquer crime); precisa de 308 votos em dois turnos na Câmara e depois passa pelo Senado. Se não: segue a idade de 18 anos, com adolescentes sob o ECA.",
+      "veiculos": ["InfoMoney", "Agora São Paulo", "Metrópoles", "RIC", "Space Money", "ABC do ABC"],
+      "fontes": [
+        "https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 3 + proximidade 0 + interesse 2 − repetição 1",
+      "aviso": "Já tratado em 14/12 em outra fase (aprovação na comissão); a fase nova é o adiamento para 2027."
+    },
+    {
+      "n": 3,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Quarentena de políticos em estatais e agências reguladoras",
+      "proposicao": "PL 2.896/2022 (Senado; já aprovado pela Câmara)",
+      "fase": "Esteve na pauta do Senado em dezembro de 2026 e foi adiado; fica para 2027",
+      "resumo": "Projeto que muda a indicação de dirigentes de estatais e agências reguladoras e reduz a quarentena de 36 meses para quem atuou em política ficou para 2027.",
+      "em_jogo": "Se aprovar: muda a regra de indicação de diretores de estatais e agências reguladoras; a quarentena para quem atuou em partido ou campanha, hoje de 36 meses, cai (o Plenário do Senado chegou a discutir 3 meses); impasse sobre proibição de nepotismo. Se mudar o texto, volta à Câmara. Se não: segue a quarentena atual da Lei das Estatais.",
+      "veiculos": ["InfoMoney", "Jornal do Comércio", "eixos", "Agência Infra", "Cenário Energia", "SBT News"],
+      "fontes": [
+        "https://www.infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho/",
+        "https://www.jornaldocomercio.com/politica/2026/12/1272654-senado-adia-drible-a-lei-das-estatais-para-acomodar-aliados-de-lula-e-politicos-derrotados-nas-urnas.html"
+      ],
+      "nota": 3,
+      "nota_detalhe": "repercussão 2 + proximidade 0 + interesse 1",
+      "aviso": "Os '3 meses' vêm de reportagem de 02/12 sobre acordo em Plenário que não se concluiu; conferir o texto antes de publicar."
+    },
+    {
+      "n": 4,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Idade máxima para concurso de PM e bombeiros",
+      "proposicao": "PL 1.469/2020 (Câmara) — virou a Lei 15.598/2026",
+      "fase": "Congresso derrubou o veto total em 17/12/2026; lei promulgada no DOU (edição extra) de 23/12/2026",
+      "resumo": "Nova lei fixa em todo o país idade máxima para entrar na PM e nos bombeiros: 35 anos para oficiais e praças e 40 para oficiais da saúde e especialistas.",
+      "em_jogo": "O que muda: limite nacional de 35 anos para oficiais e praças e de 40 anos para oficiais médicos, da área de saúde e de outras especialidades, contado na data de publicação do edital (quem passa da idade durante o concurso não é eliminado só por isso); militares da corporação que disputam o Quadro de Oficiais de Estado-Maior seguem sem limite. Como era: não havia limite nacional; cada estado e o DF definiam o seu. As reportagens não esclarecem regra de transição para concursos em andamento.",
+      "veiculos": ["SBT News", "Tribuna do Planalto", "Diário do Pará", "Direção Concursos", "Ache Concursos", "Revista Sociedade Militar", "Muita Informação", "Atlas Público"],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+        "https://atlaspublico.com.br/noticias/presidencia-promulga-dez-leis-apos-rejeicao-de-vetos-e-veta-114814",
+        "https://sbtnews.sbt.com.br/noticia/brasil/congresso-derruba-veto-e-retoma-limite-de-idade-para-p-ms-e-bombeiros",
+        "https://tribunadoplanalto.com.br/congresso-muda-limite-de-idade-para-concursos-da-pm-e-dos-bombeiros-saiba-como-fica/",
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&numero=1469&ano=2020"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 2 + proximidade 3 (já é lei) + interesse 1",
+      "aviso": "Placar da derrubada do veto não encontrado nas fontes lidas. A ficha da Câmara (id 2242794) ainda mostra 'Aguardando Apreciação do Veto' (cópia antiga); a promulgação está na resenha do Planalto. A Atlas Público grafa o projeto como PL 1.469/2022 — o número correto na Câmara é PL 1.469/2020."
+    },
+    {
+      "n": 5,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Vale-cultura poderá ser usado em jogos e eventos esportivos",
+      "proposicao": "PL 5.979/2019 (Câmara) — virou a Lei 15.596/2026",
+      "fase": "Congresso derrubou o Veto 24/2024 em 17/12/2026; lei promulgada no DOU (edição extra) de 23/12/2026",
+      "resumo": "Nova lei inclui eventos esportivos entre os gastos permitidos com o vale-cultura, benefício de R$ 50 por mês para trabalhadores que ganham até 5 salários mínimos.",
+      "em_jogo": "O que muda: o vale-cultura (Lei 12.761/2012) passa a poder pagar ingressos de eventos esportivos. Como era: só valia para produtos e serviços culturais (o veto total de 2024 tinha barrado a mudança). O benefício é dado por empresas que aderem ao Programa de Cultura do Trabalhador.",
+      "veiculos": ["A Crítica (MS)", "Atlas Público", "IstoÉ (veto de 2024)"],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+        "https://acritica.net/economia/vale-cultura-eventos-esportivos-congresso-derruba-veto/",
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/604590"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 1 + proximidade 3 (já é lei) + interesse 2",
+      "aviso": "Valor de R$ 50 e faixa de até 5 salários mínimos vêm da reportagem (A Crítica); conferir na Lei 12.761/2012 antes de publicar. Placar não informado."
+    },
+    {
+      "n": 6,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Regras para suplementos alimentares (whey, creatina etc.)",
+      "proposicao": "PL 5.229/2025 (Câmara)",
+      "fase": "Substitutivo aprovado no Plenário da Câmara em 16/12/2026 (sessão extraordinária 212); vai ao Senado (situação na API: 'Aguardando Autógrafos na Mesa')",
+      "resumo": "Câmara aprovou marco dos suplementos: só ingredientes autorizados pela Anvisa, proibição de substâncias vetadas no antidoping e limites à publicidade.",
+      "em_jogo": "Se virar lei: só ingredientes avaliados e autorizados pela Anvisa; proibidas substâncias banidas pela Agência Mundial Antidoping e as de controle especial; exigência de licença sanitária e autorização da Anvisa; restrições à publicidade (inclusive 'antes e depois') e obrigação de plataformas de venda online retirarem ofertas irregulares; prazo de 24 meses para adaptação. Se o Senado não aprovar: nada muda. Senado só volta a votar em fevereiro.",
+      "veiculos": ["Agência Câmara", "A Crítica (MS)", "Midiamax", "Máquina do Esporte", "Acessa.com", "Diario de Pernambuco", "NC News", "Compre Rural", "Jornal Grande Bahia"],
+      "fontes": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2572690",
+        "https://acritica.net/politica/camara-aprova-regras-suplementos-alimentares-anvisa-doping-pl-5229/",
+        "https://jornalgrandebahia.com.br/2026/12/congresso-aprova-mudancas-em-incentivos-fiscais-suplementos-alimentares-direitos-sindicais-e-registros-digitais-de-imoveis/"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 2 + proximidade 1 + interesse 2",
+      "aviso": "Placar ou votação simbólica não informado nas fontes lidas. Multas (R$ 20 a 30 milhões) e pena de 10 a 20 anos por adulteração vêm só do Jornal Grande Bahia; conferir no texto aprovado antes de publicar."
+    }
+  ],
+  "conceitos_terca": null,
+  "escolhidos": [],
+  "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
+}
