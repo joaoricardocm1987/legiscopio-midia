@@ -21,9 +21,6 @@
   },
   {
    "tipo": "texto",
-   "imagem": {
-    "busca": "bank branch Brasília"
-   },
    "titulo": "O que diz o texto",
    "itens": [
     "Alvarás, precatórios, RPVs e depósitos judiciais de 5 tribunais passam a ser pagos pela Caixa.",
