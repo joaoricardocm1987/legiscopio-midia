@@ -1,0 +1,85 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "courthouse Brazil tribunal de justiça building"
+   },
+   "rotulo": "Medida provisória",
+   "titulo": "Quem vai pagar o dinheiro de processo guardado no BRB?",
+   "destaque": "MP 1.408/2026",
+   "subtitulo": "Já vale desde 19/12. Câmara e Senado votam depois do recesso."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "Brazilian real banknotes money"
+   },
+   "valor": "R$ 24 bi",
+   "rotulo": "em obrigações ligadas a depósitos judiciais saem do balanço do BRB e vão para uma estatal do DF, com a Caixa pagando.",
+   "fonte": "Fonte: Agência Brasil"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "bank branch Brasília"
+   },
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Alvarás, precatórios, RPVs e depósitos judiciais de 5 tribunais passam a ser pagos pela Caixa.",
+    "Tribunais: DF, Alagoas, Bahia, Maranhão e Paraíba. Todos precisam aderir.",
+    "A Caixa pode emprestar até R$ 3 bilhões ao BRB, em 10 anos, a até 100% do CDI.",
+    "A União não dá garantia. O DF banca um fundo de reserva e oferece as garantias."
+   ],
+   "nota": "Fonte: texto da MP 1.408/2026 (Planalto)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Congresso aprovar",
+   "sim": [
+    "O regime de pagamento pela Caixa vira lei de vez",
+    "Saldos rendem o maior valor: poupança ou o do processo",
+    "Vale o empréstimo de até R$ 3 bi ao BRB"
+   ],
+   "nao_rotulo": "Se não votar no prazo",
+   "nao": [
+    "A MP perde a validade",
+    "O Congresso decide o que fazer com o que já foi feito",
+    "Prazo: 29/03/2027, prorrogável por 60 dias"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem critica",
+     "quem": "Roberto Luis Troster",
+     "cargo": "Economista",
+     "texto": "Questiona usar dinheiro público para salvar o BRB e diz que a estatal nova pode só repassar prejuízo ao contribuinte.",
+     "onde": "Times Brasil, 21/12/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Rafael Guazelli",
+     "cargo": "Advogado, Direito Bancário",
+     "texto": "O acordo só produz efeito se os cinco tribunais aderirem; a solução de fundo exige mudar a governança do banco.",
+     "onde": "O Brasilianista, 21/12/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Felipe Klen",
+     "cargo": "Economista do Livres",
+     "texto": "Vê uma medida emergencial, para a falta de dinheiro em caixa, e não estrutural; alerta para o custo ao contribuinte.",
+     "onde": "O Brasilianista, 21/12/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você tem dinheiro de processo para receber? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, Congresso Nacional, Agência Brasil, Times Brasil e O Brasilianista"
+  }
+ ]
+}
