@@ -1,0 +1,295 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Dinheiro de processo",
+  "linha2": "no BRB",
+  "destaque": "R$ 3 bi"
+ },
+ "cenas": [
+  {
+   "fala": "Se você tem dinheiro de um processo para receber no Distrito Federal, em Alagoas, na Bahia, no Maranhão ou na Paraíba, ele pode estar guardado no BRB, o Banco de Brasília. Uma medida provisória, que já está valendo, passa para a Caixa o pagamento desses valores e libera um empréstimo de até três bilhões de reais ao banco. Fica até o final que eu explico quem banca essa conta.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "MP do BRB",
+    "subtitulo": "Caixa paga o dinheiro de processos"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender três coisas: o que a medida provisória mil quatrocentos e oito faz, quem paga essa conta, e o que acontece se o Congresso não votar a tempo.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O empréstimo",
+    "valor": "R$ 3 bi",
+    "rotulo": "da Caixa ao BRB, em até 10 anos"
+   }
+  },
+  {
+   "fala": "Primeiro, um lembrete rápido. A medida provisória, a MP, é um ato do presidente da República que vale como lei no mesmo dia em que é publicada. Esta foi publicada em dezenove de dezembro, numa edição extra do Diário Oficial. Mas ela é provisória: Câmara e Senado precisam votar para que vire lei de vez.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Como funciona uma MP",
+    "itens": [
+     "Presidente edita",
+     "Vale na hora",
+     "Congresso vota"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "O tamanho do problema é grande. Segundo a Agência Brasil, a operação tira do balanço do BRB cerca de vinte e quatro bilhões de reais em obrigações ligadas a depósitos judiciais. É dinheiro que a Justiça guarda no banco enquanto um processo não termina.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O tamanho da conta",
+    "valor": "R$ 24 bi",
+    "rotulo": "em obrigações ligadas a depósitos judiciais · Agência Brasil"
+   }
+  },
+  {
+   "fala": "O motivo do socorro aparece nas reportagens. Segundo elas, o banco, que pertence ao governo do Distrito Federal, acumula perdas bilionárias em operações ligadas ao Banco Master. O texto da MP não fala em números de prejuízo. Ele trata de outra coisa: garantir que quem tem dinheiro na Justiça receba.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Por que agora",
+    "texto": "Reportagens apontam perdas bilionárias do BRB em operações ligadas ao Banco Master. A MP foca em proteger o dinheiro dos processos."
+   }
+  },
+  {
+   "fala": "A medida provisória cobre quatro tipos de valor. Os depósitos judiciais, que são o dinheiro guardado durante um processo. Os depósitos administrativos. Os precatórios, que são dívidas do governo reconhecidas pela Justiça. E as RPVs, as requisições de pequeno valor, que são precatórios menores. Depósitos bancários comuns, como conta corrente e poupança de clientes, não entram nessa regra.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que a MP cobre",
+    "itens": [
+     "Depósitos judiciais e administrativos",
+     "Precatórios",
+     "RPVs (pequeno valor)",
+     "Conta comum de cliente: não entra"
+    ]
+   }
+  },
+  {
+   "fala": "Esse dinheiro é de cidadãos e empresas. No Maranhão, a seccional da Ordem dos Advogados contou cento e vinte e sete reclamações entre três e dezesseis de dezembro, envolvendo duzentos e oitenta e oito processos, por dificuldade para sacar alvarás no BRB.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Quem sente no dia a dia",
+    "valor": "127",
+    "rotulo": "reclamações na OAB-MA de 3 a 16/12, em 288 processos · O Imparcial"
+   }
+  },
+  {
+   "fala": "A MP dá base legal a um acordo entre a União e o Distrito Federal, homologado pelo Supremo Tribunal Federal em dezoito de dezembro, numa ação cível originária, a ACO três mil setecentos e cinquenta e cinco. No dia seguinte, a medida provisória foi publicada.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Do acordo à MP",
+    "itens": [
+     "18/12: STF homologa acordo",
+     "19/12: MP publicada",
+     "Depois: Congresso vota"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Agora, a mecânica. O BRB transfere esses valores e os ativos ligados a eles para uma empresa pública não financeira do Distrito Federal, que assume as obrigações. Quem faz os pagamentos é a Caixa, como agente pagador. E um comitê com representantes do Conselho Nacional de Justiça, da Caixa e do governo do DF acompanha tudo.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Como funciona a troca",
+    "itens": [
+     "BRB transfere ativos",
+     "Estatal do DF assume",
+     "Caixa paga"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "Para quem tem dinheiro parado, uma regra importa: o saldo passa a render pelo maior valor entre a poupança e a correção prevista no próprio processo. Vale o que for mais vantajoso para quem vai receber.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Quanto o saldo rende",
+    "antes": {
+     "valor": "Poupança",
+     "rotulo": "uma opção"
+    },
+    "depois": {
+     "valor": "Regra do processo",
+     "rotulo": "a outra · vale a maior"
+    }
+   }
+  },
+  {
+   "fala": "A segunda parte da MP é o empréstimo. Depois da adesão ao acordo, a Caixa pode abrir uma linha de até três bilhões de reais para o BRB, com prazo de dez anos e juros de até cem por cento do CDI, a taxa de referência entre bancos. A garantia são créditos e outros ativos do Distrito Federal.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A linha de liquidez",
+    "valor": "10 anos",
+    "rotulo": "para pagar até R$ 3 bi, a até 100% do CDI"
+   }
+  },
+  {
+   "fala": "Para bancar os pagamentos, a MP cria um fundo de reserva na Caixa. Entram nele, entre outras fontes, pelo menos um quarto do rendimento dos depósitos judiciais, setenta por cento dos novos depósitos do tribunal do DF e aportes do governo distrital. A nova estatal também recebe metade dos dividendos que o BRB paga ao DF.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem banca a conta",
+    "itens": [
+     "Fundo de reserva na Caixa",
+     "Rendimentos e novos depósitos",
+     "Aportes e dividendos do DF"
+    ]
+   }
+  },
+  {
+   "fala": "Se o fundo não bastar, o Distrito Federal terá de pegar um empréstimo com a Caixa, dando como garantia parte dos repasses dos fundos de participação, e adotar medidas de ajuste fiscal. Pelo artigo doze, a União não dá garantia e não assume dívidas do DF, do BRB ou da nova estatal.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "E a União?",
+    "antes": {
+     "valor": "Distrito Federal",
+     "rotulo": "garante e cobre o que faltar"
+    },
+    "depois": {
+     "valor": "União",
+     "rotulo": "sem garantia, sem assumir dívidas"
+    }
+   }
+  },
+  {
+   "fala": "Tem uma condição para tudo isso valer: os cinco tribunais de justiça com dinheiro no BRB precisam aderir ao acordo e assinar contratos de pelo menos quinze anos com a Caixa. São os tribunais do Distrito Federal, de Alagoas, da Bahia, do Maranhão e da Paraíba. O do Maranhão já manifestou concordância.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "A condição: 5 tribunais",
+    "itens": [
+     "DF e Alagoas",
+     "Bahia e Maranhão",
+     "Paraíba"
+    ]
+   }
+  },
+  {
+   "fala": "Então, o que está em jogo na votação. Se o Congresso aprovar, o regime de pagamento pela Caixa e o empréstimo ao BRB viram lei de vez. Se não votar no prazo, a MP perde a validade, e o Congresso precisa decidir, por decreto legislativo, o que acontece com o que já foi feito.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se o Congresso aprovar: vira lei de vez",
+     "Se não votar no prazo: a MP perde a validade"
+    ]
+   }
+  },
+  {
+   "fala": "O prazo tem um detalhe. Fizemos as contas com o calendário oficial. O Congresso está em recesso até o começo de fevereiro, e o relógio fica parado. O primeiro prazo vai até vinte e nove de março. A partir de quinze de março, ela tranca a pauta. Com a prorrogação de sessenta dias, o prazo final chega a vinte e oito de maio, pelo cálculo do Legiscópio.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O relógio da MP",
+    "itens": [
+     "04/02: fim das emendas",
+     "15/03: tranca a pauta",
+     "29/03: 1º prazo",
+     "28/05: prazo final*"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Agora, os dois lados. Quem defende a solução, como o Ministério da Fazenda, destaca que a União não assume as dívidas e que o foco é garantir os pagamentos da Justiça. O governo do Distrito Federal afirma que o acordo mantém o BRB como banco público. E o próprio BRB chamou a adesão dos tribunais de marco para recompor o seu patrimônio.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Fazenda: a União não assume dívidas. Governo do DF: o banco segue público. BRB: um marco para recompor o patrimônio."
+   }
+  },
+  {
+   "fala": "Quem critica vê risco para o dinheiro público. O economista Roberto Luis Troster, em entrevista ao Times Brasil, questiona usar recursos públicos para salvar o BRB. Para ele, a nova estatal pode apenas transferir prejuízos para o contribuinte, e o socorro cria um precedente para outras estatais.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem critica",
+    "texto": "Roberto Luis Troster, economista: a estatal pode só repassar prejuízo ao contribuinte e abrir precedente."
+   }
+  },
+  {
+   "fala": "Há também ressalvas técnicas. Ouvidos pelo site O Brasilianista, o advogado Rafael Guazelli, especialista em direito bancário, lembra que o acordo só funciona se os cinco tribunais aderirem. E o economista Felipe Klen, do Livres, vê uma medida emergencial, para a falta de dinheiro em caixa, e não uma solução de fundo.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Pontos de atenção",
+    "antes": {
+     "valor": "Adesão",
+     "rotulo": "Rafael Guazelli, advogado"
+    },
+    "depois": {
+     "valor": "Emergência",
+     "rotulo": "Felipe Klen, economista"
+    }
+   }
+  },
+  {
+   "fala": "Para quem tem dinheiro a receber num desses tribunais, o recado é este. Pela MP, o valor e a destinação do saldo não mudam, mas o saque depende de cada tribunal assinar o termo de transferência. A melhor saída é consultar o tribunal ou o seu advogado.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Tem dinheiro a receber?",
+    "itens": [
+     "Valor e destino não mudam",
+     "Saque depende do tribunal",
+     "Fale com o tribunal ou advogado"
+    ]
+   }
+  },
+  {
+   "fala": "Os próximos passos: o Congresso precisa formar uma comissão mista, com deputados e senadores, que dá um parecer. Depois, a MP vai ao Plenário da Câmara e, em seguida, ao do Senado. Na última atualização da página do Congresso, no dia vinte e um, ainda não havia emendas nem membros indicados para a comissão.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Comissão mista",
+     "Plenário da Câmara",
+     "Plenário do Senado"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo, como o texto da medida provisória no Planalto, a página do Congresso Nacional, a Agência Brasil e os especialistas citados, estão na descrição. Se o vídeo te ajudou, se inscreva no canal e compartilhe com quem tem processo na Justiça. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "MP do BRB: o que muda para quem tem dinheiro de processo no banco",
+  "descricao": "MP do BRB: a Caixa passa a pagar o dinheiro de processos guardado no Banco de Brasília.\nMP 1.408/2026 explicada: depósitos judiciais, precatórios e RPVs de cinco tribunais, o empréstimo de até R$ 3 bilhões da Caixa ao BRB, quem banca a conta e o prazo para o Congresso votar.\n\nComenta aqui embaixo: você tem ou já teve dinheiro de processo para receber num banco? Conta aqui quanto tempo esperou pelo alvará.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\n* Prazo final de 28/05/2027: cálculo do Legiscópio, com a prorrogação de 60 dias sobre o prazo oficial de 29/03/2027.\n\nFontes:\nPlanalto — texto da MP 1.408/2026 — https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1408.htm\nCongresso Nacional — tramitação da MP 1.408/2026 — https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/177177\nAgência Brasil (via O Povo, 20/12/2026) — https://www.opovo.com.br/noticias/politica/2026/12/20/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb.html\nCongresso em Foco (20/12/2026) — https://www.congressoemfoco.com.br/noticia/132670/lula-autoriza-por-mp-emprestimo-de-r-3-bilhoes-da-caixa-ao-brb\nA Crítica (20/12/2026) — https://acritica.net/economia/governo-edita-mp-proteger-depositos-judiciais-brb-acordo-fux/\nSou Brasília — https://soubrasilia.com/mp-1408-brb-caixa-paga-precatorios-alvaras/\nO Imparcial (20/12/2026) — https://oimparcial.com.br/justica/2026/12/tjma-aprova-acordo-que-preve-transferencia-de-depositos-judiciais-do-brb-para-a-caixa/\nBP Money (20/12/2026) — https://bpmoney.com.br/politica/governo/lula-publica-mp-socorro-brb-homologado-stf/\nSeu Dinheiro (21/12/2026) — https://www.seudinheiro.com/2026/empresas/nem-federalizacao-nem-privatizacao-como-ficou-a-solucao-para-o-brb-que-agora-pode-finalmente-sair-do-papel-julw/\nRoberto Luis Troster, Times Brasil (21/12/2026) — https://timesbrasil.com.br/brasil/economia-brasileira/socorro-ao-brb-transfere-prejuizo-para-o-contribuinte-e-nao-tem-justificativa-economica-diz-economista-roberto-luis-troster/\nRafael Guazelli e Felipe Klen, O Brasilianista (21/12/2026) — https://obrasilianista.com.br/2026/12/21/justica/acordo-para-proteger-brb-e-a-crise-instalada-pelo-master\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #Economia",
+  "tags": [
+   "MP do BRB",
+   "MP 1408/2026",
+   "BRB Caixa empréstimo",
+   "depósitos judiciais BRB",
+   "precatórios BRB",
+   "alvará BRB",
+   "Banco de Brasília",
+   "medida provisória"
+  ]
+ },
+ "comentario": "Você tem ou já teve dinheiro de processo para receber num banco? Conta aqui quanto tempo esperou pelo alvará."
+}
