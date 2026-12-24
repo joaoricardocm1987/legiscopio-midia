@@ -1,0 +1,105 @@
+{
+ "selo": "MP DO BRB",
+ "cenas": [
+  {
+   "fala": "Tem dinheiro de processo para receber? Ele pode estar guardado no BRB, o Banco de Brasília. E uma medida provisória acaba de mudar quem paga esse dinheiro.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Quem paga o seu alvará?",
+    "subtitulo": "MP 1.408/2026 · já está valendo"
+   }
+  },
+  {
+   "fala": "Segundo a Agência Brasil, são cerca de vinte e quatro bilhões de reais em obrigações de cinco tribunais: DF, Alagoas, Bahia, Maranhão e Paraíba.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O tamanho da conta",
+    "valor": "R$ 24 bi",
+    "rotulo": "em obrigações de 5 tribunais · Agência Brasil"
+   }
+  },
+  {
+   "fala": "O que está em jogo na votação: Se o Congresso aprovar, o pagamento pela Caixa e o empréstimo viram lei de vez. Se não votar no prazo, a MP perde a validade.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se o Congresso aprovar: vira lei de vez",
+     "Se não votar no prazo: a MP perde a validade"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro, como funciona. O BRB passa esses valores para uma estatal do Distrito Federal, que assume a dívida. E quem paga, na prática, é a Caixa.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "1 · Como funciona",
+    "itens": [
+     "BRB transfere",
+     "Estatal do DF assume",
+     "Caixa paga"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "Segundo: o empréstimo. A Caixa pode emprestar até três bilhões de reais ao BRB, em dez anos, com juros de até cem por cento do CDI.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2 · O empréstimo",
+    "valor": "R$ 3 bi",
+    "rotulo": "da Caixa ao BRB, em até 10 anos"
+   }
+  },
+  {
+   "fala": "Terceiro: quem banca. Um fundo de reserva com recursos do Distrito Federal. Se faltar dinheiro, o DF pega crédito na Caixa. A União não dá garantia.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "3 · Quem banca",
+    "antes": {
+     "valor": "Distrito Federal",
+     "rotulo": "garante e cobre o que faltar"
+    },
+    "depois": {
+     "valor": "União",
+     "rotulo": "sem garantia"
+    }
+   }
+  },
+  {
+   "fala": "O governo diz que a União não assume dívidas e que o foco é garantir os pagamentos. Economistas críticos veem risco de o prejuízo ir parar no contribuinte.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "Proteção",
+     "rotulo": "quem defende"
+    },
+    "depois": {
+     "valor": "Risco",
+     "rotulo": "quem critica"
+    }
+   }
+  },
+  {
+   "fala": "Você sabia que dinheiro de processo fica guardado em banco? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Você sabia que dinheiro de processo fica em banco? SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "MP do BRB: quem vai pagar o dinheiro de processos? #Shorts",
+  "descricao": "Tem dinheiro de processo para receber? Ele pode estar guardado no BRB.\nA MP 1.408/2026 passa para a Caixa o pagamento de depósitos judiciais, precatórios e RPVs de cinco tribunais e libera até R$ 3 bilhões ao Banco de Brasília.\nComenta aqui embaixo: você sabia que dinheiro de processo fica guardado em banco? SIM ou NÃO.\nO que está em jogo: se o Congresso aprovar, o pagamento pela Caixa e o empréstimo ao BRB viram lei de vez; se não votar no prazo, a MP perde a validade.\nVídeo completo no canal Legiscópio.\n\nFonte: Planalto (texto da MP 1.408/2026) — https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1408.htm\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Economia",
+  "tags": [
+   "MP do BRB",
+   "MP 1408",
+   "depósitos judiciais BRB",
+   "alvará BRB",
+   "Caixa BRB",
+   "shorts"
+  ]
+ }
+}
