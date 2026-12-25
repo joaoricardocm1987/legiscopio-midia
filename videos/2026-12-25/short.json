@@ -1,0 +1,105 @@
+{
+ "selo": "FIM DA REELEIÇÃO",
+ "cenas": [
+  {
+   "fala": "Sabe quando um prefeito se elege e, quatro anos depois, já está em campanha de novo? Uma proposta no Senado quer acabar com isso. A votação ficou para 2027.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Fim da reeleição?",
+    "subtitulo": "PEC 12/2022, no Senado"
+   }
+  },
+  {
+   "fala": "Hoje, presidente, governador e prefeito têm mandato de quatro anos e podem se reeleger uma vez. A PEC doze de dois mil e vinte e dois acaba com a reeleição e fixa mandatos de cinco anos.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Como é e como fica",
+    "antes": {
+     "valor": "4 + 4 anos",
+     "rotulo": "Hoje: uma reeleição"
+    },
+    "depois": {
+     "valor": "5 anos",
+     "rotulo": "Pela PEC: sem reeleição"
+    }
+   }
+  },
+  {
+   "fala": "O que está em jogo: se aprovar, acaba a reeleição no Executivo e os mandatos passam a cinco anos. Se não aprovar, segue a regra atual: quatro anos, com direito a uma reeleição.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se aprovar: sem reeleição, mandato de 5 anos",
+     "Se não aprovar: 4 anos e uma reeleição"
+    ]
+   }
+  },
+  {
+   "fala": "Pelo texto aprovado na CCJ do Senado, as eleições municipais e gerais seriam no mesmo ano, a partir de dois mil e trinta e quatro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Eleição unificada",
+    "valor": "2034",
+    "rotulo": "eleições municipais e gerais juntas, pelo texto da CCJ"
+   }
+  },
+  {
+   "fala": "Para chegar lá, haveria uma transição. Prefeitos e vereadores eleitos em dois mil e vinte e oito ficariam seis anos no cargo.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A transição",
+    "valor": "6 anos",
+    "rotulo": "mandato de prefeitos e vereadores eleitos em 2028"
+   }
+  },
+  {
+   "fala": "Quem defende diz que a reeleição estimula o uso da máquina pública na campanha. Críticos dizem que quatro anos são pouco para concluir obras e que a eleição unificada apagaria o debate local.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Os dois lados",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "Menos uso da máquina"
+    },
+    "depois": {
+     "valor": "Contra",
+     "rotulo": "Pouco tempo, menos debate local"
+    }
+   }
+  },
+  {
+   "fala": "A votação ficou para depois do recesso por falta de acordo sobre a transição. Precisa de quarenta e nove votos no Senado e trezentos e oito na Câmara, em dois turnos.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximo passo",
+    "itens": [
+     "CCJ: aprovada",
+     "Plenário: 2027",
+     "Câmara: 308 votos"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Você já sabia dessa proposta? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Já sabia dessa proposta? SIM ou NÃO? Acompanhe: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Fim da reeleição: mandato de 5 anos e eleição unificada? #Shorts",
+  "descricao": "Prefeito, governador e presidente sem reeleição? A votação ficou para 2027.\nA PEC 12/2022, pronta para o Plenário do Senado, acaba com a reeleição no Executivo, fixa mandatos de 5 anos e, pelo texto da CCJ, unifica as eleições a partir de 2034.\nComenta aqui embaixo: você já sabia dessa proposta? SIM ou NÃO\nO que está em jogo: se aprovar, acaba a reeleição para presidente, governador e prefeito e os mandatos passam a 5 anos; se não, segue a regra atual: mandatos de 4 anos e uma reeleição.\nMais explicações no canal Legiscópio.\n\nFonte: Senado Federal — https://www25.senado.leg.br/web/atividade/materias/-/materia/153068\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #Eleições",
+  "tags": [
+   "shorts",
+   "fim da reeleição",
+   "PEC 12/2022",
+   "mandato de 5 anos",
+   "eleições unificadas 2034",
+   "Senado"
+  ]
+ }
+}
