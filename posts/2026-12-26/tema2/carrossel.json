@@ -1,0 +1,52 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {"busca": "Brazilian military police officers"},
+   "rotulo": "Lei nova",
+   "titulo": "Tem mais de 35 anos? Veja a nova regra da PM",
+   "destaque": "Lei 15.598/2026",
+   "subtitulo": "O Congresso derrubou o veto e a lei foi publicada em 23/12."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {"busca": "Brazilian firefighters bombeiros"},
+   "valor": "35 anos",
+   "rotulo": "é a idade máxima nacional para entrar na PM e nos bombeiros, na data do edital. Saúde e especialidades: 40.",
+   "fonte": "Fonte: Lei 15.598/2026 (Planalto)"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {"busca": "police academy training Brazil"},
+   "titulo": "Como era e o que diz a lei",
+   "itens": [
+    "Antes, cada estado fixava o seu limite: de 25 a 35 anos, segundo O Tempo.",
+    "Agora a Lei Orgânica nacional fixa o teto para PMs e bombeiros de todo o país.",
+    "A idade é conferida na data de publicação do edital.",
+    "A lei vale desde 23/12/2026; ela não traz regra para concursos já abertos."
+   ],
+   "nota": "Fontes: Lei 15.598/2026; O Tempo (14/01/2026)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": ["Teto nacional: 35 anos (40 na saúde)", "Idade conferida na data do edital", "Vale para todos os estados e o DF"],
+   "nao_rotulo": "Como era antes",
+   "nao": ["Cada estado fixava o próprio limite", "Limites iam de 25 a 35 anos", "Não havia teto em lei nacional"]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Ponto de atenção", "quem": "Bernardo Pessoa", "cargo": "Advogado, Direito Público", "texto": "Vê espaço jurídico para defender tanto a constitucionalidade quanto a inconstitucionalidade do limite nacional.", "onde": "O Tempo, 14/01/2026"},
+    {"lado": "Quem critica", "quem": "Subtenente Heder", "cargo": "Aspra PM/BM (MG)", "texto": "Contrário ao projeto: diz que o serviço policial exige preparo físico incompatível com idades mais avançadas.", "onde": "O Tempo, 14/01/2026"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você conhece alguém que quer entrar na PM? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, SBT News, Tribuna do Planalto e O Tempo"
+  }
+ ]
+}
