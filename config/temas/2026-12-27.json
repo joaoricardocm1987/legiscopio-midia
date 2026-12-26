@@ -1,0 +1,159 @@
+{
+  "data_publicacao": "2026-12-27",
+  "gerado_em": "2026-12-26T19:50-03:00",
+  "dia_da_semana": "domingo; não é terça, quarta, quinta nem sábado; Congresso em recesso até 01/02/2027",
+  "recomendado": 4,
+  "motivo_recomendacao": "Já é lei (em vigor desde 23/12), mexe no bolso de quem recebe vale-cultura, valores conferidos no texto da lei e ainda não virou post.",
+  "opcoes": [
+    {
+      "n": 1,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Misoginia como crime",
+      "proposicao": "PL 896/2023 (Câmara; já aprovado pelo Senado)",
+      "fase": "Pronto para pauta no Plenário da Câmara, em urgência (situação na API em 21/12/2026); votação adiada em 21/12 para fevereiro de 2027",
+      "resumo": "Projeto que inclui a misoginia na Lei do Racismo (Lei Caó) e no Código Penal teve a votação adiada na Câmara para fevereiro; é destaque nas listas do que ficou para 2027.",
+      "em_jogo": "Se aprovar: crimes praticados em razão de misoginia passam a ser tipificados na Lei 7.716/1989 (Lei Caó) e no Código Penal (ementa oficial); segundo a imprensa, equiparando-os ao racismo (inafiançáveis e imprescritíveis), com pena de 2 a 5 anos e multa. Se a Câmara mudar o texto, volta ao Senado; se não mudar, vai à sanção. Se não aprovar: segue sem tipo penal específico. Ponto de divergência citado: risco à liberdade de expressão.",
+      "veiculos": [
+        "CNN Brasil",
+        "SBT News",
+        "Folha de Pernambuco",
+        "InfoMoney",
+        "Metrópoles",
+        "Ceará Agora",
+        "RIC",
+        "Agência Brasil (Radioagência)",
+        "NC News"
+      ],
+      "fontes": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612930",
+        "https://www.cnnbrasil.com.br/politica/congresso-adia-para-2027-votacoes-do-marco-da-ia-fim-da-reeleicao-misoginia-e-maioridade-penal/",
+        "https://folhape.com.br/politica/camara-adia-votacao-do-projeto-da-misoginia-que-ficara-para-fevereiro/531050",
+        "https://infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho",
+        "https://cearaagora.com.br/congresso-encerra-2026-com-reducao-da-maioridade-penal-fim-da-reeleicao-e-combate-aos-supersalarios-na-lista-de-projetos-pendentes/"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 3 + proximidade 0 (só em fevereiro) + interesse 2",
+      "aviso": "Ainda não virou post (esteve na lista de 24/12, não escolhido). Pena de 2 a 5 anos e 'inafiançável e imprescritível' vêm da imprensa (Metrópoles, InfoMoney); conferir no texto em pauta antes de publicar."
+    },
+    {
+      "n": 2,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Maioridade penal aos 16 anos",
+      "proposicao": "PEC 32/2015 (Câmara; com PECs 8/2026 e 9/2026)",
+      "fase": "Aprovada na comissão especial em 08/12/2026 (22 a 7); não pautada no Plenário antes do recesso (anúncio de 16/12) — fica para 2027",
+      "resumo": "PEC que reduz a maioridade penal de 18 para 16 anos para todos os crimes não foi ao Plenário da Câmara antes do recesso e deve ser um dos primeiros temas de 2027.",
+      "em_jogo": "Se aprovar: adolescentes a partir de 16 anos passam a responder criminalmente como adultos, para qualquer crime (texto da comissão); precisa de 308 votos em dois turnos na Câmara e depois de 49 votos em dois turnos no Senado. Se não: segue a idade de 18 anos, com adolescentes sob o ECA.",
+      "veiculos": [
+        "InfoMoney",
+        "CNN Brasil",
+        "SBT News",
+        "Ceará Agora",
+        "Metrópoles",
+        "RIC",
+        "BNews",
+        "Space Money",
+        "ABC do ABC",
+        "Muita Informação"
+      ],
+      "fontes": [
+        "https://infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho",
+        "https://www.cnnbrasil.com.br/politica/congresso-adia-para-2027-votacoes-do-marco-da-ia-fim-da-reeleicao-misoginia-e-maioridade-penal/",
+        "https://cearaagora.com.br/congresso-encerra-2026-com-reducao-da-maioridade-penal-fim-da-reeleicao-e-combate-aos-supersalarios-na-lista-de-projetos-pendentes/"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 3 + proximidade 0 + interesse 2 − repetição 1",
+      "aviso": "Já tratado em 14/12 em outra fase (aprovação na comissão); a fase nova é o adiamento para 2027. Situação não reconferida na API da Câmara nesta execução."
+    },
+    {
+      "n": 3,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Quarentena de políticos em estatais e agências reguladoras",
+      "proposicao": "PL 2.896/2022 (Senado; já aprovado pela Câmara em 2022)",
+      "fase": "Incluído na Ordem do Dia do Senado em dezembro de 2026; votação adiada pela terceira vez em 16/12 — fica para 2027",
+      "resumo": "Projeto que muda as vedações para indicar dirigentes de estatais e agências reguladoras e reduz a quarentena de 36 meses para quem atuou em política ficou para 2027.",
+      "em_jogo": "Se aprovar: mudam as vedações da Lei das Estatais (13.303/2016) e da Lei das Agências (9.986/2000) para conselhos e diretorias, e a quarentena de 36 meses para quem teve atividade político-partidária ou trabalhou em campanha é reduzida; também muda regras de gastos com publicidade e patrocínio de estatais. Se o Senado mudar o texto, volta à Câmara. Se não: seguem as regras atuais.",
+      "veiculos": [
+        "InfoMoney",
+        "Ceará Agora",
+        "Jornal do Comércio",
+        "SBT News",
+        "eixos",
+        "Agência Infra"
+      ],
+      "fontes": [
+        "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=2896&ano=2022",
+        "https://infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho",
+        "https://cearaagora.com.br/congresso-encerra-2026-com-reducao-da-maioridade-penal-fim-da-reeleicao-e-combate-aos-supersalarios-na-lista-de-projetos-pendentes/"
+      ],
+      "nota": 3,
+      "nota_detalhe": "repercussão 2 + proximidade 0 + interesse 1",
+      "aviso": "Esteve nas listas de 25 e 26/12, não escolhido. A ficha do Senado lida (cópia de 14/12) ainda mostra 'Incluída em Ordem do Dia'; o novo prazo da quarentena não está definido (versões discutidas em Plenário não foram votadas)."
+    },
+    {
+      "n": 4,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Vale-cultura poderá pagar ingresso de jogos e eventos esportivos",
+      "proposicao": "PL 5.979/2019 (Câmara) — virou a Lei 15.596/2026",
+      "fase": "Congresso derrubou o veto total em 17/12/2026; lei promulgada no DOU (edição extra) de 23/12/2026, em vigor desde a publicação",
+      "resumo": "Nova lei inclui eventos esportivos entre as áreas que o vale-cultura pode pagar; o benefício é de R$ 50 por mês, com prioridade a quem ganha até 5 salários mínimos.",
+      "em_jogo": "O que muda: a Lei 15.596/2026 acrescenta o inciso VII ao § 2º do art. 2º da Lei 12.761/2012, incluindo eventos esportivos entre as áreas culturais do vale-cultura; vale desde 23/12. Como era: só produtos e serviços culturais (o veto total tinha barrado a mudança). Regras mantidas: R$ 50 por mês por usuário (art. 8º); prioridade para quem ganha até 5 salários mínimos (art. 7º); desconto de até 10% no salário dessa faixa; só recebe quem trabalha em empresa que aderiu ao Programa de Cultura do Trabalhador.",
+      "veiculos": [
+        "A Crítica (MS)",
+        "Atlas Público"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15596.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12761.htm"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 1 + proximidade 3 (já é lei) + interesse 2",
+      "aviso": "Esteve nas listas de 25 e 26/12, não escolhido e não publicado. Placar da derrubada do veto não encontrado nas fontes lidas."
+    },
+    {
+      "n": 5,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Associações de ajuda mútua com plano de saúde fora das regras da ANS",
+      "proposicao": "PL 5.086/2026 (Câmara)",
+      "fase": "Substitutivo aprovado no Plenário da Câmara em 21/12/2026, turno único (placar não registrado na API); vai ao Senado ('Aguardando Envio ao Senado Federal')",
+      "resumo": "Câmara aprovou regime próprio para associações sem fins lucrativos de utilidade pública que oferecem assistência à saúde a associados, que deixam de ser tratadas como operadoras de plano.",
+      "em_jogo": "Se virar lei: associações civis sem fins lucrativos de utilidade pública já existentes, com sistema de assistência mútua, não são consideradas operadoras de planos de saúde se cumprirem requisitos: saúde como parte acessória de um sistema de benefícios, só para associados (e dependentes, se o estatuto previr), vínculo de classe, sem lucro nem relação de consumo, contribuições não individualizadas (inclusive por idade), riscos divididos entre os associados e sem novas coberturas que alterem o rol. Hoje a ANS regula registro, solvência e cobertura dessas entidades. Se o Senado não aprovar: nada muda.",
+      "veiculos": [
+        "A Crítica (MS)"
+      ],
+      "fontes": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2643842",
+        "https://dadosabertos.camara.leg.br/api/v2/votacoes/2643842-33",
+        "https://acritica.net/politica/camara-aprova-regras-associacoes-assistencia-mutua-planos-de-saude-pl-5086/"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 1 + proximidade 1 (Senado só em fevereiro) + interesse 2",
+      "aviso": "Votação simbólica ou nominal não informada na API. O texto não diz quem fiscalizará o novo regime; conferir o substitutivo antes de publicar."
+    },
+    {
+      "n": 6,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Emendas de bancada para a assistência social (CRAS, CREAS, abrigos)",
+      "proposicao": "PLP 226/2025 (Câmara)",
+      "fase": "Substitutivo aprovado no Plenário da Câmara em 21/12/2026 por 385 a 6 (1 abstenção); destaque rejeitado por 400 a 13; vai ao Senado",
+      "resumo": "Câmara aprovou mudança na lei das emendas parlamentares que permite dividir emendas de bancada da assistência social entre vários municípios, sem o piso de 10% por parcela.",
+      "em_jogo": "Se virar lei: a Lei Complementar 210/2024 passa a estender à assistência social as exceções hoje só da saúde — emenda de bancada poderá ser repartida entre vários municípios e sem parcela mínima de 10% do valor —, para custear CRAS, CREAS e unidades de acolhimento; segundo a imprensa, o total de emendas não aumenta. Se o Senado não aprovar: seguem as regras atuais. Projeto de lei complementar: precisa de maioria absoluta (41 votos) no Senado.",
+      "veiculos": [
+        "Folha de Pernambuco",
+        "Exame"
+      ],
+      "fontes": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2579088",
+        "https://dadosabertos.camara.leg.br/api/v2/votacoes/2579088-28",
+        "https://folhape.com.br/politica/camara-aprova-projeto-que-flexibiliza-regras-de-distribuicao-de/531000"
+      ],
+      "nota": 3,
+      "nota_detalhe": "repercussão 1 + proximidade 1 + interesse 1",
+      "aviso": "Ainda não virou post. Regras detalhadas vêm da Folha de Pernambuco; conferir no substitutivo antes de publicar."
+    }
+  ],
+  "conceitos_terca": null,
+  "outras_pendentes": "Também aprovados e ainda sem post: suplementos alimentares (PL 5.229/2025, Câmara 16/12), academias (PL 6.059/2026, Câmara 21/12), FGTS menor no primeiro emprego (veto derrubado em 17/12). O Estatuto do Aprendiz (PL 6.461/2019, aguardando sanção, com pedidos de veto de MPT, CIEE, Sinait, UNE e Ubes) já foi tratado em 24/12 na mesma fase.",
+  "escolhidos": [],
+  "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
+}
