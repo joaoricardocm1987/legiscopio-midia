@@ -15,3 +15,4 @@ except Exception:
     traceback.print_exc()
     (CAR.parent / "carrossel_erro.txt").write_text(traceback.format_exc(), encoding="utf-8")
 subprocess.run(["git", "add", str(CAR.parent)], check=False, cwd=ROOT)
+# novo disparo: 07:25 (fotos do Commons)
