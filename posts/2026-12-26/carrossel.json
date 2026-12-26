@@ -2,7 +2,7 @@
  "slides": [
   {
    "tipo": "capa",
-   "imagem": {"busca": "Brazilian electronic voting machine urna eletrônica"},
+   "imagem": {"commons": "File:Brasilia Congresso Nacional 05 2007 221.jpg"},
    "rotulo": "Pauta do Senado",
    "titulo": "Vai acabar a reeleição para presidente e prefeito?",
    "destaque": "PEC 12/2022",
@@ -10,14 +10,14 @@
   },
   {
    "tipo": "numero",
-   "imagem": {"busca": "Congresso Nacional Brasília building"},
+   "imagem": {"commons": "File:Brazilian National Congress.jpg"},
    "valor": "5 anos",
    "rotulo": "seria a duração dos mandatos, sem reeleição para presidente, governador e prefeito, pelo texto da CCJ.",
    "fonte": "Fonte: Senado Federal"
   },
   {
    "tipo": "texto",
-   "imagem": {"busca": "Brazil election voting ballot box voters"},
+   "imagem": {"busca": "urna eletrônica"},
    "titulo": "O que diz o texto",
    "itens": [
     "Acaba a reeleição para presidente, governadores e prefeitos.",
