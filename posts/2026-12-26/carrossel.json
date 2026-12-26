@@ -1,0 +1,53 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {"busca": "Brazilian electronic voting machine urna eletrônica"},
+   "rotulo": "Pauta do Senado",
+   "titulo": "Vai acabar a reeleição para presidente e prefeito?",
+   "destaque": "PEC 12/2022",
+   "subtitulo": "Pronta para o Plenário do Senado; a votação ficou para 2027."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {"busca": "Congresso Nacional Brasília building"},
+   "valor": "5 anos",
+   "rotulo": "seria a duração dos mandatos, sem reeleição para presidente, governador e prefeito, pelo texto da CCJ.",
+   "fonte": "Fonte: Senado Federal"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {"busca": "Brazil election voting ballot box voters"},
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Acaba a reeleição para presidente, governadores e prefeitos.",
+    "Mandatos de 5 anos e eleições municipais e gerais juntas a partir de 2034.",
+    "Transição: prefeitos e vereadores eleitos em 2028 ficariam 6 anos.",
+    "Precisa de 49 votos no Senado e 308 na Câmara, em 2 turnos em cada Casa."
+   ],
+   "nota": "Fonte: Senado Federal; O Sul (22/12/2026)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se aprovar",
+   "sim": ["Fim da reeleição no Executivo", "Mandatos de 5 anos", "Uma eleição só, a partir de 2034"],
+   "nao_rotulo": "Se não aprovar",
+   "nao": ["Segue a reeleição (uma vez)", "Mandatos de 4 anos", "Eleições a cada 2 anos"]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {"lado": "Quem defende", "quem": "Paulo Kramer", "cargo": "Cientista político", "texto": "Defende mudar a regra: permitir só uma reeleição ou acabar com ela e acrescentar um ano aos mandatos.", "onde": "O Hoje, 30/05/2025"},
+    {"lado": "Quem critica", "quem": "Lara Mesquita", "cargo": "Cientista política, FGV", "texto": "Vê a mudança como prejudicial; diz que, com eleições unificadas, o debate local ficaria prejudicado.", "onde": "O Hoje, 30/05/2025"},
+    {"lado": "Ponto de atenção", "quem": "Ana Laura Barbosa", "cargo": "Pesquisadora, FGV Direito SP", "texto": "Não vê impedimento ao fim da reeleição se poupar os atuais ocupantes, mas questiona mandato de 10 anos no Senado.", "onde": "O Sul, 22/12/2026"}
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você sabia que as eleições podem ser unificadas? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Senado Federal, O Sul, O Hoje e Folha de Pernambuco"
+  }
+ ]
+}
