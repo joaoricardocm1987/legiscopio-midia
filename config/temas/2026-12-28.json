@@ -1,0 +1,164 @@
+{
+  "data_publicacao": "2026-12-28",
+  "gerado_em": "2026-12-27T19:50-03:00",
+  "dia_da_semana": "segunda-feira; não é terça, quarta, quinta nem sábado; Congresso em recesso até 01/02/2027",
+  "recomendado": 4,
+  "motivo_recomendacao": "Já é lei (em vigor desde 18/12), trata de saúde e atendimento em emergências, conferida no texto oficial e ainda não virou post.",
+  "opcoes": [
+    {
+      "n": 1,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Proibição das bets",
+      "proposicao": "MP 1.394/2026 (Congresso Nacional)",
+      "fase": "Em vigor desde 25/09/2026; prorrogada por 60 dias em 09/11; comissão mista aguardando instalação; precisa ser votada até 04/03/2027",
+      "resumo": "MP que proíbe as apostas de quota fixa (bets) no país voltou ao noticiário após o pronunciamento de Natal; Câmara e Senado têm até 04/03/2027 para votá-la.",
+      "em_jogo": "Se o Congresso aprovar: a proibição vira lei — fica vedado explorar, oferecer, intermediar e anunciar apostas de quota fixa, presenciais ou on-line, com bloqueio de sites, veto a pagamentos (inclusive Pix) e multa de até 10% do faturamento para plataformas que não retirarem conteúdo (texto da MP, segundo a Agência Senado). Se não votar até 04/03/2027: a MP perde a validade e volta a valer a regulamentação da Lei 14.790/2023. A MP também é questionada em quatro ações no STF (segundo a imprensa).",
+      "veiculos": [
+        "SBT News",
+        "180graus",
+        "Brasil em Folhas",
+        "RS Notícias",
+        "Blog do Robson Pires",
+        "BNLData",
+        "Agência Senado (set/2026)",
+        "Agência Brasil (nov/2026)"
+      ],
+      "fontes": [
+        "https://www.congressonacional.leg.br/en_US/materias/medidas-provisorias/-/mpv/175871",
+        "https://www12.senado.leg.br/noticias/materias/2026/09/28/mp-proibe-bets-e-determina-encerramento-das-operacoes-em-30-dias",
+        "https://sbtnews.sbt.com.br/noticia/politica/governo-reforca-discurso-contra-as-bets-no-pais",
+        "https://180graus.com/cenario-politico/lula-reforca-combate-as-bets-e-governo-articula-proibicao-definitiva-das-plataformas/",
+        "https://www.rsnoticias.top/2026/12/em-pronunciamento-de-natal-lula-celebra.html"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 2 + proximidade 1 (prazo em 04/03, Congresso volta em 01/02) + interesse 2",
+      "aviso": "Não aparece nas listas de temas nem nos posts dos últimos 14 dias. A página do Congresso não detalha a contagem do prazo no recesso; a data de 04/03/2027 consta da própria página e da imprensa. Evitar citar o pronunciamento como gancho opinativo: o fato é o prazo da MP."
+    },
+    {
+      "n": 2,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Misoginia como crime",
+      "proposicao": "PL 896/2023 (Câmara; já aprovado pelo Senado)",
+      "fase": "Pronto para pauta no Plenário da Câmara, em urgência; requerimento de inclusão na Ordem do Dia apresentado em 21/12/2026; fica para fevereiro de 2027",
+      "resumo": "Projeto que inclui crimes por misoginia na Lei do Racismo (Lei 7.716/1989) e no Código Penal segue nas listas do que o Congresso deixou para 2027.",
+      "em_jogo": "Se a Câmara aprovar: crimes praticados em razão de misoginia passam a ser tipificados na Lei 7.716/1989 e no Código Penal (ementa oficial); segundo a imprensa, com pena de 2 a 5 anos e multa. Se a Câmara mudar o texto, volta ao Senado; se não mudar, vai à sanção. Se não aprovar: segue sem tipo penal específico.",
+      "veiculos": [
+        "Agência Brasil / A Gazeta",
+        "Brasil 247",
+        "CNN Brasil",
+        "InfoMoney",
+        "Metrópoles",
+        "Folha de Pernambuco",
+        "RIC"
+      ],
+      "fontes": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2612930",
+        "https://www.agazeta.com.br/brasil/congresso-deve-retomar-projetos-polemicos-em-fevereiro-de-1226",
+        "https://www.brasil247.com/brasilia/confira-os-projetos-que-serao-votados-no-congresso-em-2027/",
+        "https://infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 3 + proximidade 0 (só em fevereiro) + interesse 2",
+      "aviso": "Esteve nas listas de 24 e 27/12, não escolhido; ainda não virou post. Pena de 2 a 5 anos vem da imprensa; conferir no parecer antes de publicar."
+    },
+    {
+      "n": 3,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Marco da inteligência artificial fica para fevereiro",
+      "proposicao": "PL 2.338/2023 (Câmara; já aprovado pelo Senado)",
+      "fase": "Votação no Plenário da Câmara adiada em 21/12/2026 para o início de fevereiro de 2027",
+      "resumo": "Câmara deixou para fevereiro o marco legal da IA, que define regras por grau de risco, direitos de quem é afetado por sistemas automatizados e uso de obras no treino de IA.",
+      "em_jogo": "Se aprovar: regras e fiscalização conforme o risco de cada sistema de IA, direitos para cidadãos afetados por conteúdos automatizados e regras para uso de obras protegidas e de imagem e voz de pessoas reais (segundo a imprensa). Como a Câmara muda o texto do Senado, ele voltaria ao Senado. Se não: o país segue sem lei geral de IA.",
+      "veiculos": [
+        "Agência Brasil / A Gazeta",
+        "Brasil 247",
+        "CNN Brasil",
+        "InfoMoney",
+        "Metrópoles",
+        "Correio Braziliense"
+      ],
+      "fontes": [
+        "https://www.agazeta.com.br/brasil/congresso-deve-retomar-projetos-polemicos-em-fevereiro-de-1226",
+        "https://www.brasil247.com/brasilia/confira-os-projetos-que-serao-votados-no-congresso-em-2027/",
+        "https://infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 3 + proximidade 0 + interesse 2 − repetição 1",
+      "aviso": "Já tratado em 19/12 em outra fase (estava na pauta de 21/12); a fase nova é o adiamento para fevereiro. Esteve na lista de 23/12, não escolhido. Situação não reconferida na API da Câmara nesta execução."
+    },
+    {
+      "n": 4,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Força Nacional do SUS vira lei",
+      "proposicao": "PL 351/2019 — virou a Lei 15.589/2026",
+      "fase": "Aprovado pelo Congresso e sancionado em 17/12/2026; publicado no DOU de 18/12/2026, em vigor desde a publicação",
+      "resumo": "Nova lei transforma a Força Nacional do SUS, criada por decreto, em programa previsto em lei para emergências de saúde pública, desastres e eventos de massa.",
+      "em_jogo": "O que muda: a FN-SUS passa a ser programa de cooperação de prevenção, assistência e resposta (art. 2º), convocada pelo órgão gestor coordenado pelo Ministério da Saúde, com ato que define limites e prazo (art. 3º); estados, DF e municípios aderem voluntariamente e pedem apoio quando esgotam sua capacidade; podem integrá-la servidores federais, temporários, servidores de entes que aderirem, profissionais de hospitais do Proadi-SUS e voluntários com formação adequada (art. 5º). Como era: a Força existia com base em decreto, sem previsão em lei.",
+      "veiculos": [
+        "A Crítica (MS)",
+        "Agência Gov",
+        "Muita Informação",
+        "Space Money",
+        "Acessa.com",
+        "Sanar"
+      ],
+      "fontes": [
+        "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15589.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+        "https://acritica.net/politica/forca-nacional-do-sus-programa-permanente-sancao-lula/"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 1 + proximidade 3 (já é lei) + interesse 2",
+      "aviso": "Não aparece nas listas nem nos posts dos últimos 14 dias. Número do projeto (PL 351/2019) vem da imprensa; datas e placares de aprovação na Câmara e no Senado não foram conferidos nas APIs nesta execução. Números de missões (104 entre 2023 e 2026) são do governo, via imprensa."
+    },
+    {
+      "n": 5,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Regras para suplementos alimentares (whey, creatina etc.)",
+      "proposicao": "PL 5.229/2025 (Câmara)",
+      "fase": "Substitutivo aprovado no Plenário da Câmara em 16/12/2026 (212ª sessão extraordinária), em urgência; situação na API: 'Aguardando Autógrafos na Mesa'; vai ao Senado",
+      "resumo": "Câmara aprovou marco dos suplementos: só ingredientes autorizados pela Anvisa, proibição de substâncias vetadas no antidoping e limites à publicidade.",
+      "em_jogo": "Se virar lei: só ingredientes avaliados e autorizados pela Anvisa; proibidas substâncias banidas pela Agência Mundial Antidoping e as de controle especial; licença sanitária e autorização da Anvisa; restrições à publicidade (inclusive 'antes e depois') e obrigação de plataformas on-line retirarem ofertas irregulares; 24 meses para adaptação. Se o Senado não aprovar: nada muda. Senado só volta a votar em fevereiro.",
+      "veiculos": [
+        "Agência Câmara",
+        "A Crítica (MS)",
+        "Midiamax",
+        "Máquina do Esporte",
+        "Acessa.com",
+        "Compre Rural",
+        "CNN Brasil"
+      ],
+      "fontes": [
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2572690",
+        "https://acritica.net/politica/camara-aprova-regras-suplementos-alimentares-anvisa-doping-pl-5229/",
+        "https://midiamax.com.br/brasil/2026/camara-aprova-regras-producao-venda-suplementos-alimentares/"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 2 + proximidade 1 + interesse 2",
+      "aviso": "Esteve nas listas de 25 e 26/12, não escolhido. Placar ou votação simbólica não informado nas fontes lidas; detalhes do texto vêm de listas anteriores e da imprensa — conferir no substitutivo antes de publicar."
+    },
+    {
+      "n": 6,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Símbolo nacional de acessibilidade para pessoas com visão monocular",
+      "proposicao": "Lei 15.597/2026 (promulgada após derrubada de veto, art. 66, § 5º, da Constituição)",
+      "fase": "Lei promulgada no DOU (edição extra) de 23/12/2026, em vigor desde a publicação",
+      "resumo": "Nova lei cria o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular, a ser exibido em locais e serviços acessíveis e para indicar prioridade.",
+      "em_jogo": "O que muda: passa a existir símbolo oficial (branco sobre azul ou sobre preto) para visão monocular, que deve ser colocado de forma visível em locais e serviços acessíveis a pessoas com deficiência (art. 2º e 3º); não pode ser modificado nem usado para outra finalidade que não identificar local ou serviço habilitado ou indicar prioridade de atendimento (art. 4º). Como era: não havia símbolo nacional específico.",
+      "veiculos": [
+        "Atlas Público"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15597.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 0 + proximidade 3 (já é lei) + interesse 1",
+      "aviso": "Projeto de origem e data da sessão que derrubou o veto não identificados nas fontes lidas (provavelmente a sessão do Congresso de 17/12, junto com os outros vetos derrubados); conferir antes de publicar."
+    }
+  ],
+  "conceitos_terca": null,
+  "outras_pendentes": "Também sem post: academias (PL 6.059/2026, Câmara 21/12, já oferecido em 23 e 24/12), FGTS menor no primeiro emprego (veto derrubado em 17/12), associações de ajuda mútua (PL 5.086/2026), veto total ao PL 3.446/2019 (equoterapia no SUS, 23/12 — o Congresso ainda analisará o veto), MP 1.409/2026 (crédito extraordinário, 24/12).",
+  "escolhidos": [],
+  "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
+}
