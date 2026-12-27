@@ -1,0 +1,89 @@
+{
+ "selo": "SEMANA NO CONGRESSO",
+ "cenas": [
+  {
+   "fala": "Seu vale-cultura de cinquenta reais agora pode pagar ingresso de jogo. E essa é só uma das quatro decisões do Congresso antes do recesso.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "4 decisões da semana",
+    "valor": "4",
+    "rotulo": "Câmara e Senado · 21 a 24/12/2026"
+   }
+  },
+  {
+   "fala": "Em primeiro, o vale-cultura. Desde vinte e três de dezembro, a lei quinze mil quinhentos e noventa e seis inclui os eventos esportivos entre os gastos permitidos. O Congresso derrubou o veto ao projeto.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Vale-cultura",
+    "valor": "R$ 50",
+    "rotulo": "por mês · agora também em jogos · Lei 15.596/2026"
+   }
+  },
+  {
+   "fala": "O que muda agora: quem recebe o vale pode gastar os cinquenta reais também com eventos esportivos, se o local aceitar. Como era antes: só cinema, teatro, livros, shows e outros produtos culturais.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: vale paga jogos",
+     "Como era antes: só produtos culturais"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende, como a advogada da CBF, diz que o futebol também é expressão cultural. Ao vetar, o governo argumentou que o vale perderia o foco nos direitos culturais.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Os dois lados",
+    "texto": "A favor: futebol é cultura. Contra: o vale perderia o foco na cultura."
+   }
+  },
+  {
+   "fala": "Em segundo, por trezentos e oitenta e cinco a seis, a Câmara deixou dividir emendas de bancada da assistência social entre várias cidades, para CRAS e abrigos. Agora vai ao Senado.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2º · Emendas para CRAS",
+    "valor": "385 a 6",
+    "rotulo": "Câmara · PLP 226/2025 · vai ao Senado"
+   }
+  },
+  {
+   "fala": "Em terceiro, o direito ao reparo vai à sanção: fabricantes terão de garantir peças e ferramentas por pelo menos cinco anos.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "3º · Direito ao reparo",
+    "valor": "5 anos",
+    "rotulo": "de peças · PL 805/2024 · vai à sanção"
+   }
+  },
+  {
+   "fala": "Em quarto, o que ficou para depois: sem acordo, a Câmara adiou para fevereiro o marco legal da inteligência artificial.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "4º · Marco da IA",
+    "valor": "Fevereiro",
+    "rotulo": "votação adiada · PL 2.338/2023"
+   }
+  },
+  {
+   "fala": "Você recebe vale-cultura? Comenta SIM ou NÃO. E pra acompanhar essas propostas, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Você recebe vale-cultura? Comenta SIM ou NÃO. Acompanhe no app: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Semana no Congresso: vale-cultura no esporte e emendas para CRAS #Shorts",
+  "descricao": "Seu vale-cultura de R$ 50 agora pode pagar ingresso de jogo.\nResumo da semana de 21 a 24/12/2026: Lei 15.596/2026 inclui eventos esportivos no vale-cultura; Câmara aprova por 385 a 6 o PLP 226/2025, que divide emendas da assistência social entre cidades; direito ao reparo vai à sanção; marco da IA fica para fevereiro.\nComenta aqui embaixo: você recebe vale-cultura? SIM ou NÃO.\nO que está em jogo: o que muda agora é que o vale-cultura paga também eventos esportivos; antes, só produtos e serviços culturais.\nVídeo completo no canal Legiscópio.\n\nFonte: Planalto (Lei 15.596/2026) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15596.htm\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #ValeCultura",
+  "tags": [
+   "semana no Congresso",
+   "vale-cultura",
+   "vale-cultura esporte",
+   "PLP 226/2025",
+   "direito ao reparo",
+   "shorts"
+  ]
+ }
+}
