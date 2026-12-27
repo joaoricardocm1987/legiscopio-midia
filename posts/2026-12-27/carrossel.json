@@ -1,0 +1,78 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "football stadium crowd Brazil"
+   },
+   "rotulo": "Já é lei",
+   "titulo": "O vale-cultura agora paga ingresso de jogo?",
+   "destaque": "Lei 15.596/2026",
+   "subtitulo": "Em vigor desde 23/12, depois que o Congresso derrubou o veto."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "theater audience Brazil"
+   },
+   "valor": "R$ 50",
+   "rotulo": "é o valor mensal do vale-cultura, com prioridade para quem ganha até 5 salários mínimos.",
+   "fonte": "Fonte: Lei 12.761/2012 (Planalto)"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "estádio de futebol Brasil"
+   },
+   "titulo": "O que diz a lei",
+   "itens": [
+    "Eventos esportivos entram na lista de áreas que o vale-cultura pode pagar.",
+    "Antes eram 6 áreas: artes visuais e cênicas, audiovisual, literatura, música e patrimônio.",
+    "Só recebe quem trabalha em empresa que aderiu ao Programa de Cultura do Trabalhador.",
+    "A empresa pode descontar até 10% do valor do vale no salário de quem ganha até 5 mínimos."
+   ],
+   "nota": "Fonte: Leis 15.596/2026 e 12.761/2012 (Planalto)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": [
+    "Os R$ 50 podem pagar ingresso de jogo",
+    "Vale para eventos esportivos que aceitem o vale",
+    "Em vigor desde 23/12/2026"
+   ],
+   "nao_rotulo": "Como era antes",
+   "nao": [
+    "Só produtos e serviços culturais",
+    "Cinema, teatro, livros, shows e museus",
+    "O veto de 2024 tinha barrado a mudança"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Nathalia Pedrosa",
+     "cargo": "Advogada da CBF",
+     "texto": "Apoia o projeto: diz que esporte e cultura são lazer e formação sociocultural e que o futebol é expressão cultural.",
+     "onde": "Agência Senado, 20/06/2024"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Felipe L. Ezabella",
+     "cargo": "Direito Desportivo, OAB-SP",
+     "texto": "Apoia um vale para o esporte, mas com regras próprias, separadas da lei da cultura, e não só um inciso novo.",
+     "onde": "Agência Senado, 20/06/2024"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você usaria o vale-cultura num jogo? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, Agência Senado e Congresso Nacional"
+  }
+ ]
+}
