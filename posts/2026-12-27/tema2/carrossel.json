@@ -1,0 +1,77 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "commons": "File:Brasilia Congresso Nacional 05 2007 221.jpg"
+   },
+   "rotulo": "Vai ao Senado",
+   "titulo": "Emenda para o CRAS poderá ir a várias cidades?",
+   "destaque": "PLP 226/2025",
+   "subtitulo": "Aprovado na Câmara em 21/12; o Senado vota em 2027."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "assistência social atendimento Brasil"
+   },
+   "valor": "385 a 6",
+   "rotulo": "foi o placar na Câmara. Projeto de lei complementar precisa de pelo menos 257 votos.",
+   "fonte": "Fonte: Câmara dos Deputados (dados abertos)"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "Centro de Referência de Assistência Social"
+   },
+   "titulo": "Como é hoje",
+   "itens": [
+    "Emenda de bancada é o dinheiro que deputados e senadores de um estado indicam juntos.",
+    "Hoje, só na saúde ela pode ser dividida entre várias cidades.",
+    "Fora da saúde, cada parte precisa ter pelo menos 10% do valor da emenda."
+   ],
+   "nota": "Fonte: LC 210/2024; Folha de Pernambuco"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se o Senado aprovar",
+   "sim": [
+    "Emenda dividida entre fundos de várias cidades",
+    "Sem a parcela mínima de 10%",
+    "Para CRAS, CREAS e abrigos"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "Divisão entre cidades só na saúde",
+    "Segue o piso de 10% por parcela",
+    "Emenda concentrada numa cidade"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Ponto de atenção",
+     "quem": "CNM",
+     "cargo": "Confederação Nacional de Municípios",
+     "texto": "Diz que mais de 900 municípios não receberam emenda de assistência social e pede mais equidade e previsibilidade.",
+     "onde": "Nota técnica, jan/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Fabio Giambiagi",
+     "cargo": "Economista, Ibre/FGV",
+     "texto": "Critica um orçamento diluído em muitos investimentos pequenos, sem impacto nacional, em vez de projetos estruturantes.",
+     "onde": "Gazeta do Povo, 13/12/2022"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Tem CRAS na sua cidade? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Câmara dos Deputados, Folha de Pernambuco, CNM e Gazeta do Povo"
+  }
+ ]
+}
