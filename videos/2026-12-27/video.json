@@ -1,0 +1,278 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Vale-cultura",
+  "linha2": "paga jogo?",
+  "destaque": "R$ 50"
+ },
+ "cenas": [
+  {
+   "fala": "Na última semana antes do recesso, o vale-cultura de cinquenta reais passou a valer também para jogos e eventos esportivos. A Câmara aprovou, por trezentos e oitenta e cinco votos a seis, uma mudança no dinheiro das emendas para a assistência social. E o direito ao reparo foi à sanção. Fica até o final que eu explico quem pode usar o vale no estádio e o que ficou para fevereiro.",
+   "visual": {
+    "tipo": "capa_semana",
+    "titulo": "Resumão da semana",
+    "subtitulo": "na Câmara e no Senado",
+    "periodo": "21 a 24 de dezembro de 2026"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender quem tem direito ao vale-cultura, o que muda na divisão das emendas para os CRAS e quais projetos ainda esperam a decisão do presidente.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Vale-cultura",
+    "valor": "R$ 50",
+    "rotulo": "por mês · agora também para eventos esportivos · Lei 15.596/2026"
+   }
+  },
+  {
+   "fala": "Começando pelo vale-cultura. A mudança veio do PL cinco mil novecentos e setenta e nove, de dois mil e dezenove. O Senado aprovou o texto em julho de dois mil e vinte e quatro, e o presidente vetou o projeto inteiro em setembro daquele ano. No dia dezessete de dezembro, o Congresso derrubou esse veto em sessão conjunta. E no dia vinte e três saiu no Diário Oficial a lei quinze mil quinhentos e noventa e seis, que já está valendo.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O caminho do vale no esporte",
+    "itens": [
+     "Senado aprova (jul/2024)",
+     "Veto total (set/2024)",
+     "Veto derrubado (17/12/2026)",
+     "Lei publicada (23/12/2026)"
+    ],
+    "atual": 3
+   }
+  },
+  {
+   "fala": "A lei do vale-cultura, de dois mil e doze, lista seis áreas em que o benefício pode ser gasto: artes visuais, artes cênicas, audiovisual, literatura, música e patrimônio cultural. A nova lei acrescenta uma sétima área: os eventos esportivos. Na prática, o mesmo vale que paga cinema, livro ou show pode pagar o ingresso de um jogo, desde que o local aceite o vale.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O que muda na lista",
+    "antes": {
+     "valor": "6 áreas",
+     "rotulo": "artes, audiovisual, livros, música e patrimônio"
+    },
+    "depois": {
+     "valor": "7 áreas",
+     "rotulo": "+ eventos esportivos · Lei 15.596/2026"
+    }
+   }
+  },
+  {
+   "fala": "Mas atenção: nem todo trabalhador tem o vale-cultura. Ele é dado pelas empresas que aderiram ao Programa de Cultura do Trabalhador. O valor é de cinquenta reais por mês, e a prioridade é de quem ganha até cinco salários mínimos. Para essa faixa, a empresa pode descontar no salário até dez por cento do valor do vale, ou seja, até cinco reais, pelas contas do Legiscópio.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem recebe o vale",
+    "itens": [
+     "R$ 50 por mês, por trabalhador",
+     "Prioridade: até 5 salários mínimos",
+     "Só em empresa que aderiu ao programa"
+    ]
+   }
+  },
+  {
+   "fala": "Então, o que muda agora: quem já recebe o vale pode gastar os cinquenta reais do mês também com eventos esportivos. Como era antes: o vale só pagava produtos e serviços culturais, como cinema, teatro, livros e shows. O valor do benefício e as regras para receber continuam iguais.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Vale-cultura: o que está em jogo",
+    "itens": [
+     "O que muda agora: vale paga jogos",
+     "Como era antes: só produtos culturais"
+    ]
+   }
+  },
+  {
+   "fala": "E o que dizem os dois lados. Numa audiência no Senado, a advogada da Confederação Brasileira de Futebol, Nathalia Pedrosa, defendeu a mudança: para ela, esporte e cultura são formas de lazer e de formação, e o futebol é expressão cultural. Ao vetar, o governo argumentou, ouvindo o Ministério da Cultura, que a mudança tiraria do vale o papel de garantir direitos culturais. E o presidente da comissão de direito desportivo da OAB de São Paulo sugeriu regras próprias para o esporte, separadas da lei da cultura.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Os dois lados do vale",
+    "texto": "A favor: futebol também é cultura. Contra: o vale perderia o foco nos direitos culturais."
+   }
+  },
+  {
+   "fala": "No mesmo dia vinte e três, saiu outra lei que veio de um veto derrubado. A lei quinze mil quinhentos e noventa e oito cria uma idade máxima nacional para entrar na Polícia Militar e no Corpo de Bombeiros: trinta e cinco anos, na data de publicação do edital. Para oficiais médicos, da saúde e de outras especialidades, o limite é de quarenta anos.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Idade máxima na PM",
+    "valor": "35 anos",
+    "rotulo": "na data do edital · 40 na saúde · Lei 15.598/2026"
+   }
+  },
+  {
+   "fala": "Agora, o dinheiro das emendas. Na segunda, vinte e um, a Câmara aprovou por trezentos e oitenta e cinco votos a seis o PLP duzentos e vinte e seis, de dois mil e vinte e cinco. PLP é projeto de lei complementar, que precisa de pelo menos duzentos e cinquenta e sete votos na Câmara. Ele muda a lei que regula as emendas parlamentares, de dois mil e vinte e quatro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Emendas para os CRAS",
+    "valor": "385 a 6",
+    "rotulo": "Câmara · PLP 226/2025 · 21/12/2026 · vai ao Senado"
+   }
+  },
+  {
+   "fala": "Emenda de bancada é o dinheiro do Orçamento que os deputados e senadores de um mesmo estado indicam juntos. Hoje, uma emenda dessas só pode ser dividida entre várias cidades na saúde, e fora dela cada parte precisa ter pelo menos dez por cento do valor. O projeto estende essas duas exceções à assistência social, como os CRAS, os CREAS e os abrigos.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Como funciona a divisão",
+    "antes": {
+     "valor": "Só saúde",
+     "rotulo": "hoje, divide emenda entre cidades"
+    },
+    "depois": {
+     "valor": "+ Assistência",
+     "rotulo": "CRAS, CREAS e abrigos · PLP 226/2025"
+    }
+   }
+  },
+  {
+   "fala": "Nos dados abertos da Câmara, seis partidos e blocos registraram orientação nessa votação, entre eles grupos do governo e da oposição, e todos orientaram pelo sim. Nenhum orientou pelo não, e os outros nove não registraram orientação. A conta é do Legiscópio, a partir da lista oficial de orientações.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Orientações na votação",
+    "itens": [
+     {
+      "rotulo": "Pelo sim",
+      "valor": 6,
+      "texto": "6"
+     },
+     {
+      "rotulo": "Pelo não",
+      "valor": 0,
+      "texto": "0"
+     },
+     {
+      "rotulo": "Sem orientação",
+      "valor": 9,
+      "texto": "9"
+     }
+    ],
+    "nota": "Cálculo do Legiscópio · dados abertos da Câmara"
+   }
+  },
+  {
+   "fala": "Segundo a Folha de Pernambuco, o total de emendas não aumenta: muda a forma de distribuir. Se o Senado aprovar, uma emenda de bancada poderá ser dividida entre os fundos de assistência social de várias cidades, sem o piso de dez por cento. Se não aprovar, essa divisão continua permitida só na saúde.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Emendas: o que está em jogo",
+    "itens": [
+     "Se o Senado aprovar: divide entre cidades",
+     "Se não aprovar: divisão só na saúde"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende, como o relator, diz que a regra atual obriga a bancada a pôr a emenda inteira numa cidade só ou a deixar a área de fora, o que pesa para os municípios pequenos. A Confederação Nacional de Municípios aponta que mais de novecentas cidades não receberam emenda de assistência social. Já o economista Fabio Giambiagi, do Ibre da Fundação Getulio Vargas, critica um orçamento diluído em muitos investimentos pequenos, sem impacto nacional.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Os dois lados das emendas",
+    "texto": "A favor: dinheiro chega a cidades pequenas. Crítica: verba espalhada demais perde impacto."
+   }
+  },
+  {
+   "fala": "A terceira decisão mexe com o seu celular e a sua geladeira. A Câmara aprovou o PL oitocentos e cinco, de dois mil e vinte e quatro, o direito ao reparo, que já tinha passado no Senado. Fabricantes e importadores terão de garantir peças e ferramentas por pelo menos cinco anos, e você escolhe onde consertar. O texto vai à sanção, e as regras só valem cento e oitenta dias depois da publicação.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Direito ao reparo",
+    "valor": "5 anos",
+    "rotulo": "de peças e ferramentas · PL 805/2024 · vai à sanção"
+   }
+  },
+  {
+   "fala": "No Senado, também na segunda, foi aprovado o PL dois mil setecentos e nove, de dois mil e vinte e dois. Com ele, o trabalho pedagógico do professor na secretaria de Educação, e o afastamento para mestrado ou doutorado, passam a contar como magistério. Isso vale para a aposentadoria especial, que dá ao professor cinco anos a menos na idade mínima. O texto vai à sanção.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Aposentadoria de professor",
+    "texto": "Tempo na secretaria de Educação e em mestrado ou doutorado conta como magistério. PL 2.709/2022 · vai à sanção"
+   }
+  },
+  {
+   "fala": "O Senado ainda mandou à sanção a regulamentação da profissão de brigadista florestal, a Política Nacional Mais Cultura nas Escolas e a criação de quarenta e oito cargos de desembargador nos tribunais regionais federais. E a Câmara enviou ao Senado regras de segurança para academias e um regime próprio para associações de ajuda mútua na saúde.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Também foram à sanção",
+    "itens": [
+     "Profissão de brigadista florestal",
+     "Mais Cultura nas Escolas",
+     "48 cargos de desembargador federal"
+    ]
+   }
+  },
+  {
+   "fala": "E teve o que ficou para depois. O marco legal da inteligência artificial, o PL dois mil trezentos e trinta e oito, de dois mil e vinte e três, estava na pauta da Câmara na segunda, mas a votação foi adiada sem acordo. Segundo o Congresso em Foco, houve divergência sobre direitos autorais, e mais de setenta entidades pediram mais tempo. A previsão é voltar à pauta em fevereiro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Marco da IA adiado",
+    "valor": "Fevereiro",
+    "rotulo": "PL 2.338/2023 · sem acordo na Câmara em 21/12"
+   }
+  },
+  {
+   "fala": "Agora o Congresso está em recesso desde o dia vinte e três e volta em fevereiro. Nesse meio-tempo, o presidente tem quinze dias úteis para sancionar ou vetar cada projeto aprovado. E no Senado esperam a mudança nas emendas, as regras para academias e as associações de ajuda mútua.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "De olho em 2027",
+    "itens": [
+     "23/12: começa o recesso",
+     "Sanção ou veto em 15 dias úteis",
+     "Fevereiro: Congresso volta"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Recapitulando: o vale-cultura passou a pagar eventos esportivos, a PM e os bombeiros ganharam idade máxima nacional, a Câmara aprovou a divisão das emendas para a assistência social, o direito ao reparo e a aposentadoria de professor foram à sanção, e o marco da inteligência artificial ficou para fevereiro.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Resumo da semana",
+    "itens": [
+     "Vale-cultura: vale para jogos",
+     "PM e bombeiros: até 35 anos",
+     "Emendas para CRAS: 385 a 6",
+     "Reparo e professor: à sanção",
+     "Marco da IA: fevereiro"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo são o Diário Oficial, a Câmara dos Deputados, o Senado Federal e as reportagens citadas, e os links estão na descrição. Se este resumo te ajudou, se inscreva no canal e compartilhe com quem quer acompanhar o Congresso. O Legiscópio é um projeto independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Semana no Congresso: vale-cultura no esporte, emendas para CRAS e mais",
+  "descricao": "Vale-cultura no esporte, emendas para os CRAS e direito ao reparo: o que o Congresso decidiu antes do recesso.\nSemana no Congresso de 21 a 24/12/2026: Lei 15.596/2026 inclui eventos esportivos no vale-cultura de R$ 50; Lei 15.598/2026 fixa idade máxima de 35 anos para PM e bombeiros; PLP 226/2025 sobre emendas de bancada para a assistência social aprovado na Câmara por 385 a 6; direito ao reparo (PL 805/2024) e aposentadoria de professor (PL 2.709/2022) vão à sanção; marco legal da IA (PL 2.338/2023) adiado para fevereiro.\n\nComenta aqui embaixo: Você recebe vale-cultura no trabalho? Conta aqui se usaria os R$ 50 num jogo ou num evento esportivo.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nPlanalto — Lei 15.596/2026 (vale-cultura) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15596.htm\nPlanalto — Lei 12.761/2012 (vale-cultura) — https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12761.htm\nCongresso Nacional — Veto 24/2024 derrubado — https://www.congressonacional.leg.br/materias/vetos-exercicio/-/veto/detalhe/16650\nAgência Senado — veto derrubado — https://www12.senado.leg.br/noticias/materias/2026/12/17/vale-cultura-tambem-podera-ser-utilizado-em-eventos-esportivos\nAgência Câmara — razões do veto (2024) — https://www.camara.leg.br/noticias/1094543-VETADA-PROPOSTA-QUE-PERMITIA-USO-DO-VALE-CULTURA-EM-EVENTOS-ESPORTIVOS\nAgência Senado — audiência sobre esporte no vale-cultura (2024) — https://www12.senado.leg.br/noticias/materias/2024/06/20/inclusao-do-esporte-no-vale-cultura-divide-a-opiniao-de-debatedores-na-ce\nPlanalto — Lei 15.598/2026 (PM e bombeiros) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15598.htm\nCâmara (dados abertos) — votações de 21/12 — https://dadosabertos.camara.leg.br/api/v2/votacoes?dataInicio=2026-12-21&dataFim=2026-12-22&ordem=DESC&ordenarPor=dataHoraRegistro\nCâmara (dados abertos) — orientações do PLP 226/2025 — https://dadosabertos.camara.leg.br/api/v2/votacoes/2579088-28/orientacoes\nFolha de Pernambuco — PLP 226/2025 — https://folhape.com.br/politica/camara-aprova-projeto-que-flexibiliza-regras-de-distribuicao-de/531000\nCNM — nota técnica sobre emendas na assistência social — https://cnm.org.br/storage/biblioteca/2026/Notas_Tecnicas/20262001_NT-02-ASOCIAL_destaques_municipios.pdf\nGazeta do Povo — especialistas sobre emendas (Fabio Giambiagi) — https://www.gazetadopovo.com.br/economia/emendas-parlamentares-prejudicam-a-qualidade-do-investimento-publico-dizem-especialistas/\nAgência Câmara — direito ao reparo — https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos\nAgência Senado — aposentadoria de professor — https://www12.senado.leg.br/noticias/materias/2026/12/21/funcao-pedagogica-em-secretaria-de-educacao-podera-contar-como-magisterio\nAgência Senado — brigadista florestal — https://www12.senado.leg.br/noticias/materias/2026/12/21/regulamentacao-da-profissao-de-brigadista-florestal-vai-a-sancao\nTV Senado — Mais Cultura nas Escolas — https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/plenario-aprova-dois-projetos-da-area-da-educacao\nCongresso em Foco — 48 cargos de desembargador — https://www.congressoemfoco.com.br/noticia/132704/criacao-de-48-cargos-de-desembargador-federal-vai-a-sancao\nCongresso em Foco — marco da IA adiado — https://www.congressoemfoco.com.br/noticia/132686/sem-acordo-camara-adia-votacao-do-marco-da-ia-para-2027\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #ValeCultura",
+  "tags": [
+   "semana no Congresso",
+   "vale-cultura",
+   "vale-cultura eventos esportivos",
+   "Lei 15.596/2026",
+   "PLP 226/2025",
+   "emendas parlamentares",
+   "direito ao reparo",
+   "idade máxima PM",
+   "marco legal da IA",
+   "Congresso Nacional"
+  ]
+ },
+ "comentario": "Você recebe vale-cultura no trabalho? Conta aqui se usaria os R$ 50 num jogo ou num evento esportivo."
+}
