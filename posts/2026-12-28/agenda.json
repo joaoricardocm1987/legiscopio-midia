@@ -1,0 +1,46 @@
+{
+ "data": "2026-12-28",
+ "camara_plen": [],
+ "camara_com": [],
+ "senado_plen": [],
+ "senado_com": [],
+ "semana": [
+  {
+   "data": "2026-12-28",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2026-12-29",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2026-12-30",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2026-12-31",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  },
+  {
+   "data": "2027-01-01",
+   "camara_plen": [],
+   "n_camara_com": 0,
+   "senado_plen": [],
+   "n_senado_com": 0
+  }
+ ],
+ "arquivos": [],
+ "semana_arquivos": []
+}
