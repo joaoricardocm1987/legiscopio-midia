@@ -1,0 +1,95 @@
+{
+ "selo": "MARCO DA IA",
+ "cenas": [
+  {
+   "fala": "Três coisas que mudariam pra você com a lei da inteligência artificial. Só que a votação na Câmara ficou para fevereiro.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Lei da IA ficou para 2027",
+    "subtitulo": "3 coisas que mudariam pra você"
+   }
+  },
+  {
+   "fala": "O projeto do marco legal da IA estava na pauta de vinte e um de dezembro. Sem acordo, a votação foi adiada para a primeira semana de fevereiro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Adiada",
+    "valor": "Fev/2027",
+    "rotulo": "votação do PL 2.338/2023 no Plenário da Câmara"
+   }
+  },
+  {
+   "fala": "O que está em jogo: se aprovar, a IA passa a ter regras conforme o risco de cada sistema, e o texto volta ao Senado. Se não aprovar, o Brasil segue sem uma lei geral de inteligência artificial.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se aprovar: regras por risco e volta ao Senado",
+     "Se não aprovar: segue sem lei geral de IA"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro: pelo texto do relator, ferramentas de IA generativa teriam que permitir identificar o conteúdo feito por inteligência artificial.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Conteúdo de IA",
+    "valor": "1º",
+    "rotulo": "dar para identificar o que foi feito por IA"
+   }
+  },
+  {
+   "fala": "Segundo: em usos de alto risco, você poderia pedir explicação, contestar uma decisão automática e pedir revisão por uma pessoa.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2º · Revisão humana",
+    "valor": "2º",
+    "rotulo": "explicação e revisão em decisões de alto risco"
+   }
+  },
+  {
+   "fala": "Terceiro: empresas de IA pagariam pelo uso de obras protegidas no treino dos sistemas. A multa máxima seria de dois por cento do faturamento global do grupo.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "3º · Pagamento a autores",
+    "valor": "3º",
+    "rotulo": "pagar pelo uso de obras no treino da IA"
+   }
+  },
+  {
+   "fala": "A associação dos jornais defende pagar os autores. A associação das empresas de software critica a multa sem teto e regras mais rígidas que as europeias.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Os dois lados",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "Pagar quem produz conteúdo"
+    },
+    "depois": {
+     "valor": "Contra",
+     "rotulo": "Multa sem teto e custo alto"
+    }
+   }
+  },
+  {
+   "fala": "Você já desconfiou que um vídeo era feito por IA? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Já desconfiou de um vídeo feito por IA? SIM ou NÃO? Acompanhe: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Lei da IA ficou para 2027: 3 coisas que mudariam pra você #Shorts",
+  "descricao": "A lei da inteligência artificial ficou para fevereiro. O que ela mudaria pra você?\nSem acordo, a Câmara adiou para a 1ª semana de fevereiro a votação do PL 2.338/2023, o marco legal da IA: regras por risco, revisão humana em decisões automáticas e pagamento a autores pelo treino.\nComenta aqui embaixo: você já desconfiou que um vídeo era feito por IA? SIM ou NÃO\nO que está em jogo: se aprovar, a IA passa a ter regras por grau de risco e o texto volta ao Senado; se não, o Brasil segue sem uma lei geral de inteligência artificial.\nMais explicações no canal Legiscópio.\n\nFonte: Câmara dos Deputados — https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #InteligênciaArtificial",
+  "tags": [
+   "shorts",
+   "marco legal da IA",
+   "PL 2338/2023",
+   "lei da inteligência artificial",
+   "regulação da IA",
+   "Câmara dos Deputados"
+  ]
+ }
+}
