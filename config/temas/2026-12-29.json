@@ -1,0 +1,159 @@
+{
+  "data_publicacao": "2026-12-29",
+  "gerado_em": "2026-12-28T19:55-03:00",
+  "dia_da_semana": "terça-feira — vídeo longo atemporal (conceitos do processo legislativo em 'conceitos_terca'); Congresso em recesso até 01/02/2027",
+  "recomendado": 4,
+  "motivo_recomendacao": "Saúde e dados de todo paciente, já aprovado pelo Congresso e aguardando sanção até 12/01, nunca oferecido nem publicado, e permite explicar casa iniciadora x casa revisora no vídeo de terça.",
+  "opcoes": [
+    {
+      "n": 1,
+      "grupo": "Em alta na imprensa",
+      "assunto": "R$ 3 bilhões para antecipar precatórios do Fundef",
+      "proposicao": "MP 1.409/2026 (Congresso Nacional)",
+      "fase": "Publicada em edição extra do DOU de 24/12/2026, em vigor; será analisada pelo Congresso a partir de fevereiro de 2027",
+      "resumo": "MP abre crédito extraordinário de R$ 3,02 bilhões para pagar ainda em 2026 a última parcela de precatórios do antigo Fundef, prevista para 2027, a sete estados.",
+      "em_jogo": "O que muda: crédito de R$ 3.023.168.294,00 para 'Cumprimento de Sentenças Judiciais' (termo de acordo para antecipar em 2026 parcelas de precatórios da complementação da União ao Fundef), com recursos tirados de dotação do Fundo Nacional de Saúde que era reservada a precatórios acima do sublimite (texto da MP). Segundo a imprensa, os beneficiários são AL, BA, CE, MA, PA, PE e RN (a Bahia com R$ 1,36 bilhão), que aceitaram desconto de 4% para receber antes, e a liberação depende de confirmação da Presidência do STF. Se o Congresso aprovar: vira lei. Se não votar no prazo ou rejeitar: perde a validade, e o Congresso regula os efeitos do que já foi feito.",
+      "veiculos": [
+        "Agência Senado",
+        "Space Money",
+        "Atlas Público",
+        "Times Brasil (CNBC)",
+        "Diário Oficial da União"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1409.htm",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
+        "https://www.spacemoney.com.br/economia/precatorios-fundef-3-bilhoes/",
+        "https://timesbrasil.com.br/brasil/agu-propoe-antecipar-pagamento-de-precatorios-do-fundef-bonificacao-estava-prevista-para-2027/"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 1 + proximidade 2 (já em vigor) + interesse 1",
+      "aviso": "Citada só em 'outras_pendentes' da lista de 28/12; nunca virou opção nem post. Beneficiários, valor da Bahia e desconto de 4% vêm da Space Money; não constam do texto da MP. Prazo de validade não informado nas fontes lidas."
+    },
+    {
+      "n": 2,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Maioridade penal aos 16 anos",
+      "proposicao": "PEC 32/2015 (Câmara)",
+      "fase": "Aprovada na comissão especial em 08/12/2026 (22 a 7); não chegou ao Plenário da Câmara antes do recesso — fica para 2027",
+      "resumo": "PEC que reduz a maioridade penal de 18 para 16 anos segue nas listas do que o Congresso deixou para 2027, depois de aprovada na comissão especial.",
+      "em_jogo": "Se aprovar: adolescentes a partir de 16 anos passam a responder criminalmente como adultos; como é PEC, precisa de 3/5 dos votos em dois turnos na Câmara e depois no Senado. Se não: continua a idade penal de 18 anos, com adolescentes sujeitos ao ECA.",
+      "veiculos": [
+        "Metrópoles",
+        "InfoMoney",
+        "ABC do ABC",
+        "Brasil 61",
+        "Space Money"
+      ],
+      "fontes": [
+        "https://www.metropoles.com/brasil/maioridade-fim-da-reeleicao-e-mais-o-que-congresso-deixou-para-2027",
+        "https://infomoney.com.br/politica/o-que-ficou-para-2027-veja-os-projetos-que-o-congresso-deixou-pelo-caminho",
+        "https://abcdoabc.com.br/principais-propostas-congresso-deixa-2027/"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 3 + proximidade 0 (só em fevereiro) + interesse 2 − repetição 1",
+      "aviso": "Esteve nas listas de 25 e 26/12, não escolhido; ainda não virou post. Mesma fase. Detalhe 'para qualquer crime' (listas anteriores) não reconferido nesta execução."
+    },
+    {
+      "n": 3,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Proibição das bets",
+      "proposicao": "MP 1.394/2026 (Congresso Nacional)",
+      "fase": "Em vigor desde 25/09/2026, já prorrogada; comissão mista não instalada; perde a validade em 04/03/2027 se não for votada",
+      "resumo": "MP que proíbe as apostas de quota fixa (bets) precisa ser votada até 04/03/2027; imprensa relata que o governo avalia reeditá-la em fevereiro para estender a proibição.",
+      "em_jogo": "Se o Congresso aprovar: a proibição das bets vira lei. Se não votar até 04/03/2027: a MP perde a validade e o mercado regulado em 2025 pode voltar. Segundo a BP Money, o governo avalia editar nova MP semelhante na nova sessão legislativa (a Constituição proíbe reeditar MP na mesma sessão), o que levaria a proibição a 01/06/2027 — tese que, segundo a reportagem, pode ser contestada no STF.",
+      "veiculos": [
+        "BP Money",
+        "Diário do Centro do Mundo",
+        "BNLData",
+        "SBT News",
+        "Folha de Pernambuco / Agência Brasil"
+      ],
+      "fontes": [
+        "https://bpmoney.com.br/politica/governo-lula-republicar-mp-bets-estender-veto-junho-2027/",
+        "https://www.diariodocentrodomundo.com.br/congresso-deve-analisar-mp-que-proibiu-bets-em-2027/",
+        "https://www12.senado.leg.br/publicacoes/estudos-legislativos/tipos-de-estudos/sumarios-de-proposicoes/mpv1394"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 2 + proximidade 1 (prazo em 04/03) + interesse 2 − repetição 1",
+      "aviso": "Esteve na lista de 28/12, não escolhido; ainda não virou post. Sem fato novo nas últimas 48 h: a reportagem sobre reedição é de 17/12. A reedição é hipótese relatada por parlamentares, não decisão."
+    },
+    {
+      "n": 4,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Prontuário único: dados de saúde do SUS e da rede privada integrados",
+      "proposicao": "PL 6.285/2026 (Senado) — substitutivo da Câmara ao PLS 342/2012 (na Câmara, PL 5.875/2013)",
+      "fase": "Aprovado no Plenário do Senado em 16/12/2026 (sessão de 15/12 continuada em 16/12); enviado à sanção em 21/12; prazo para sanção ou veto até 12/01/2027",
+      "resumo": "Congresso aprovou a Rede Nacional de Dados em Saúde: dados de atendimento passam a circular entre serviços públicos e privados, com direitos de acesso para o paciente.",
+      "em_jogo": "Se for sancionado: regulamenta a RNDS e as Plataformas SUS Digital; os dados necessários ao atendimento acompanham o paciente em serviços públicos e privados (ficam nos sistemas de origem, com troca entre eles); o paciente pode ver o histórico de acessos ao seu prontuário (quem, quando e para quê), revogar autorizações e pedir cópia eletrônica gratuita e portável; fica proibido vender os dados compartilhados; implantação gradual, com regras simplificadas para municípios pequenos e pequenos estabelecimentos (segundo a imprensa, a partir do texto aprovado na Câmara em 08/12). Se for vetado (total ou parcialmente): o Congresso analisa o veto.",
+      "veiculos": [
+        "Agência Senado",
+        "A Crítica (MS)",
+        "Medicina S/A",
+        "Band",
+        "Machado Meyer"
+      ],
+      "fontes": [
+        "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176994",
+        "https://www12.senado.leg.br/noticias/audios/2026/12/integracao-de-prontuarios-das-redes-publica-e-privada-vai-a-sancao",
+        "https://acritica.net/saude/camara-aprova-rede-nacional-dados-saude-rnds-pl-5875-2013-volta-senado/"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 2 + proximidade 2 (aguarda sanção) + interesse 2",
+      "aviso": "Nunca oferecido nem publicado. A página do Senado não informa se a votação foi simbólica nem traz placar. Detalhes do texto vêm da A Crítica (versão da Câmara de 08/12); como o Senado só podia aceitar ou rejeitar partes do substitutivo, conferir no autógrafo antes de publicar."
+    },
+    {
+      "n": 5,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Tratores e máquinas agrícolas no acostamento e regras da CNH",
+      "proposicao": "PL 8.841/2017 (Câmara) / PL 6.124/2026 (Senado)",
+      "fase": "Aprovado pelo Senado com emendas em 16/12/2026; no mesmo dia a Câmara rejeitou as emendas do Senado e enviou o texto à sanção; prazo para sanção ou veto até 11/01/2027",
+      "resumo": "Projeto que muda o Código de Trânsito para disciplinar a circulação de tratores e máquinas agrícolas, liberando o uso do acostamento, e a emissão da CNH, foi à sanção.",
+      "em_jogo": "Se for sancionado: o Código de Trânsito passa a disciplinar a circulação de tratores e máquinas agrícolas em vias públicas, com liberação para circularem nos acostamentos de rodovias, e ganha regras sobre a CNH física e digital; o texto também delimita atividades privativas de leiloeiros (ementa e Agência Senado). As emendas do Senado foram rejeitadas, e vale a versão da Câmara. Se for vetado: o Congresso analisa o veto.",
+      "veiculos": [
+        "Agência Senado"
+      ],
+      "fontes": [
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/176739",
+        "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2155928/tramitacoes?dataInicio=2026-12-10",
+        "https://www12.senado.leg.br/noticias/audios/2026/12/autorizacao-para-tratores-circularem-em-acostamentos-vai-a-sancao"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 0 + proximidade 2 (aguarda sanção) + interesse 1 + 1 (trânsito/CNH)",
+      "aviso": "Nunca oferecido nem publicado. Votação simbólica ou placar não informados. Condições para circulação no acostamento e regras da CNH não detalhadas nas fontes lidas — ler o autógrafo antes de publicar. Mistura de temas foi apontada pelo relator no Senado."
+    },
+    {
+      "n": 6,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Dinheiro do Fust para internet nas escolas não poderá ser bloqueado",
+      "proposicao": "PLP 230/2025 — Lei Complementar 240/2026 (vetos derrubados)",
+      "fase": "Vetos derrubados na sessão conjunta do Congresso de 17/12/2026 (Senado 51 a 15); partes restauradas seguem para promulgação",
+      "resumo": "Congresso derrubou vetos à lei do Fust: o fundo de universalização das telecomunicações fica protegido de contingenciamento e o Fust Direto pode ser prorrogado até 2031.",
+      "em_jogo": "O que muda: despesas de programas aprovados pelo Conselho Gestor do Fust ficam fora dos limites de empenho da Lei de Responsabilidade Fiscal, salvo frustração de arrecadação; ao menos 50% das receitas vão para apoio não reembolsável; o benefício do Fust Direto pode ser prorrogado até 31/12/2031; segundo a Agência Senado, os recursos devem melhorar o acesso à internet em escolas públicas, sobretudo em áreas rurais e periferias. Como era: os trechos tinham sido vetados na sanção da LC 240/2026.",
+      "veiculos": [
+        "Agência Senado",
+        "Teletime",
+        "A Crítica (MS)"
+      ],
+      "fontes": [
+        "https://www12.senado.leg.br/noticias/audios/2026/12/derrubada-de-vetos-garante-recursos-do-fust-para-inclusao-digital",
+        "https://teletime.com.br/17/12/2026/congresso-derruba-vetos-e-fust-direto-e-prorrogado/",
+        "https://acritica.net/economia/fust-congresso-derruba-vetos-contingenciamento-fundo-telecomunicacoes/"
+      ],
+      "nota": 5,
+      "nota_detalhe": "repercussão 1 + proximidade 3 (decisão final do Congresso) + interesse 1",
+      "aviso": "Nunca oferecido nem publicado (o post de 18/12 tratou do Orçamento, da mesma sessão). Placar da Câmara diverge: 275 a 167 (Teletime) x 245 a 167 (A Crítica) — conferir no resultado oficial do Congresso. Número do veto e data de promulgação não identificados. Teletime fala em 'até 50%' e A Crítica em 'pelo menos 50%' para apoio não reembolsável — conferir."
+    }
+  ],
+  "conceitos_terca": {
+    "1": "Medida provisória e crédito extraordinário: o Executivo gasta antes, o Congresso confirma depois (força de lei imediata, prazo de 60+60 dias).",
+    "2": "Tramitação de uma PEC: comissão especial, 3/5 dos votos, dois turnos em cada Casa e promulgação sem sanção.",
+    "3": "Validade e reedição de MP: o que acontece quando o Congresso não vota e por que não se pode reeditar na mesma sessão legislativa.",
+    "4": "Casa iniciadora x casa revisora: projeto do Senado alterado pela Câmara volta ao Senado, que só escolhe entre as duas versões; depois, sanção em 15 dias úteis.",
+    "5": "Quem dá a palavra final: emendas do Senado a projeto da Câmara podem ser rejeitadas pelos deputados; ainda, o que é 'jabuti' (temas diferentes no mesmo projeto).",
+    "6": "Veto e derrubada de veto: sessão conjunta, maioria absoluta (257 deputados e 41 senadores) e promulgação."
+  },
+  "outras_pendentes": "Também sem post: suplementos alimentares (PL 5.229/2025, oferecido 25, 26 e 28/12), academias (PL 6.059/2026), FGTS menor no primeiro emprego (veto derrubado 17/12, oferecido 23 e 24/12), associações de ajuda mútua (PL 5.086/2026), misoginia (PL 896/2023, oferecido 24, 27 e 28/12), veto à equoterapia no SUS (PL 3.446/2019), símbolo da visão monocular (Lei 15.597/2026), 82 cargos de juiz nos TRFs (PL 8.132/2014, enviado à sanção), guardas municipais e Fundo Nacional de Segurança Pública (PLs 2.380 e 2.413/2025, votação na CSP do Senado adiada para 2027), acompanhante para pessoa com deficiência em exames (aprovado em comissão do Senado, vai ao Plenário).",
+  "escolhidos": [],
+  "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
+}
