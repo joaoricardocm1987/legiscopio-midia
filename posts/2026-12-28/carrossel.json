@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "commons": "File:BalticServers data center.jpg"
+   },
+   "rotulo": "Marco da IA na Câmara",
+   "titulo": "Lei da IA ficou para 2027. O que ela muda?",
+   "destaque": "PL 2.338/2023",
+   "subtitulo": "Votação adiada para a 1ª semana de fevereiro; se aprovada, volta ao Senado."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "commons": "File:Brasilia Congresso Nacional 05 2007 221.jpg"
+   },
+   "valor": "2%",
+   "rotulo": "do faturamento bruto global do grupo: é a multa máxima no texto do relator, sem o teto de R$ 50 milhões da versão do Senado.",
+   "fonte": "Fonte: parecer do relator, via DPL News e Congresso em Foco"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "laptop keyboard computer"
+   },
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Regras conforme o risco de cada sistema; usos de alto risco passam de 12 para 16.",
+    "Em decisões automáticas de alto risco: direito a explicação, contestação e revisão humana.",
+    "Empresas de IA generativa pagam pelo uso de obras protegidas no treino.",
+    "Conteúdo feito por IA deve poder ser identificado; limites a chatbots para crianças."
+   ],
+   "nota": "Fonte: Câmara dos Deputados; Congresso em Foco e DPL News (21/12/2026)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se aprovar",
+   "sim": [
+    "Regras por grau de risco para a IA",
+    "Revisão humana em decisões de alto risco",
+    "Texto volta ao Senado para a palavra final"
+   ],
+   "nao_rotulo": "Se não aprovar",
+   "nao": [
+    "Brasil segue sem lei geral de IA",
+    "Sem regra de pagamento a autores no treino"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Marcelo Rech",
+     "cargo": "Presidente-executivo da ANJ",
+     "texto": "Acha justo remunerar produtores de jornalismo pelo uso no treino da IA; lamentou o adiamento e quer votação logo.",
+     "onde": "Jornal de Brasília, 21/12/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Andriei Gutierrez",
+     "cargo": "Presidente da Abes",
+     "texto": "Critica a multa de até 2% do faturamento global sem teto e regras de direitos autorais mais rígidas que as da União Europeia.",
+     "onde": "CNN Brasil, 23/12/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Laura Schertel Mendes",
+     "cargo": "Professora da UnB e do IDP",
+     "texto": "Critica o conselho de oito ministérios que coordenaria a regulação: diz que falta agilidade e segurança jurídica.",
+     "onde": "Jornal de Brasília, 21/12/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você já desconfiou que um vídeo era feito por IA? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Câmara dos Deputados, Congresso em Foco, Exame, DPL News, CNN Brasil e Jornal de Brasília"
+  }
+ ]
+}
