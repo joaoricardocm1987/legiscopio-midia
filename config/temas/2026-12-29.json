@@ -154,6 +154,9 @@
     "6": "Veto e derrubada de veto: sessão conjunta, maioria absoluta (257 deputados e 41 senadores) e promulgação."
   },
   "outras_pendentes": "Também sem post: suplementos alimentares (PL 5.229/2025, oferecido 25, 26 e 28/12), academias (PL 6.059/2026), FGTS menor no primeiro emprego (veto derrubado 17/12, oferecido 23 e 24/12), associações de ajuda mútua (PL 5.086/2026), misoginia (PL 896/2023, oferecido 24, 27 e 28/12), veto à equoterapia no SUS (PL 3.446/2019), símbolo da visão monocular (Lei 15.597/2026), 82 cargos de juiz nos TRFs (PL 8.132/2014, enviado à sanção), guardas municipais e Fundo Nacional de Segurança Pública (PLs 2.380 e 2.413/2025, votação na CSP do Senado adiada para 2027), acompanhante para pessoa com deficiência em exames (aprovado em comissão do Senado, vai ao Plenário).",
-  "escolhidos": [],
+  "escolhidos": [
+    4,
+    6
+  ],
   "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
 }
