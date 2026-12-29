@@ -1,0 +1,711 @@
+1
+00:00:00,102 --> 00:00:02,905
+Um projeto sobre os seus dados de saúde nasceu no
+
+2
+00:00:02,905 --> 00:00:05,799
+Senado em dois mil e doze, passou treze anos na
+
+3
+00:00:05,799 --> 00:00:08,865
+Câmara, voltou ao Senado e foi aprovado em dois
+
+4
+00:00:08,865 --> 00:00:09,631
+dias.
+
+5
+00:00:09,631 --> 00:00:12,447
+Agora está com o presidente da República, que tem
+
+6
+00:00:12,447 --> 00:00:14,776
+até doze de janeiro para decidir.
+
+7
+00:00:14,776 --> 00:00:17,447
+Fica até o final que eu explico quem dá a palavra
+
+8
+00:00:17,447 --> 00:00:21,359
+final numa lei e o que pode mudar no seu prontuário.
+
+9
+00:00:21,912 --> 00:00:23,136
+Antes de começar:
+
+10
+00:00:23,136 --> 00:00:25,965
+se esse assunto te interessa, deixa o seu like,
+
+11
+00:00:25,965 --> 00:00:29,044
+se inscreve no canal e ativa o sininho pra não perder
+
+12
+00:00:29,044 --> 00:00:30,191
+os próximos.
+
+13
+00:00:30,191 --> 00:00:32,225
+Agora, vamos lá!
+
+14
+00:00:32,778 --> 00:00:35,897
+Eu sou a Lupa, do Legiscópio, e neste vídeo você
+
+15
+00:00:35,897 --> 00:00:38,449
+vai entender por que um projeto passa pelas duas
+
+16
+00:00:38,449 --> 00:00:41,833
+Casas do Congresso, quem decide quando elas discordam
+
+17
+00:00:41,833 --> 00:00:44,373
+e o que a nova lei pode mudar quando você troca
+
+18
+00:00:44,373 --> 00:00:46,835
+de médico ou de hospital.
+
+19
+00:00:47,388 --> 00:00:50,414
+No Brasil, as leis federais passam pela Câmara dos
+
+20
+00:00:50,414 --> 00:00:52,759
+Deputados e pelo Senado Federal.
+
+21
+00:00:52,759 --> 00:00:56,114
+Esse sistema de duas Casas se chama bicameralismo.
+
+22
+00:00:56,114 --> 00:00:59,930
+A Casa onde o projeto começa é chamada de casa iniciadora.
+
+23
+00:00:59,930 --> 00:01:03,088
+A outra, que revisa o texto, é a casa revisora.
+
+24
+00:01:03,088 --> 00:01:07,421
+Para virar lei, o projeto precisa do sim das duas.
+
+25
+00:01:07,974 --> 00:01:10,595
+Quem define a porta de entrada é o autor.
+
+26
+00:01:10,595 --> 00:01:13,253
+Projeto de deputado começa na Câmara.
+
+27
+00:01:13,253 --> 00:01:15,819
+Projeto de senador começa no Senado.
+
+28
+00:01:15,819 --> 00:01:18,727
+E a Constituição manda que os projetos do presidente
+
+29
+00:01:18,727 --> 00:01:21,569
+da República, do Supremo Tribunal Federal e dos
+
+30
+00:01:21,569 --> 00:01:24,740
+tribunais superiores comecem sempre pela Câmara.
+
+31
+00:01:24,740 --> 00:01:27,779
+Projeto de iniciativa popular também é apresentado
+
+32
+00:01:27,779 --> 00:01:29,304
+à Câmara.
+
+33
+00:01:29,856 --> 00:01:33,159
+Para um projeto de iniciativa popular, a Constituição
+
+34
+00:01:33,159 --> 00:01:35,817
+pede as assinaturas de pelo menos um por cento do
+
+35
+00:01:35,817 --> 00:01:39,067
+eleitorado nacional, espalhadas por no mínimo cinco
+
+36
+00:01:39,067 --> 00:01:42,135
+estados, com pelo menos três décimos por cento dos
+
+37
+00:01:42,135 --> 00:01:44,201
+eleitores de cada um deles.
+
+38
+00:01:44,201 --> 00:01:47,465
+É por isso que esses projetos são raros.
+
+39
+00:01:48,018 --> 00:01:51,123
+Depois de aprovado na casa iniciadora, o projeto
+
+40
+00:01:51,123 --> 00:01:53,955
+vai para a revisora, que vota em um só turno.
+
+41
+00:01:53,955 --> 00:01:55,718
+Ela tem três caminhos.
+
+42
+00:01:55,718 --> 00:01:58,679
+Se aprovar sem mudar nada, o texto segue para a
+
+43
+00:01:58,679 --> 00:02:00,297
+sanção do presidente.
+
+44
+00:02:00,297 --> 00:02:03,073
+Se rejeitar, o projeto é arquivado.
+
+45
+00:02:03,073 --> 00:02:05,876
+E se aprovar com mudanças, as chamadas emendas,
+
+46
+00:02:05,876 --> 00:02:09,036
+o texto volta para a Casa onde nasceu.
+
+47
+00:02:09,588 --> 00:02:11,867
+É aqui que muita gente se confunde.
+
+48
+00:02:11,867 --> 00:02:14,722
+Quando o projeto volta, a casa iniciadora analisa
+
+49
+00:02:14,722 --> 00:02:17,735
+as mudanças feitas pela revisora e decide se elas
+
+50
+00:02:17,735 --> 00:02:18,828
+ficam ou não.
+
+51
+00:02:18,828 --> 00:02:21,630
+Por isso se diz que a Casa onde o projeto começou
+
+52
+00:02:21,630 --> 00:02:24,051
+dá a palavra final sobre o texto que vai para o
+
+53
+00:02:24,051 --> 00:02:25,078
+presidente.
+
+54
+00:02:25,078 --> 00:02:29,213
+É o que diz o artigo sessenta e cinco da Constituição.
+
+55
+00:02:29,766 --> 00:02:33,108
+Às vezes, a revisora não muda só alguns trechos:
+
+56
+00:02:33,108 --> 00:02:35,242
+ela reescreve o projeto inteiro.
+
+57
+00:02:35,242 --> 00:02:38,242
+Isso é um substitutivo, uma emenda que troca todo
+
+58
+00:02:38,242 --> 00:02:40,111
+o texto original por outro.
+
+59
+00:02:40,111 --> 00:02:42,742
+Foi exatamente o que a Câmara fez com o projeto
+
+60
+00:02:42,742 --> 00:02:46,319
+que hoje é conhecido como o do prontuário único.
+
+61
+00:02:46,872 --> 00:02:49,295
+Agora o nosso exemplo, do começo.
+
+62
+00:02:49,295 --> 00:02:52,295
+Em setembro de dois mil e doze, um senador apresentou
+
+63
+00:02:52,295 --> 00:02:55,295
+um projeto para mudar a Lei Orgânica da Saúde e
+
+64
+00:02:55,295 --> 00:02:58,190
+tratar das informações do cartão de identificação
+
+65
+00:02:58,190 --> 00:02:59,691
+do usuário do SUS.
+
+66
+00:02:59,691 --> 00:03:02,388
+Em junho de dois mil e treze, a Comissão de Assuntos
+
+67
+00:03:02,388 --> 00:03:05,677
+Sociais do Senado aprovou o texto por unanimidade,
+
+68
+00:03:05,677 --> 00:03:07,649
+com dez votos.
+
+69
+00:03:08,202 --> 00:03:09,557
+Repare em um detalhe:
+
+70
+00:03:09,557 --> 00:03:12,428
+o projeto não passou pelo Plenário do Senado.
+
+71
+00:03:12,428 --> 00:03:15,521
+A comissão deu a decisão final, a chamada decisão
+
+72
+00:03:15,521 --> 00:03:16,626
+terminativa.
+
+73
+00:03:16,626 --> 00:03:19,389
+Como ninguém apresentou recurso para levar o texto
+
+74
+00:03:19,389 --> 00:03:22,455
+ao Plenário, ele seguiu direto para a outra Casa.
+
+75
+00:03:22,455 --> 00:03:25,047
+Foi assim que chegou à Câmara em julho de dois mil
+
+76
+00:03:25,047 --> 00:03:28,126
+e treze, com o número cinco mil oitocentos e setenta
+
+77
+00:03:28,126 --> 00:03:29,555
+e cinco.
+
+78
+00:03:30,108 --> 00:03:33,332
+Pelo cálculo do Legiscópio, com as datas da tramitação
+
+79
+00:03:33,332 --> 00:03:36,424
+oficial, o projeto levou duzentos e oitenta dias
+
+80
+00:03:36,424 --> 00:03:39,374
+entre a apresentação e a aprovação no Senado.
+
+81
+00:03:39,374 --> 00:03:42,519
+Na Câmara, foram quatro mil novecentos e sete dias,
+
+82
+00:03:42,519 --> 00:03:45,598
+ou seja, uns treze anos e cinco meses.
+
+83
+00:03:45,598 --> 00:03:49,085
+E, na volta ao Senado, bastaram dois dias.
+
+84
+00:03:49,638 --> 00:03:52,812
+Na Câmara, o texto mudou de tamanho e de assunto.
+
+85
+00:03:52,812 --> 00:03:55,378
+O que era uma regra sobre o cartão do SUS virou
+
+86
+00:03:55,378 --> 00:03:58,075
+uma lei sobre a troca de dados de saúde entre os
+
+87
+00:03:58,075 --> 00:04:00,259
+serviços públicos e privados.
+
+88
+00:04:00,259 --> 00:04:03,391
+A Comissão de Saúde aprovou um substitutivo em dois
+
+89
+00:04:03,391 --> 00:04:06,391
+de dezembro, e o Plenário confirmou esse texto no
+
+90
+00:04:06,391 --> 00:04:09,575
+dia oito, rejeitando as cinco emendas apresentadas
+
+91
+00:04:09,575 --> 00:04:11,207
+em Plenário.
+
+92
+00:04:11,760 --> 00:04:14,760
+Como o texto mudou, o projeto voltou ao Senado,
+
+93
+00:04:14,760 --> 00:04:16,365
+agora com outro número:
+
+94
+00:04:16,365 --> 00:04:19,379
+projeto de lei seis mil duzentos e oitenta e cinco,
+
+95
+00:04:19,379 --> 00:04:21,039
+de dois mil e vinte e seis.
+
+96
+00:04:21,039 --> 00:04:24,473
+Os líderes aprovaram um pedido de urgência, a relatora
+
+97
+00:04:24,473 --> 00:04:27,697
+deu o parecer direto no Plenário, e o Senado aprovou
+
+98
+00:04:27,697 --> 00:04:30,921
+o substitutivo da Câmara em dezesseis de dezembro.
+
+99
+00:04:30,921 --> 00:04:34,937
+No dia vinte e um, o texto foi enviado à sanção.
+
+100
+00:04:35,490 --> 00:04:38,335
+E o que diz o texto que está com o presidente?
+
+101
+00:04:38,335 --> 00:04:41,269
+Os dados necessários para o seu atendimento passam
+
+102
+00:04:41,269 --> 00:04:44,045
+a acompanhar você em qualquer serviço de saúde,
+
+103
+00:04:44,045 --> 00:04:45,585
+público ou privado.
+
+104
+00:04:45,585 --> 00:04:48,059
+Você pode ver o histórico de quem acessou o seu
+
+105
+00:04:48,059 --> 00:04:51,848
+prontuário, com instituição, data, hora e finalidade,
+
+106
+00:04:51,848 --> 00:04:54,861
+e pedir uma cópia completa, de graça, para levar
+
+107
+00:04:54,861 --> 00:04:57,539
+a outro médico ou hospital.
+
+108
+00:04:58,092 --> 00:05:01,224
+Os dados continuam guardados nos sistemas de origem,
+
+109
+00:05:01,224 --> 00:05:04,661
+como o hospital, a clínica ou o posto de saúde.
+
+110
+00:05:04,661 --> 00:05:07,661
+A rede nacional faz a troca, mas não pode manter
+
+111
+00:05:07,661 --> 00:05:10,753
+cópias permanentes, salvo exceções previstas em
+
+112
+00:05:10,753 --> 00:05:11,489
+norma.
+
+113
+00:05:11,489 --> 00:05:15,042
+O texto também proíbe vender os dados compartilhados,
+
+114
+00:05:15,042 --> 00:05:18,818
+mas permite cobrar por serviços técnicos, como processamento
+
+115
+00:05:18,818 --> 00:05:20,741
+e anonimização.
+
+116
+00:05:21,294 --> 00:05:23,784
+Nada disso muda de um dia para o outro.
+
+117
+00:05:23,784 --> 00:05:26,691
+Se for sancionada, a lei entra em vigor cento e
+
+118
+00:05:26,691 --> 00:05:29,810
+oitenta dias depois de publicada, e o governo tem
+
+119
+00:05:29,810 --> 00:05:32,099
+até dois anos para regulamentar.
+
+120
+00:05:32,099 --> 00:05:35,046
+A implantação é gradual, com prazos diferentes e
+
+121
+00:05:35,046 --> 00:05:38,888
+regras simplificadas para pequenos municípios, microempresas
+
+122
+00:05:38,888 --> 00:05:41,591
+e pequenos estabelecimentos.
+
+123
+00:05:42,144 --> 00:05:43,355
+O que está em jogo:
+
+124
+00:05:43,355 --> 00:05:46,447
+se o presidente sancionar, os seus dados de saúde
+
+125
+00:05:46,447 --> 00:05:50,026
+passam a seguir você entre serviços públicos e privados,
+
+126
+00:05:50,026 --> 00:05:52,015
+com direito a ver quem acessou.
+
+127
+00:05:52,015 --> 00:05:55,278
+Se vetar, a rede nacional continua organizada só
+
+128
+00:05:55,278 --> 00:05:57,844
+por um decreto de dois mil e vinte e cinco e por
+
+129
+00:05:57,844 --> 00:06:00,028
+normas do Ministério da Saúde.
+
+130
+00:06:00,028 --> 00:06:03,881
+E um veto ainda pode ser derrubado pelo Congresso.
+
+131
+00:06:04,434 --> 00:06:07,539
+Quem defende o texto, como Luis Gustavo Kiatake,
+
+132
+00:06:07,539 --> 00:06:10,618
+ex-presidente da Sociedade Brasileira de Informática
+
+133
+00:06:10,618 --> 00:06:14,253
+em Saúde, chama a proposta de lei da interoperabilidade
+
+134
+00:06:14,253 --> 00:06:17,437
+e do acesso ao prontuário, válida no SUS e na saúde
+
+135
+00:06:17,437 --> 00:06:18,489
+suplementar.
+
+136
+00:06:18,489 --> 00:06:21,200
+Ele destacou as audiências públicas e as várias
+
+137
+00:06:21,200 --> 00:06:24,276
+versões discutidas até a aprovação.
+
+138
+00:06:24,828 --> 00:06:28,289
+Quem critica, como o infectologista Francisco Cardoso,
+
+139
+00:06:28,289 --> 00:06:31,368
+conselheiro do Conselho Federal de Medicina, disse
+
+140
+00:06:31,368 --> 00:06:34,449
+ao jornal Gazeta do Povo, em maio, que a proposta
+
+141
+00:06:34,449 --> 00:06:37,370
+concentrava dados sensíveis sob o controle quase
+
+142
+00:06:37,370 --> 00:06:40,568
+exclusivo do Ministério da Saúde, com salvaguardas
+
+143
+00:06:40,568 --> 00:06:43,712
+insuficientes, e que o médico poderia responder
+
+144
+00:06:43,712 --> 00:06:47,045
+por vazamentos que não teria como impedir.
+
+145
+00:06:47,598 --> 00:06:49,864
+E há pontos de atenção técnicos.
+
+146
+00:06:49,864 --> 00:06:53,272
+Raquel Rachid, pesquisadora do Laboratório de Políticas
+
+147
+00:06:53,272 --> 00:06:56,864
+Públicas e Internet, disse ao site Outra Saúde,
+
+148
+00:06:56,864 --> 00:06:59,574
+em dezembro, que o trecho que permite cobrar por
+
+149
+00:06:59,574 --> 00:07:02,759
+serviços técnicos deveria sair do texto, e que a
+
+150
+00:07:02,759 --> 00:07:05,745
+regra contra a exploração econômica dos dados ficou
+
+151
+00:07:05,745 --> 00:07:09,264
+vaga e não protege os chamados metadados.
+
+152
+00:07:09,816 --> 00:07:11,937
+Os próximos passos são estes.
+
+153
+00:07:11,937 --> 00:07:14,779
+O presidente tem quinze dias úteis, até doze de
+
+154
+00:07:14,779 --> 00:07:17,700
+janeiro, para sancionar ou vetar, no todo ou em
+
+155
+00:07:17,700 --> 00:07:18,503
+parte.
+
+156
+00:07:18,503 --> 00:07:21,608
+Se ficar em silêncio, a sanção é automática.
+
+157
+00:07:21,608 --> 00:07:24,792
+Depois vem a publicação no Diário Oficial e, cento
+
+158
+00:07:24,792 --> 00:07:28,529
+e oitenta dias mais tarde, a lei passa a valer.
+
+159
+00:07:29,082 --> 00:07:31,006
+Resumindo em três pontos.
+
+160
+00:07:31,006 --> 00:07:34,440
+A casa iniciadora é onde o projeto nasce, e a revisora
+
+161
+00:07:34,440 --> 00:07:35,914
+pode mudar o texto.
+
+162
+00:07:35,914 --> 00:07:38,782
+Quando muda, o projeto volta para a origem, que
+
+163
+00:07:38,782 --> 00:07:40,795
+decide se as mudanças ficam.
+
+164
+00:07:40,795 --> 00:07:43,558
+E foi esse caminho, com uma pausa de treze anos,
+
+165
+00:07:43,558 --> 00:07:47,532
+que levou o prontuário único até a mesa do presidente.
+
+166
+00:07:48,084 --> 00:07:51,705
+Antes de ir, siga o Legiscópio nas redes sociais.
+
+167
+00:07:51,705 --> 00:07:55,482
+No Instagram e no TikTok, a gente é @legiscopio.
+
+168
+00:07:55,482 --> 00:07:58,416
+E o aplicativo do Legiscópio já está disponível
+
+169
+00:07:58,416 --> 00:08:00,758
+para Android e iPhone, de graça:
+
+170
+00:08:00,758 --> 00:08:05,526
+é só acessar www.legiscopio.com.br/baixar.
+
+171
+00:08:06,078 --> 00:08:09,381
+As fontes deste vídeo, da Constituição, das páginas
+
+172
+00:08:09,381 --> 00:08:12,736
+do projeto no Senado e no Congresso, do texto enviado
+
+173
+00:08:12,736 --> 00:08:16,265
+à sanção e dos artigos citados, estão na descrição.
+
+174
+00:08:16,265 --> 00:08:19,528
+Se o vídeo te ajudou, se inscreva no canal e compartilhe
+
+175
+00:08:19,528 --> 00:08:21,686
+com quem vive trocando de médico.
+
+176
+00:08:21,686 --> 00:08:25,002
+O Legiscópio é independente e gratuito, e você pode
+
+177
+00:08:25,002 --> 00:08:28,015
+apoiar em apoia.se/legiscopio.
+
+178
+00:08:28,015 --> 00:08:29,879
+Até a próxima!
