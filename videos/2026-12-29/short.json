@@ -1,0 +1,100 @@
+{
+ "selo": "PRONTUÁRIO ÚNICO",
+ "cenas": [
+  {
+   "fala": "Sabe quando você troca de médico e tem que contar todo o seu histórico de novo? O Congresso aprovou um projeto para mudar isso.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Prontuário único",
+    "subtitulo": "3 coisas que mudam pra você"
+   }
+  },
+  {
+   "fala": "É o projeto de lei seis mil duzentos e oitenta e cinco, sobre a Rede Nacional de Dados em Saúde. O presidente decide até doze de janeiro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Prazo da sanção",
+    "valor": "12/01",
+    "rotulo": "para sancionar ou vetar o PL 6.285/2026"
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o presidente sancionar, os seus dados de saúde passam a seguir você entre serviços públicos e privados. Se vetar, a rede nacional continua organizada só por um decreto de dois mil e vinte e cinco.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se sancionado: seus dados seguem você",
+     "Se vetado: rede segue só por decreto"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro: os dados necessários para o seu atendimento acompanham você em qualquer serviço, do posto do SUS ao hospital particular. Eles continuam guardados onde foram registrados.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Dados com você",
+    "valor": "SUS + privado",
+    "rotulo": "os dados ficam nos sistemas de origem"
+   }
+  },
+  {
+   "fala": "Segundo: você pode ver quem acessou o seu prontuário, com instituição, data, hora e finalidade. E pode revogar autorizações a qualquer momento.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "2º · Quem acessou",
+    "texto": "Histórico com instituição, data, hora e finalidade de cada acesso."
+   }
+  },
+  {
+   "fala": "Terceiro: você pode pedir uma cópia completa dos seus dados, de graça, para levar a outro médico. E vender os dados compartilhados fica proibido.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "3º · Cópia grátis",
+    "antes": {
+     "valor": "Cópia",
+     "rotulo": "gratuita e portável"
+    },
+    "depois": {
+     "valor": "Venda",
+     "rotulo": "proibida pelo texto"
+    }
+   }
+  },
+  {
+   "fala": "Quem defende vê uma lei de acesso ao prontuário. Críticos, como um conselheiro do Conselho Federal de Medicina, apontam salvaguardas fracas contra vazamentos.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "acesso do paciente ao prontuário"
+    },
+    "depois": {
+     "valor": "Ressalva",
+     "rotulo": "risco de vazamento de dados"
+    }
+   }
+  },
+  {
+   "fala": "Você já repetiu exame porque o médico não tinha o seu histórico? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Já repetiu exame por falta do histórico? SIM ou NÃO. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Prontuário único: 3 coisas que mudam pra você #Shorts",
+  "descricao": "Já repetiu exame porque o médico não tinha o seu histórico? O prontuário único quer mudar isso.\nO Senado aprovou em 16/12 o PL 6.285/2026, que põe em lei a Rede Nacional de Dados em Saúde. O presidente tem até 12/01/2027 para sancionar ou vetar.\nComenta aqui embaixo: já repetiu exame por falta do seu histórico? SIM ou NÃO.\nO que está em jogo: se for sancionado, seus dados de saúde seguem você entre serviços públicos e privados, com direito a ver quem acessou e a cópia grátis; se for vetado, a rede nacional segue só por um decreto de 2025 e normas do Ministério da Saúde.\nVídeo completo no canal Legiscópio.\n\nFonte: Congresso Nacional — https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176994\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Saúde",
+  "tags": [
+   "prontuário único",
+   "Rede Nacional de Dados em Saúde",
+   "PL 6285/2026",
+   "dados de saúde",
+   "SUS",
+   "shorts"
+  ]
+ }
+}
