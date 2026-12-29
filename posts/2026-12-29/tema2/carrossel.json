@@ -1,0 +1,77 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "school computer lab students"
+   },
+   "rotulo": "Veto derrubado",
+   "titulo": "A verba da internet nas escolas pode ser bloqueada?",
+   "destaque": "Veto 58/2026",
+   "subtitulo": "O Congresso derrubou os vetos à Lei do Fust em 17/12; os trechos vão à promulgação."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "commons": "File:Brasilia Congresso Nacional 05 2007 221.jpg"
+   },
+   "valor": "275 a 167",
+   "rotulo": "foi o placar na Câmara pela derrubada. No Senado, 51 a 15. Eram precisos 257 deputados e 41 senadores.",
+   "fonte": "Fonte: Congresso Nacional (sessão conjunta de 17/12/2026)"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "telecommunication tower antenna"
+   },
+   "titulo": "O que volta a valer",
+   "itens": [
+    "Despesas de programas aprovados pelo Conselho Gestor do Fust ficam fora dos bloqueios da LRF.",
+    "Bloqueio só se a arrecadação do fundo ficar abaixo do previsto.",
+    "No mínimo 50% das receitas vão para apoio não reembolsável.",
+    "Fust Direto até 31/12/2031: operadoras abatem até 50% da contribuição investindo em projetos."
+   ],
+   "nota": "Fonte: Congresso Nacional (Veto 58/2026); A Crítica (18/12/2026)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": [
+    "Verba do Fust fica fora dos bloqueios",
+    "Ao menos metade vai a fundo perdido",
+    "Fust Direto vale até 2031"
+   ],
+   "nao_rotulo": "Como era antes",
+   "nao": [
+    "O governo podia bloquear a verba",
+    "Fust Direto venceria em 31/12/2026, diz a Conexis"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Marcos Ferrari",
+     "cargo": "Presidente-executivo da Conexis",
+     "texto": "Diz que a derrubada reafirma a conectividade como prioridade e devolve as garantias para o Fust cumprir sua finalidade.",
+     "onde": "Teletime, 18/12/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Victor Irajá",
+     "cargo": "Jornalista de economia (FGV e Insper)",
+     "texto": "Critica fundos com dinheiro vinculado, como o Fust: recurso “engessado” não resolve crises; defende rever o Orçamento.",
+     "onde": "CNN Brasil, 14/08/2025"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "A escola perto de você tem internet boa? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Congresso Nacional, Agência Senado, Teletime, A Crítica e CNN Brasil"
+  }
+ ]
+}
