@@ -32,7 +32,7 @@ body{width:1080px;height:1920px;font-family:Poppins,sans-serif;overflow:hidden;
 .card{position:absolute;left:0;top:300px;width:1080px;height:1350px}
 .card img{width:1080px;height:1350px;display:block}
 .cont{position:absolute;right:44px;top:328px;width:150px;height:62px;background:#f3f5f0}
-.rod{position:absolute;left:56px;right:56px;top:1690px;text-align:center;font-weight:800;font-size:38px;line-height:1.35}
+.rod{position:absolute;left:56px;right:56px;top:1710px;text-align:center;font-weight:800;font-size:38px;line-height:1.35}
 .rod small{display:block;font-weight:600;font-size:32px;opacity:.9}
 """
 
@@ -87,7 +87,7 @@ def gerar(pasta, sp, exe):
     if not shorts or not cs:
         return False
     fontes = [shorts[0]] + cs + [shorts[-1]]
-    h = hashlib.sha256(b"v2" + b"".join(f.name.encode() + f.read_bytes() for f in fontes)).hexdigest()
+    h = hashlib.sha256(b"v3" + b"".join(f.name.encode() + f.read_bytes() for f in fontes)).hexdigest()
     marca = pasta / ".tiktok_hash"
     if (pasta / "tiktok.mp4").exists() and marca.exists() and marca.read_text().strip() == h:
         return False
@@ -105,8 +105,7 @@ def gerar(pasta, sp, exe):
                         f'<div class="cab"><span class="selo">Posse em 1º de fevereiro</span>'
                         f'<div class="tit">Quem toma posse em 2027<br>{uf}</div></div>'
                         f'<div class="card"><img src="{c.as_uri()}"></div><div class="cont"></div>'
-                        '<div class="rod">Vídeo completo no YouTube do Legiscópio'
-                        '<small>App: www.legiscopio.com.br/baixar</small></div></body></html>')
+                        '<div class="rod">App: www.legiscopio.com.br/baixar</div></body></html>')
                 arq = tmp / f"f{k:03d}.html"
                 arq.write_text(html, encoding="utf-8")
                 pg.goto(arq.as_uri())
@@ -114,8 +113,22 @@ def gerar(pasta, sp, exe):
                 png = tmp / f"f{k:03d}.png"
                 pg.screenshot(path=str(png))
                 frames.append(png)
+            fim = tmp / "fim.html"
+            fim.write_text('<!doctype html><html><head><meta charset="utf-8">'
+                           '<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800;900&display=swap" rel="stylesheet">'
+                           f'<style>{CSS}</style></head><body><div class="topo"></div>'
+                           '<div style="position:absolute;left:70px;right:70px;top:640px;text-align:center">'
+                           '<div class="tit" style="font-size:80px">Acompanhe o mandato de cada um</div>'
+                           '<p style="font-size:50px;font-weight:800;margin-top:50px">No app do Legiscópio: votos, propostas e presença</p>'
+                           '<p style="font-size:46px;font-weight:800;margin-top:40px">www.legiscopio.com.br/baixar</p>'
+                           '<p style="font-size:38px;font-weight:600;margin-top:30px">Grátis · Android e iOS</p></div></body></html>',
+                           encoding="utf-8")
+            pg.goto(fim.as_uri())
+            pg.wait_for_timeout(700)
+            png_fim = tmp / "fim.png"
+            pg.screenshot(path=str(png_fim))
             b.close()
-        seq = [(shorts[0], SEG_ABERTURA)] + [(f, SEG_CARD) for f in frames] + [(shorts[-1], SEG_FIM)]
+        seq = [(shorts[0], SEG_ABERTURA)] + [(f, SEG_CARD) for f in frames] + [(png_fim, SEG_FIM)]
         lista = tmp / "lista.txt"
         linhas = []
         for f, d in seq:
@@ -149,7 +162,7 @@ def main():
         if not shorts or not cs:
             continue
         fontes = [shorts[0]] + cs + [shorts[-1]]
-        h = hashlib.sha256(b"v2" + b"".join(f.name.encode() + f.read_bytes() for f in fontes)).hexdigest()
+        h = hashlib.sha256(b"v3" + b"".join(f.name.encode() + f.read_bytes() for f in fontes)).hexdigest()
         marca = p / ".tiktok_hash"
         if not ((p / "tiktok.mp4").exists() and marca.exists() and marca.read_text().strip() == h):
             pend.append(p)
