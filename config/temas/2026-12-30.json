@@ -1,0 +1,162 @@
+{
+  "data_publicacao": "2026-12-30",
+  "gerado_em": "2026-12-29T19:55-03:00",
+  "dia_da_semana": "quarta-feira — vídeo de notícia; Congresso em recesso até 01/02/2027 (lista montada com as leis publicadas no DOU de 29/12)",
+  "recomendado": 1,
+  "motivo_recomendacao": "Mexe com trabalho e bolso de jovens de 18 a 29 anos, entrou em vigor em 29/12 (fase nova: era veto derrubado nas listas de 23 e 24/12, nunca virou post) e é o assunto do Congresso com mais veículos nas últimas 24 h.",
+  "opcoes": [
+    {
+      "n": 1,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Lei do Primeiro Emprego: contrato especial com FGTS menor para jovens",
+      "proposicao": "PL 5.228/2019 (Senado; alterado pela Câmara) — virou a Lei 15.601/2026, após derrubada do veto total (VET 34/2026)",
+      "fase": "Veto total derrubado pelo Congresso em 17/12/2026; lei promulgada pelo presidente do Senado em 28/12/2026 (art. 66, § 7º, da Constituição) e publicada no DOU de 29/12/2026, em vigor desde a publicação",
+      "resumo": "Nova lei cria na CLT o contrato de primeiro emprego para jovens de 18 a 29 anos, com FGTS de 2% a 6% e contribuição patronal ao INSS de 10%.",
+      "em_jogo": "O que muda: jovens de 18 a 29 anos sem vínculo formal anterior, que estudem ou tenham concluído curso (ou que voltem à escola em até 2 meses), podem ser contratados por prazo determinado de 6 a 24 meses, renovável até 3 vezes (art. 441-A e 441-D da CLT); só para vagas novas e até 10% do quadro (1 vaga em empresas com até 10 empregados, 2 com 11 a 20); jornada de até 8 h diárias e 44 h semanais; FGTS de 2% (microempresas), 4% (pequenas empresas e entidades sem fins lucrativos) ou 6% (demais), em vez de 8%; contribuição patronal ao INSS de 10%, em vez de 20%, sem a redução para MEI e Simples Nacional; não vale para trabalho intermitente. Como era: o projeto tinha sido vetado integralmente; as razões oficiais do veto citavam inconstitucionalidade, jornada incompatível com os estudos, redução de garantias trabalhistas e risco ao equilíbrio da Previdência.",
+      "veiculos": [
+        "Agência Senado",
+        "Contábeis",
+        "O Fluminense",
+        "Esmael Morais",
+        "Brasil em Folhas",
+        "Mix Vale",
+        "Rosário News",
+        "Agência GBC"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15601.htm",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+        "https://www.contabeis.com.br/noticias/82020/lei-no-15-601-entra-em-vigor-e-fixa-fgts-de-2-a-6-no-contrato-de-primeiro-emprego/"
+      ],
+      "nota": 7,
+      "nota_detalhe": "repercussão 3 + proximidade 3 (já é lei, em vigor) + interesse 2 − repetição 1",
+      "aviso": "Oferecido em 23 e 24/12 na fase 'veto derrubado', não escolhido; nunca virou post. Fase nova: promulgada e em vigor. Placar da derrubada do veto não informado nas fontes lidas."
+    },
+    {
+      "n": 2,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Educação financeira passa a ser obrigatória nas escolas",
+      "proposicao": "PL 2.979/2023 (Câmara) — virou a Lei 15.607/2026",
+      "fase": "Versão final aprovada pela Câmara em 09/12/2026 (após mudanças do Senado em julho); sancionada em 28/12/2026 e publicada no DOU de 29/12/2026",
+      "resumo": "Lei altera a LDB e torna a educação financeira conteúdo obrigatório, como tema transversal, no ensino fundamental e médio de escolas públicas e privadas.",
+      "em_jogo": "O que muda: a educação financeira entra no art. 26 da LDB como tema transversal e integrador, trabalhado dentro de matérias já existentes (como matemática, história e geografia); não cria disciplina nem carga horária mínima, e a organização fica com as redes de ensino (segundo o Jornal de Brasília). Como era: a BNCC já recomendava o tema, mas a LDB não o tornava obrigatório.",
+      "veiculos": [
+        "Jornal de Brasília",
+        "Tribuna do Sertão",
+        "PNBA",
+        "Sulinfoco",
+        "LocalMT",
+        "Mato Grosso Mais Notícias",
+        "Folha Estado",
+        "Brasil em Folhas",
+        "Atualidade Política"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/_leis2026.htm",
+        "https://jornaldebrasilia.com.br/noticias/economia/educacao-financeira-vira-tema-obrigatorio-nas-escolas-com-lei/",
+        "https://www.tribunadosertao.com.br/politica/2026/12/29/1055413-educacao-financeira-passa-a-ser-obrigatoria-nas-escolas"
+      ],
+      "nota": 7,
+      "nota_detalhe": "repercussão 3 + proximidade 3 (já é lei) + interesse 1",
+      "aviso": "Nunca oferecido nem publicado. A página da Lei 15.607 no Planalto não abriu nesta execução: vigência e eventual veto não conferidos no texto oficial (a imprensa não cita veto)."
+    },
+    {
+      "n": 3,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Tratamento integral pelo SUS para vítimas de queimaduras",
+      "proposicao": "PL 4.558/2019 (Câmara) — virou a Lei 15.615/2026, com dois vetos (VET 65/2026)",
+      "fase": "Aprovado em definitivo pela Câmara em dezembro de 2026 (após mudanças do Senado); sancionado com vetos em 28/12/2026; publicado no DOU de 29/12/2026; entra em vigor em 30 dias; vetos ainda serão analisados pelo Congresso",
+      "resumo": "Nova lei garante às vítimas de queimaduras tratamento integral no SUS, inclusive das sequelas, e reabilitação física, estética, psicológica, educacional e profissional.",
+      "em_jogo": "O que muda: tratamento integral pelo SUS, incluindo cuidado com sequelas de qualquer natureza, e acesso a reabilitação física, estética, psicológica, educacional e profissional em todas as etapas da recuperação (Agência Senado). Vetado: os trechos que previam avaliação do grau de deficiência e os mesmos direitos das pessoas com deficiência para vítimas com sequelas; segundo o Executivo, limitariam ao aspecto clínico uma avaliação que deve considerar também barreiras sociais. Próximo passo: o Congresso decide se mantém ou derruba os vetos.",
+      "veiculos": [
+        "Agência Senado",
+        "O Fluminense",
+        "Atlas Público",
+        "PNBA",
+        "VG Notícias",
+        "Tribuna do Sertão",
+        "Fatos de Mato Grosso",
+        "BRA1 Notícias",
+        "Rosário News"
+      ],
+      "fontes": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+        "https://ofluminense.com.br/lei-15615-assistencia-integral-sus-vitimas-queimaduras/"
+      ],
+      "nota": 7,
+      "nota_detalhe": "repercussão 3 + proximidade 2 (é lei, vigora em 30 dias; vetos pendentes) + interesse 2",
+      "aviso": "Nunca oferecido nem publicado. A página da Lei 15.615 no Planalto não abriu nesta execução; artigos e data exata da votação final na Câmara (a imprensa indica 08/12) não conferidos no texto oficial."
+    },
+    {
+      "n": 4,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Salário da safra deixa de contar na renda do Bolsa Família",
+      "proposicao": "PL 715/2023 — virou a Lei 15.600/2026, após derrubada do veto total",
+      "fase": "Veto total derrubado pelo Congresso em 17/12/2026; lei promulgada pelo presidente do Senado em 28/12/2026 e publicada no DOU de 29/12/2026",
+      "resumo": "Lei exclui o salário do contrato de safra do cálculo da renda familiar, para que o trabalhador rural temporário não perca o Bolsa Família e outros benefícios.",
+      "em_jogo": "O que muda: a remuneração do contrato de safra não entra no cálculo da renda familiar per capita para manter benefício social nem na renda considerada pelo Bolsa Família; outros contratos temporários (Lei 6.019/1974) continuam contando (art. 2º e 3º); as informações irão para campo específico do eSocial acessível à gestão do Bolsa Família, e até esse campo ser regulamentado o empregador fica dispensado de informá-las para esse fim. Como era: o projeto tinha sido vetado integralmente sob o argumento de que criaria despesa permanente sem estimativa de impacto nem fonte de recursos (segundo A Crítica).",
+      "veiculos": [
+        "A Crítica (MS)",
+        "Atlas Público",
+        "O Fluminense",
+        "Esmael Morais",
+        "Tribuna do Sertão",
+        "BRA1 Notícias",
+        "Serra Nossa"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15600.htm",
+        "https://acritica.net/economia/safrista-bolsa-familia-lei-publicada-renda-contrato-safra/",
+        "https://atlaspublico.com.br/noticias/lei-15-600-promulgada-apos-derrubada-de-veto-exclui-renda-115640"
+      ],
+      "nota": 7,
+      "nota_detalhe": "repercussão 2 + proximidade 3 (já é lei) + interesse 2",
+      "aviso": "Nunca oferecido nem publicado. Placar da derrubada do veto e número do veto não informados nas fontes lidas; a página do Planalto não mostra cláusula de vigência explícita (remete à LINDB) — conferir a data de início no DOU antes de publicar."
+    },
+    {
+      "n": 5,
+      "grupo": "Decisão do Congresso",
+      "assunto": "SUS terá de distribuir o cordão de girassol (deficiências ocultas)",
+      "proposicao": "PL 2.621/2023 — virou a Lei 15.602/2026, após derrubada do veto total (VET 44/2025)",
+      "fase": "Veto derrubado pelo Congresso em 17/12/2026; lei promulgada pelo presidente do Senado em 28/12/2026 e publicada no DOU de 29/12/2026, em vigor desde a publicação",
+      "resumo": "Lei inclui no Estatuto da Pessoa com Deficiência a obrigação de o SUS distribuir o cordão de girassol, que identifica pessoas com deficiências ocultas.",
+      "em_jogo": "O que muda: o cordão de fita com desenhos de girassóis entra na lista de itens que o SUS deve oferecer (art. 18, § 4º, XI, do Estatuto), ao lado de órteses, próteses, medicamentos e insumos, conforme normas do Ministério da Saúde; em vigor desde a publicação (art. 3º). Como era: o projeto tinha sido vetado por criar despesa obrigatória continuada sem estimativa de impacto nem fonte de custeio (segundo A Crítica/Agência Senado).",
+      "veiculos": [
+        "A Crítica (MS) / Agência Senado",
+        "Diário do Pará"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15602.htm",
+        "https://acritica.net/politica/sus-cordao-girassol-deficiencias-ocultas-congresso-derruba-veto/"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 1 + proximidade 3 (já é lei) + interesse 2",
+      "aviso": "Nunca oferecido nem publicado. Exemplos de deficiências ocultas (autismo, TDAH, epilepsia etc.) vêm da imprensa, não do texto da lei. Placar da derrubada não informado."
+    },
+    {
+      "n": 6,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Direito de defender oralmente o habeas corpus no tribunal",
+      "proposicao": "Lei 15.605/2026 (altera o art. 664 do Código de Processo Penal)",
+      "fase": "Aprovada pelo Congresso; sancionada em 28/12/2026 e publicada no DOU de 29/12/2026, em vigor desde a publicação",
+      "resumo": "Lei garante sustentação oral no julgamento de habeas corpus, se pedida, e no recurso contra decisão individual de juiz que extingue ou nega seguimento ao pedido.",
+      "em_jogo": "O que muda: quem impetra o habeas corpus e pede, na impetração, é intimado da data do julgamento, com garantia de sustentação oral (§ 1º do art. 664 do CPP); cabe sustentação oral no agravo interno contra decisão monocrática que extingue o habeas corpus ou lhe nega seguimento (§ 2º); aplica-se o art. 937 do CPC (§ 3º); revoga o antigo parágrafo único. Como era: o CPP não garantia a intimação nem a sustentação oral nesses casos.",
+      "veiculos": [
+        "Diário Oficial da União / Planalto"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15605.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
+      ],
+      "nota": 3,
+      "nota_detalhe": "repercussão 0 + proximidade 3 (já é lei) + interesse 0",
+      "aviso": "Nunca oferecido nem publicado. Número do projeto de origem e datas de votação não identificados nas fontes lidas; sem cobertura de imprensa encontrada."
+    }
+  ],
+  "conceitos_terca": null,
+  "outras_pendentes": "Também publicadas no DOU de 29/12 e sem post: prazo maior para uso de recursos de internet nas escolas da pandemia (Lei 15.611), datas comemorativas e títulos (Leis 15.603, 15.604, 15.606, 15.608 a 15.610, 15.612 a 15.614) e prorrogação de isenção do AFRMM (Lei 15.599). Notícias da Câmara de 29/12 citam: deepfake sexual com IA (PL 5.342/2023, aprovado na CCJ, vai ao Plenário), salário direto a profissionais de saúde de OSs (PL 570/2025, CCJ, conclusivo) e certificação do artesanato (PL 246/2022, CCJ, vai à sanção se não houver recurso) — datas das reuniões não conferidas. Pendentes de listas anteriores: suplementos alimentares (PL 5.229/2025), misoginia (PL 896/2023), maioridade penal (PEC 32), MP das bets (1.394/2026), MP do Fundef (1.409/2026), tratores no acostamento (PL 8.841/2017, sanção até 11/01).",
+  "escolhidos": [],
+  "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
+}
