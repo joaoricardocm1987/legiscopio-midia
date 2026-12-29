@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "commons": "File:UPA Geraldo dos Reis Ribeiro, Timóteo MG.JPG"
+   },
+   "rotulo": "Saúde no Congresso",
+   "titulo": "Seu histórico de saúde vai te acompanhar?",
+   "destaque": "PL 6.285/2026",
+   "subtitulo": "Aprovado pelo Senado em 16/12; o presidente decide até 12/01/2027."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "commons": "File:Emergency-department (1).jpg"
+   },
+   "valor": "180 dias",
+   "rotulo": "depois da publicação a lei passa a valer, se sancionada. O governo terá até 2 anos para regulamentar.",
+   "fonte": "Fonte: autógrafo do PL 6.285/2026 (arts. 4º e 36)"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "hospital computer medical record"
+   },
+   "titulo": "O que diz o texto",
+   "itens": [
+    "Os dados do atendimento acompanham o paciente no SUS e na rede privada.",
+    "Os dados ficam nos sistemas de origem; a rede nacional não guarda cópia permanente.",
+    "Você vê quem acessou seu prontuário, com data, hora e finalidade, e pede cópia grátis.",
+    "Vender os dados compartilhados é proibido; cobrar por serviço técnico, permitido."
+   ],
+   "nota": "Fonte: autógrafo do PL 6.285/2026 (Senado Federal)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "Se sancionado",
+   "sim": [
+    "Seu histórico segue você entre serviços",
+    "Direito de ver quem acessou seus dados",
+    "Implantação gradual, regras simples p/ pequenos"
+   ],
+   "nao_rotulo": "Se vetado",
+   "nao": [
+    "Rede segue só por decreto de 2025",
+    "Sem lei própria; Congresso pode derrubar veto"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Luis Gustavo Kiatake",
+     "cargo": "Ex-presidente da SBIS",
+     "texto": "Chama o texto de lei da interoperabilidade e do acesso ao prontuário, no SUS e nos planos de saúde.",
+     "onde": "Crypto ID, 09/12/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Francisco Cardoso",
+     "cargo": "Infectologista, conselheiro do CFM",
+     "texto": "Sobre a versão em debate: dados concentrados no Ministério, salvaguardas fracas e médico exposto a vazamentos.",
+     "onde": "Gazeta do Povo, 16/05/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Raquel Rachid",
+     "cargo": "Pesquisadora do Lapin",
+     "texto": "Quer retirar a cobrança por serviços técnicos; diz que a regra contra uso comercial ficou vaga.",
+     "onde": "Outra Saúde, 11/12/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você gostaria de ver quem acessou o seu prontuário? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Congresso Nacional, Senado Federal, Agência Senado, Crypto ID, Gazeta do Povo e Outra Saúde"
+  }
+ ]
+}
