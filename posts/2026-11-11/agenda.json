@@ -313,21 +313,27 @@
  "senado_com": [
   {
    "hora": "09:00",
-   "sigla": "CCJ",
-   "nome": "Constituição, Justiça e Cidadania",
-   "tipo": "Votações (18 itens)"
-  },
-  {
-   "hora": "09:00",
    "sigla": "CAS",
    "nome": "Assuntos Sociais",
    "tipo": "Votações (13 itens)"
+  },
+  {
+   "hora": "09:00",
+   "sigla": "CCJ",
+   "nome": "Constituição, Justiça e Cidadania",
+   "tipo": "Votações (18 itens)"
   },
   {
    "hora": "10:00",
    "sigla": "CCT",
    "nome": "Ciência, Tecnologia, Inovação e Informática",
    "tipo": "Votações (61 itens)"
+  },
+  {
+   "hora": "11:00",
+   "sigla": "CDH",
+   "nome": "Direitos Humanos e Legislação Participativa",
+   "tipo": "Votações (17 itens)"
   },
   {
    "hora": "11:00",
@@ -340,12 +346,6 @@
    "sigla": "CE",
    "nome": "Educação e Cultura",
    "tipo": "Votações (11 itens)"
-  },
-  {
-   "hora": "11:00",
-   "sigla": "CDH",
-   "nome": "Direitos Humanos e Legislação Participativa",
-   "tipo": "Votações (17 itens)"
   },
   {
    "hora": "11:30",
@@ -361,15 +361,15 @@
   },
   {
    "hora": "14:00",
-   "sigla": "CE",
-   "nome": "Educação e Cultura",
-   "tipo": "Audiência pública"
-  },
-  {
-   "hora": "14:00",
    "sigla": "CRA",
    "nome": "Agricultura e Reforma Agrária",
    "tipo": "Votações (8 itens)"
+  },
+  {
+   "hora": "14:00",
+   "sigla": "CE",
+   "nome": "Educação e Cultura",
+   "tipo": "Audiência pública"
   },
   {
    "hora": "14:30",
