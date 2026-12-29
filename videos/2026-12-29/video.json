@@ -1,0 +1,297 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Quem dá a",
+  "linha2": "palavra final?",
+  "destaque": "13 anos"
+ },
+ "cenas": [
+  {
+   "fala": "Um projeto sobre os seus dados de saúde nasceu no Senado em dois mil e doze, passou treze anos na Câmara, voltou ao Senado e foi aprovado em dois dias. Agora está com o presidente da República, que tem até doze de janeiro para decidir. Fica até o final que eu explico quem dá a palavra final numa lei e o que pode mudar no seu prontuário.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Casa iniciadora e casa revisora",
+    "subtitulo": "O prontuário único passou 13 anos na Câmara"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender por que um projeto passa pelas duas Casas do Congresso, quem decide quando elas discordam e o que a nova lei pode mudar quando você troca de médico ou de hospital.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "O vaivém do projeto",
+    "valor": "13 anos",
+    "rotulo": "na Câmara, de julho de 2013 a dezembro de 2026"
+   }
+  },
+  {
+   "fala": "No Brasil, as leis federais passam pela Câmara dos Deputados e pelo Senado Federal. Esse sistema de duas Casas se chama bicameralismo. A Casa onde o projeto começa é chamada de casa iniciadora. A outra, que revisa o texto, é a casa revisora. Para virar lei, o projeto precisa do sim das duas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Duas Casas, um projeto",
+    "texto": "Casa iniciadora: onde o projeto começa. Casa revisora: a outra, que revisa o texto aprovado."
+   }
+  },
+  {
+   "fala": "Quem define a porta de entrada é o autor. Projeto de deputado começa na Câmara. Projeto de senador começa no Senado. E a Constituição manda que os projetos do presidente da República, do Supremo Tribunal Federal e dos tribunais superiores comecem sempre pela Câmara. Projeto de iniciativa popular também é apresentado à Câmara.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Onde o projeto começa",
+    "itens": [
+     "Deputados: na Câmara",
+     "Senadores: no Senado",
+     "Presidente e tribunais: na Câmara",
+     "Iniciativa popular: na Câmara"
+    ]
+   }
+  },
+  {
+   "fala": "Para um projeto de iniciativa popular, a Constituição pede as assinaturas de pelo menos um por cento do eleitorado nacional, espalhadas por no mínimo cinco estados, com pelo menos três décimos por cento dos eleitores de cada um deles. É por isso que esses projetos são raros.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Projeto do cidadão",
+    "valor": "1%",
+    "rotulo": "do eleitorado, em pelo menos 5 estados (Constituição, art. 61)"
+   }
+  },
+  {
+   "fala": "Depois de aprovado na casa iniciadora, o projeto vai para a revisora, que vota em um só turno. Ela tem três caminhos. Se aprovar sem mudar nada, o texto segue para a sanção do presidente. Se rejeitar, o projeto é arquivado. E se aprovar com mudanças, as chamadas emendas, o texto volta para a Casa onde nasceu.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O caminho da revisão",
+    "itens": [
+     "Iniciadora aprova",
+     "Revisora analisa",
+     "Sem mudança: sanção",
+     "Com mudança: volta"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "É aqui que muita gente se confunde. Quando o projeto volta, a casa iniciadora analisa as mudanças feitas pela revisora e decide se elas ficam ou não. Por isso se diz que a Casa onde o projeto começou dá a palavra final sobre o texto que vai para o presidente. É o que diz o artigo sessenta e cinco da Constituição.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Quem fala por último?",
+    "antes": {
+     "valor": "Revisora",
+     "rotulo": "propõe as mudanças"
+    },
+    "depois": {
+     "valor": "Iniciadora",
+     "rotulo": "decide se elas ficam"
+    }
+   }
+  },
+  {
+   "fala": "Às vezes, a revisora não muda só alguns trechos: ela reescreve o projeto inteiro. Isso é um substitutivo, uma emenda que troca todo o texto original por outro. Foi exatamente o que a Câmara fez com o projeto que hoje é conhecido como o do prontuário único.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "O que é substitutivo",
+    "texto": "Emenda que substitui todo o texto de uma proposta por outro (glossário do Senado)."
+   }
+  },
+  {
+   "fala": "Agora o nosso exemplo, do começo. Em setembro de dois mil e doze, um senador apresentou um projeto para mudar a Lei Orgânica da Saúde e tratar das informações do cartão de identificação do usuário do SUS. Em junho de dois mil e treze, a Comissão de Assuntos Sociais do Senado aprovou o texto por unanimidade, com dez votos.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "A história do prontuário",
+    "itens": [
+     "2012: nasce no Senado",
+     "2013: aprovado na comissão",
+     "2026: substitutivo da Câmara",
+     "2026: Senado aprova"
+    ],
+    "atual": 1
+   }
+  },
+  {
+   "fala": "Repare em um detalhe: o projeto não passou pelo Plenário do Senado. A comissão deu a decisão final, a chamada decisão terminativa. Como ninguém apresentou recurso para levar o texto ao Plenário, ele seguiu direto para a outra Casa. Foi assim que chegou à Câmara em julho de dois mil e treze, com o número cinco mil oitocentos e setenta e cinco.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Decisão terminativa",
+    "texto": "A comissão decide no lugar do Plenário. Sem recurso, o projeto segue direto para a outra Casa."
+   }
+  },
+  {
+   "fala": "Pelo cálculo do Legiscópio, com as datas da tramitação oficial, o projeto levou duzentos e oitenta dias entre a apresentação e a aprovação no Senado. Na Câmara, foram quatro mil novecentos e sete dias, ou seja, uns treze anos e cinco meses. E, na volta ao Senado, bastaram dois dias.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Tempo em cada Casa",
+    "antes": {
+     "valor": "280 dias",
+     "rotulo": "no Senado, 2012 a 2013"
+    },
+    "depois": {
+     "valor": "4.907 dias",
+     "rotulo": "na Câmara, 2013 a 2026 (cálculo do Legiscópio)"
+    }
+   }
+  },
+  {
+   "fala": "Na Câmara, o texto mudou de tamanho e de assunto. O que era uma regra sobre o cartão do SUS virou uma lei sobre a troca de dados de saúde entre os serviços públicos e privados. A Comissão de Saúde aprovou um substitutivo em dois de dezembro, e o Plenário confirmou esse texto no dia oito, rejeitando as cinco emendas apresentadas em Plenário.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A virada na Câmara",
+    "valor": "08/12/2026",
+    "rotulo": "Plenário da Câmara aprova o substitutivo da Comissão de Saúde"
+   }
+  },
+  {
+   "fala": "Como o texto mudou, o projeto voltou ao Senado, agora com outro número: projeto de lei seis mil duzentos e oitenta e cinco, de dois mil e vinte e seis. Os líderes aprovaram um pedido de urgência, a relatora deu o parecer direto no Plenário, e o Senado aprovou o substitutivo da Câmara em dezesseis de dezembro. No dia vinte e um, o texto foi enviado à sanção.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "A volta ao Senado",
+    "itens": [
+     "15/12: chega ao Senado",
+     "16/12: urgência e aprovação",
+     "21/12: vai à sanção"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "E o que diz o texto que está com o presidente? Os dados necessários para o seu atendimento passam a acompanhar você em qualquer serviço de saúde, público ou privado. Você pode ver o histórico de quem acessou o seu prontuário, com instituição, data, hora e finalidade, e pedir uma cópia completa, de graça, para levar a outro médico ou hospital.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que diz o texto",
+    "itens": [
+     "Dados acompanham o paciente",
+     "Histórico de quem acessou",
+     "Cópia grátis e portável"
+    ]
+   }
+  },
+  {
+   "fala": "Os dados continuam guardados nos sistemas de origem, como o hospital, a clínica ou o posto de saúde. A rede nacional faz a troca, mas não pode manter cópias permanentes, salvo exceções previstas em norma. O texto também proíbe vender os dados compartilhados, mas permite cobrar por serviços técnicos, como processamento e anonimização.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Onde ficam os dados",
+    "antes": {
+     "valor": "Na origem",
+     "rotulo": "hospital, clínica ou posto guarda"
+    },
+    "depois": {
+     "valor": "Sem venda",
+     "rotulo": "comercializar os dados é proibido"
+    }
+   }
+  },
+  {
+   "fala": "Nada disso muda de um dia para o outro. Se for sancionada, a lei entra em vigor cento e oitenta dias depois de publicada, e o governo tem até dois anos para regulamentar. A implantação é gradual, com prazos diferentes e regras simplificadas para pequenos municípios, microempresas e pequenos estabelecimentos.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Quando começa a valer",
+    "valor": "180 dias",
+    "rotulo": "após a publicação; regulamento em até 2 anos (art. 4º e art. 36)"
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o presidente sancionar, os seus dados de saúde passam a seguir você entre serviços públicos e privados, com direito a ver quem acessou. Se vetar, a rede nacional continua organizada só por um decreto de dois mil e vinte e cinco e por normas do Ministério da Saúde. E um veto ainda pode ser derrubado pelo Congresso.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se sancionado: seus dados seguem você",
+     "Se vetado: rede segue só por decreto"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende o texto, como Luis Gustavo Kiatake, ex-presidente da Sociedade Brasileira de Informática em Saúde, chama a proposta de lei da interoperabilidade e do acesso ao prontuário, válida no SUS e na saúde suplementar. Ele destacou as audiências públicas e as várias versões discutidas até a aprovação.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Lei que vale no SUS e nos planos de saúde, depois de muitas audiências e versões do texto."
+   }
+  },
+  {
+   "fala": "Quem critica, como o infectologista Francisco Cardoso, conselheiro do Conselho Federal de Medicina, disse ao jornal Gazeta do Povo, em maio, que a proposta concentrava dados sensíveis sob o controle quase exclusivo do Ministério da Saúde, com salvaguardas insuficientes, e que o médico poderia responder por vazamentos que não teria como impedir.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem critica",
+    "texto": "Dados concentrados no Ministério, salvaguardas fracas e médico exposto a vazamentos."
+   }
+  },
+  {
+   "fala": "E há pontos de atenção técnicos. Raquel Rachid, pesquisadora do Laboratório de Políticas Públicas e Internet, disse ao site Outra Saúde, em dezembro, que o trecho que permite cobrar por serviços técnicos deveria sair do texto, e que a regra contra a exploração econômica dos dados ficou vaga e não protege os chamados metadados.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Ponto de atenção",
+    "texto": "Cobrança por serviços técnicos deveria sair; regra contra uso comercial ficou vaga."
+   }
+  },
+  {
+   "fala": "Os próximos passos são estes. O presidente tem quinze dias úteis, até doze de janeiro, para sancionar ou vetar, no todo ou em parte. Se ficar em silêncio, a sanção é automática. Depois vem a publicação no Diário Oficial e, cento e oitenta dias mais tarde, a lei passa a valer.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Sanção ou veto até 12/01",
+     "Publicação",
+     "Vale 180 dias depois"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Resumindo em três pontos. A casa iniciadora é onde o projeto nasce, e a revisora pode mudar o texto. Quando muda, o projeto volta para a origem, que decide se as mudanças ficam. E foi esse caminho, com uma pausa de treze anos, que levou o prontuário único até a mesa do presidente.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O resumo em 3 pontos",
+    "itens": [
+     "Iniciadora: onde o projeto nasce",
+     "Revisora: pode mudar o texto",
+     "Com mudança, volta à origem"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo, da Constituição, das páginas do projeto no Senado e no Congresso, do texto enviado à sanção e dos artigos citados, estão na descrição. Se o vídeo te ajudou, se inscreva no canal e compartilhe com quem vive trocando de médico. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Casa iniciadora e casa revisora: quem dá a palavra final numa lei",
+  "descricao": "Casa iniciadora e casa revisora: quem dá a palavra final numa lei? Veja com o caso do prontuário único.\nBicameralismo, casa iniciadora, casa revisora, emendas, substitutivo, decisão terminativa e urgência, com o exemplo do PL 6.285/2026 (PLS 342/2012 / PL 5.875/2013), a Rede Nacional de Dados em Saúde: 13 anos na Câmara, aprovado pelo Senado em 16/12/2026 e com prazo de sanção até 12/01/2027.\n\nComenta aqui embaixo: Você já teve que repetir exames ou contar todo o seu histórico de novo ao trocar de médico? Conta aqui como foi.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nCongresso Nacional — PL 6.285/2026 (substitutivo da Câmara ao PLS 342/2012) — https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176994\nCongresso Nacional — tramitação bicameral do PLS 342/2012 / PL 5.875/2013 — https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pls-342-2012\nSenado Federal — autógrafo enviado à sanção — https://legis.senado.gov.br/sdleg-getter/documento/download/81ef7e4d-bfea-418a-94e5-a2dfc8acdb64\nAgência Senado (17/12/2026) — https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-regulamentacao-da-rede-nacional-de-dados-em-saude\nAgência Senado — glossário: substitutivo — https://www12.senado.leg.br/noticias/glossario-legislativo/substitutivo\nConstituição Federal, arts. 61, 64, 65 e 66 — https://brasil.justia.com/nacionales/constituicao-da-republica-federativa-do-brasil-de-1988/titulo-iv/capitulo-i/secao-viii\nDecreto 12.560/2025 (RNDS) — https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/decreto/D12560.htm\nA Crítica (09/12/2026) — https://acritica.net/saude/camara-aprova-rede-nacional-dados-saude-rnds-pl-5875-2013-volta-senado/\nFuturo da Saúde (09/12/2026) — https://futurodasaude.com.br/camara-aprova-pl-da-interoperabilidade-de-dados-em-saude-texto-segue-para-o-senado/\nCrypto ID (Luis Gustavo Kiatake, SBIS, 09/12/2026) — https://cryptoid.com.br/identidade-digital-destaques/pl-5875-interoperabilidade-dados-saude-prontuario/\nGazeta do Povo (Francisco Cardoso, CFM, 16/05/2026) — https://www.gazetadopovo.com.br/vida-e-cidadania/big-brother-da-saude-poe-em-risco-dados-intimos-dos-brasileiros/\nOutra Saúde (Raquel Rachid, Lapin, 11/12/2026) — https://outraspalavras.net/outrasaude/nas-entrelinhas-do-pl-da-interoperabilidade/\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #ProcessoLegislativo",
+  "tags": [
+   "casa iniciadora e casa revisora",
+   "como um projeto vira lei",
+   "bicameralismo",
+   "substitutivo",
+   "decisão terminativa",
+   "emendas do Senado",
+   "prontuário único",
+   "Rede Nacional de Dados em Saúde",
+   "PL 5875/2013",
+   "processo legislativo"
+  ]
+ },
+ "comentario": "Você já teve que repetir exames ou contar todo o seu histórico de novo ao trocar de médico? Conta aqui como foi."
+}
