@@ -1,0 +1,115 @@
+{
+ "selo": "PRONTUÁRIO ÚNICO",
+ "cenas": [
+  {
+   "fala": "Sabe quando você troca de médico e tem que contar todo o seu histórico de novo? O Congresso aprovou um projeto para mudar isso.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Prontuário único",
+    "subtitulo": "3 coisas que mudam pra você"
+   }
+  },
+  {
+   "fala": "É o projeto de lei seis mil duzentos e oitenta e cinco, que coloca em lei a Rede Nacional de Dados em Saúde. O Senado aprovou em dezesseis de dezembro.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Aprovado no Senado",
+    "valor": "16/12",
+    "rotulo": "PL 6.285/2026 vai à sanção"
+   }
+  },
+  {
+   "fala": "O projeto nasceu no Senado em dois mil e doze, passou treze anos na Câmara, que reescreveu o texto, e voltou ao Senado para a palavra final.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O vaivém",
+    "itens": [
+     "2012: Senado",
+     "2013 a 2026: Câmara",
+     "2026: volta ao Senado"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "O que está em jogo: se o presidente sancionar, os seus dados de saúde passam a seguir você entre serviços públicos e privados. Se vetar, a rede nacional continua organizada só por um decreto de dois mil e vinte e cinco.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "Se sancionado: seus dados seguem você",
+     "Se vetado: rede segue só por decreto"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro: os dados necessários para o seu atendimento acompanham você em qualquer serviço, do posto do SUS ao hospital particular. Eles continuam guardados onde foram registrados.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Dados com você",
+    "valor": "SUS + privado",
+    "rotulo": "os dados ficam nos sistemas de origem"
+   }
+  },
+  {
+   "fala": "Segundo: você pode ver quem acessou o seu prontuário, com instituição, data, hora e finalidade. E pode revogar autorizações a qualquer momento.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "2º · Quem acessou",
+    "texto": "Histórico com instituição, data, hora e finalidade de cada acesso."
+   }
+  },
+  {
+   "fala": "Terceiro: você pode pedir uma cópia completa dos seus dados, de graça, para levar a outro médico. E o texto proíbe vender os dados compartilhados.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "3º · Cópia grátis",
+    "antes": {
+     "valor": "Cópia",
+     "rotulo": "gratuita e portável"
+    },
+    "depois": {
+     "valor": "Venda",
+     "rotulo": "proibida pelo texto"
+    }
+   }
+  },
+  {
+   "fala": "Quem defende, como um ex-presidente da Sociedade Brasileira de Informática em Saúde, vê uma lei de acesso ao prontuário, no SUS e nos planos de saúde.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Lei de acesso ao prontuário, no SUS e na saúde suplementar."
+   }
+  },
+  {
+   "fala": "Quem critica, como um conselheiro do Conselho Federal de Medicina, vê dados concentrados no Ministério da Saúde e salvaguardas insuficientes contra vazamentos. Uma pesquisadora do Lapin pede regras mais claras contra o uso comercial.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem critica",
+    "texto": "Dados concentrados, salvaguardas fracas e regra comercial vaga."
+   }
+  },
+  {
+   "fala": "Os próximos passos: o presidente decide até doze de janeiro. Se sancionar, a lei vale cento e oitenta dias depois de publicada, com implantação gradual.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Sanção ou veto até 12/01",
+     "Publicação",
+     "Vale 180 dias depois"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Você já repetiu exame porque o médico não tinha o seu histórico? Comenta SIM ou NÃO. E pra acompanhar essa proposta, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Já repetiu exame por falta do histórico? SIM ou NÃO. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
