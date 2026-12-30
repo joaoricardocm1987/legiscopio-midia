@@ -1,0 +1,125 @@
+{
+ "selo": "PRIMEIRO EMPREGO",
+ "cenas": [
+  {
+   "fala": "Sabe quando a vaga pede experiência, mas ninguém te dá a primeira chance? Uma nova lei quer mudar isso, com uma troca no meio.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Primeiro emprego",
+    "subtitulo": "como funciona a nova lei"
+   }
+  },
+  {
+   "fala": "É a Lei quinze mil seiscentos e um, em vigor desde vinte e nove de dezembro. Ela vale para jovens de dezoito a vinte e nove anos sem carteira assinada antes.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Lei 15.601/2026",
+    "valor": "18 a 29",
+    "rotulo": "anos, sem carteira assinada antes"
+   }
+  },
+  {
+   "fala": "O jovem precisa estar estudando ou já ter concluído um curso. Quem parou de estudar tem até dois meses depois da contratação para voltar às aulas.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Volta à escola",
+    "valor": "2 meses",
+    "rotulo": "para apresentar matrícula"
+   }
+  },
+  {
+   "fala": "O que está em jogo: o que muda agora é FGTS de dois a seis por cento e INSS de dez por cento para a empresa. Como era antes: oito por cento de FGTS e vinte de INSS para todos.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: FGTS de 2% a 6%",
+     "Como era antes: FGTS de 8% para todos"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro: o contrato só vale para vagas novas, e no máximo para dez por cento dos funcionários.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Só vagas novas",
+    "valor": "10%",
+    "rotulo": "do quadro, no máximo"
+   }
+  },
+  {
+   "fala": "Segundo: o contrato dura de seis meses a dois anos, com até três renovações. E pode virar um contrato comum, se as duas partes quiserem.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "2º · Prazo",
+    "itens": [
+     "Mínimo de 6 meses",
+     "Até 3 renovações",
+     "Máximo de 24 meses"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Terceiro: o bolso. Com salário de dois mil reais numa microempresa, o jovem recebe cento e vinte reais a menos de FGTS por mês. É um cálculo do Legiscópio.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "3º · No bolso",
+    "valor": "R$ 120",
+    "rotulo": "a menos de FGTS por mês (R$ 2 mil, micro; cálculo do Legiscópio)"
+   }
+  },
+  {
+   "fala": "O governo tinha vetado o projeto inteiro. Em dezembro, o Congresso derrubou o veto: trezentos e dezessete a cento e quarenta e cinco na Câmara, e quarenta e nove a dezessete no Senado.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Veto derrubado",
+    "antes": {
+     "valor": "317 a 145",
+     "rotulo": "na Câmara"
+    },
+    "depois": {
+     "valor": "49 a 17",
+     "rotulo": "no Senado"
+    }
+   }
+  },
+  {
+   "fala": "Quem defende, como a associação de hotéis do Espírito Santo, diz que o incentivo ajuda pequenas pousadas a contratar jovens.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Ajuda pequenos negócios, com equipes enxutas, a contratar jovens."
+   }
+  },
+  {
+   "fala": "Quem critica, como o CIEE Rio, vê risco de precarizar o trabalho. E um especialista do FGV Ibre alerta que trabalhadores mais velhos podem perder vagas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem critica",
+    "texto": "Risco de precarizar o trabalho e de tirar vagas de quem é mais velho."
+   }
+  },
+  {
+   "fala": "O próximo passo é a regulamentação pelo Ministério do Trabalho e Emprego.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Lei em vigor desde 29/12",
+     "Regulamentação",
+     "Fiscalização do MTE"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Você aceitaria um FGTS menor para conseguir o primeiro emprego? Comenta SIM ou NÃO. E pra acompanhar essa lei, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "FGTS menor pelo 1º emprego? SIM ou NÃO. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}

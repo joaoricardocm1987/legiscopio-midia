@@ -1,0 +1,319 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "FGTS menor",
+  "linha2": "para jovens",
+  "destaque": "2% a 6%"
+ },
+ "cenas": [
+  {
+   "fala": "Desde vinte e nove de dezembro, uma empresa pode contratar um jovem de dezoito a vinte e nove anos depositando só dois por cento de FGTS, e não oito. É a nova Lei do Primeiro Emprego, que o governo tinha vetado e o Congresso fez valer. Fica até o final que eu explico quem pode ser contratado, quanto o jovem deixa de receber e o que dizem os dois lados.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Lei do Primeiro Emprego",
+    "subtitulo": "FGTS de 2% a 6% para jovens de 18 a 29 anos"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender três coisas: quem pode usar esse contrato, o que muda no bolso do jovem e da empresa, e por que um projeto vetado virou lei mesmo assim.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "FGTS do jovem",
+    "antes": {
+     "valor": "8%",
+     "rotulo": "no contrato comum"
+    },
+    "depois": {
+     "valor": "2% a 6%",
+     "rotulo": "no primeiro emprego"
+    }
+   }
+  },
+  {
+   "fala": "O nome oficial é Lei quinze mil seiscentos e um, de dois mil e vinte e seis. Ela foi publicada no Diário Oficial da União em vinte e nove de dezembro e vale desde a publicação. A lei cria um capítulo novo na CLT, a Consolidação das Leis do Trabalho, só para o contrato de primeiro emprego.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A nova lei",
+    "valor": "15.601/2026",
+    "rotulo": "em vigor desde 29/12/2026, data da publicação"
+   }
+  },
+  {
+   "fala": "Pode ser contratado quem tem de dezoito a vinte e nove anos e nunca teve vínculo formal de emprego. Contrato de experiência, trabalho intermitente ou avulso anterior não impede. O jovem precisa estar matriculado no ensino superior, na educação profissional ou na Educação de Jovens e Adultos, ou já ter concluído um desses cursos.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem pode ser contratado",
+    "itens": [
+     "18 a 29 anos",
+     "Sem carteira assinada antes",
+     "Estudando ou com curso concluído"
+    ]
+   }
+  },
+  {
+   "fala": "Quem parou de estudar também pode entrar. Nesse caso, o jovem tem até dois meses depois da contratação para apresentar matrícula e voltar às aulas. Se isso não acontecer, a empresa perde os benefícios do contrato especial. A regra está no artigo quatrocentos e quarenta e um A da CLT.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Prazo para voltar à escola",
+    "valor": "2 meses",
+    "rotulo": "para apresentar matrícula (art. 441-A da CLT)"
+   }
+  },
+  {
+   "fala": "O contrato tem prazo determinado. Dura no mínimo seis meses e pode ser renovado até três vezes, sem passar de vinte e quatro meses no total. Se empresa e jovem quiserem, ele pode virar um contrato comum, por prazo indeterminado.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Quanto tempo dura",
+    "itens": [
+     "Mínimo de 6 meses",
+     "Até 3 renovações",
+     "Máximo de 24 meses",
+     "Pode virar contrato comum"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Para evitar que a empresa troque funcionários antigos por jovens mais baratos, a lei impõe limites. As contratações têm de ser exclusivamente para novos postos de trabalho e ficam limitadas a dez por cento do total de empregados. Empresas com até dez empregados podem ter um jovem nesse regime. Com onze a vinte, até dois.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Limite de vagas",
+    "itens": [
+     "Só vagas novas",
+     "Até 10% do quadro",
+     "Até 10 empregados: 1 vaga",
+     "11 a 20 empregados: 2 vagas"
+    ]
+   }
+  },
+  {
+   "fala": "Agora, o bolso. No contrato comum, a empresa deposita oito por cento do salário no FGTS, o Fundo de Garantia do Tempo de Serviço. No primeiro emprego, o depósito cai para seis por cento nas empresas em geral, quatro por cento nas empresas de pequeno porte e nas entidades sem fins lucrativos, e dois por cento nas microempresas.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "FGTS por porte da empresa",
+    "itens": [
+     {
+      "rotulo": "Contrato comum",
+      "valor": 8,
+      "texto": "8%"
+     },
+     {
+      "rotulo": "Demais empresas",
+      "valor": 6,
+      "texto": "6%"
+     },
+     {
+      "rotulo": "Pequenas e sem fins lucrativos",
+      "valor": 4,
+      "texto": "4%"
+     },
+     {
+      "rotulo": "Microempresas",
+      "valor": 2,
+      "texto": "2%"
+     }
+    ],
+    "nota": "Fonte: Lei 15.601/2026 (art. 441-F da CLT)"
+   }
+  },
+  {
+   "fala": "A contribuição da empresa ao INSS também cai pela metade: de vinte para dez por cento sobre a remuneração. Essa redução não vale para o microempreendedor individual nem para as empresas do Simples Nacional. A regra foi incluída na Lei Orgânica da Seguridade Social, no novo artigo vinte e três A.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "INSS pago pela empresa",
+    "antes": {
+     "valor": "20%",
+     "rotulo": "contribuição patronal comum"
+    },
+    "depois": {
+     "valor": "10%",
+     "rotulo": "no primeiro emprego (fora MEI e Simples)"
+    }
+   }
+  },
+  {
+   "fala": "Fiz uma conta simples, que é cálculo do Legiscópio. Com salário de dois mil reais numa microempresa, o depósito de FGTS cai de cento e sessenta para quarenta reais por mês: são cento e vinte reais a menos para o jovem. Numa empresa comum, a diferença é de quarenta reais. E a empresa fora do Simples paga duzentos reais a menos de INSS por mês.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Na prática, por mês",
+    "valor": "R$ 120",
+    "rotulo": "a menos de FGTS, salário de R$ 2 mil em microempresa (cálculo do Legiscópio)"
+   }
+  },
+  {
+   "fala": "A jornada é de até oito horas por dia, com até duas horas extras diárias por acordo. O texto da lei fala em quarenta e quatro horas semanais, mas a Emenda Constitucional cento e quarenta e um, deste ano, já reduziu o limite de todos os trabalhadores para quarenta e duas horas desde meados de dezembro. E a Constituição está acima da lei.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Jornada",
+    "texto": "Até 8 horas por dia e 2 horas extras por acordo. O limite semanal segue a Constituição: 42 horas desde dezembro."
+   }
+  },
+  {
+   "fala": "Há também proibições. O contrato de primeiro emprego não pode ser usado para trabalho intermitente, aquele em que a pessoa só é chamada quando há serviço. Ele também não vale para os grupos que a própria CLT já deixa de fora, como os empregados domésticos. E quem regulamenta e fiscaliza é o Ministério do Trabalho e Emprego.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que não pode",
+    "itens": [
+     "Trabalho intermitente: proibido",
+     "Domésticos ficam de fora",
+     "Fiscalização: Ministério do Trabalho"
+    ]
+   }
+  },
+  {
+   "fala": "Agora, a história. O projeto de lei cinco mil duzentos e vinte e oito foi apresentado no Senado em dois mil e dezenove. A Câmara mudou o texto, e o Senado deu a palavra final em maio de dois mil e vinte e seis. Em junho, a Presidência da República vetou o projeto inteiro.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "O caminho do projeto",
+    "itens": [
+     "2019: nasce no Senado",
+     "Câmara muda o texto",
+     "Maio/2026: Senado aprova",
+     "Junho/2026: veto total"
+    ],
+    "atual": 3
+   }
+  },
+  {
+   "fala": "As razões oficiais do veto citavam inconstitucionalidade e contrariedade ao interesse público. Segundo o governo, a jornada seria incompatível com os estudos, o FGTS menor deixaria esses jovens com uma proteção inferior à dos outros trabalhadores, e a contribuição menor poderia afetar o equilíbrio da Previdência.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Por que foi vetado",
+    "itens": [
+     "Jornada difícil para quem estuda",
+     "Menos proteção ao jovem",
+     "Risco às contas da Previdência"
+    ]
+   }
+  },
+  {
+   "fala": "Em dezessete de dezembro, numa sessão conjunta, o Congresso derrubou o veto. Na Câmara, foram trezentos e dezessete votos pela derrubada e cento e quarenta e cinco pela manutenção. No Senado, quarenta e nove a dezessete. Para derrubar um veto, são necessários pelo menos duzentos e cinquenta e sete deputados e quarenta e um senadores.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Placar da derrubada",
+    "antes": {
+     "valor": "317 a 145",
+     "rotulo": "na Câmara"
+    },
+    "depois": {
+     "valor": "49 a 17",
+     "rotulo": "no Senado"
+    }
+   }
+  },
+  {
+   "fala": "Fiz as contas com os dados abertos do Congresso. Os trezentos e dezessete votos ficaram sessenta acima do mínimo de duzentos e cinquenta e sete. Isso equivale a sessenta e oito vírgula cinco por cento dos deputados que votaram. No Senado, a folga foi de oito votos. É um cálculo do Legiscópio.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A folga na votação",
+    "valor": "+60",
+    "rotulo": "votos acima dos 257 exigidos na Câmara (cálculo do Legiscópio)"
+   }
+  },
+  {
+   "fala": "Quando um veto cai, o projeto volta ao presidente da República para ser promulgado em quarenta e oito horas. Se ele não promulga, a tarefa passa ao presidente do Senado. Foi o que aconteceu: a lei foi promulgada pelo presidente do Senado em vinte e oito de dezembro, como prevê o artigo sessenta e seis da Constituição.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Quem promulgou",
+    "valor": "28/12",
+    "rotulo": "promulgada pelo presidente do Senado (art. 66, § 7º, da Constituição)"
+   }
+  },
+  {
+   "fala": "Resumindo o que está em jogo. O que muda agora: o jovem no primeiro emprego pode ser contratado com FGTS de dois a seis por cento e INSS patronal de dez por cento. Como era antes: todo empregado tinha FGTS de oito por cento, e a empresa pagava vinte por cento ao INSS.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: FGTS de 2% a 6%",
+     "Como era antes: FGTS de 8% para todos"
+    ]
+   }
+  },
+  {
+   "fala": "Os especialistas se dividem. Do lado de quem defende, o presidente da Associação Brasileira da Indústria de Hotéis no Espírito Santo disse ao jornal A Tribuna que o incentivo pode fazer diferença para pequenos hotéis e pousadas, que trabalham com equipes enxutas e têm dificuldade de atrair jovens.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Setor de hotéis do ES: incentivo ajuda pequenas pousadas, com equipes enxutas, a contratar jovens."
+   }
+  },
+  {
+   "fala": "Do lado de quem critica, o superintendente-geral do CIEE Rio, o Centro de Integração Empresa-Escola, disse à Agência Globo que a lei pode precarizar as relações de trabalho. Ele defende melhorar a Lei da Aprendizagem e prevê disputas na Justiça, porque colegas na mesma função terão direitos diferentes.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem critica",
+    "texto": "CIEE Rio: risco de precarizar o trabalho; melhor aperfeiçoar a Lei da Aprendizagem."
+   }
+  },
+  {
+   "fala": "E há ressalvas técnicas. Um especialista em mercado de trabalho do FGV Ibre vê na lei um caminho para jovens com pouca experiência, mas alerta que profissionais mais velhos podem perder vagas para candidatos mais baratos. Um advogado tributarista ouvido pelo jornal A Tribuna considera provável que pontos da lei sejam questionados no Supremo.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Ponto de atenção",
+    "texto": "FGV Ibre: abre portas, mas mais velhos podem perder vagas. Advogado vê chance de ação no STF."
+   }
+  },
+  {
+   "fala": "A lei já está valendo. O próximo passo é a regulamentação e a fiscalização do novo contrato pelo Ministério do Trabalho e Emprego. Segundo especialistas ouvidos pela imprensa, o tema ainda pode ser levado ao Supremo Tribunal Federal.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Lei em vigor desde 29/12",
+     "Regulamentação do MTE",
+     "Possível debate no STF"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo, do texto da lei no Planalto, da página do veto no Congresso, da Agência Senado e das reportagens com os especialistas, estão na descrição. Se o vídeo te ajudou, se inscreva no canal e compartilhe com quem está procurando o primeiro emprego. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Lei do Primeiro Emprego: quem pode ser contratado e quanto muda o FGTS",
+  "descricao": "Lei do Primeiro Emprego: o que muda no FGTS e quem pode ser contratado.\nContrato de primeiro emprego (Lei 15.601/2026, ex-PL 5.228/2019): jovens de 18 a 29 anos sem carteira assinada, FGTS de 2% a 6% em vez de 8%, INSS patronal de 10%, vagas novas e até 10% do quadro, de 6 a 24 meses. Veto derrubado em 17/12/2026 (317 a 145 na Câmara, 49 a 17 no Senado); em vigor desde 29/12/2026.\n\nComenta aqui embaixo: Você já procurou o primeiro emprego e ouviu que precisava de experiência? Conta aqui como foi.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nLei 15.601/2026 (Planalto) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15601.htm\nCongresso Nacional — Veto 34/2026 — https://www.congressonacional.leg.br/materias/vetos-exercicio/-/veto/detalhe/18411\nAgência Senado (29/12/2026) — https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego\nFolha de Pernambuco — jornada e Emenda Constitucional 141/2026 — https://www.folhape.com.br/economia/saiba-quando-comeca-a-valer-o-fim-da-escala-6x1/518827/\nO Sul / Agência Globo (Luiz Gustavo Coppola, CIEE Rio; Fernando de Holanda Barbosa Filho, FGV Ibre, 23/12/2026) — https://www.osul.com.br/contratos-de-primeiro-emprego-para-jovens-com-fgts-e-inss-reduzidos-dividem-especialistas/\nRádio Pampa / A Tribuna (Fernando Otávio, ABIH-ES; Samir Nemer, advogado, 19/12/2026) — https://www.radiopampa.com.br/lei-reduz-fgts-e-inss-de-empresas-para-ampliar-emprego-entre-jovens/\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #PrimeiroEmprego",
+  "tags": [
+   "lei do primeiro emprego",
+   "contrato de primeiro emprego",
+   "Lei 15.601/2026",
+   "FGTS 2%",
+   "FGTS menor jovens",
+   "PL 5228/2019",
+   "veto derrubado primeiro emprego",
+   "primeiro emprego 18 a 29 anos",
+   "CLT",
+   "emprego jovem"
+  ]
+ },
+ "comentario": "Você já procurou o primeiro emprego e ouviu que precisava de experiência? Conta aqui como foi."
+}

@@ -1,0 +1,99 @@
+{
+ "selo": "PRIMEIRO EMPREGO",
+ "cenas": [
+  {
+   "fala": "Sabe quando a vaga pede experiência, mas ninguém te dá a primeira chance? Uma nova lei quer mudar isso, com uma troca no meio.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Primeiro emprego",
+    "subtitulo": "3 coisas que mudam com a nova lei"
+   }
+  },
+  {
+   "fala": "É a Lei quinze mil seiscentos e um. Ela cria o contrato de primeiro emprego para jovens de dezoito a vinte e nove anos sem carteira assinada.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Lei 15.601/2026",
+    "valor": "18 a 29",
+    "rotulo": "anos, sem carteira assinada antes"
+   }
+  },
+  {
+   "fala": "O que está em jogo: o que muda agora é FGTS de dois a seis por cento e INSS de dez por cento para a empresa. Como era antes: oito por cento de FGTS e vinte de INSS para todos.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: FGTS de 2% a 6%",
+     "Como era antes: FGTS de 8% para todos"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro: o contrato só vale para vagas novas, e no máximo para dez por cento dos funcionários da empresa.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Só vagas novas",
+    "valor": "10%",
+    "rotulo": "do quadro, no máximo"
+   }
+  },
+  {
+   "fala": "Segundo: o contrato dura de seis meses a dois anos, com até três renovações. E pode virar um contrato comum, se as duas partes quiserem.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "2º · Prazo",
+    "itens": [
+     "Mínimo de 6 meses",
+     "Até 3 renovações",
+     "Máximo de 24 meses"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Terceiro: o bolso. Com salário de dois mil reais numa microempresa, o jovem recebe cento e vinte reais a menos de FGTS por mês. É um cálculo do Legiscópio.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "3º · No bolso",
+    "valor": "R$ 120",
+    "rotulo": "a menos de FGTS por mês (R$ 2 mil, micro; cálculo do Legiscópio)"
+   }
+  },
+  {
+   "fala": "Quem defende diz que a lei ajuda pequenos negócios a contratar. Quem critica, como o CIEE Rio, vê risco de precarizar o trabalho do jovem.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "ajuda pequenos negócios a contratar"
+    },
+    "depois": {
+     "valor": "Contra",
+     "rotulo": "risco de precarizar o trabalho"
+    }
+   }
+  },
+  {
+   "fala": "Você aceitaria um FGTS menor para conseguir o primeiro emprego? Comenta SIM ou NÃO. E pra acompanhar essa lei, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "FGTS menor pelo 1º emprego? SIM ou NÃO. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Lei do Primeiro Emprego: 3 coisas que mudam pra você #Shorts",
+  "descricao": "Vaga pede experiência e ninguém dá a primeira chance? A Lei do Primeiro Emprego já vale.\nA Lei 15.601/2026 cria um contrato para jovens de 18 a 29 anos sem carteira assinada antes, com FGTS de 2% a 6% e INSS patronal de 10%.\nComenta aqui embaixo: você aceitaria um FGTS menor pelo primeiro emprego? SIM ou NÃO.\nO que está em jogo: o que muda agora é que o jovem no primeiro emprego pode ser contratado com FGTS de 2% a 6% e INSS patronal de 10%; como era antes, todo empregado tinha FGTS de 8% e a empresa pagava 20% ao INSS.\nVídeo completo no canal Legiscópio.\n\nFonte: Lei 15.601/2026 (Planalto) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15601.htm\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #PrimeiroEmprego",
+  "tags": [
+   "lei do primeiro emprego",
+   "Lei 15.601/2026",
+   "contrato de primeiro emprego",
+   "FGTS menor",
+   "primeiro emprego jovens",
+   "shorts"
+  ]
+ }
+}

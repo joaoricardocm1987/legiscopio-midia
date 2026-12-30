@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "sala de aula escola pública Brasil alunos"
+   },
+   "rotulo": "Educação",
+   "titulo": "Dinheiro vira tema obrigatório na escola",
+   "destaque": "Lei 15.607/2026",
+   "subtitulo": "Em vigor desde 29/12, no ensino fundamental e no médio."
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "commons": "File:200 Brazil real Second Reverse.jpg"
+   },
+   "titulo": "O que diz a lei",
+   "itens": [
+    "Inclui o § 12 no art. 26 da LDB, a lei que organiza a educação no país.",
+    "Educação financeira vira componente curricular, como tema transversal.",
+    "Não cria disciplina nem carga horária: entra em matemática, história, geografia.",
+    "Vale para escolas públicas e particulares; cada rede organiza o ensino."
+   ],
+   "nota": "Fonte: Lei 15.607/2026; Agência Senado; Jornal de Brasília"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": [
+    "Tema obrigatório no fundamental e no médio",
+    "Vale para escolas públicas e particulares",
+    "Cada rede de ensino define como ensinar"
+   ],
+   "nao_rotulo": "Como era antes",
+   "nao": [
+    "A BNCC só recomendava o tema",
+    "A LDB não citava educação financeira"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Érico Colodeti Filho",
+     "cargo": "Planejador financeiro CFP",
+     "texto": "Sobre a versão do Senado: a medida merece ser celebrada, mas precisa de professores capacitados e material para sair do papel.",
+     "onde": "Folha Vitória, 24/07/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Dalai Oliveira",
+     "cargo": "Professora de Matemática",
+     "texto": "Sobre a versão do Senado: texto declaratório, sem formação docente nem recursos; sendo de todos, pode não ser de ninguém.",
+     "onde": "Instituto Millenium, 22/07/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você aprendeu sobre dinheiro na escola? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, Agência Senado, Jornal de Brasília, Folha Vitória, Instituto Millenium"
+  }
+ ]
+}

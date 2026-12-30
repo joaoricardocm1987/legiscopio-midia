@@ -1,0 +1,85 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "Agência Brasil trabalhadores jovens carteira de trabalho"
+   },
+   "rotulo": "Trabalho e emprego",
+   "titulo": "FGTS de 2% no primeiro emprego?",
+   "destaque": "Lei 15.601/2026",
+   "subtitulo": "Em vigor desde 29/12, depois que o Congresso derrubou o veto."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "young workers office Brazil"
+   },
+   "valor": "18 a 29 anos",
+   "rotulo": "Quem pode ser contratado: jovem sem carteira assinada antes, estudando ou com curso concluído.",
+   "fonte": "Fonte: Lei 15.601/2026 (art. 441-A da CLT)"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "Agência Brasil comércio loja funcionário"
+   },
+   "titulo": "O que diz a lei",
+   "itens": [
+    "Só para vagas novas e até 10% do quadro; 1 vaga em empresas com até 10 empregados.",
+    "Contrato de 6 a 24 meses, com até 3 renovações; pode virar contrato comum.",
+    "FGTS de 2% (micro), 4% (pequenas e sem fins lucrativos) ou 6% (demais).",
+    "INSS patronal de 10%; essa redução não vale para MEI e Simples Nacional."
+   ],
+   "nota": "Fonte: Lei 15.601/2026 (Planalto)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": [
+    "FGTS de 2% a 6% para o jovem contratado",
+    "INSS da empresa cai de 20% para 10%",
+    "Cálculo do Legiscópio: R$ 120/mês a menos (R$ 2 mil, micro)"
+   ],
+   "nao_rotulo": "Como era antes",
+   "nao": [
+    "FGTS de 8% para todo empregado",
+    "INSS patronal de 20% sobre o salário",
+    "Sem contrato especial para o 1º emprego"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Fernando Otávio",
+     "cargo": "Presidente da ABIH-ES",
+     "texto": "Diz que o incentivo pode fazer diferença para pequenos hotéis e pousadas, com equipes enxutas e dificuldade de atrair jovens.",
+     "onde": "A Tribuna, 19/12/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Luiz Gustavo Coppola",
+     "cargo": "Superintendente do CIEE Rio",
+     "texto": "Vê risco de precarizar o trabalho; prefere aperfeiçoar a Lei da Aprendizagem e prevê disputas na Justiça.",
+     "onde": "Agência Globo, 23/12/2026"
+    },
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Fernando de Holanda Barbosa Filho",
+     "cargo": "FGV Ibre",
+     "texto": "Pode abrir portas a jovens sem experiência, mas trabalhadores mais velhos podem perder vagas.",
+     "onde": "Agência Globo, 23/12/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Na sua primeira vaga, você teve carteira assinada? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, Congresso Nacional, Agência Senado, A Tribuna, Agência Globo"
+  }
+ ]
+}
