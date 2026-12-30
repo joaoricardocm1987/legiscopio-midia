@@ -1,0 +1,173 @@
+{
+  "data_publicacao": "2026-12-31",
+  "gerado_em": "2026-12-30T19:50-03:00",
+  "dia_da_semana": "quinta-feira — vídeo de notícia; Congresso em recesso até 01/02/2027 (lista montada com as leis publicadas no DOU de 29/12, edição extra, e de 30/12)",
+  "recomendado": 2,
+  "motivo_recomendacao": "Lei já em vigor desde 30/12, de uso direto para qualquer pessoa com celular (alerta gratuito em desaparecimentos), com cobertura ampla na imprensa e nunca oferecida nem publicada; a Lei do Streaming (opção 1) tem mais veículos, mas só começa a valer em dezembro de 2027.",
+  "opcoes": [
+    {
+      "n": 1,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Lei do Streaming: taxa (Condecine) e cota de obras brasileiras em Netflix, YouTube e afins",
+      "proposicao": "PL 2.331/2022 (Senado; substitutivo da Câmara a partir do PL 8.889/2017) — virou a Lei 15.616/2026, com vetos (mensagem de veto 1.023/2026)",
+      "fase": "Aprovado em definitivo pelo Senado em 09/12/2026 (votação simbólica, segundo a Teletime); sancionado com vetos em 29/12/2026 e publicado em edição extra do DOU de 29/12/2026; entra em vigor um ano após a publicação; vetos ainda serão analisados pelo Congresso",
+      "resumo": "Nova lei regula o streaming no Brasil: cria Condecine de até 3% da receita para serviços sob demanda e cota de 10% de obras brasileiras no catálogo.",
+      "em_jogo": "O que muda: serviços de vídeo sob demanda, plataformas de compartilhamento de vídeos e TV pela internet que atendem usuários no Brasil passam a ser regulados, onde quer que tenham sede (art. 1º). Condecine sobre a receita bruta anual, incluindo publicidade (art. 12, que inclui o art. 33-B na MP 2.228-1): até 3% para vídeo sob demanda e TV pela internet e até 0,8% para plataformas de compartilhamento, por faixas de receita (Metrópoles e texto da lei). Serviços sob demanda podem abater até 60% da Condecine investindo em licenciamento de obras brasileiras independentes (art. 33-C). Cota: no mínimo 10% dos títulos do catálogo devem ser brasileiros, metade deles de produção independente, começando em 2% um ano após a publicação e subindo 1,6 ponto por ano (art. 10 e 11); segundo o Metrópoles, chega a 10% em 2032. Os sistemas de recomendação, busca e página inicial devem dar destaque a conteúdo brasileiro (art. 9º). Vetado: dispensas da cota para plataformas com mais de 700 obras brasileiras ou menos de 200 mil usuários, a contagem de cada episódio ou capítulo como obra, o uso de 1% a 3% do abatimento em formação profissional, a participação de produtoras ligadas a emissoras e operadoras nos recursos e poderes de cobrança da Ancine (mensagem de veto). A lei não trata de preços de assinatura. Próximo passo: o Congresso decide se mantém ou derruba os vetos.",
+      "veiculos": [
+        "CNN Brasil",
+        "Metrópoles",
+        "Exame",
+        "Agência Senado",
+        "Tela Viva",
+        "Diário do Grande ABC",
+        "Brasil 247",
+        "A Crítica (MS)",
+        "O Imparcial",
+        "Rádio Pampa",
+        "TV Sim Brasil",
+        "Piranot"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15616.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/msg/vep/vep-1023-26.htm",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm",
+        "https://www.metropoles.com/brasil/lula-sanciona-lei-que-tributa-streaming-e-cria-cota-para-obras-nacionais",
+        "https://telaviva.com.br/30/12/2026/lula-sanciona-lei-do-streaming-com-vetos-significativos/",
+        "https://exame.com/brasil/lula-sanciona-lei-do-streaming-e-veta-flexibilizacao-da-cota-de-conteudo-nacional/",
+        "https://teletime.com.br/09/12/2026/lei-do-streaming-e-aprovada-no-senado-e-vai-a-sancao/",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil"
+      ],
+      "nota": 7,
+      "nota_detalhe": "repercussão 3 + proximidade 3 (já é lei; vigora em 1 ano; vetos pendentes) + interesse 1 (catálogo, sem efeito direto em preço)",
+      "aviso": "Nunca oferecido nem publicado. Data da sanção diverge: lei e mensagem de veto datadas de 29/12 (Planalto); Tela Viva e Exame falam em 30/12 — usar 29/12. A tabela de alíquotas da Condecine para vídeo sob demanda aparece truncada na página do Planalto (faixas por múltiplos do teto do Simples Nacional: 0%, 1,5% e 3%) — conferir no DOU antes de citar as faixas."
+    },
+    {
+      "n": 2,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Alerta Pri: aviso grátis no celular quando criança, idoso ou pessoa com deficiência desaparecer",
+      "proposicao": "PL 3.543/2025 (Câmara) — virou a Lei 15.619/2026",
+      "fase": "Aprovado no Plenário do Senado em 15/12/2026 e enviado à sanção em 18/12; sancionado em 29/12/2026 e publicado no DOU de 30/12/2026, sem vetos; em vigor desde a publicação",
+      "resumo": "Nova lei obriga as operadoras a enviar alerta gratuito ao celular de quem está na região onde desapareceu criança, adolescente, idoso ou pessoa com deficiência.",
+      "em_jogo": "O que muda: as operadoras de telefonia móvel devem enviar, de graça, o 'Alerta Pri' aos usuários da área do desaparecimento (alterações no ECA, art. 208; no Estatuto da Pessoa Idosa, art. 46-A; e no Estatuto da Pessoa com Deficiência, art. 10-A); a investigação começa imediatamente após a notificação às autoridades; o poder público pode firmar acordos com operadoras e aplicativos de internet para divulgar os alertas, e uma autoridade indicada pelo Executivo coordena e valida os avisos (Lei 13.812/2019, art. 12). Em vigor desde 30/12 (art. 6º). Como era: a lei cria o alerta (Agência Senado); antes não havia essa obrigação para as operadoras em lei federal.",
+      "veiculos": [
+        "CNN Brasil",
+        "Agência Senado",
+        "Telesíntese",
+        "Atlas Público",
+        "Esmael Morais",
+        "Cidadão Consumidor",
+        "Metronews",
+        "Piranot",
+        "Plantão Brasil"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/169660",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
+        "https://acritica.net/politica/senado-aprova-alerta-pri-celular-desaparecimento-criancas-idosos/",
+        "https://www.cnnbrasil.com.br/politica/alerta-pri-lula-sanciona-lei-que-preve-aviso-imediato-em-celulares-sobre-pessoas-desaparecidas/"
+      ],
+      "nota": 8,
+      "nota_detalhe": "repercussão 3 + proximidade 3 (já é lei, em vigor) + interesse 2",
+      "aviso": "Nunca oferecido nem publicado. A lei não fixa prazo em minutos ou horas (fala em 'imediato') nem define o raio da 'área' do alerta; depende de regulamentação. Votação no Senado sem placar informado (página do Senado). Data da aprovação na Câmara não conferida nesta execução."
+    },
+    {
+      "n": 3,
+      "grupo": "Em alta na imprensa",
+      "assunto": "Minha Casa, Minha Vida: famílias de crianças e adolescentes com câncer passam à frente na fila",
+      "proposicao": "PL 5.621/2023 (Câmara) — virou a Lei 15.620/2026",
+      "fase": "Aprovado pelo Senado em dezembro de 2026; sancionado em 29/12/2026 e publicado no DOU de 30/12/2026, sem vetos; entra em vigor 180 dias após a publicação",
+      "resumo": "Lei dá precedência no Minha Casa, Minha Vida às famílias em que a pessoa com câncer é criança ou adolescente, dentro dos grupos que já tinham prioridade.",
+      "em_jogo": "O que muda: inclui o § 3º no art. 8º da Lei 14.620/2023; entre os grupos prioritários das alíneas 'c' e 'd' do inciso II (famílias com crianças ou adolescentes e famílias com pessoa com câncer), passam primeiro as famílias em que a criança ou o adolescente tem câncer. Vigência: 180 dias após a publicação (art. 2º), ou seja, por volta de junho de 2027. Como era: os dois grupos já tinham prioridade, sem ordem entre eles (Agência Senado).",
+      "veiculos": [
+        "Agência Senado",
+        "Esmael Morais",
+        "Atlas Público",
+        "VG Notícias",
+        "Primeira Página",
+        "Tribuna do Sertão",
+        "Portal Mato Grosso",
+        "LocalMT"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15620.htm",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+        "https://www.esmaelmorais.com.br/minha-casa-minha-vida-prioridade-criancas-cancer/"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 2 + proximidade 2 (é lei, vigora em 180 dias) + interesse 2",
+      "aviso": "Nunca oferecido nem publicado. Data exata da aprovação no Senado não conferida (a Agência Senado indica 16/12/2026) nem placar."
+    },
+    {
+      "n": 4,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Segurança de motoristas de ônibus e caminhão passa a seguir o manual do fabricante",
+      "proposicao": "PL 1.134/2025 (Câmara) — virou a Lei 15.618/2026",
+      "fase": "Aprovado no Plenário do Senado em 08/12/2026 (com urgência) e enviado à sanção em 18/12; sancionado sem vetos em 29/12/2026 e publicado no DOU de 30/12/2026; em vigor desde a publicação",
+      "resumo": "Lei inclui no Código de Trânsito que a segurança e a saúde dos motoristas profissionais, quanto ao veículo, terão por parâmetro as especificações homologadas dos fabricantes.",
+      "em_jogo": "O que muda: novo art. 67-F do Código de Trânsito — os parâmetros de segurança e saúde do motorista profissional ligados à construção e às características técnicas do veículo serão as especificações dos fabricantes, 'de acordo com o homologado pela autoridade competente', sem prejuízo das demais normas de segurança e saúde no trabalho. Em vigor desde 30/12 (art. 2º). É a única mudança do texto.",
+      "veiculos": [
+        "Agência Senado",
+        "Diário do Transporte",
+        "Esmael Morais",
+        "Atlas Público",
+        "Tribuna do Sertão",
+        "Regional Notícia",
+        "BRA1 Notícias",
+        "A Folha Hoje"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15618.htm",
+        "https://www25.senado.leg.br/web/atividade/materias/-/materia/173897",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
+        "https://diariodotransporte.com.br/2026/12/30/nova-lei-estabelece-especificacoes-dos-fabricantes-de-onibus-caminhoes-e-outros-veiculos-como-parametros-para-seguranca-e-saude-dos-motoristas-profissionais/"
+      ],
+      "nota": 6,
+      "nota_detalhe": "repercussão 2 + proximidade 3 (já é lei, em vigor) + interesse 1",
+      "aviso": "Nunca oferecido nem publicado. A Agência Senado cita, a partir do parecer do relator, carga acima dos limites em propriedades rurais, mas o texto publicado só traz o art. 67-F — não usar esse trecho. Tipo de votação no Senado não informado. O conteúdo é técnico e rende pouco em vídeo; mais adequado para carrossel."
+    },
+    {
+      "n": 5,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Copa do Mundo Feminina de 2027: isenção de tributos federais para Fifa e envolvidos",
+      "proposicao": "PL 5.742/2026 (Poder Executivo) — virou a Lei 15.621/2026",
+      "fase": "Aprovado pela Câmara em 09/12/2026 e pelo Senado em 15/12/2026; sancionado em 29/12/2026 e publicado no DOU de 30/12/2026",
+      "resumo": "Lei isenta ou suspende IR, IOF, IPI, CSLL, PIS/Pasep e Cofins para a Fifa, a CBF e prestadores ligados à Copa do Mundo Feminina de 2027 no Brasil.",
+      "em_jogo": "O que muda (segundo a Agência Senado): isenção ou suspensão de tributos federais para a Fifa, suas subsidiárias, a CBF e prestadores de serviço do evento; isenção de IR sobre pagamentos e prêmios de jogadoras, árbitros, voluntários e delegações não residentes; importação sem tributos federais de alimentos, remédios, combustível e material promocional, e de equipamentos duráveis de até US$ 2,2 mil; equipamentos maiores entram com suspensão, que vira isenção se forem reexportados ou doados; os benefícios dependem de habilitação na Receita Federal. Como era: a Lei 15.421/2026 já havia fixado regras gerais da Copa e outra lei autorizou isenção de ISS pelos municípios.",
+      "veiculos": [
+        "Agência Senado"
+      ],
+      "fontes": [
+        "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+        "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-5742-2026"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 1 + proximidade 3 (já é lei) + interesse 0",
+      "aviso": "Nunca oferecido nem publicado. Texto da Lei 15.621 no Planalto não lido nesta execução: detalhes vêm da Agência Senado; conferir vetos e vigência no DOU. No Senado houve um voto contrário registrado (página do Congresso); tipo de votação não informado. Estimativa de renúncia fiscal não encontrada nas fontes lidas."
+    },
+    {
+      "n": 6,
+      "grupo": "Decisão do Congresso",
+      "assunto": "Crédito do BNDES com dinheiro do FAT para inovação: juro menor prorrogado até 2030",
+      "proposicao": "Lei 15.617/2026 (projeto de origem da Câmara; altera a Lei 13.483/2017)",
+      "fase": "Aprovado pelo Senado em 15/12/2026; sancionado em 29/12/2026 e publicado em edição extra do DOU de 29/12/2026",
+      "resumo": "Lei prorroga até 2030 a remuneração menor (pela TR) dos recursos do FAT que o BNDES empresta para inovação e digitalização e amplia o limite dessas operações.",
+      "em_jogo": "O que muda (segundo a Agência Senado): a remuneração pela TR dos recursos do FAT repassados ao BNDES para financiar inovação e digitalização vale até 2030; o teto dessas operações sobe de 1,5% para 2,5% do saldo do FAT no BNDES, e o Conselho Monetário Nacional pode elevar esse percentual; os 2,5% foram incluídos na Câmara para igualar o que resoluções do CMN já aplicavam em 2025 e 2026. Como era: o benefício tinha prazo para acabar e limite de 1,5%.",
+      "veiculos": [
+        "Agência Senado"
+      ],
+      "fontes": [
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15617.htm",
+        "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+        "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
+      ],
+      "nota": 4,
+      "nota_detalhe": "repercussão 1 + proximidade 3 (já é lei) + interesse 0",
+      "aviso": "Nunca oferecido nem publicado. Número do projeto de origem não identificado nas fontes lidas; texto da lei no Planalto não lido por inteiro nesta execução (vigência e vetos não conferidos). Prazo anterior do benefício não informado."
+    }
+  ],
+  "conceitos_terca": null,
+  "outras_pendentes": "Sem post e já oferecidas: queimaduras no SUS (Lei 15.615, oferecida 30/12), salário da safra fora do Bolsa Família (Lei 15.600, 30/12), cordão de girassol (Lei 15.602, 30/12), habeas corpus (Lei 15.605, 30/12), MP do Fundef (1.409/2026), maioridade penal (PEC 32/2015), MP das bets (1.394/2026), tratores no acostamento e CNH (PL 8.841/2017, sanção até 11/01). Também publicadas e sem post: prazo maior para recursos de internet nas escolas (Lei 15.611), idade máxima para ingresso em PM e bombeiros (Lei 15.598, de 23/12). Veto total ao projeto que proíbe alterações no texto da Bíblia (PL 4.606/2019, VET 63/2026) é de 16/12 e voltou a circular em 30/12; veto à equoterapia no SUS (Agência Câmara, 29/12).",
+  "escolhidos": [],
+  "observacao": "O João responde com 1 ou 2 números; o 1º é o TEMA 1 (post, vídeos, Reels, TikTok, carrossel), o 2º, se houver, ganha só um segundo carrossel."
+}
