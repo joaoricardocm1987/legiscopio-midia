@@ -1,0 +1,78 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "commons": "File:Philips remote control with a Netflix button, Finsterwolde (2019) 04.jpg"
+   },
+   "rotulo": "Nova lei sancionada",
+   "titulo": "Netflix e YouTube vão pagar taxa no Brasil?",
+   "destaque": "Lei 15.616/2026",
+   "subtitulo": "Sancionada com vetos em 29/12; começa a valer em dezembro de 2027."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "sala de cinema poltronas"
+   },
+   "valor": "10%",
+   "rotulo": "do catálogo do streaming sob demanda terá de ser de obras brasileiras, metade independentes.",
+   "fonte": "Fonte: Lei 15.616/2026, arts. 10 e 11"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "set de filmagem câmera de cinema"
+   },
+   "titulo": "O que diz a lei",
+   "itens": [
+    "Vale para streaming de vídeo, plataformas como YouTube e TikTok e TV pela internet.",
+    "Condecine, a taxa do audiovisual: até 3% da receita no Brasil; até 0,8% em YouTube e afins.",
+    "Streaming sob demanda pode abater até 60% licenciando obras brasileiras independentes.",
+    "A cota começa em 2% e sobe 1,6 ponto por ano até chegar a 10%."
+   ],
+   "nota": "Fonte: Lei 15.616/2026 (Planalto) e Agência Senado"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda (dez/2027)",
+   "sim": [
+    "Taxa de até 3% da receita do streaming no Brasil",
+    "Cota de obras brasileiras no catálogo, de 2% a 10%",
+    "Destaque para obras nacionais na página inicial e na busca"
+   ],
+   "nao_rotulo": "Como é hoje",
+   "nao": [
+    "Sem Condecine própria para o streaming",
+    "Sem cota de obras brasileiras no catálogo",
+    "Cada plataforma decide o que destacar"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "André Sturm",
+     "cargo": "Presidente do Siaesp (audiovisual de SP)",
+     "texto": "Diz que a lei não é perfeita, mas põe um mercado de mais de R$ 76 bilhões a favor da produção brasileira.",
+     "onde": "Correio Braziliense, 23/12/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Strima",
+     "cargo": "Associação de serviços de streaming",
+     "texto": "Critica o veto às regras de contagem da cota: diz que 10% sem regras claras pode limitar as opções dos assinantes.",
+     "onde": "CNN Brasil, 30/12/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você quer mais filmes e séries brasileiras no seu streaming? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, Agência Senado, CNN Brasil, Tela Viva, Correio Braziliense"
+  }
+ ]
+}
