@@ -1,0 +1,78 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "pessoa usando celular na rua Brasil"
+   },
+   "rotulo": "Nova lei em vigor",
+   "titulo": "Seu celular vai avisar quando alguém sumir?",
+   "destaque": "Lei 15.619/2026",
+   "subtitulo": "Em vigor desde 30/12; o governo ainda vai definir quem valida os alertas."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "rua movimentada pedestres cidade brasileira"
+   },
+   "valor": "232 por dia",
+   "rotulo": "desaparecimentos registrados no Brasil em 2025: 84.760 no ano, 28% crianças e adolescentes.",
+   "fonte": "Fonte: Sinesp/Ministério da Justiça, via Agência Brasil"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "antena torre de telefonia celular"
+   },
+   "titulo": "O que diz a lei",
+   "itens": [
+    "Operadoras enviam alerta grátis aos celulares da região onde a pessoa sumiu.",
+    "Vale para crianças, adolescentes, idosos e pessoas com deficiência.",
+    "Idosos e PcD: busca imediata e aviso a portos, aeroportos e Polícia Rodoviária.",
+    "Uma autoridade do governo federal valida cada alerta, para evitar aviso falso."
+   ],
+   "nota": "Fonte: Lei 15.619/2026 (Planalto) e Agência Senado"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": [
+    "Alerta grátis no celular de quem está na região",
+    "Inclui idosos e pessoas com deficiência",
+    "Regra fixada em lei federal"
+   ],
+   "nao_rotulo": "Como era antes",
+   "nao": [
+    "Alerta nacional só no Instagram e no Facebook (desde 2023)",
+    "Dependia de acordo do Ministério da Justiça com a Meta",
+    "Operadoras sem obrigação em lei federal"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Ponto de atenção",
+     "quem": "Simone Rodrigues Pinto",
+     "cargo": "Observatório de Desaparecimento de Pessoas (UnB)",
+     "texto": "Avaliou que o alerta Amber, só no Instagram e no Facebook num raio de 160 km, tinha alcance pequeno para o tamanho do país.",
+     "onde": "Correio Braziliense, 25/03/2025"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "Jonathan Jarry",
+     "cargo": "Office for Science and Society, Universidade McGill",
+     "texto": "Reúne pesquisas segundo as quais só cerca de 1 em cada 4 alertas Amber ajuda a achar a criança; muitos saem tarde.",
+     "onde": "McGill OSS, 03/04/2026"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "Você já viu um alerta de pessoa desaparecida nas redes? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, Senado Federal, Agência Senado, Agência Brasil, Correio Braziliense, McGill OSS"
+  }
+ ]
+}
