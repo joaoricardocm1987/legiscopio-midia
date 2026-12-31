@@ -1,0 +1,128 @@
+{
+ "selo": "ALERTA PRI",
+ "cenas": [
+  {
+   "fala": "Sabe quando aparece no grupo da família a foto de uma criança desaparecida? Agora esse aviso vai chegar direto no seu celular, por lei.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Alerta Pri",
+    "subtitulo": "como funciona o aviso no celular"
+   }
+  },
+  {
+   "fala": "É a Lei quinze mil seiscentos e dezenove, publicada em trinta de dezembro e já em vigor. Em dois mil e vinte e cinco, o Brasil registrou oitenta e quatro mil setecentos e sessenta desaparecimentos.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Lei 15.619/2026",
+    "valor": "84.760",
+    "rotulo": "desaparecimentos registrados em 2025 (Sinesp)"
+   }
+  },
+  {
+   "fala": "Vale para crianças, adolescentes, idosos e pessoas com deficiência. O nome homenageia Priscila Belfort, desaparecida no Rio em dois mil e quatro.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem está protegido",
+    "itens": [
+     "Crianças e adolescentes",
+     "Pessoas idosas",
+     "Pessoas com deficiência"
+    ]
+   }
+  },
+  {
+   "fala": "O que está em jogo: o que muda agora é que o alerta chega de graça no celular de quem está na região, inclusive para idosos e pessoas com deficiência. Como era antes: o aviso nacional saía só no Instagram e no Facebook.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: alerta grátis no celular",
+     "Como era antes: aviso só em redes da Meta"
+    ]
+   }
+  },
+  {
+   "fala": "Funciona assim. Primeiro: a família avisa a polícia, e a notificação é repassada às operadoras de celular.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Aviso à polícia",
+    "valor": "190",
+    "rotulo": "a notificação vai também às operadoras"
+   }
+  },
+  {
+   "fala": "Segundo: uma autoridade do governo federal valida o alerta, para evitar aviso falso ou uso indevido.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2º · Validação",
+    "valor": "1 autoridade",
+    "rotulo": "coordena e valida cada alerta"
+   }
+  },
+  {
+   "fala": "Terceiro: a operadora envia o aviso, sem cobrar, para os celulares de quem está na região. Para idosos e pessoas com deficiência, também são avisados portos e aeroportos.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "3º · Alerta na região",
+    "itens": [
+     "Celulares da região",
+     "Portos e aeroportos",
+     "Polícia Rodoviária"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Até agora, o alerta nacional vinha de um acordo do Ministério da Justiça com a Meta e saía só no Instagram e no Facebook.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Antes e agora",
+    "antes": {
+     "valor": "Redes da Meta",
+     "rotulo": "por acordo, desde 2023"
+    },
+    "depois": {
+     "valor": "Celular",
+     "rotulo": "obrigatório por lei"
+    }
+   }
+  },
+  {
+   "fala": "Quem defende lembra que, num estudo com quatrocentos e quarenta e oito alertas americanos, mais de noventa e cinco por cento das crianças foram achadas vivas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Estudo com 448 alertas nos EUA: mais de 95% das crianças achadas vivas."
+   }
+  },
+  {
+   "fala": "Mas pesquisas citadas pela Universidade McGill indicam que só um em cada quatro alertas Amber ajuda de fato, e muitos saem tarde.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Ponto de atenção",
+    "texto": "Só 1 em cada 4 alertas Amber ajuda de fato, segundo pesquisas."
+   }
+  },
+  {
+   "fala": "Agora, o governo precisa definir quem valida os alertas e fechar acordos com as operadoras. Se alguém sumir, ligue cento e noventa, sem esperar vinte e quatro horas.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "Lei em vigor desde 30/12",
+     "Definir a autoridade",
+     "Acordos com operadoras"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Você quer receber esse alerta no seu celular? Comenta SIM ou NÃO. E pra acompanhar essa lei, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Quer esse alerta no seu celular? SIM ou NÃO. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ]
+}
