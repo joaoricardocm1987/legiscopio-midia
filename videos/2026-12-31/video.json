@@ -1,0 +1,295 @@
+{
+ "voz": "pt-BR-FranciscaNeural",
+ "velocidade": "-5%",
+ "cta_pos": "abertura",
+ "thumb": {
+  "linha1": "Alerta no celular",
+  "linha2": "quem recebe",
+  "destaque": "232 por dia"
+ },
+ "cenas": [
+  {
+   "fala": "Desde trinta de dezembro, uma nova lei manda as operadoras de celular avisarem, de graça, quem está perto de onde sumiu uma criança, um idoso ou uma pessoa com deficiência. É o Alerta Pri. No Brasil, são duzentos e trinta e dois desaparecimentos registrados por dia. Fica até o final que eu explico como o alerta vai funcionar, o que ainda falta e o que fazer se alguém sumir.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Alerta Pri",
+    "subtitulo": "aviso grátis no celular quando alguém desaparece"
+   }
+  },
+  {
+   "fala": "Eu sou a Lupa, do Legiscópio, e neste vídeo você vai entender três coisas: o que a lei obriga as operadoras a fazer, como era o alerta até agora e por que quem estuda o tema diz que a velocidade é o que mais importa.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Desaparecimentos em 2025",
+    "valor": "84.760",
+    "rotulo": "registros no Brasil, segundo o Sinesp"
+   }
+  },
+  {
+   "fala": "A lei é a quinze mil seiscentos e dezenove, de vinte e nove de dezembro de dois mil e vinte e seis. Ela foi publicada no Diário Oficial no dia trinta e passou a valer na mesma data. Foi sancionada sem vetos, ou seja, do jeito que o Congresso aprovou.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "A nova lei",
+    "valor": "15.619/2026",
+    "rotulo": "publicada em 30/12/2026, em vigor e sem vetos"
+   }
+  },
+  {
+   "fala": "O nome é uma homenagem a Priscila Belfort. Ela desapareceu em dois mil e quatro, no centro do Rio de Janeiro, depois de sair do trabalho para almoçar, e nunca foi encontrada. O estado do Rio já usava um alerta com esse nome desde dois mil e vinte e dois.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Por que Pri",
+    "texto": "Homenagem a Priscila Belfort, desaparecida no Rio em 2004 e nunca encontrada."
+   }
+  },
+  {
+   "fala": "A lei protege quatro grupos. Crianças e adolescentes, que já tinham regras no Estatuto da Criança e do Adolescente, o ECA. E agora também pessoas idosas e pessoas com deficiência, com mudanças nos estatutos de cada grupo.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Quem está protegido",
+    "itens": [
+     "Crianças",
+     "Adolescentes",
+     "Pessoas idosas",
+     "Pessoas com deficiência"
+    ]
+   }
+  },
+  {
+   "fala": "Funciona assim. A família comunica o desaparecimento à polícia. Essa notificação também é repassada às operadoras de telefonia móvel. Uma autoridade escolhida pelo governo federal coordena e valida o aviso. E a operadora envia o alerta, sem cobrar nada, para os celulares de quem está na região do desaparecimento.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Como o alerta funciona",
+    "itens": [
+     "Família avisa a polícia",
+     "Autoridade valida o aviso",
+     "Operadora envia à região",
+     "Redes e apps ajudam"
+    ],
+    "atual": 2
+   }
+  },
+  {
+   "fala": "Para quem recebe, o alerta é de graça: a lei manda as operadoras enviarem sem cobrar. E o aviso não vai para o país inteiro, só para quem está na região do desaparecimento. Assim, vizinhos, motoristas e comerciantes da área ficam sabendo logo.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Para quem recebe",
+    "valor": "R$ 0",
+    "rotulo": "o alerta é gratuito; vai só para quem está na região"
+   }
+  },
+  {
+   "fala": "Essa validação tem um motivo. Segundo a Agência Senado, a ideia é padronizar as informações, evitar alertas falsos e impedir o uso indevido do sistema. Sem isso, qualquer pessoa poderia tentar disparar um aviso por engano ou de má-fé.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Por que validar",
+    "texto": "Padronizar as informações, evitar alertas falsos e impedir uso indevido."
+   }
+  },
+  {
+   "fala": "Para idosos e pessoas com deficiência, a lei vai além do celular. A investigação tem de começar imediatamente. E o desaparecimento deve ser comunicado a portos, aeroportos, Polícia Rodoviária e empresas de transporte interestadual e internacional.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Idosos e pessoas com deficiência",
+    "itens": [
+     "Investigação imediata",
+     "Aviso a portos e aeroportos",
+     "Polícia Rodoviária e ônibus"
+    ]
+   }
+  },
+  {
+   "fala": "A lei também muda a Política Nacional de Busca de Pessoas Desaparecidas, de dois mil e dezenove. O governo pode fazer acordos com operadoras e com provedores de internet, como aplicativos de mensagens e redes sociais, para espalhar os alertas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Parcerias",
+    "texto": "Acordos com operadoras, aplicativos de mensagens e redes sociais para divulgar os alertas."
+   }
+  },
+  {
+   "fala": "Até agora, o caminho era outro. Desde dois mil e vinte e três, o Brasil tinha uma versão do alerta Amber, inspirado no modelo americano de mil novecentos e noventa e seis. Ele nasceu de um acordo do Ministério da Justiça com a Meta, e os avisos apareciam no Instagram e no Facebook.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Antes e agora",
+    "antes": {
+     "valor": "Redes da Meta",
+     "rotulo": "alerta Amber, por acordo, desde 2023"
+    },
+    "depois": {
+     "valor": "Celular",
+     "rotulo": "Alerta Pri, obrigatório por lei"
+    }
+   }
+  },
+  {
+   "fala": "Segundo uma pesquisadora da Universidade de Brasília, esse alerta chegava a quem estava num raio de cento e sessenta quilômetros do desaparecimento, e só nessas duas redes. Para ela, considerando o tamanho do país, era um alcance muito pequeno.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Alcance do alerta antigo",
+    "valor": "160 km",
+    "rotulo": "raio nas redes da Meta, segundo pesquisadora da UnB"
+   }
+  },
+  {
+   "fala": "Outro ponto: um acordo pode ser revisto a qualquer momento pelo governo. Esse foi o argumento do parecer aprovado na Comissão de Direitos Humanos do Senado: colocar o alerta em lei daria estabilidade e abrangência ao sistema.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Por que virar lei",
+    "texto": "Acordo pode ser revisto a qualquer momento; lei dá estabilidade, segundo o parecer na CDH."
+   }
+  },
+  {
+   "fala": "Agora, os números. Em dois mil e vinte e cinco, o Sinesp, sistema de dados do Ministério da Justiça, registrou oitenta e quatro mil setecentos e sessenta desaparecimentos. Vinte e três mil novecentos e dezenove eram crianças e adolescentes. E houve cinquenta e seis mil seiscentos e oitenta e oito registros de pessoas localizadas.",
+   "visual": {
+    "tipo": "barras",
+    "titulo": "Desaparecimentos em 2025",
+    "itens": [
+     {
+      "rotulo": "Total",
+      "valor": 84760,
+      "texto": "84.760"
+     },
+     {
+      "rotulo": "Localizações",
+      "valor": 56688,
+      "texto": "56.688"
+     },
+     {
+      "rotulo": "Crianças e adolescentes",
+      "valor": 23919,
+      "texto": "23.919"
+     }
+    ],
+    "nota": "Fonte: Sinesp/Ministério da Justiça, via Agência Brasil (31/01/2026)"
+   }
+  },
+  {
+   "fala": "Fazendo a conta, são cerca de sessenta e cinco crianças e adolescentes desaparecidos por dia no país. Esse é um cálculo do Legiscópio, a partir dos dados do Sinesp. E, segundo a mesma divulgação, sessenta e dois por cento desses casos eram de meninas.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Crianças por dia",
+    "valor": "65",
+    "rotulo": "crianças e adolescentes desaparecidos por dia em 2025 (cálculo do Legiscópio)"
+   }
+  },
+  {
+   "fala": "Esses números têm limite. A coordenadora do Observatório de Desaparecimento de Pessoas, da UnB, afirma que os dados não são totalmente fiéis à realidade, porque muitos casos nem chegam a ser registrados. Ela também aponta a falta de uma estrutura nacional integrada para cuidar dos desaparecimentos.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Subnotificação",
+    "texto": "Muitos casos não são registrados, segundo o Observatório de Desaparecimento da UnB."
+   }
+  },
+  {
+   "fala": "A lei demorou para sair. O projeto foi apresentado na Câmara em dois mil e dezessete. A Câmara aprovou em julho de dois mil e vinte e cinco. No Senado, passou por três comissões e foi aprovado no Plenário em quinze de dezembro de dois mil e vinte e seis. Pela conta do Legiscópio, foram cerca de nove anos.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Nove anos até virar lei",
+    "itens": [
+     "2017: projeto na Câmara",
+     "Jul/2025: Câmara aprova",
+     "15/12/2026: Senado aprova",
+     "30/12/2026: lei publicada"
+    ],
+    "atual": 3
+   }
+  },
+  {
+   "fala": "Então, o que está em jogo. O que muda agora: o alerta passa a chegar de graça no celular de quem está na região, e inclui idosos e pessoas com deficiência. Como era antes: o aviso nacional dependia de um acordo e aparecia só nas redes da Meta.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: alerta grátis no celular",
+     "Como era antes: aviso só em redes da Meta"
+    ]
+   }
+  },
+  {
+   "fala": "Quem defende o modelo lembra que, mesmo quando o alerta não traz uma pista direta, a maioria das crianças acaba encontrada. Um estudo americano com quatrocentos e quarenta e oito alertas, citado pela Universidade McGill, encontrou mais de noventa e cinco por cento delas vivas. E há casos em que o próprio sequestrador se entregou ao ver o alerta.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Quem defende",
+    "texto": "Estudo com 448 alertas nos EUA: mais de 95% das crianças encontradas vivas."
+   }
+  },
+  {
+   "fala": "Mas há pontos de atenção. Um divulgador científico da Universidade McGill, no Canadá, reuniu pesquisas segundo as quais só cerca de um em cada quatro alertas Amber ajuda de fato a localizar a criança. E muitos alertas saem tarde, depois das primeiras horas, que são as mais críticas.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "E os alertas funcionam?",
+    "texto": "Pesquisas: cerca de 1 em cada 4 alertas Amber ajuda a achar a criança; muitos saem tarde."
+   }
+  },
+  {
+   "fala": "Agora, o que ainda falta. O governo federal precisa indicar qual autoridade vai coordenar os alertas e fechar os acordos com operadoras e aplicativos. A lei fala em avisar a região do desaparecimento, mas não define o tamanho dessa área nem um prazo em horas.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que ainda falta",
+    "itens": [
+     "Definir a autoridade",
+     "Acordos com operadoras e apps",
+     "Regras da área do alerta"
+    ]
+   }
+  },
+  {
+   "fala": "E se alguém da sua família sumir, não espere. Ligue cento e noventa, para a Polícia Militar, e depois registre o boletim de ocorrência com uma foto recente. Não é preciso esperar vinte e quatro horas. Nas rodovias federais, o número da Polícia Rodoviária Federal é cento e noventa e um.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "Se alguém desaparecer",
+    "itens": [
+     "Ligue 190",
+     "Boletim com foto recente",
+     "Não espere 24 horas",
+     "Rodovia federal: 191"
+    ]
+   }
+  },
+  {
+   "fala": "Antes de ir, siga o Legiscópio nas redes sociais. No Instagram e no TikTok, a gente é arroba legiscopio. E o aplicativo do Legiscópio já está disponível para Android e iPhone, de graça: é só acessar legiscopio ponto com ponto br barra baixar.",
+   "visual": {
+    "tipo": "redes",
+    "titulo": "Siga o Legiscópio",
+    "itens": [
+     [
+      "Instagram",
+      "@legiscopio"
+     ],
+     [
+      "TikTok",
+      "@legiscopio"
+     ],
+     [
+      "Site",
+      "legiscopio.com.br"
+     ]
+    ],
+    "app": true,
+    "app_texto": "Baixe: www.legiscopio.com.br/baixar"
+   }
+  },
+  {
+   "fala": "As fontes deste vídeo, do texto da lei no Planalto, da página do projeto no Senado, da Agência Senado, da Agência Brasil e das reportagens com os pesquisadores, estão na descrição. Se o vídeo te ajudou, se inscreva no canal e compartilhe com quem tem filhos ou pais idosos. O Legiscópio é independente e gratuito, e você pode apoiar em apoia ponto se barra legiscopio. Até a próxima!",
+   "visual": {
+    "tipo": "fim"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Alerta Pri: como vai funcionar o aviso no celular sobre desaparecidos",
+  "descricao": "Alerta Pri: a nova lei que manda as operadoras avisarem no celular quando alguém desaparece.\nLei 15.619/2026 (ex-PL 3.543/2025): alerta gratuito no celular de quem está na região onde desapareceu criança, adolescente, idoso ou pessoa com deficiência. Publicada em 30/12/2026, em vigor e sem vetos. Em 2025, o Sinesp registrou 84.760 desaparecimentos no Brasil.\n\nComenta aqui embaixo: Você já recebeu ou compartilhou um alerta de pessoa desaparecida? Conta aqui como foi.\n\n📲 Baixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\n\nCapítulos:\n{{CAPITULOS}}\n\nFontes:\nLei 15.619/2026 (Planalto) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm\nSenado Federal — PL 3.543/2025 — https://www25.senado.leg.br/web/atividade/materias/-/materia/169660\nAgência Senado (30/12/2026) — https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds\nAgência Senado (08/07/2026) — https://www12.senado.leg.br/noticias/materias/2026/07/08/avanca-alerta-imediato-em-casos-de-desaparecimento-de-criancas-e-idosos\nCongresso em Foco (16/07/2025) — https://www.congressoemfoco.com.br/noticia/110252/camara-aprova-alerta-digital-em-casos-de-criancas-desaparecidas\nAgência Brasil, via Folha de Pernambuco (Sinesp, 31/01/2026) — https://www.folhape.com.br/noticias/brasil-registrou-847-mil-desaparecidos-em-2025-media-de-232-por-dia/464942/\nCNN Brasil (30/12/2026) — https://www.cnnbrasil.com.br/politica/alerta-pri-lula-sanciona-lei-que-preve-aviso-imediato-em-celulares-sobre-pessoas-desaparecidas/\nCorreio Braziliense (Simone Rodrigues Pinto, UnB, 25/03/2025) — https://www.correiobraziliense.com.br/brasil/2025/03/7092648-pais-nao-olha-para-os-desaparecidos-sao-mais-60-mil-por-ano.html\nMcGill Office for Science and Society (Jonathan Jarry, 03/04/2026) — https://mcgill.ca/oss/article/critical-thinking-technology-history/how-many-lives-do-amber-alerts-really-save\n\nAcompanhe no Legiscópio: legiscopio.com.br\nInstagram: @legiscopio · TikTok: @legiscopio\nApp do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #PolíticaBrasileira #CongressoNacional #Desaparecidos",
+  "tags": [
+   "alerta pri",
+   "Lei 15.619/2026",
+   "alerta no celular desaparecidos",
+   "pessoa desaparecida o que fazer",
+   "alerta de desaparecimento celular",
+   "PL 3543/2025",
+   "alerta amber Brasil",
+   "crianças desaparecidas",
+   "desaparecimento de idosos"
+  ]
+ },
+ "comentario": "Você já recebeu ou compartilhou um alerta de pessoa desaparecida? Conta aqui como foi."
+}
