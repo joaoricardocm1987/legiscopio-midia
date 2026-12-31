@@ -1,0 +1,98 @@
+{
+ "selo": "ALERTA PRI",
+ "cenas": [
+  {
+   "fala": "Sabe quando aparece no grupo da família a foto de uma criança desaparecida? Agora esse aviso vai chegar direto no seu celular, por lei.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Alerta Pri",
+    "subtitulo": "como vai funcionar o aviso no celular"
+   }
+  },
+  {
+   "fala": "É a Lei quinze mil seiscentos e dezenove, em vigor desde trinta de dezembro. Em dois mil e vinte e cinco, o Brasil registrou duzentos e trinta e dois desaparecimentos por dia.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "Lei 15.619/2026",
+    "valor": "232 por dia",
+    "rotulo": "desaparecimentos registrados em 2025 (Sinesp)"
+   }
+  },
+  {
+   "fala": "O que está em jogo: o que muda agora é que o alerta chega de graça no celular de quem está na região, inclusive para idosos e pessoas com deficiência. Como era antes: o aviso nacional saía só no Instagram e no Facebook.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: alerta grátis no celular",
+     "Como era antes: aviso só em redes da Meta"
+    ]
+   }
+  },
+  {
+   "fala": "Funciona assim. Primeiro: a família avisa a polícia, e a notificação é repassada às operadoras de celular.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Aviso à polícia",
+    "valor": "190",
+    "rotulo": "a notificação vai também às operadoras"
+   }
+  },
+  {
+   "fala": "Segundo: uma autoridade do governo federal valida o alerta, para evitar aviso falso ou uso indevido.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2º · Validação",
+    "valor": "1 autoridade",
+    "rotulo": "coordena e valida cada alerta"
+   }
+  },
+  {
+   "fala": "Terceiro: a operadora envia o aviso, sem cobrar, para os celulares de quem está na região. Para idosos e pessoas com deficiência, também são avisados portos e aeroportos.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "3º · Alerta na região",
+    "itens": [
+     "Celulares da região",
+     "Portos e aeroportos",
+     "Polícia Rodoviária"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "Quem defende diz que avisar rápido muita gente ajuda a achar a pessoa. Pesquisas citadas pela Universidade McGill apontam que só um em cada quatro alertas Amber ajuda de fato.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "O debate",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "aviso rápido e amplo"
+    },
+    "depois": {
+     "valor": "Atenção",
+     "rotulo": "1 em 4 alertas ajuda, dizem pesquisas"
+    }
+   }
+  },
+  {
+   "fala": "Você quer receber esse alerta no seu celular? Comenta SIM ou NÃO. E pra acompanhar essa lei, baixe o Legiscópio. O link está na legenda. O vídeo completo está no canal do Legiscópio no YouTube.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Quer esse alerta no seu celular? SIM ou NÃO. App: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Alerta Pri: como o celular vai avisar quando alguém sumir #Shorts",
+  "descricao": "Sabe quando aparece no grupo da família a foto de uma criança desaparecida? Agora o aviso vai chegar no seu celular.\nA Lei 15.619/2026 cria o Alerta Pri: as operadoras enviam, de graça, um alerta aos celulares da região onde desapareceu criança, adolescente, idoso ou pessoa com deficiência.\nComenta aqui embaixo: você quer receber esse alerta no seu celular? SIM ou NÃO.\nO que está em jogo: o que muda agora é que o alerta chega de graça no celular de quem está na região; como era antes, o aviso nacional saía só no Instagram e no Facebook, por um acordo do Ministério da Justiça com a Meta.\nVídeo completo no canal Legiscópio.\n\nFonte: Lei 15.619/2026 (Planalto) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n\n#Legiscópio #Política #Brasil #Desaparecidos",
+  "tags": [
+   "alerta pri",
+   "Lei 15.619/2026",
+   "alerta no celular desaparecidos",
+   "pessoa desaparecida",
+   "shorts"
+  ]
+ }
+}
