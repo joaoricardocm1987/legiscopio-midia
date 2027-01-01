@@ -1,0 +1,114 @@
+{
+ "selo": "LICENÇA-PATERNIDADE",
+ "cenas": [
+  {
+   "fala": "Vai ser pai em dois mil e vinte e sete? Três coisas mudaram na licença-paternidade. E a terceira vale para muita gente que não tem carteira assinada.",
+   "visual": {
+    "tipo": "capa",
+    "titulo": "Licença-paternidade mudou",
+    "subtitulo": "3 coisas que mudam em 2027"
+   }
+  },
+  {
+   "fala": "Desde primeiro de janeiro, a licença-paternidade passou de cinco para dez dias. É a primeira etapa da lei sancionada em março de dois mil e vinte e seis.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "De 5 para 10 dias",
+    "antes": {
+     "valor": "5 dias",
+     "rotulo": "até 31/12/2026"
+    },
+    "depois": {
+     "valor": "10 dias",
+     "rotulo": "desde 1º/1/2027"
+    }
+   }
+  },
+  {
+   "fala": "O que está em jogo: o que muda agora é a licença de dez dias, com estabilidade no emprego. Como era antes: eram só cinco dias, pagos pela própria empresa.",
+   "visual": {
+    "tipo": "lista",
+    "titulo": "O que está em jogo",
+    "itens": [
+     "O que muda agora: 10 dias e estabilidade",
+     "Como era antes: 5 dias, pagos pela empresa"
+    ]
+   }
+  },
+  {
+   "fala": "Primeiro: o pagamento vira salário-paternidade, um benefício da Previdência. Quem tem carteira recebe pela empresa, que depois é reembolsada.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "1º · Quem paga",
+    "valor": "1º",
+    "rotulo": "salário-paternidade, pago pela Previdência"
+   }
+  },
+  {
+   "fala": "Segundo: o pai não pode ser demitido sem justa causa desde o início da licença até um mês depois do fim.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "2º · Estabilidade",
+    "valor": "2º",
+    "rotulo": "sem demissão até 1 mês após a licença"
+   }
+  },
+  {
+   "fala": "Terceiro: empregados domésticos e autônomos que contribuem para o INSS também passam a receber pelos dias de afastamento, inclusive na adoção.",
+   "visual": {
+    "tipo": "numero",
+    "titulo": "3º · Mais gente",
+    "valor": "3º",
+    "rotulo": "domésticos e autônomos do INSS também"
+   }
+  },
+  {
+   "fala": "Em dois mil e vinte e oito, a licença sobe para quinze dias. Os vinte dias, em dois mil e vinte e nove, dependem de o governo cumprir a meta fiscal.",
+   "visual": {
+    "tipo": "etapas",
+    "titulo": "Próximos passos",
+    "itens": [
+     "2027: 10 dias",
+     "2028: 15 dias",
+     "2029: 20 dias, se cumprir meta"
+    ],
+    "atual": 0
+   }
+  },
+  {
+   "fala": "A economista Cecilia Machado, da PUC-Rio, vê avanço contra a desigualdade de gênero. A FecomercioSP diz que mais de quinze dias pesa para pequenas empresas.",
+   "visual": {
+    "tipo": "comparacao",
+    "titulo": "Os dois lados",
+    "antes": {
+     "valor": "A favor",
+     "rotulo": "Divide o cuidado com o bebê"
+    },
+    "depois": {
+     "valor": "Contra",
+     "rotulo": "Custo para pequenas empresas"
+    }
+   }
+  },
+  {
+   "fala": "Você já sabia que a licença-paternidade mudou? Comenta SIM ou NÃO. E pra acompanhar essa e outras leis, baixe o Legiscópio. O link está na legenda.",
+   "visual": {
+    "tipo": "texto",
+    "titulo": "Comenta aí",
+    "texto": "Já sabia da nova licença? SIM ou NÃO? Acompanhe: www.legiscopio.com.br/baixar"
+   }
+  }
+ ],
+ "youtube": {
+  "titulo": "Licença-paternidade de 10 dias: 3 coisas que mudam em 2027 #Shorts",
+  "descricao": "Vai ser pai em 2027? A licença-paternidade acabou de dobrar.\nDesde 1º de janeiro, a Lei 15.371/2026 garante 10 dias de licença, pagos como salário-paternidade pela Previdência, com estabilidade até 1 mês após o fim; em 2028 serão 15 dias.\nComenta aqui embaixo: você já sabia que a licença-paternidade mudou? SIM ou NÃO\nO que está em jogo: o que muda agora é a licença de 10 dias, paga pela Previdência e com estabilidade; como era antes, eram 5 dias pagos pela própria empresa.\nMais explicações no canal Legiscópio.\n\nFonte: Lei 15.371/2026 (Planalto) — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm\nBaixe o app do Legiscópio (Android e iOS): www.legiscopio.com.br/baixar\nApoie o Legiscópio: https://apoia.se/legiscopio\n#Legiscópio #Política #Brasil #LicençaPaternidade",
+  "tags": [
+   "shorts",
+   "licença-paternidade",
+   "licença-paternidade 10 dias",
+   "salário-paternidade",
+   "Lei 15.371/2026",
+   "licença-paternidade 2027"
+  ]
+ }
+}
