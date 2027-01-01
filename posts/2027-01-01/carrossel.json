@@ -1,0 +1,78 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "imagem": {
+    "busca": "father holding newborn baby"
+   },
+   "rotulo": "Nova regra em vigor",
+   "titulo": "Licença-paternidade dobrou. E agora?",
+   "destaque": "Lei 15.371/2026",
+   "subtitulo": "10 dias desde 1º/1/2027; 15 dias em 2028."
+  },
+  {
+   "tipo": "numero",
+   "imagem": {
+    "busca": "father baby hospital maternity"
+   },
+   "valor": "10 dias",
+   "rotulo": "É o novo prazo da licença-paternidade desde 1º de janeiro. Desde 1988, eram 5 dias.",
+   "fonte": "Fonte: Lei 15.371/2026, art. 11"
+  },
+  {
+   "tipo": "texto",
+   "imagem": {
+    "busca": "father with baby at home"
+   },
+   "titulo": "O que diz a lei",
+   "itens": [
+    "10 dias em 2027, 15 em 2028 e 20 em 2029, se a meta fiscal da LDO for cumprida.",
+    "Vira salário-paternidade: a empresa paga e é reembolsada pela Previdência.",
+    "Domésticos, autônomos e segurados especiais recebem direto do INSS.",
+    "Estabilidade: sem demissão sem justa causa até 1 mês após a licença."
+   ],
+   "nota": "Fonte: Lei 15.371/2026 (Planalto)"
+  },
+  {
+   "tipo": "jogo",
+   "titulo": "O que está em jogo",
+   "sim_rotulo": "O que muda agora",
+   "sim": [
+    "Licença de 10 dias; 15 dias em 2028",
+    "Salário-paternidade pago pela Previdência",
+    "Estabilidade até 1 mês após a licença"
+   ],
+   "nao_rotulo": "Como era antes",
+   "nao": [
+    "Licença de 5 dias desde 1988",
+    "Dias pagos pela própria empresa",
+    "Autônomos sem pagamento do INSS"
+   ]
+  },
+  {
+   "tipo": "visoes",
+   "titulo": "O que dizem especialistas",
+   "itens": [
+    {
+     "lado": "Quem defende",
+     "quem": "Cecilia Machado",
+     "cargo": "Economista, BoCOM BBM e PUC-Rio",
+     "texto": "Vê avanço contra a desigualdade de gênero: licença só da mãe reforça que o cuidado é dela. Diz que informais ficam de fora.",
+     "onde": "ICL Notícias, 02/04/2026"
+    },
+    {
+     "lado": "Quem critica",
+     "quem": "FecomercioSP",
+     "cargo": "Federação do Comércio de SP",
+     "texto": "Diz que mais de 15 dias é inviável para micro e pequenas empresas, com gasto com pessoal até 37% maior.",
+     "onde": "FecomercioSP, 11/12/2025"
+    }
+   ]
+  },
+  {
+   "tipo": "final",
+   "pergunta": "A nova licença muda algo na sua família? Comenta SIM ou NÃO.",
+   "fonte": "Fontes: Planalto, Agência Senado, Agência Câmara, ICL Notícias, FecomercioSP"
+  }
+ ]
+}
